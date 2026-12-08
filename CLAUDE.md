@@ -21,4 +21,4 @@ Read `docs/NEXT-PROMPT.md` (current state and open tasks) and `docs/JOBS-RESEARC
 
 ## Visitor requests
 
-Issues labelled `request` come from the site's form. Verify against the firm's own website, add to `data/raw/`, rebuild, then close the issue with a one-line note.
+Issues labelled `request` come from the site's form. They are suggestions only: never add them automatically (no script or scheduled job may turn an issue into data). Verify against the firm's own website, add to `data/raw/`, rebuild, then close the issue with a one-line note.

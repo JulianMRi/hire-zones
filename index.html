@@ -244,6 +244,26 @@ dialog::backdrop { background: rgba(10, 12, 14, 0.5); }
   .results { overflow: visible; padding: 18px 16px 48px; }
   .grid2 { grid-template-columns: 1fr; }
 }
+/* desktop: the search field is always there, so the phone-only controls stay hidden */
+.search-open, .search-close, #add-open .plus { display: none; }
+@media (max-width: 640px) {
+  /* one row on a phone: mark, view switch, then three icon buttons; search opens over the row */
+  .bar { flex-wrap: nowrap; gap: 8px; padding: 8px 12px; }
+  .mark-name { display: none; }
+  .views a { padding: 6px 12px; }
+  .search-open { display: inline-flex; margin-left: auto; }
+  .btn.icon, .bar .theme, #add-open { width: 36px; height: 36px; padding: 0; justify-content: center; flex: none; }
+  .btn.icon svg { width: 16px; height: 16px; }
+  .bar .theme { margin-left: 0; }
+  #add-open .plus { display: block; width: 16px; height: 16px; }
+  #add-open .add-label { display: none; }
+  .search { display: none; order: 0; flex: 1 1 auto; margin: 0; }
+  .bar.searching > :not(.search) { display: none; }
+  .bar.searching .search { display: flex; align-items: center; gap: 8px; }
+  .bar.searching .search input { font-size: 16px; }   /* 16px keeps iOS from zooming the page */
+  .search-close { display: block; border: 0; background: none; padding: 8px 2px; font-weight: 500; font-size: 14px; color: var(--ink-2); }
+  .search ul { right: -2px; }
+}
 @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
 </style>
 <script>
@@ -261,23 +281,27 @@ dialog::backdrop { background: rgba(10, 12, 14, 0.5); }
   <header class="bar">
     <a class="mark" href="#globe" data-go="globe" aria-label="Figure Ground, back to the world view">
       <svg viewBox="0 0 22 22" aria-hidden="true"><rect x="1" y="1" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="4" y="4" width="6" height="8" fill="currentColor"/><rect x="12" y="4" width="6" height="3" fill="currentColor"/><rect x="12" y="9" width="3" height="9" fill="currentColor"/><rect x="4" y="14" width="6" height="4" fill="currentColor"/><rect x="16.5" y="12" width="3" height="3" fill="var(--accent)"/></svg>
-      Figure Ground
+      <span class="mark-name">Figure Ground</span>
     </a>
     <nav class="views" aria-label="View">
       <a href="#globe" data-go="view-globe" id="tab-globe" aria-current="page">Globe</a>
       <a href="#directory" data-go="directory" id="tab-directory">Directory</a>
     </nav>
+    <button class="btn icon search-open" id="search-open" type="button" aria-label="Search for a city, country or firm" aria-expanded="false">
+      <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5 14 14"/></svg>
+    </button>
     <div class="search">
       <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5 14 14"/></svg>
       <input id="q" type="search" placeholder="City, country or firm" autocomplete="off" aria-label="Search for a city, country or firm" aria-controls="q-results">
       <ul id="q-results" hidden></ul>
+      <button class="search-close" id="search-close" type="button">Cancel</button>
     </div>
     <button class="btn theme" id="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode">
       <svg class="moon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M16.5 12.2A7 7 0 0 1 7.8 3.5a7 7 0 1 0 8.7 8.7Z" stroke-linejoin="round"/></svg>
       <svg class="sun" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="3.6"/><path d="M10 1.8v2.1M10 16.1v2.1M1.8 10h2.1M16.1 10h2.1M4.2 4.2l1.5 1.5M14.3 14.3l1.5 1.5M4.2 15.8l1.5-1.5M14.3 5.7l1.5-1.5"/></svg>
     </button>
     <button class="btn" id="review-open" type="button" hidden>Requests</button>
-    <button class="btn btn-accent" id="add-open" type="button" data-go="add">Add a firm or role</button>
+    <button class="btn btn-accent" id="add-open" type="button" data-go="add" aria-label="Suggest a firm or role"><svg class="plus" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M8 3v10M3 8h10"/></svg><span class="add-label">Suggest a firm or role</span></button>
   </header>
 
   <main>
@@ -309,8 +333,8 @@ dialog::backdrop { background: rgba(10, 12, 14, 0.5); }
   <form class="dlg" id="add-form" novalidate>
     <div class="dlg-head">
       <div>
-        <h2 id="add-title">Add a firm or role</h2>
-        <p class="note" style="margin:6px 0 0">Nothing goes live straight away. Each request is checked against the firm's own website first.</p>
+        <h2 id="add-title">Suggest a firm or role</h2>
+        <p class="note" style="margin:6px 0 0">This sends a suggestion. Nothing is added automatically: a person checks it against the firm's own website first.</p>
       </div>
       <button type="button" class="x" id="add-close" aria-label="Close">×</button>
     </div>
@@ -335,7 +359,7 @@ dialog::backdrop { background: rgba(10, 12, 14, 0.5); }
     <div class="formmsg" id="add-msg" hidden></div>
     <div class="links" style="justify-content:flex-end">
       <button type="button" class="btn" id="add-cancel">Cancel</button>
-      <button type="submit" class="btn btn-accent" id="add-submit">Send for review</button>
+      <button type="submit" class="btn btn-accent" id="add-submit">Send suggestion</button>
     </div>
   </form>
 </dialog>

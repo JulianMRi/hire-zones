@@ -967,18 +967,23 @@ document.addEventListener('input', (e) => {
     if (input.value.trim().length < 2) { close(); return; }
     box.innerHTML = items.length
       ? items.map((it, i) => `<li><button type="button" class="${i === 0 ? 'on' : ''}" data-i="${i}"><span>${esc(it.label)}</span><span class="mono">${esc(it.kind)}</span></button></li>`).join('')
-      : `<li class="none">Nothing listed under that name. <button class="linkbtn" type="button" data-go="add">Add it</button></li>`;
+      : `<li class="none">Nothing listed under that name. <button class="linkbtn" type="button" data-go="add">Suggest it</button></li>`;
     box.hidden = false;
   }
-  const pick = (i) => { const it = items[i]; if (!it) return; input.value = ''; close(); input.blur(); route(it.go); };
+  // on a phone the search opens over the header row and closes again after a pick
+  const bar = $('.bar'), opener = $('#search-open');
+  const fold = () => { bar.classList.remove('searching'); opener.setAttribute('aria-expanded', 'false'); };
+  opener.addEventListener('click', () => { bar.classList.add('searching'); opener.setAttribute('aria-expanded', 'true'); input.focus(); });
+  $('#search-close').addEventListener('click', () => { input.value = ''; close(); fold(); });
+  const pick = (i) => { const it = items[i]; if (!it) return; input.value = ''; close(); input.blur(); fold(); route(it.go); };
   input.addEventListener('input', show);
   input.addEventListener('focus', show);
   input.addEventListener('keydown', (e) => {
     if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); if (!items.length) return; on = (on + (e.key === 'ArrowDown' ? 1 : -1) + items.length) % items.length; box.querySelectorAll('button[data-i]').forEach((b, i) => b.classList.toggle('on', i === on)); }
     else if (e.key === 'Enter') { e.preventDefault(); pick(on); }
-    else if (e.key === 'Escape') { close(); }
+    else if (e.key === 'Escape') { close(); fold(); }
   });
-  box.addEventListener('click', (e) => { const b = e.target.closest('button[data-i]'); if (b) pick(+b.dataset.i); else if (e.target.closest('[data-go]')) { close(); input.value = ''; } });
+  box.addEventListener('click', (e) => { const b = e.target.closest('button[data-i]'); if (b) pick(+b.dataset.i); else if (e.target.closest('[data-go]')) { close(); input.value = ''; fold(); } });
   document.addEventListener('click', (e) => { if (!e.target.closest('.search')) close(); });
 })();
 
@@ -1095,7 +1100,7 @@ form.addEventListener('submit', async (e) => {
     const title = r.kind === 'role' ? `Role: ${r.role} at ${r.name}` : r.kind === 'correction' ? `Correction: ${r.name}` : `Firm: ${r.name}`;
     const issue = `https://github.com/${REQUEST_REPO}/issues/new?labels=request&title=${encodeURIComponent(title)}&body=${encodeURIComponent(requestText(r))}`;
     msg.className = 'formmsg';
-    msg.innerHTML = `One last step: send the request on GitHub, where the team reviews it (a free GitHub account is needed). Or copy the text below.<p><a class="btn btn-small" href="${esc(issue)}" target="_blank" rel="noopener">Send on GitHub</a> <button type="button" class="btn btn-small" id="req-copy">Copy request</button></p><pre id="req-text"></pre>`;
+    msg.innerHTML = `One last step: send the suggestion on GitHub, where a person reviews it by hand (a free GitHub account is needed). Or copy the text below.<p><a class="btn btn-small" href="${esc(issue)}" target="_blank" rel="noopener">Send on GitHub</a> <button type="button" class="btn btn-small" id="req-copy">Copy request</button></p><pre id="req-text"></pre>`;
     $('#req-text').textContent = requestText(r);
     msg.scrollIntoView({ block: 'nearest' });
     $('#req-copy').addEventListener('click', async (ev) => { try { await navigator.clipboard.writeText(requestText(r)); ev.target.textContent = 'Copied'; } catch { ev.target.textContent = 'Select the text and copy it'; } });
