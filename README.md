@@ -1,8 +1,8 @@
-# Figure Ground
+# Hire Zones
 
 A globe and directory of firms that do urban design and planning, with the open positions found on their own careers pages, on official portals and on profession job boards. Made for people looking for work in urbanism.
 
-Live site: https://julianmri.github.io/figure-ground/
+Live site: https://julianmri.github.io/hire-zones/
 
 ## What is in here
 

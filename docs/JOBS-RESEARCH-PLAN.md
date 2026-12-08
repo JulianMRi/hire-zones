@@ -1,4 +1,4 @@
-# Figure Ground: plan for the jobs research
+# Hire Zones: plan for the jobs research
 
 Goal: a person looking for an urban design or urban planning job should find more relevant openings here than with Google, LinkedIn and the big boards combined, and should see every way into a firm or a city's job market. Europe and the US first.
 

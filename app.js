@@ -1,4 +1,4 @@
-/* Figure Ground: globe, panel, directory and request form. No build step. */
+/* Hire Zones: globe, panel, directory and request form. No build step. */
 (() => {
 'use strict';
 
@@ -7,7 +7,7 @@ const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '
 const norm = (s) => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
 const slug = (s) => norm(s).replace(/&/g, ' and ').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 // The GitHub repository that receives requests sent from the public website (owner/name).
-const REQUEST_REPO = 'JulianMRi/figure-ground';
+const REQUEST_REPO = 'JulianMRi/hire-zones';
 const RAD = Math.PI / 180;
 const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
 const safeUrl = (u) => (typeof u === 'string' && u.startsWith('https://') ? u : null);

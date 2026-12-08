@@ -1,4 +1,4 @@
-# Figure Ground: working rules
+# Hire Zones: working rules
 
 Static site (`index.html`, `app.js`, `data/*.json`), hosted on GitHub Pages from the `main` branch. Every push to `main` goes live. Several people work on this repository, each with their own Claude.
 

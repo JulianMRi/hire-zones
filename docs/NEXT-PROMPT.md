@@ -1,4 +1,4 @@
-Continue "Figure Ground" (static site: index.html, app.js, data/*.json; repository JulianMRi/figure-ground, live on GitHub Pages). Read CLAUDE.md first, then docs/JOBS-RESEARCH-PLAN.md.
+Continue "Hire Zones" (static site: index.html, app.js, data/*.json; repository JulianMRi/hire-zones, live on GitHub Pages). Read CLAUDE.md first, then docs/JOBS-RESEARCH-PLAN.md.
 
 State on 2026-12-08, 12:00:
 - 2,985 firms, 6,140 offices, 1,258 cities, 132 countries.
