@@ -1,0 +1,15 @@
+[
+ {"name": "Sweco", "offices": [
+  {"city":"Rotterdam","country":"NL","lat":51.92,"lng":4.48},
+  {"city":"Eindhoven","country":"NL","lat":51.44,"lng":5.48},
+  {"city":"Groningen","country":"NL","lat":53.22,"lng":6.57},
+  {"city":"Leeuwarden","country":"NL","lat":53.20,"lng":5.80},
+  {"city":"Maastricht","country":"NL","lat":50.85,"lng":5.69},
+  {"city":"Arnhem","country":"NL","lat":51.98,"lng":5.91},
+  {"city":"Zwolle","country":"NL","lat":52.52,"lng":6.08},
+  {"city":"Middelburg","country":"NL","lat":51.50,"lng":3.61},
+  {"city":"Venlo","country":"NL","lat":51.37,"lng":6.17},
+  {"city":"Alkmaar","country":"NL","lat":52.63,"lng":4.75},
+  {"city":"De Bilt","country":"NL","lat":52.11,"lng":5.18}
+ ]}
+]

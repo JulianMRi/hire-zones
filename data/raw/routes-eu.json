@@ -1,0 +1,1012 @@
+{
+ "GB": [
+  {
+   "kind": "specialist_board",
+   "name": "Planning Jobs (planningjobs.com)",
+   "url": "https://www.planningjobs.com/town-planning-jobs",
+   "note": "UK town planning vacancies from councils and consultancies, browsable by area and job title, plus a monthly report on who is hiring planners."
+  },
+  {
+   "kind": "specialist_board",
+   "name": "RTPI Jobs",
+   "url": "https://jobs.rtpi.org.uk/vacancies",
+   "note": "The Royal Town Planning Institute's own vacancies board for planning roles; listings load in the browser."
+  },
+  {
+   "kind": "specialist_board",
+   "name": "Urban Design Group – Urban Design Jobs",
+   "url": "https://www.udg.org.uk/careers/urban-design-jobs",
+   "note": "Urban design vacancies advertised through the UDG, also sent in its free \"Urban Update\" email; currently lists a Design Commission for Wales advisor role."
+  },
+  {
+   "kind": "specialist_board",
+   "name": "Landscape Institute Jobs Board",
+   "url": "https://jobs.landscapeinstitute.org/",
+   "note": "Jobs for landscape architects, landscape planners and urban designers posted with the UK landscape profession body."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "Public Practice Jobs Board",
+   "url": "https://www.publicpractice.org.uk/jobs-board",
+   "note": "Place-based roles in English local authorities and the GLA, such as regeneration and planning project officers."
+  },
+  {
+   "kind": "recruiter",
+   "name": "Public Practice – Associate Programme",
+   "url": "https://www.publicpractice.org.uk/calendar/associate-programme",
+   "note": "Not-for-profit that recruits planners, urban designers and transport planners into councils in yearly cohorts; no public-sector experience required."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "Homes England Careers",
+   "url": "https://www.homesenglandcareers.com/",
+   "note": "Jobs at the government's housing and regeneration agency, which hires across 17 professions to deliver homes and places."
+  },
+  {
+   "kind": "recruiter",
+   "name": "Penguin Recruitment – Town Planning",
+   "url": "https://www.penguinrecruitment.co.uk/business-sectors/town-planning/",
+   "note": "Specialist town and transport planning recruiter placing graduate to director planners with consultancies, housebuilders, developers and local authorities across the UK."
+  },
+  {
+   "kind": "recruiter",
+   "name": "Allen & York – Planning and Surveying",
+   "url": "https://www.allen-york.com/disciplines/environment/planning-and-surveying",
+   "note": "Recruiter for town planning, transport planning and minerals/waste planning roles, graduate to director, UK-wide since 1993."
+  },
+  {
+   "kind": "recruiter",
+   "name": "Calibre Search – Planning & Architecture",
+   "url": "https://www.calibresearch.co.uk/sectors/planning-architecture/",
+   "note": "Places town planners, architects and technologists with private practices, consultancies and developers UK-wide; covers town, transport and environmental planning."
+  },
+  {
+   "kind": "recruiter",
+   "name": "Bespoke Careers – Landscape & Urban Design",
+   "url": "https://www.bespokecareers.com/landscape-and-urban-design/",
+   "note": "Design recruiter's landscape and urban design desk; currently lists strategic, statutory and senior urban planner roles."
+  },
+  {
+   "kind": "network",
+   "name": "Planning Officers Society",
+   "url": "https://www.planningofficers.org.uk/",
+   "note": "Association of public-sector planners in England with area and topic networks; useful for council contacts."
+  }
+ ],
+ "IE": [
+  {
+   "kind": "public_sector_portal",
+   "name": "publicjobs.ie – job search",
+   "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-4/xf-423dd989250d/candidate/jobboard/vacancy/3/adv/",
+   "note": "Ireland's central public-service recruiter; has an \"Engineering / Architects / Planners\" category with planning-division posts; set job alerts."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "An Coimisiún Pleanála – Careers",
+   "url": "https://www.pleanala.ie/en-ie/careers",
+   "note": "Careers at Ireland's national planning appeals body; no vacancies listed today, check back for planning inspector intakes."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "Cork County Council – Careers",
+   "url": "https://www.corkcoco.ie/en/council/careers",
+   "note": "Vacancies at Ireland's largest county council, which runs its own planning and development function."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "The Housing Agency – Careers",
+   "url": "https://www.housingagency.ie/careers/",
+   "note": "Careers page of Ireland's state housing agency; check for housing and regeneration posts."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "Land Development Agency – Careers",
+   "url": "https://lda.ie/careers",
+   "note": "Careers page of the state agency that develops public land for housing."
+  },
+  {
+   "kind": "recruiter",
+   "name": "Penguin Recruitment – Town Planning",
+   "url": "https://www.penguinrecruitment.co.uk/business-sectors/town-planning/",
+   "note": "Town and transport planning recruiter whose planning desk explicitly covers Ireland as well as the UK, graduate to director."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "Dún Laoghaire-Rathdown County Council – Job Vacancies",
+   "url": "https://www.dlrcoco.ie/careers",
+   "note": "Vacancies at a Dublin-area county council that runs its own planning service."
+  }
+ ],
+ "NL": [
+  {
+   "kind": "public_sector_portal",
+   "name": "Werken voor Nederland – \"stedenbouwkundige\" search",
+   "url": "https://www.werkenvoornederland.nl/vacatures?zoekterm=stedenbouwkundige",
+   "note": "Central government (Rijksoverheid) vacancies; the keyword search returns roles in the Stedenbouwkundig/ruimtelijke ordening field.",
+   "search_url": "https://www.werkenvoornederland.nl/vacatures?zoekterm=stedenbouwkundige"
+  },
+  {
+   "kind": "traineeship",
+   "name": "Rijksoverheid traineeships",
+   "url": "https://www.werkenvoornederland.nl/starters/traineeships",
+   "note": "Overview of central-government traineeships; the page explicitly addresses fresh planologie graduates among others."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "Werken bij Amsterdam",
+   "url": "https://werkenbij.amsterdam.nl/",
+   "note": "City of Amsterdam vacancies, internships and traineeships."
+  },
+  {
+   "kind": "traineeship",
+   "name": "Gemeente Amsterdam traineeships",
+   "url": "https://werkenbij.amsterdam.nl/traineeships",
+   "note": "Two-year municipal traineeships, including a Technisch Traineeship, with projects across the city organisation."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "Werken voor Rotterdam – Openbare ruimte & milieu",
+   "url": "https://www.werkenvoorrotterdam.nl/openbare-ruimte-milieu",
+   "note": "City of Rotterdam vacancies and internships in public space and environment; job alerts available."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "Werken voor Den Haag",
+   "url": "https://werkenvoor.denhaag.nl/",
+   "note": "City of The Hague vacancies portal."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "Binnenlands Bestuur vacatures",
+   "url": "https://www.binnenlandsbestuur.nl/vacatures",
+   "note": "Vacancies at Dutch municipalities, provinces and water boards in one list."
+  },
+  {
+   "kind": "specialist_board",
+   "name": "BNSP Vacaturebank",
+   "url": "https://www.bnsp.nl/vacaturebank",
+   "note": "Job board of the Dutch association of urban designers and planners (stedebouwkundigen en planologen); internship ads are posted free."
+  },
+  {
+   "kind": "specialist_board",
+   "name": "Architectenweb vacatures – \"stedenbouwkundige\"",
+   "url": "https://architectenweb.nl/vacatures/?q=stedenbouwkundige",
+   "note": "Dutch architecture job guide; the keyword search lists stedenbouwkundig ontwerper and urban/landscape design roles.",
+   "search_url": "https://architectenweb.nl/vacatures/?q=stedenbouwkundige"
+  },
+  {
+   "kind": "specialist_board",
+   "name": "Stadszaken.nl vacatures",
+   "url": "https://stadszaken.nl/vacatures",
+   "note": "Vacancies for people working on city, space, environment and area development, from municipalities, housing corporations and consultancies."
+  },
+  {
+   "kind": "specialist_board",
+   "name": "NVTL vacatures",
+   "url": "https://nvtl.nl/vacatures/",
+   "note": "Dutch landscape architects' association job list; currently includes stedenbouwkundige and urban/landscape designer roles."
+  }
+ ],
+ "BE": [
+  {
+   "kind": "public_sector_portal",
+   "name": "Werken voor Vlaanderen – vacatures",
+   "url": "https://www.vlaanderen.be/werken-voor-vlaanderen/vacatures",
+   "note": "Vacancies at the Flemish government and its agencies."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "talent.brussels",
+   "url": "https://www.talent.brussels/fr/offres-d-emploi",
+   "note": "Brussels-Capital Region public job offers from regional bodies."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "perspective.brussels – jobs",
+   "url": "https://perspective.brussels/fr/qui-sommes-nous/jobs",
+   "note": "Brussels regional planning agency; job offers, internships and speculative applications go through jobs.perspective.brussels."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "Travaillerpour.be (federal)",
+   "url": "https://travaillerpour.be/fr/jobs",
+   "note": "Belgian federal government jobs and student internships, sortable by application deadline."
+  },
+  {
+   "kind": "specialist_board",
+   "name": "VRP vacatures",
+   "url": "https://vrp.be/vacatures/",
+   "note": "Jobs for architects, designers and planners posted with the Flemish association for space and planning (VRP)."
+  },
+  {
+   "kind": "traineeship",
+   "name": "VRP meeloopstages (job-shadowing)",
+   "url": "https://vrp.be/meeloopstages-2027-zet-de-job-van-gemeentelijk-omgevingsambtenaar-in-de-kijker/",
+   "note": "Three-to-five-day shadowing placements for urbanism and spatial planning students with municipal planning officers (omgevingsambtenaar), 2027 edition."
+  },
+  {
+   "kind": "competition_results",
+   "name": "Vlaams Bouwmeester – Open Oproep",
+   "url": "https://www.vlaamsbouwmeester.be/nl/tools/open-oproep",
+   "note": "Procedure selecting designers for Flemish public commissions in architecture, urbanism, landscape and public space; shows who is winning work."
+  },
+  {
+   "kind": "competition_results",
+   "name": "Bouwmeester Maître Architecte (BMA) Brussels",
+   "url": "https://bma.brussels/",
+   "note": "Brussels design competitions run by the BMA, its main tool; follow results to see which offices are winning."
+  }
+ ],
+ "FR": [
+  {
+   "kind": "public_sector_portal",
+   "name": "emploi-territorial.fr – Urbanisme, aménagement et action foncière",
+   "url": "https://www.emploi-territorial.fr/emploi-mobilite/?search-fam-metier=D1",
+   "note": "Local-government job portal; this filter shows about 470 urbanism and planning posts (chargé de mission urbanisme, SCoT, PLUi).",
+   "search_url": "https://www.emploi-territorial.fr/emploi-mobilite/?search-fam-metier=D1"
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "Choisir le service public – \"urbanisme\"",
+   "url": "https://choisirleservicepublic.gouv.fr/nos-offres/filtres/mot-cles/urbanisme/",
+   "note": "National public-service job portal (state, territorial, hospital); the keyword filter returns urbanisme posts.",
+   "search_url": "https://choisirleservicepublic.gouv.fr/nos-offres/filtres/mot-cles/urbanisme/"
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "La Gazette des communes – Emploi",
+   "url": "https://emploi.lagazettedescommunes.com/",
+   "note": "Job board for territorial civil service posts at towns, intercommunalities and departments."
+  },
+  {
+   "kind": "specialist_board",
+   "name": "FNAU – emplois des agences d'urbanisme",
+   "url": "https://fnau.org/fr/emplois/",
+   "note": "Job and internship offers from France's network of urban planning agencies, plus partner offers."
+  },
+  {
+   "kind": "specialist_board",
+   "name": "OPQU – offres d'emploi",
+   "url": "https://opqu.org/_offres-demploi",
+   "note": "Job offers posted with the French professional body that qualifies urbanistes, including junior posts."
+  },
+  {
+   "kind": "specialist_board",
+   "name": "Urbanistes des Territoires – Espace Emplois",
+   "url": "https://www.urbanistesdesterritoires.com/espace-emplois/",
+   "note": "Association of local-government urbanists; posts offers such as directeur de l'urbanisme roles."
+  },
+  {
+   "kind": "specialist_board",
+   "name": "CAUE – Emplois et stages",
+   "url": "https://www.fncaue.com/emplois-stages/",
+   "note": "Jobs and internships at the departmental CAUE councils for architecture, urbanism and environment."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "Paris recrute (Ville de Paris)",
+   "url": "https://www.paris.fr/paris-recrute",
+   "note": "City of Paris recruitment portal for jobs and competitive exams."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "Grand Paris Aménagement – offres",
+   "url": "https://www.grandparisamenagement.fr/etablissement/offres",
+   "note": "Île-de-France urban development body (aménageur); its careers page links to the job offers portal."
+  },
+  {
+   "kind": "graduate_scheme",
+   "name": "Concours-Territorial",
+   "url": "https://www.concours-territorial.fr/",
+   "note": "Calendar of territorial civil service competitive exams run by the management centres, the entry route to permanent local-government posts."
+  },
+  {
+   "kind": "network",
+   "name": "Club Ville Aménagement",
+   "url": "https://club-ville-amenagement.org/",
+   "note": "Network of French urban development agencies (aménageurs); publications and events reveal who leads major urban projects."
+  },
+  {
+   "kind": "network",
+   "name": "Les Ateliers de Cergy",
+   "url": "https://www.ateliers.org/en/",
+   "note": "Association for urban project-making based in Cergy-Pontoise; runs workshops and events that connect urbanists."
+  }
+ ],
+ "DE": [
+  {
+   "kind": "public_sector_portal",
+   "name": "Berliner Karriereportal – Stellensuche",
+   "url": "https://karriereportal-stellen.berlin.de/",
+   "note": "All vacancies of the Land Berlin administration in one search; Referendariat posts are also advertised here."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "Arbeitgeberin Hamburg",
+   "url": "https://www.karriere.hamburg/",
+   "note": "Job portal of the Free and Hanseatic City of Hamburg's administration."
+  },
+  {
+   "kind": "traineeship",
+   "name": "Technisches Referendariat Berlin (Städtebau)",
+   "url": "https://www.berlin.de/sen/stadt/service/ausbildung/technisches-referendariat/",
+   "note": "Two-year civil-service traineeship including the Städtebau track; intake each 1 October, interviews about three months earlier, ending with the state exam."
+  },
+  {
+   "kind": "traineeship",
+   "name": "Hamburg – Laufbahnzweig Städtebau (Referendariat)",
+   "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-stadtentwicklung-und-wohnen/karriere/technischer-dienst/laufbahnzweig-staedtebau-master-155970",
+   "note": "Technical Referendariat in urban planning for Master graduates in Städtebau or Raumplanung, with central courses in Berlin."
+  },
+  {
+   "kind": "traineeship",
+   "name": "Oberprüfungsamt – Ausbildung und Prüfung",
+   "url": "https://www.bmv.de/SharedDocs/DE/Artikel/Z/OPA/ausbildung-pruefung.html",
+   "note": "Federal overview of the technical Referendariat: which Länder train in which track and which authorities hire trainees."
+  },
+  {
+   "kind": "specialist_board",
+   "name": "competitionline Jobmarkt",
+   "url": "https://www.competitionline.com/de/jobs",
+   "note": "Job market for architects, landscape architects, urban planners and engineers, with a filter for student jobs and internships."
+  },
+  {
+   "kind": "specialist_board",
+   "name": "BauNetz Stellenmarkt",
+   "url": "https://www.baunetz.de/stellenmarkt/",
+   "note": "Large German architecture and construction job board with offers from planning and architecture offices."
+  },
+  {
+   "kind": "specialist_board",
+   "name": "bdla Jobangebote",
+   "url": "https://www.bdla.de/de/jobs-praktika/jobangebote?view=ccbk",
+   "note": "Landscape architects' federation job board (about 60 offers), including roles in Freiraum- and Stadtplanung; internships listed too."
+  },
+  {
+   "kind": "specialist_board",
+   "name": "SRL Stellenangebote",
+   "url": "https://www.srl.de/service/jobs.html",
+   "note": "Job offers posted with the SRL, the German association for urban, regional and state planning."
+  },
+  {
+   "kind": "specialist_board",
+   "name": "Architektenkammer Berlin – Stellenbörse",
+   "url": "https://www.ak-berlin.de/aktuelles/marktplatz/stellenboerse/",
+   "note": "Job exchange of the Berlin chamber of architects, which also registers urban planners."
+  },
+  {
+   "kind": "specialist_board",
+   "name": "Architektenkammer NRW – Jobbörse",
+   "url": "https://www.aknw.de/berufspraxis/jobboerse",
+   "note": "Job exchange of the North Rhine-Westphalia chamber of architects and urban planners."
+  },
+  {
+   "kind": "specialist_board",
+   "name": "Architektenkammer Baden-Württemberg – Stellenmarkt",
+   "url": "https://www.akbw.de/angebot/kleinanzeigen",
+   "note": "Classifieds of the Baden-Württemberg chamber with job offers and job-seeker ads."
+  },
+  {
+   "kind": "network",
+   "name": "ARL – Akademie für Raumentwicklung",
+   "url": "https://www.arl-net.de/",
+   "note": "Leibniz academy linking planners in science, administration and practice; its working groups and events are a route to planning contacts."
+  },
+  {
+   "kind": "network",
+   "name": "Urbanophil",
+   "url": "https://urbanophil.net/",
+   "note": "Berlin network, publisher and blog for urban culture; events and book launches connect people working on cities."
+  }
+ ],
+ "AT": [
+  {
+   "kind": "public_sector_portal",
+   "name": "Jobs bei der Stadt Wien",
+   "url": "https://jobs.wien.gv.at/",
+   "note": "Vacancies at the City of Vienna administration, Austria's largest municipal employer."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "Jobbörse der Republik Österreich",
+   "url": "https://www.jobboerse.gv.at/",
+   "note": "Austrian federal civil-service vacancies and selection procedures."
+  },
+  {
+   "kind": "specialist_board",
+   "name": "architektur.aktuell Jobbörse",
+   "url": "https://www.architektur-aktuell.at/jobs",
+   "note": "Austrian architecture magazine's job and internship board; offices post studies and competition roles."
+  },
+  {
+   "kind": "university_portal",
+   "name": "TU Wien Career Center",
+   "url": "https://www.tucareer.com/",
+   "note": "Job platform, job fairs and the paid talente.praktikum internships for TU Wien students and graduates."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "Land Tirol – Aktuelle Stellenangebote",
+   "url": "https://www.tirol.gv.at/buergerservice/karriereportal/aktuelle-stellenangebote/",
+   "note": "Current vacancies at the Tyrol state administration."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "Land Salzburg – Karriere/Jobs",
+   "url": "https://www.salzburg.gv.at/karriere/jobs",
+   "note": "Jobs at the Salzburg state administration."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "Land Oberösterreich – Karriereportal",
+   "url": "https://www.land-oberoesterreich.gv.at/525548.htm",
+   "note": "All open posts at the Upper Austria state administration."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "Haus Graz – Karriere",
+   "url": "https://www.graz.at/cms/ziel/7764656/DE",
+   "note": "Careers page of the City of Graz (\"Haus Graz\")."
+  }
+ ],
+ "CH": [
+  {
+   "kind": "public_sector_portal",
+   "name": "Stellenportal Bund (jobs.admin.ch)",
+   "url": "https://jobs.admin.ch/?lang=de",
+   "note": "All open Swiss federal administration jobs in one list."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "Stadt Zürich – Jobs",
+   "url": "https://www.stadt-zuerich.ch/jobs",
+   "note": "City of Zurich jobs across its departments, plus training and entry routes."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "Kanton Zürich – Arbeiten beim Kanton",
+   "url": "https://www.zh.ch/de/arbeiten-beim-kanton.html",
+   "note": "Canton of Zurich vacancies; the job list loads in the browser."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "État de Genève – Postuler",
+   "url": "https://www.ge.ch/postuler-etat-geneve",
+   "note": "How to apply to the Canton of Geneva administration and where its job offers are published."
+  },
+  {
+   "kind": "specialist_board",
+   "name": "FSU Stellenbörse",
+   "url": "https://www.f-s-u.ch/stellenboerse/jobs/",
+   "note": "Swiss spatial planners' association job board; currently lists posts such as Kantonsplaner/in and Arealentwicklung project leads."
+  },
+  {
+   "kind": "traineeship",
+   "name": "FSU Pflichtpraktikum list",
+   "url": "https://www.f-s-u.ch/stellenboerse/pflichtpraktikum/",
+   "note": "FSU collects planning offices and authorities offering the 6- or 12-month mandatory pre-study internship (Pflichtpraktikum)."
+  },
+  {
+   "kind": "specialist_board",
+   "name": "EspaceSuisse Jobbörse",
+   "url": "https://www.espacesuisse.ch/de/jobboerse",
+   "note": "Free job, internship and apprenticeship exchange of the Swiss spatial planning association, used by municipalities."
+  },
+  {
+   "kind": "specialist_board",
+   "name": "espazium Stellen",
+   "url": "https://www.espazium.ch/de/stellen",
+   "note": "Swiss building-culture publisher's job board for architects, landscape and planning roles in German and French."
+  },
+  {
+   "kind": "competition_results",
+   "name": "Konkurado",
+   "url": "https://konkurado.ch/de",
+   "note": "Independent database of current, upcoming and completed Swiss architecture and engineering competitions; shows who is winning."
+  }
+ ],
+ "DK": [
+  {
+   "kind": "public_sector_portal",
+   "name": "Jobindex – \"byplanlægger\"",
+   "url": "https://www.jobindex.dk/jobsoegning?q=byplanl%C3%A6gger",
+   "note": "Denmark's largest job search; this query lists byplanlægger roles at municipalities such as Hørsholm.",
+   "search_url": "https://www.jobindex.dk/jobsoegning?q=byplanl%C3%A6gger"
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "Jobnet",
+   "url": "https://jobnet.dk/",
+   "note": "The Danish state's public job portal."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "Københavns Kommune – Job",
+   "url": "https://www.kk.dk/om-kommunen/job",
+   "note": "City of Copenhagen vacancies with a job agent and notes on the application process."
+  },
+  {
+   "kind": "specialist_board",
+   "name": "Arkitektforeningen Jobbørs",
+   "url": "https://arkitektforeningen.dk/jobbors/",
+   "note": "Vacancies in architecture, design, landscape and planning posted with the Danish Association of Architects."
+  },
+  {
+   "kind": "specialist_board",
+   "name": "Dansk Byplanlaboratorium Jobbørs",
+   "url": "https://byplanlab.dk/da/jobboers",
+   "note": "Planning-specific job board of the Danish town planning institute."
+  },
+  {
+   "kind": "specialist_board",
+   "name": "Danske Arkitektvirksomheder – Ledige stillinger",
+   "url": "https://www.danskeark.dk/search?type%5Bjob_page%5D=job_page",
+   "note": "Vacancies at member firms of the Danish association of architecture practices."
+  },
+  {
+   "kind": "network",
+   "name": "Dansk Byplanlaboratorium",
+   "url": "https://byplanlab.dk/da",
+   "note": "Runs Byplanmødet, the Byplanprisen and Byplan Nyt; the meeting place for Danish municipal planners."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "Aarhus Kommune – Job",
+   "url": "https://aarhus.dk/job",
+   "note": "City of Aarhus vacancies."
+  }
+ ],
+ "SE": [
+  {
+   "kind": "public_sector_portal",
+   "name": "Platsbanken (Arbetsförmedlingen)",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser?q=planarkitekt",
+   "note": "Sweden's national job bank; search \"planarkitekt\" (results load in the browser)."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "Offentliga Jobb",
+   "url": "https://www.offentligajobb.se/",
+   "note": "Job board for Swedish public-sector employers."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "Malmö stad – Jobb",
+   "url": "https://malmo.se/jobb",
+   "note": "City of Malmö vacancies."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "Göteborgs Stad – Jobba hos oss",
+   "url": "https://goteborg.se/wps/portal/start/jobba-i-goteborgs-stad",
+   "note": "City of Gothenburg vacancies."
+  },
+  {
+   "kind": "specialist_board",
+   "name": "Sveriges Arkitekter – Lediga jobb",
+   "url": "https://www.arkitekt.se/din-karriar/lediga-jobb/",
+   "note": "Job list of the Swedish architects' association, which also represents planeringsarkitekter."
+  },
+  {
+   "kind": "network",
+   "name": "Föreningen för Samhällsplanering",
+   "url": "https://www.planering.org/",
+   "note": "Swedish planning society publishing the journal PLAN; events connect municipal and consultancy planners."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "Uppsala kommun – Jobba hos oss",
+   "url": "https://www.uppsala.se/jobb/",
+   "note": "Uppsala municipality vacancies."
+  },
+  {
+   "kind": "competition_results",
+   "name": "Sveriges Arkitekters tävlingar",
+   "url": "https://www.arkitekt.se/tavlingar/",
+   "note": "All upcoming, ongoing and completed Swedish architecture competitions, plus tips on international ones; shows which offices are winning."
+  }
+ ],
+ "NO": [
+  {
+   "kind": "public_sector_portal",
+   "name": "arbeidsplassen.no (NAV) – \"arealplanlegger\"",
+   "url": "https://arbeidsplassen.nav.no/stillinger?q=arealplanlegger",
+   "note": "Norway's public job portal; this search uses the category Arealplanlegging og arkitektur.",
+   "search_url": "https://arbeidsplassen.nav.no/stillinger?q=arealplanlegger"
+  },
+  {
+   "kind": "specialist_board",
+   "name": "FINN Jobb – \"arealplanlegger\"",
+   "url": "https://www.finn.no/job/search?q=arealplanlegger",
+   "note": "Norway's main classifieds job search; this query lists byplanlegger and arealplanlegger posts.",
+   "search_url": "https://www.finn.no/job/search?q=arealplanlegger"
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "Jobbnorge",
+   "url": "https://www.jobbnorge.no/search?keyword=arealplanlegger",
+   "note": "Job portal used by Norwegian municipalities and public bodies; register one profile for all applications."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "Oslo kommune – Jobb",
+   "url": "https://www.oslo.kommune.no/jobb-i-oslo-kommune/",
+   "note": "City of Oslo job portal."
+  },
+  {
+   "kind": "specialist_board",
+   "name": "Arkitektur.no – Ledige stillinger",
+   "url": "https://www.arkitektur.no/ledige-stillinger/",
+   "note": "Norwegian architecture job board; currently lists an experienced arealplanlegger role."
+  },
+  {
+   "kind": "network",
+   "name": "Norske arkitekters landsforbund (NAL)",
+   "url": "https://www.arkitektforbundet.no/",
+   "note": "National federation of Norwegian architects and its local associations such as Oslo arkitektforening."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "Stavanger kommune – Jobb",
+   "url": "https://www.stavanger.kommune.no/jobb/",
+   "note": "City of Stavanger vacancies."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "Statens vegvesen – Jobb",
+   "url": "https://www.vegvesen.no/om-oss/jobb/",
+   "note": "Norwegian Public Roads Administration careers, including graduate starts."
+  }
+ ],
+ "FI": [
+  {
+   "kind": "public_sector_portal",
+   "name": "Kuntarekry",
+   "url": "https://kuntarekry.fi/fi/tyopaikat/?keyword=kaavoittaja",
+   "note": "Jobs at Finnish municipalities and wellbeing regions; search \"kaavoittaja\" or \"kaavoitusarkkitehti\" (results load in the browser)."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "Valtiolle.fi",
+   "url": "https://valtiolle.fi/",
+   "note": "Finnish central-government vacancies."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "Helsingin kaupunki – Avoimet työpaikat",
+   "url": "https://www.hel.fi/fi/avoimet-tyopaikat",
+   "note": "City of Helsinki vacancies (Helsinkirekry)."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "Työmarkkinatori",
+   "url": "https://tyomarkkinatori.fi/henkiloasiakkaat/avoimet-tyopaikat?q=kaavoittaja",
+   "note": "National job marketplace of the Finnish employment services."
+  },
+  {
+   "kind": "specialist_board",
+   "name": "SAFA – Työpaikat",
+   "url": "https://www.safa.fi/koulutus-ja-ura/tyopaikat/",
+   "note": "Finnish Association of Architects' job ads, also sent in its members' newsletter."
+  },
+  {
+   "kind": "network",
+   "name": "Yhdyskuntasuunnittelun seura (YSS)",
+   "url": "https://www.yss.fi/",
+   "note": "Finnish society for urban planning and urban research."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "Tampereen kaupunki – Avoimet työpaikat",
+   "url": "https://www.tampere.fi/tyo-ja-yrittaminen/meille-toihin/avoimet-tyopaikat",
+   "note": "City of Tampere vacancies."
+  },
+  {
+   "kind": "competition_results",
+   "name": "SAFA – Arkkitehtuurikilpailut",
+   "url": "https://www.safa.fi/kilpailut/",
+   "note": "Finnish architecture competitions run with SAFA, with winners and results; shows which offices win public commissions."
+  }
+ ],
+ "ES": [
+  {
+   "kind": "public_sector_portal",
+   "name": "Punto de Acceso General – Empleo público",
+   "url": "https://administracion.gob.es/empleopublico",
+   "note": "Spanish government search for public job calls (convocatorias), state job offers and registration for selection tests."
+  },
+  {
+   "kind": "alert_feed",
+   "name": "Boletín semanal de empleo público",
+   "url": "https://administracion.gob.es/empleopublico/boletin",
+   "note": "Weekly public-employment bulletin with email subscriptions for new calls."
+  },
+  {
+   "kind": "specialist_board",
+   "name": "COAM – Empleo y becas nacional",
+   "url": "https://www.coam.org/servicios/servicios/empleo/empleo-y-becas-nacional/",
+   "note": "Madrid architects' college job and grant listings for Spain (many pages of offers)."
+  },
+  {
+   "kind": "specialist_board",
+   "name": "COAM – Empleo y becas internacional",
+   "url": "https://www.coam.org/servicios/servicios/empleo/empleo-y-becas-internacional/",
+   "note": "Madrid architects' college listings of jobs and grants abroad."
+  },
+  {
+   "kind": "competition_results",
+   "name": "COAM – Concursos",
+   "url": "https://www.coam.org/concursos-coam/concursos/",
+   "note": "Architecture and urban design competitions and calls published by the Madrid architects' college."
+  },
+  {
+   "kind": "network",
+   "name": "AETU – Asociación Española de Técnicos Urbanistas",
+   "url": "https://aetu.es/",
+   "note": "Multidisciplinary association of Spanish urban planners since 1981; co-organises talks with architect-urbanist groups."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "Comunidad de Madrid – Empleo público",
+   "url": "https://www.comunidad.madrid/empleo/empleo-publico",
+   "note": "Public employment calls of the Madrid regional government."
+  },
+  {
+   "kind": "competition_results",
+   "name": "COAC – Concursos",
+   "url": "https://www.arquitectes.cat/ca/concursos",
+   "note": "Architecture competitions published by the Catalan architects' college."
+  }
+ ],
+ "IT": [
+  {
+   "kind": "public_sector_portal",
+   "name": "inPA – Portale del reclutamento",
+   "url": "https://www.inpa.gov.it/",
+   "note": "Italy's public-administration recruitment portal: concorsi, apprenticeship calls and a CV profile used for technical hiring."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "Gazzetta Ufficiale – concorsi (last 30 days)",
+   "url": "https://www.gazzettaufficiale.it/30giorni/concorsi",
+   "note": "Official Gazette list of public competition notices (concorsi) published in the last 30 days."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "Concorsi.it",
+   "url": "https://www.concorsi.it/",
+   "note": "Aggregator of about 1,840 active public competitions with deadlines, searchable by region."
+  },
+  {
+   "kind": "specialist_board",
+   "name": "Ordine Architetti Milano – job ads",
+   "url": "https://ordinearchitetti.mi.it/en/professione/cerco-offro/annunci-pubblicati?page=1",
+   "note": "Job ads published with the Milan order of architects, planners, landscape architects and conservators."
+  },
+  {
+   "kind": "competition_results",
+   "name": "CNAPPC – Concorsi piattaforma",
+   "url": "https://www.awn.it/servizi/concorsi-piattaforma",
+   "note": "National architects' council platform for two-stage design competitions run by CNAPPC and local orders."
+  },
+  {
+   "kind": "competition_results",
+   "name": "CAN – Competition Architecture Network",
+   "url": "https://competitionarchitecturenetwork.it/",
+   "note": "Rome order's competition platform with current calls and published results."
+  },
+  {
+   "kind": "network",
+   "name": "INU – Istituto Nazionale di Urbanistica",
+   "url": "https://inu.it/",
+   "note": "Italy's national planning institute; events, prizes and calls such as Premio INU connect urbanisti."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "Città di Torino – Lavorare in Comune",
+   "url": "https://www.comune.torino.it/argomenti/comune/lavorare-comune",
+   "note": "City of Turin competitions (bandi di concorso), mobility, internships (tirocini) and temporary work."
+  }
+ ],
+ "PT": [
+  {
+   "kind": "public_sector_portal",
+   "name": "BEP – Bolsa de Emprego Público",
+   "url": "https://www.bep.gov.pt/pages/oferta/oferta_pesquisa.aspx",
+   "note": "Portugal's public-employment exchange: search open offers and results of procedimentos concursais."
+  },
+  {
+   "kind": "specialist_board",
+   "name": "Ordem dos Arquitectos – Bolsa de Emprego",
+   "url": "https://www.ordemdosarquitectos.org/bolsa_emprego",
+   "note": "Jobs, internships (estágios) and public procedures posted with the Portuguese architects' order."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "IEFP – EURES",
+   "url": "https://www.iefp.pt/in/eures",
+   "note": "Portuguese employment service's EURES desk for jobs and mobility across Europe."
+  },
+  {
+   "kind": "network",
+   "name": "APU – Associação Portuguesa de Urbanistas",
+   "url": "https://apu.pt/",
+   "note": "Professional association representing Portuguese urbanistas; member of ECTP-CEU."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "Câmara Municipal do Porto – Recursos Humanos",
+   "url": "https://www.cm-porto.pt/recursos-humanos",
+   "note": "Porto city council human-resources page with recruitment procedures and lists."
+  }
+ ],
+ "PL": [
+  {
+   "kind": "public_sector_portal",
+   "name": "Praca w służbie cywilnej (KPRM)",
+   "url": "https://nabory.kprm.gov.pl/",
+   "note": "Central list of civil-service recruitments at Polish government offices."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "Warszawa ETO – Praca",
+   "url": "https://eto.um.warszawa.pl/category/93",
+   "note": "Warsaw city hall recruitment notices (ogłoszenia o naborze) in one category."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "Gdańsk – Praca w urzędzie",
+   "url": "https://www.gdansk.pl/urzad-miejski/praca",
+   "note": "Gdańsk city hall and city units' vacancies and recruitment results; spatial planning (zagospodarowanie przestrzenne) appears among them."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "MBPR – Oferty pracy i praktyki studenckie",
+   "url": "https://mbpr.pl/kategoria/oferty-pracy/",
+   "note": "Job offers and student internships at the Mazovian regional planning office in Warsaw."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "Ministry recruitment – Spatial Planning Digitisation",
+   "url": "https://www.gov.pl/web/zagospodarowanieprzestrzenne/pracuj-z-nami---trwa-nabor-do-wydzialu-cyfryzacji-planowania-przestrzennego",
+   "note": "Government recruitment notice for the department digitising spatial planning."
+  },
+  {
+   "kind": "competition_results",
+   "name": "SARP – Konkursy",
+   "url": "https://www.sarp.pl/kat/konkursy_sarp,29",
+   "note": "Polish architects' association competitions, including urban-architectural competitions such as Gdynia's Molo Rybackie."
+  },
+  {
+   "kind": "network",
+   "name": "TUP – Towarzystwo Urbanistów Polskich",
+   "url": "https://tup.org.pl/",
+   "note": "Society of Polish urban planners; runs competitions for best public space and best diploma thesis."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "Biuro Planowania Przestrzennego Miasta Gdyni – Oferty pracy",
+   "url": "https://bppmg.pl/index.php/praca/",
+   "note": "Job offers at Gdynia's municipal spatial planning office."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "Biuro Planowania Przestrzennego Miasta Szczecin – Oferty pracy",
+   "url": "https://bppm.szczecin.pl/komunikaty/oferty-pracy",
+   "note": "Job offers at Szczecin's municipal spatial planning office."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "Biuro Rozwoju Gdańska – Praca",
+   "url": "https://www.brg.gda.pl/praca-w-brg-i-wyniki-naborow",
+   "note": "Recruitments and results at Gdańsk's urban development office, which prepares local spatial plans."
+  },
+  {
+   "kind": "traineeship",
+   "name": "IRMiR – Aktualne oferty pracy",
+   "url": "https://irmir.pl/o-irmir/aktualne-oferty-pracy/",
+   "note": "Jobs and traineeship placements (staż) at the public Institute of Urban and Regional Development (IRMiR)."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "Miejska Pracownia Urbanistyczna w Poznaniu",
+   "url": "https://www.mpu.pl/",
+   "note": "Poznań's municipal urban planning studio; recruitment notices appear via the city's public information bulletin (BIP)."
+  }
+ ],
+ "EU": [
+  {
+   "kind": "competition_results",
+   "name": "Europan – Europan 19 calendar",
+   "url": "https://www.europan-europe.eu/en/session/europan-19/calendar/",
+   "note": "Ideas competition for architects, urbanists and landscape designers under 40; E19 launches 15 March 2027, submissions close 11 July 2027.",
+   "opens": "March",
+   "closes": "July"
+  },
+  {
+   "kind": "competition_results",
+   "name": "Europan 18 results",
+   "url": "https://www.europan-europe.eu/en/session/europan-18/results",
+   "note": "Winning teams of the last Europan session; winners often go on to implementation commissions and are worth approaching."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "EIB – Careers",
+   "url": "https://www.eib.org/en/about/careers/index",
+   "note": "European Investment Bank careers page linking to its eRecruitment job search and application portal."
+  },
+  {
+   "kind": "traineeship",
+   "name": "UN-Habitat – Junior Professional Officers",
+   "url": "https://unhabitat.org/get-involved/junior-professional-officers",
+   "note": "Two-to-three-year JPO posts at UN-Habitat, funded by sponsoring governments, for young professionals in sustainable towns and cities."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "UN Careers",
+   "url": "https://careers.un.org/",
+   "note": "Central UN Secretariat job portal; search \"urban\" or \"human settlements\" for UN-Habitat posts."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "World Bank Group – Careers",
+   "url": "https://www.worldbank.org/ext/en/careers",
+   "note": "World Bank Group careers site with its job search; search \"urban\" for urban development roles."
+  },
+  {
+   "kind": "graduate_scheme",
+   "name": "World Bank – Talent programs",
+   "url": "https://www.worldbank.org/ext/en/careers/talent-programs",
+   "note": "Internships and the Young Professionals Program at the World Bank Group, an entry route for graduates."
+  },
+  {
+   "kind": "specialist_board",
+   "name": "Dezeen Jobs",
+   "url": "https://www.dezeenjobs.com/",
+   "note": "International architecture and design job board; studios post urban design and masterplanning roles here, mostly London and Europe."
+  },
+  {
+   "kind": "specialist_board",
+   "name": "Archinect Jobs – \"urban design\" search",
+   "url": "https://archinect.com/jobs/search?q=urban+design",
+   "note": "Architecture job board, mostly North American; keyword search surfaces urban designer roles at practices such as WXY.",
+   "search_url": "https://archinect.com/jobs/search?q=urban+design"
+  },
+  {
+   "kind": "network",
+   "name": "ECTP-CEU Young Planners",
+   "url": "https://ectp-ceu.eu/yp/",
+   "note": "European Council of Spatial Planners' Young Planners Workshop, run with its biennial and European planning awards; a way to meet planners across 24 countries."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "EU Careers (EPSO)",
+   "url": "https://eu-careers.europa.eu/",
+   "note": "Recruitment portal of the EU institutions: open competitions, temporary and contract posts."
+  },
+  {
+   "kind": "traineeship",
+   "name": "European Commission Blue Book traineeship",
+   "url": "https://traineeships.ec.europa.eu/",
+   "note": "Official portal of the European Commission's Blue Book traineeship programme for graduates."
+  },
+  {
+   "kind": "network",
+   "name": "ISOCARP – Young Planning Professionals' Programme",
+   "url": "https://isocarp.org/activities/young-planning-professionals-programme-2/",
+   "note": "ISOCARP's 30-year programme of workshops and intensive training for young planners, with open calls such as a Gdańsk workshop."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "Eurocities – Jobs",
+   "url": "https://eurocities.eu/jobs/",
+   "note": "Jobs and internships at the Brussels network of European cities; currently an advocacy intern from February 2027."
+  },
+  {
+   "kind": "network",
+   "name": "URBACT",
+   "url": "https://urbact.eu/",
+   "note": "EU programme linking city networks on sustainable urban development; its networks and events connect city planning staff."
+  }
+ ]
+}

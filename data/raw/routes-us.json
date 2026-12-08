@@ -1,0 +1,378 @@
+{
+ "US": [
+  {
+   "kind": "public_sector_portal",
+   "name": "USAJOBS – Community Planning (0020) series",
+   "url": "https://www.usajobs.gov/Search/Results?j=0020",
+   "note": "Federal community planner openings (military bases, Park Service, VA, Army Corps); filter by series 0020 and save the search.",
+   "search_url": "https://www.usajobs.gov/search/results/?j=0020"
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "GovernmentJobs.com (NEOGOV) national search",
+   "url": "https://www.governmentjobs.com/jobs?keyword=urban%20planner",
+   "note": "Hundreds of city, county, MPO and transit agency planner postings across the US in one keyword search.",
+   "search_url": "https://www.governmentjobs.com/jobs?keyword=urban%20planner"
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "NYC City Jobs",
+   "url": "https://cityjobs.nyc.gov/",
+   "note": "New York City agency jobs, including City Planning, DOT and Housing planner roles; search \"planner\".",
+   "search_url": "https://cityjobs.nyc.gov/jobs?q=planner"
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "City of Los Angeles job opportunities (NEOGOV)",
+   "url": "https://www.governmentjobs.com/careers/lacity",
+   "note": "All open City of Los Angeles civil service jobs; search \"planning\" to find City Planning classes."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "County of Los Angeles job opportunities",
+   "url": "https://www.governmentjobs.com/careers/lacounty",
+   "note": "All open LA County jobs; search \"planner\" to find county planning positions."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "City and County of San Francisco careers",
+   "url": "https://careers.sf.gov/",
+   "note": "San Francisco city jobs; currently lists SFMTA transportation and planning intern roles."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "City of Seattle job opportunities",
+   "url": "https://www.governmentjobs.com/careers/seattle",
+   "note": "All open City of Seattle jobs; search \"planner\" for planning and transportation roles."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "City of Houston job opportunities",
+   "url": "https://www.governmentjobs.com/careers/houston",
+   "note": "All open City of Houston jobs; search \"planner\" for planning department roles."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "City of Portland job opportunities",
+   "url": "https://www.governmentjobs.com/careers/portlandor",
+   "note": "All open City of Portland jobs; search \"planner\" for planning and transportation roles."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "City of Philadelphia jobs",
+   "url": "https://www.phila.gov/jobs/",
+   "note": "Philadelphia city job portal; check for City Planning Commission and planning-related openings."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "City of Chicago employment (Dept. of Human Resources)",
+   "url": "https://www.chicago.gov/city/en/depts/dhr/provdrs/emp.html",
+   "note": "Chicago city job announcements; check for Department of Planning and Development openings."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "City of Boston Human Resources",
+   "url": "https://www.boston.gov/departments/human-resources",
+   "note": "Entry point to Boston city jobs, including the Planning Department."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "CalCareers (State of California)",
+   "url": "https://calcareers.ca.gov/",
+   "note": "California state government job portal; search \"planner\" for state agency planning classifications."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "CMAP careers",
+   "url": "https://cmap.illinois.gov/about/careers/",
+   "note": "Jobs at the Chicago-region metropolitan planning agency."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "SCAG careers",
+   "url": "https://scag.ca.gov/careers",
+   "note": "Jobs and internships at the Southern California Association of Governments, the largest US MPO."
+  },
+  {
+   "kind": "specialist_board",
+   "name": "APA Jobs Online",
+   "url": "https://www.planning.org/jobs/search/",
+   "note": "The national American Planning Association board: public, consultant and nonprofit planning jobs; free to search.",
+   "search_url": "https://www.planning.org/jobs/search/?keyword=urban+design"
+  },
+  {
+   "kind": "specialist_board",
+   "name": "Planetizen Jobs",
+   "url": "https://www.planetizen.com/jobs",
+   "note": "Planning and urban design job board covering cities, MPOs, consultancies and universities."
+  },
+  {
+   "kind": "specialist_board",
+   "name": "CNU Jobs & RFPs",
+   "url": "https://www.cnu.org/resources/jobs-rfps",
+   "note": "New Urbanism job and RFP listings: urban designer roles at walkability-focused firms and towns."
+  },
+  {
+   "kind": "specialist_board",
+   "name": "Archinect Jobs",
+   "url": "https://archinect.com/jobs",
+   "note": "Architecture job board that also carries urban design and masterplanning roles at US firms."
+  },
+  {
+   "kind": "specialist_board",
+   "name": "AMPO Job Board",
+   "url": "https://ampo.org/jobs/find-jobs/",
+   "note": "Jobs at metropolitan planning organizations: transportation planners, modelers and MPO directors."
+  },
+  {
+   "kind": "specialist_board",
+   "name": "NADO Job Bank",
+   "url": "https://www.nado.org/jobs/",
+   "note": "Jobs at regional development organizations and councils of governments."
+  },
+  {
+   "kind": "specialist_board",
+   "name": "ICMA Job Center",
+   "url": "https://icma.org/job-center",
+   "note": "Local government management jobs, including planning managers and community development directors."
+  },
+  {
+   "kind": "specialist_board",
+   "name": "ITE Career Center",
+   "url": "https://www.ite.org/professional-and-career-development/career-center/",
+   "note": "Transportation profession job board useful for transportation and mobility planner roles."
+  },
+  {
+   "kind": "specialist_board",
+   "name": "APA Florida JobMart",
+   "url": "https://floridaplanning.org/careers/jobmart/",
+   "note": "Florida chapter board with city, county and consultant planner openings."
+  },
+  {
+   "kind": "specialist_board",
+   "name": "Georgia Planning Association job listings",
+   "url": "https://georgiaplanning.org/jobs/",
+   "note": "Georgia chapter board: county and city planner jobs plus consultant roles."
+  },
+  {
+   "kind": "specialist_board",
+   "name": "APA Texas job announcements",
+   "url": "https://texas.planning.org/career-center/job-announcements/",
+   "note": "Texas chapter career page that links job seekers to planner openings."
+  },
+  {
+   "kind": "specialist_board",
+   "name": "APA Colorado job announcements",
+   "url": "https://colorado.planning.org/career-center/job-announcements/",
+   "note": "Colorado chapter job page; postings are free for employers, so smaller towns list here."
+  },
+  {
+   "kind": "specialist_board",
+   "name": "Connecticut Chapter APA job postings",
+   "url": "https://ct.planning.org/career-center/job-postings/",
+   "note": "Connecticut chapter board; jobs here often do not appear on the national APA board."
+  },
+  {
+   "kind": "specialist_board",
+   "name": "APA National Capital Area chapter jobs",
+   "url": "https://ncac.planning.org/jobs/posts/",
+   "note": "Planning jobs in the Washington DC region posted with the NCAC chapter."
+  },
+  {
+   "kind": "specialist_board",
+   "name": "Idealist – urban planning",
+   "url": "https://www.idealist.org/en/jobs?q=urban%20planning",
+   "note": "Nonprofit jobs: preservation societies, community development corporations and some regional planning commissions.",
+   "search_url": "https://www.idealist.org/en/jobs?q=urban%20planning"
+  },
+  {
+   "kind": "recruiter",
+   "name": "MGT (formerly GovHR) Career Center",
+   "url": "https://www.govhrusa.com/career-center/",
+   "note": "Public-sector executive search postings with a Planning category, e.g. planning director searches for cities."
+  },
+  {
+   "kind": "recruiter",
+   "name": "Koff & Associates current opportunities",
+   "url": "https://koffassociates.com/opportunities/",
+   "note": "California public-agency recruitments, including planning manager level roles."
+  },
+  {
+   "kind": "recruiter",
+   "name": "Bespoke Careers",
+   "url": "https://www.bespokecareers.com/jobs/",
+   "note": "Design recruiter with a Landscape & Urban Design category alongside architecture roles."
+  },
+  {
+   "kind": "graduate_scheme",
+   "name": "CivicSpark Fellowship",
+   "url": "https://civicsparkfellowship.org/",
+   "note": "Year-long AmeriCorps fellowship placing young professionals in California local governments on community planning projects."
+  },
+  {
+   "kind": "graduate_scheme",
+   "name": "AmeriCorps VISTA",
+   "url": "https://www.americorps.gov/serve/americorps/americorps-vista",
+   "note": "Year of service in community organizations; some VISTA roles are community development and planning posts."
+  },
+  {
+   "kind": "graduate_scheme",
+   "name": "Coro Fellows Program in Public Affairs",
+   "url": "https://corofellowship.org/",
+   "note": "Public affairs fellowship; the written application for the next class is due 12 January 2027, followed by a Selection Day at each Coro center.",
+   "closes": "2027-01-12"
+  },
+  {
+   "kind": "graduate_scheme",
+   "name": "Presidential Management Fellows (PMF)",
+   "url": "https://www.pmf.gov/",
+   "note": "Two-year federal fellowship for recent advanced-degree graduates entering federal agencies."
+  },
+  {
+   "kind": "graduate_scheme",
+   "name": "NYC Urban Fellows Program",
+   "url": "https://www.nyc.gov/site/dcas/employment/urban-fellows.page",
+   "note": "New York City government fellowship run by DCAS; applications for the 2027-2028 cohort are open now."
+  },
+  {
+   "kind": "graduate_scheme",
+   "name": "Capital Fellows Programs (Sacramento State)",
+   "url": "https://www.csus.edu/center/center-california-studies/capital-fellows/",
+   "note": "Paid fellowships placing graduates in California state government offices."
+  },
+  {
+   "kind": "graduate_scheme",
+   "name": "Loeb Fellowship (Harvard GSD)",
+   "url": "https://www.gsd.harvard.edu/loeb-fellowship/",
+   "note": "Mid-career year at Harvard GSD for practitioners working on the built environment and communities."
+  },
+  {
+   "kind": "graduate_scheme",
+   "name": "NOAA Digital Coast Fellowship",
+   "url": "https://coast.noaa.gov/fellowship/",
+   "note": "Two-year fellowships on coastal management projects with state and local partners, incl. coastal resilience planning."
+  },
+  {
+   "kind": "competition_results",
+   "name": "APA National Planning Awards 2026",
+   "url": "https://www.planning.org/awards/2026/",
+   "note": "Winning plans and the firms and agencies behind them; a list of active planning employers."
+  },
+  {
+   "kind": "competition_results",
+   "name": "CNU Charter Awards",
+   "url": "https://www.cnu.org/what-we-do/charter-awards",
+   "note": "Award-winning urban design and town plans; shows which firms are winning New Urbanist commissions."
+  },
+  {
+   "kind": "network",
+   "name": "APA chapters directory",
+   "url": "https://www.planning.org/chapters/",
+   "note": "Find your state APA chapter, its job board and its Young Planners Group."
+  },
+  {
+   "kind": "network",
+   "name": "APA Urban Design and Preservation Division",
+   "url": "https://urbandesign.planning.org/",
+   "note": "APA division for urban designers: events and contacts with practitioners in the field."
+  },
+  {
+   "kind": "network",
+   "name": "CivicWell (formerly Local Government Commission)",
+   "url": "https://civicwell.org/",
+   "note": "California-based network on participatory planning and design; runs CivicSpark."
+  },
+  {
+   "kind": "alert_feed",
+   "name": "AMPO job RSS feed",
+   "url": "https://ampo.org/?feed=job_feed",
+   "note": "RSS feed of new MPO job postings."
+  },
+  {
+   "kind": "alert_feed",
+   "name": "NADO Job Bank notifications",
+   "url": "https://www.nado.org/jobs/",
+   "note": "Daily or weekly email alerts and a custom RSS feed for regional-council jobs."
+  },
+  {
+   "kind": "alert_feed",
+   "name": "GovernmentJobs.com planner search with job alerts",
+   "url": "https://www.governmentjobs.com/jobs?keyword=planner",
+   "note": "Set an email alert on a \"planner\" keyword search to catch new public-sector postings."
+  },
+  {
+   "kind": "alert_feed",
+   "name": "MGT/GovHR job announcement sign-up",
+   "url": "https://www.govhrusa.com/career-center/",
+   "note": "Sign up for job announcements from a large public-sector recruiter."
+  },
+  {
+   "kind": "university_portal",
+   "name": "UNC Carolina Planning – career services",
+   "url": "https://planning.unc.edu/careers/",
+   "note": "Career resources and job leads from one of the oldest US planning schools."
+  },
+  {
+   "kind": "university_portal",
+   "name": "MIT DUSP – DUSPConnect",
+   "url": "https://dusp.mit.edu/duspconnect",
+   "note": "MIT urban studies and planning career and alumni connection platform."
+  },
+  {
+   "kind": "university_portal",
+   "name": "UW–Madison Dept. of Planning and Landscape Architecture",
+   "url": "https://dpla.wisc.edu/",
+   "note": "Department site that posts planning job openings from Wisconsin and Midwest employers."
+  }
+ ],
+ "CA": [
+  {
+   "kind": "specialist_board",
+   "name": "OPPI Job Board",
+   "url": "https://ontarioplanners.ca/job-board/",
+   "note": "Ontario Professional Planners Institute board: municipal, consultant and developer planning jobs in Ontario."
+  },
+  {
+   "kind": "specialist_board",
+   "name": "Atlantic Planners Institute – jobs",
+   "url": "https://atlanticplanners.org/jobs/",
+   "note": "Planning jobs and RFPs in Nova Scotia, New Brunswick, PEI and Newfoundland."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "City of Toronto – Jobs at the City",
+   "url": "https://jobs.toronto.ca/jobsatcity/",
+   "note": "Toronto city jobs incl. City Planning; keyword alerts can be set for \"planner\"."
+  },
+  {
+   "kind": "alert_feed",
+   "name": "City of Toronto job alerts",
+   "url": "https://jobs.toronto.ca/jobsatcity/search/?q=planner",
+   "note": "Saved \"planner\" search with an alert option for new City of Toronto planning jobs."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "City of Edmonton – jobs",
+   "url": "https://www.edmonton.ca/city_government/jobs",
+   "note": "City of Edmonton job portal; search \"planner\" for planning and development roles."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "GC Jobs (Government of Canada)",
+   "url": "https://emploisfp-psjobs.cfp-psc.gc.ca/psrs-srfp/applicant/page2440?fromMenu=true&toggleLanguage=en",
+   "note": "Federal public service job search; search \"planner\" for federal planning positions."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "Metrolinx careers",
+   "url": "https://www.metrolinx.com/en/about-us/careers",
+   "note": "Careers page of the Greater Toronto and Hamilton transit agency; check for planning roles."
+  },
+  {
+   "kind": "public_sector_portal",
+   "name": "TransLink careers",
+   "url": "https://www.translink.ca/about-us/careers",
+   "note": "Careers page of Metro Vancouver’s transit authority; check for transportation planning roles."
+  }
+ ]
+}

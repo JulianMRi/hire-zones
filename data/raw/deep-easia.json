@@ -1,0 +1,5361 @@
+[
+ {
+  "name": "Lead8",
+  "website": "https://www.lead8.com",
+  "careers_url": "https://www.lead8.com/careers",
+  "evidence_url": "https://www.lead8.com/expertise",
+  "hq": {
+   "city": "Hong Kong",
+   "country": "HK"
+  },
+  "offices": [
+   {
+    "city": "Hong Kong",
+    "country": "HK",
+    "lat": 22.32,
+    "lng": 114.17
+   },
+   {
+    "city": "Shenzhen",
+    "country": "CN",
+    "lat": 22.54,
+    "lng": 114.06
+   },
+   {
+    "city": "Singapore",
+    "country": "SG",
+    "lat": 1.35,
+    "lng": 103.82
+   },
+   {
+    "city": "Kuala Lumpur",
+    "country": "MY",
+    "lat": 3.14,
+    "lng": 101.69
+   },
+   {
+    "city": "London",
+    "country": "GB",
+    "lat": 51.51,
+    "lng": -0.13
+   },
+   {
+    "city": "Dubai",
+    "country": "AE",
+    "lat": 25.2,
+    "lng": 55.27
+   },
+   {
+    "city": "Vancouver",
+    "country": "CA",
+    "lat": 49.28,
+    "lng": -123.12
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "public_space",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Cantonese",
+   "Mandarin"
+  ],
+  "summary": "Hong Kong design studio with masterplanning and placemaking teams working on mixed-use, waterfront and transit-oriented districts across Asia.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Wong Tung & Partners",
+  "website": "https://www.wongtung.com",
+  "careers_url": null,
+  "evidence_url": "https://www.wongtung.com/en/projects/urban-design-master-planning/",
+  "hq": {
+   "city": "Hong Kong",
+   "country": "HK"
+  },
+  "offices": [
+   {
+    "city": "Hong Kong",
+    "country": "HK",
+    "lat": 22.32,
+    "lng": 114.17
+   },
+   {
+    "city": "Macau",
+    "country": "MO",
+    "lat": 22.2,
+    "lng": 113.55
+   },
+   {
+    "city": "Shanghai",
+    "country": "CN",
+    "lat": 31.23,
+    "lng": 121.47
+   },
+   {
+    "city": "Shenzhen",
+    "country": "CN",
+    "lat": 22.54,
+    "lng": 114.06
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "new_districts",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Cantonese",
+   "Mandarin"
+  ],
+  "summary": "Long-established Hong Kong practice offering master planning and urban design for large residential and mixed-use developments in Hong Kong and mainland China.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Leigh & Orange",
+  "website": "https://www.leighorange.com",
+  "careers_url": "https://www.leighorange.com/career/",
+  "evidence_url": "https://www.leighorange.com/project-category/mlp-tod/",
+  "hq": {
+   "city": "Hong Kong",
+   "country": "HK"
+  },
+  "offices": [
+   {
+    "city": "Hong Kong",
+    "country": "HK",
+    "lat": 22.32,
+    "lng": 114.17
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "new_districts",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Cantonese",
+   "Mandarin"
+  ],
+  "summary": "Hong Kong architecture practice with a master layout planning and transit-oriented development portfolio alongside its building work.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Ronald Lu & Partners",
+  "website": "https://rlp.asia/en/",
+  "careers_url": null,
+  "evidence_url": "https://rlp.asia/en/projects-list/",
+  "hq": {
+   "city": "Hong Kong",
+   "country": "HK"
+  },
+  "offices": [
+   {
+    "city": "Hong Kong",
+    "country": "HK",
+    "lat": 22.32,
+    "lng": 114.17
+   },
+   {
+    "city": "Beijing",
+    "country": "CN",
+    "lat": 39.9,
+    "lng": 116.41
+   },
+   {
+    "city": "Guangzhou",
+    "country": "CN",
+    "lat": 23.13,
+    "lng": 113.26
+   },
+   {
+    "city": "Shanghai",
+    "country": "CN",
+    "lat": 31.23,
+    "lng": 121.47
+   },
+   {
+    "city": "Shenzhen",
+    "country": "CN",
+    "lat": 22.54,
+    "lng": 114.06
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "new_districts",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Cantonese",
+   "Mandarin"
+  ],
+  "summary": "Hong Kong architecture firm known for sustainable design, with masterplanning and transit-oriented community projects in Hong Kong and mainland China.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "P&T Group",
+  "website": "https://web.p-t-group.com/en/",
+  "careers_url": "https://web.p-t-group.com/en/about/career.php",
+  "evidence_url": "https://web.p-t-group.com/en/project-list.php?projects_category_id=6",
+  "hq": {
+   "city": "Hong Kong",
+   "country": "HK"
+  },
+  "offices": [
+   {
+    "city": "Hong Kong",
+    "country": "HK",
+    "lat": 22.32,
+    "lng": 114.17
+   },
+   {
+    "city": "Shanghai",
+    "country": "CN",
+    "lat": 31.23,
+    "lng": 121.47
+   },
+   {
+    "city": "Macau",
+    "country": "MO",
+    "lat": 22.2,
+    "lng": 113.55
+   },
+   {
+    "city": "Shenzhen",
+    "country": "CN",
+    "lat": 22.54,
+    "lng": 114.06
+   },
+   {
+    "city": "Singapore",
+    "country": "SG",
+    "lat": 1.35,
+    "lng": 103.82
+   },
+   {
+    "city": "Bangkok",
+    "country": "TH",
+    "lat": 13.76,
+    "lng": 100.5
+   },
+   {
+    "city": "Dubai",
+    "country": "AE",
+    "lat": 25.2,
+    "lng": 55.27
+   },
+   {
+    "city": "Abu Dhabi",
+    "country": "AE",
+    "lat": 24.45,
+    "lng": 54.38
+   },
+   {
+    "city": "Kuala Lumpur",
+    "country": "MY",
+    "lat": 3.14,
+    "lng": 101.69
+   },
+   {
+    "city": "Jakarta",
+    "country": "ID",
+    "lat": -6.21,
+    "lng": 106.85
+   },
+   {
+    "city": "Ho Chi Minh City",
+    "country": "VN",
+    "lat": 10.82,
+    "lng": 106.63
+   },
+   {
+    "city": "Hanoi",
+    "country": "VN",
+    "lat": 21.03,
+    "lng": 105.85
+   },
+   {
+    "city": "Riyadh",
+    "country": "SA",
+    "lat": 24.71,
+    "lng": 46.68
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "new_districts",
+   "development_planning"
+  ],
+  "size": "1000+",
+  "languages": [
+   "English",
+   "Cantonese",
+   "Mandarin"
+  ],
+  "summary": "Large Hong Kong architecture and engineering group whose portfolio includes an urban design and planning category for new towns and mixed-use districts.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "KTA Planning",
+  "website": "https://ktaplanning.com",
+  "careers_url": null,
+  "evidence_url": "https://ktaplanning.com/company-profile/",
+  "hq": {
+   "city": "Hong Kong",
+   "country": "HK"
+  },
+  "offices": [
+   {
+    "city": "Hong Kong",
+    "country": "HK",
+    "lat": 22.32,
+    "lng": 114.17
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning",
+   "regeneration_waterfront",
+   "heritage"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Cantonese",
+   "Mandarin"
+  ],
+  "summary": "Hong Kong town planning consultancy handling land use studies, urban regeneration, conservation planning and statutory planning applications.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Masterplan Limited",
+  "website": "https://www.masterplan.com.hk",
+  "careers_url": null,
+  "evidence_url": "https://www.masterplan.com.hk/about-us",
+  "hq": {
+   "city": "Hong Kong",
+   "country": "HK"
+  },
+  "offices": [
+   {
+    "city": "Hong Kong",
+    "country": "HK",
+    "lat": 22.32,
+    "lng": 114.17
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Cantonese",
+   "Mandarin"
+  ],
+  "summary": "Hong Kong town planning and development advisory firm preparing planning applications, rezoning proposals and development strategies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "UDP International",
+  "website": "https://www.udpcltd.com",
+  "careers_url": null,
+  "evidence_url": "https://www.udpcltd.com/about-us",
+  "hq": {
+   "city": "Hong Kong",
+   "country": "HK"
+  },
+  "offices": [
+   {
+    "city": "Hong Kong",
+    "country": "HK",
+    "lat": 22.32,
+    "lng": 114.17
+   },
+   {
+    "city": "Hyderabad",
+    "country": "IN",
+    "lat": 17.39,
+    "lng": 78.49
+   },
+   {
+    "city": "San Francisco",
+    "country": "US",
+    "lat": 37.77,
+    "lng": -122.42
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "strategy_research",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Cantonese",
+   "Mandarin"
+  ],
+  "summary": "Boutique urban design and planning consultancy from Hong Kong working on urban strategies, masterplans and community-based design in Asia.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Earthasia Design Group",
+  "website": "https://www.earthasia.com.hk",
+  "careers_url": "https://www.earthasia.com.hk/hr.php",
+  "evidence_url": "https://www.earthasia.com.hk/",
+  "hq": {
+   "city": "Hong Kong",
+   "country": "HK"
+  },
+  "offices": [
+   {
+    "city": "Hong Kong",
+    "country": "HK",
+    "lat": 22.32,
+    "lng": 114.17
+   },
+   {
+    "city": "Shanghai",
+    "country": "CN",
+    "lat": 31.23,
+    "lng": 121.47
+   },
+   {
+    "city": "Guangzhou",
+    "country": "CN",
+    "lat": 23.13,
+    "lng": 113.26
+   },
+   {
+    "city": "Shenzhen",
+    "country": "CN",
+    "lat": 22.54,
+    "lng": 114.06
+   },
+   {
+    "city": "Wuhan",
+    "country": "CN",
+    "lat": 30.59,
+    "lng": 114.31
+   },
+   {
+    "city": "Xiamen",
+    "country": "CN",
+    "lat": 24.48,
+    "lng": 118.09
+   },
+   {
+    "city": "Qingdao",
+    "country": "CN",
+    "lat": 36.07,
+    "lng": 120.38
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "masterplanning",
+   "urban_design",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Cantonese",
+   "Mandarin"
+  ],
+  "summary": "Hong Kong landscape firm that also offers master planning and urban design for developments in mainland China.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "One Bite Design Studio",
+  "website": "https://www.onebitedesign.com",
+  "careers_url": "https://www.onebitedesign.com/current-vacancies",
+  "evidence_url": "https://www.onebitedesign.com/works",
+  "hq": {
+   "city": "Hong Kong",
+   "country": "HK"
+  },
+  "offices": [
+   {
+    "city": "Hong Kong",
+    "country": "HK",
+    "lat": 22.32,
+    "lng": 114.17
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "public_space",
+   "participation",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Cantonese",
+   "Mandarin"
+  ],
+  "summary": "Hong Kong studio for placemaking, community engagement and public space projects that activate underused urban sites.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "AaaM Architects",
+  "website": "https://www.aaam.com.hk",
+  "careers_url": null,
+  "evidence_url": "https://www.aaam.com.hk/work/?project-type=architecture",
+  "hq": {
+   "city": "Hong Kong",
+   "country": "HK"
+  },
+  "offices": [
+   {
+    "city": "Hong Kong",
+    "country": "HK",
+    "lat": 22.32,
+    "lng": 114.17
+   },
+   {
+    "city": "Shanghai",
+    "country": "CN",
+    "lat": 31.23,
+    "lng": 121.47
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "regeneration_waterfront",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Cantonese",
+   "Mandarin"
+  ],
+  "summary": "Hong Kong and Shanghai practice with masterplan, revitalisation and community projects next to its architecture work.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "OTHERLAND",
+  "website": "https://www.otherland.com.hk",
+  "careers_url": null,
+  "evidence_url": "https://www.otherland.com.hk/project/16",
+  "hq": {
+   "city": "Hong Kong",
+   "country": "HK"
+  },
+  "offices": [
+   {
+    "city": "Hong Kong",
+    "country": "HK",
+    "lat": 22.32,
+    "lng": 114.17
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "masterplanning",
+   "urban_design",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Cantonese",
+   "Mandarin"
+  ],
+  "summary": "Hong Kong landscape, planning and urban design practice working on public realm, masterplan and planning studies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Fairmile Consultants",
+  "website": "https://fairmile.com.hk",
+  "careers_url": null,
+  "evidence_url": "https://fairmile.com.hk/",
+  "hq": {
+   "city": "Hong Kong",
+   "country": "HK"
+  },
+  "offices": [
+   {
+    "city": "Hong Kong",
+    "country": "HK",
+    "lat": 22.32,
+    "lng": 114.17
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "development_planning",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Cantonese",
+   "Mandarin"
+  ],
+  "summary": "Hong Kong consultancy providing town planning and property development advisory services for land owners and developers.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Tongji Urban Planning & Design Institute (TJUPDI)",
+  "website": "https://www.tjupdi.com",
+  "careers_url": "https://www.tjupdi.com/recruit/recruitment",
+  "evidence_url": "https://www.tjupdi.com/",
+  "hq": {
+   "city": "Shanghai",
+   "country": "CN"
+  },
+  "offices": [
+   {
+    "city": "Shanghai",
+    "country": "CN",
+    "lat": 31.23,
+    "lng": 121.47
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "masterplanning",
+   "urban_design",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "Chinese"
+  ],
+  "summary": "Planning institute of Tongji University in Shanghai preparing city master plans, detailed plans and urban design across China.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Shanghai Urban Planning and Design Research Institute (SUPDRI)",
+  "website": "https://www.supdri.cn",
+  "careers_url": null,
+  "evidence_url": "https://www.supdri.cn/index/page/lists/cid/5.html",
+  "hq": {
+   "city": "Shanghai",
+   "country": "CN"
+  },
+  "offices": [
+   {
+    "city": "Shanghai",
+    "country": "CN",
+    "lat": 31.23,
+    "lng": 121.47
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "masterplanning",
+   "urban_design",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "Chinese"
+  ],
+  "summary": "Shanghai's municipal planning institute, responsible for the city master plan, district plans, urban design and planning research.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Tongji Architectural Design Group (TJAD)",
+  "website": "http://www.tjad.cn",
+  "careers_url": null,
+  "evidence_url": "http://www.tjad.cn/about/tjad",
+  "hq": {
+   "city": "Shanghai",
+   "country": "CN"
+  },
+  "offices": [
+   {
+    "city": "Shanghai",
+    "country": "CN",
+    "lat": 31.23,
+    "lng": 121.47
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Chinese"
+  ],
+  "summary": "Large Shanghai design group of Tongji University holding urban and rural planning qualifications alongside architecture and engineering.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Tianhua",
+  "website": "https://www.thape.com",
+  "careers_url": null,
+  "evidence_url": "https://www.thape.com/works/urban-planning",
+  "hq": {
+   "city": "Shanghai",
+   "country": "CN"
+  },
+  "offices": [
+   {
+    "city": "Shanghai",
+    "country": "CN",
+    "lat": 31.23,
+    "lng": 121.47
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "new_districts",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "Chinese"
+  ],
+  "summary": "Shanghai design group with dedicated urban planning and urban design portfolios for new districts and residential communities.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "UDG (United Design Group)",
+  "website": "https://www.udg.com.cn",
+  "careers_url": null,
+  "evidence_url": "https://www.udg.com.cn/udg/home/about.html",
+  "hq": {
+   "city": "Shanghai",
+   "country": "CN"
+  },
+  "offices": [
+   {
+    "city": "Shanghai",
+    "country": "CN",
+    "lat": 31.23,
+    "lng": 121.47
+   },
+   {
+    "city": "Beijing",
+    "country": "CN",
+    "lat": 39.9,
+    "lng": 116.41
+   },
+   {
+    "city": "Nanjing",
+    "country": "CN",
+    "lat": 32.06,
+    "lng": 118.8
+   },
+   {
+    "city": "Tianjin",
+    "country": "CN",
+    "lat": 39.13,
+    "lng": 117.2
+   },
+   {
+    "city": "Chengdu",
+    "country": "CN",
+    "lat": 30.57,
+    "lng": 104.07
+   },
+   {
+    "city": "Hangzhou",
+    "country": "CN",
+    "lat": 30.27,
+    "lng": 120.16
+   },
+   {
+    "city": "Wuhan",
+    "country": "CN",
+    "lat": 30.59,
+    "lng": 114.31
+   },
+   {
+    "city": "Shenzhen",
+    "country": "CN",
+    "lat": 22.54,
+    "lng": 114.06
+   },
+   {
+    "city": "Xi'an",
+    "country": "CN",
+    "lat": 34.34,
+    "lng": 108.94
+   },
+   {
+    "city": "Chongqing",
+    "country": "CN",
+    "lat": 29.56,
+    "lng": 106.55
+   },
+   {
+    "city": "Qingdao",
+    "country": "CN",
+    "lat": 36.07,
+    "lng": 120.38
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "Chinese"
+  ],
+  "summary": "Shanghai design group with a Class-A urban and rural planning licence, delivering planning and large mixed-use projects nationwide.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Shuishi (W&R Group)",
+  "website": "https://www.shuishi.com",
+  "careers_url": "https://www.shuishi.com/contact/job/sociology",
+  "evidence_url": "https://www.shuishi.com/about/intro",
+  "hq": {
+   "city": "Shanghai",
+   "country": "CN"
+  },
+  "offices": [
+   {
+    "city": "Shanghai",
+    "country": "CN",
+    "lat": 31.23,
+    "lng": 121.47
+   },
+   {
+    "city": "Chongqing",
+    "country": "CN",
+    "lat": 29.56,
+    "lng": 106.55
+   },
+   {
+    "city": "Shenzhen",
+    "country": "CN",
+    "lat": 22.54,
+    "lng": 114.06
+   },
+   {
+    "city": "Suzhou",
+    "country": "CN",
+    "lat": 31.3,
+    "lng": 120.59
+   },
+   {
+    "city": "Hefei",
+    "country": "CN",
+    "lat": 31.82,
+    "lng": 117.23
+   },
+   {
+    "city": "Kunming",
+    "country": "CN",
+    "lat": 25.04,
+    "lng": 102.71
+   },
+   {
+    "city": "Qingdao",
+    "country": "CN",
+    "lat": 36.07,
+    "lng": 120.38
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "regeneration_waterfront",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "Chinese"
+  ],
+  "summary": "Shanghai design platform that includes its own urban planning company, working on planning, urban renewal, architecture and landscape.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "CCDI Group",
+  "website": "http://www.ccdi.com.cn",
+  "careers_url": null,
+  "evidence_url": "http://www.ccdi.com.cn/product/details?id=5d4cd9cb9990bc69228b4568&path=parent",
+  "hq": {
+   "city": "Shanghai",
+   "country": "CN"
+  },
+  "offices": [
+   {
+    "city": "Shanghai",
+    "country": "CN",
+    "lat": 31.23,
+    "lng": 121.47
+   },
+   {
+    "city": "Beijing",
+    "country": "CN",
+    "lat": 39.9,
+    "lng": 116.41
+   },
+   {
+    "city": "Shenzhen",
+    "country": "CN",
+    "lat": 22.54,
+    "lng": 114.06
+   },
+   {
+    "city": "Guangzhou",
+    "country": "CN",
+    "lat": 23.13,
+    "lng": 113.26
+   },
+   {
+    "city": "Chengdu",
+    "country": "CN",
+    "lat": 30.57,
+    "lng": 104.07
+   },
+   {
+    "city": "Nanjing",
+    "country": "CN",
+    "lat": 32.06,
+    "lng": 118.8
+   },
+   {
+    "city": "Hangzhou",
+    "country": "CN",
+    "lat": 30.27,
+    "lng": 120.16
+   },
+   {
+    "city": "Wuhan",
+    "country": "CN",
+    "lat": 30.59,
+    "lng": 114.31
+   },
+   {
+    "city": "Suzhou",
+    "country": "CN",
+    "lat": 31.3,
+    "lng": 120.59
+   },
+   {
+    "city": "Xi'an",
+    "country": "CN",
+    "lat": 34.34,
+    "lng": 108.94
+   },
+   {
+    "city": "Chongqing",
+    "country": "CN",
+    "lat": 29.56,
+    "lng": 106.55
+   },
+   {
+    "city": "Qingdao",
+    "country": "CN",
+    "lat": 36.07,
+    "lng": 120.38
+   },
+   {
+    "city": "New York",
+    "country": "US",
+    "lat": 40.71,
+    "lng": -74.01
+   },
+   {
+    "city": "Sydney",
+    "country": "AU",
+    "lat": -33.87,
+    "lng": 151.21
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "new_districts",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Chinese"
+  ],
+  "summary": "Major Chinese design and consulting group with a planning product line covering market-oriented city and district planning.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "logon",
+  "website": "https://www.logon.design",
+  "careers_url": "https://www.logon.design/career",
+  "evidence_url": "https://www.logon.design/关于",
+  "hq": {
+   "city": "Shanghai",
+   "country": "CN"
+  },
+  "offices": [
+   {
+    "city": "Shanghai",
+    "country": "CN",
+    "lat": 31.23,
+    "lng": 121.47
+   },
+   {
+    "city": "Berlin",
+    "country": "DE",
+    "lat": 52.52,
+    "lng": 13.4
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "regeneration_waterfront",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "Chinese",
+   "English",
+   "German"
+  ],
+  "summary": "German-founded Shanghai practice working on urban design, urban regeneration and architecture for developers in China.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "100architects",
+  "website": "https://100architects.com",
+  "careers_url": "https://100architects.com/join-us/",
+  "evidence_url": "https://100architects.com/projects/",
+  "hq": {
+   "city": "Shanghai",
+   "country": "CN"
+  },
+  "offices": [
+   {
+    "city": "Shanghai",
+    "country": "CN",
+    "lat": 31.23,
+    "lng": 121.47
+   },
+   {
+    "city": "Dubai",
+    "country": "AE",
+    "lat": 25.2,
+    "lng": 55.27
+   },
+   {
+    "city": "Riyadh",
+    "country": "SA",
+    "lat": 24.71,
+    "lng": 46.68
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "public_space",
+   "urban_design",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Chinese"
+  ],
+  "summary": "Shanghai studio for playful public space interventions and street architecture, with master planning for leisure-oriented urban areas.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Studio Shanghai (Ben Wood)",
+  "website": "https://www.studioshanghai.co",
+  "careers_url": null,
+  "evidence_url": "https://www.studioshanghai.co/Project/4.html",
+  "hq": {
+   "city": "Shanghai",
+   "country": "CN"
+  },
+  "offices": [
+   {
+    "city": "Shanghai",
+    "country": "CN",
+    "lat": 31.23,
+    "lng": 121.47
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "regeneration_waterfront",
+   "heritage",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Chinese"
+  ],
+  "summary": "Shanghai studio known for Xintiandi-style heritage-led regeneration, with a masterplan portfolio for mixed-use urban quarters.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Kokaistudios",
+  "website": "https://www.kokaistudios.com",
+  "careers_url": "https://www.kokaistudios.com/about/careers",
+  "evidence_url": "https://www.kokaistudios.com/portfolio/chubao-place-by-mixc.html",
+  "hq": {
+   "city": "Shanghai",
+   "country": "CN"
+  },
+  "offices": [
+   {
+    "city": "Shanghai",
+    "country": "CN",
+    "lat": 31.23,
+    "lng": 121.47
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "regeneration_waterfront",
+   "heritage",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Chinese"
+  ],
+  "summary": "Shanghai architecture studio with urban renewal work that repairs historic districts through adaptive reuse and mixed-use design.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Lab D+H",
+  "website": "https://dhscape.com",
+  "careers_url": null,
+  "evidence_url": "https://dhscape.com/work/",
+  "hq": {
+   "city": "Shanghai",
+   "country": "CN"
+  },
+  "offices": [
+   {
+    "city": "Shanghai",
+    "country": "CN",
+    "lat": 31.23,
+    "lng": 121.47
+   },
+   {
+    "city": "Seoul",
+    "country": "KR",
+    "lat": 37.57,
+    "lng": 126.98
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "public_space",
+   "regeneration_waterfront",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "Chinese",
+   "English",
+   "Korean"
+  ],
+  "summary": "Landscape and urban design studio with public realm, masterplan, urban regeneration and waterfront projects in China and Korea.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Beijing Tsinghua Tongheng Urban Planning & Design Institute (THUPDI)",
+  "website": "https://www.thupdi.com",
+  "careers_url": "https://www.thupdi.com/jobs",
+  "evidence_url": "https://www.thupdi.com/",
+  "hq": {
+   "city": "Beijing",
+   "country": "CN"
+  },
+  "offices": [
+   {
+    "city": "Beijing",
+    "country": "CN",
+    "lat": 39.9,
+    "lng": 116.41
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "masterplanning",
+   "urban_design",
+   "heritage"
+  ],
+  "size": null,
+  "languages": [
+   "Chinese"
+  ],
+  "summary": "Tsinghua-affiliated Beijing institute covering regional and master planning, detailed planning, urban design, heritage and transport planning.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Beijing Municipal Institute of City Planning & Design",
+  "website": "https://www.bjghy.com.cn",
+  "careers_url": null,
+  "evidence_url": "https://www.bjghy.com.cn/",
+  "hq": {
+   "city": "Beijing",
+   "country": "CN"
+  },
+  "offices": [
+   {
+    "city": "Beijing",
+    "country": "CN",
+    "lat": 39.9,
+    "lng": 116.41
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "masterplanning",
+   "strategy_research",
+   "heritage"
+  ],
+  "size": null,
+  "languages": [
+   "Chinese"
+  ],
+  "summary": "Beijing's municipal planning institute, drafting the capital's master plan, sub-centre plans and historic city conservation plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Beijing Institute of Architectural Design (BIAD)",
+  "website": "https://www.biad.com.cn",
+  "careers_url": null,
+  "evidence_url": "https://www.biad.com.cn/project/",
+  "hq": {
+   "city": "Beijing",
+   "country": "CN"
+  },
+  "offices": [
+   {
+    "city": "Beijing",
+    "country": "CN",
+    "lat": 39.9,
+    "lng": 116.41
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "Chinese"
+  ],
+  "summary": "Beijing's largest design institute, with an urban design project category next to its public and residential buildings.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "MAD Architects",
+  "website": "https://www.i-mad.com",
+  "careers_url": "https://www.i-mad.com/careers",
+  "evidence_url": "https://www.i-mad.com/",
+  "hq": {
+   "city": "Beijing",
+   "country": "CN"
+  },
+  "offices": [
+   {
+    "city": "Beijing",
+    "country": "CN",
+    "lat": 39.9,
+    "lng": 116.41
+   },
+   {
+    "city": "Los Angeles",
+    "country": "US",
+    "lat": 34.05,
+    "lng": -118.24
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "Chinese",
+   "English"
+  ],
+  "summary": "Beijing firm led by Ma Yansong working across architecture and urbanism, from large city-scale schemes to buildings.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Urban Planning & Design Institute of Shenzhen (UPDIS)",
+  "website": "https://upr.cn",
+  "careers_url": "https://upr.cn/recruit/job.aspx",
+  "evidence_url": "https://upr.cn/about/",
+  "hq": {
+   "city": "Shenzhen",
+   "country": "CN"
+  },
+  "offices": [
+   {
+    "city": "Shenzhen",
+    "country": "CN",
+    "lat": 22.54,
+    "lng": 114.06
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "masterplanning",
+   "urban_design",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "Chinese"
+  ],
+  "summary": "Shenzhen's leading planning institute, working on city planning, urban design, renewal and planning research across China.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "LAY-OUT Planning Consultants",
+  "website": "https://www.lay-out.com.cn",
+  "careers_url": null,
+  "evidence_url": "https://www.lay-out.com.cn/",
+  "hq": {
+   "city": "Shenzhen",
+   "country": "CN"
+  },
+  "offices": [
+   {
+    "city": "Shenzhen",
+    "country": "CN",
+    "lat": 22.54,
+    "lng": 114.06
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "masterplanning",
+   "development_planning",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "Chinese"
+  ],
+  "summary": "Listed Shenzhen planning consultancy offering city planning, engineering and smart-city operation services.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Zhubo Design",
+  "website": "https://www.zhubo.com",
+  "careers_url": null,
+  "evidence_url": "https://www.zhubo.com/work/urban-design",
+  "hq": {
+   "city": "Shenzhen",
+   "country": "CN"
+  },
+  "offices": [
+   {
+    "city": "Shenzhen",
+    "country": "CN",
+    "lat": 22.54,
+    "lng": 114.06
+   },
+   {
+    "city": "Shanghai",
+    "country": "CN",
+    "lat": 31.23,
+    "lng": 121.47
+   },
+   {
+    "city": "Beijing",
+    "country": "CN",
+    "lat": 39.9,
+    "lng": 116.41
+   },
+   {
+    "city": "Chengdu",
+    "country": "CN",
+    "lat": 30.57,
+    "lng": 104.07
+   },
+   {
+    "city": "Wuhan",
+    "country": "CN",
+    "lat": 30.59,
+    "lng": 114.31
+   },
+   {
+    "city": "Xi'an",
+    "country": "CN",
+    "lat": 34.34,
+    "lng": 108.94
+   },
+   {
+    "city": "Chongqing",
+    "country": "CN",
+    "lat": 29.56,
+    "lng": 106.55
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "urban_design",
+   "regeneration_waterfront",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "Chinese"
+  ],
+  "summary": "Shenzhen design company with an urban design and urban renewal portfolio alongside mixed-use, healthcare and residential architecture.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "UAD (Architectural Design & Research Institute of Zhejiang University)",
+  "website": "https://www.zuadr.com",
+  "careers_url": null,
+  "evidence_url": "https://www.zuadr.com/case_list/19.html",
+  "hq": {
+   "city": "Hangzhou",
+   "country": "CN"
+  },
+  "offices": [
+   {
+    "city": "Hangzhou",
+    "country": "CN",
+    "lat": 30.27,
+    "lng": 120.16
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "heritage"
+  ],
+  "size": null,
+  "languages": [
+   "Chinese"
+  ],
+  "summary": "Zhejiang University's design institute in Hangzhou, with planning and urban design projects for towns, districts and historic villages.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Wuhan Planning & Design Institute (WPDI)",
+  "website": "https://www.wpdi.cn",
+  "careers_url": "https://www.wpdi.cn/news-zpxx.html",
+  "evidence_url": "https://www.wpdi.cn/implementation-plan.html",
+  "hq": {
+   "city": "Wuhan",
+   "country": "CN"
+  },
+  "offices": [
+   {
+    "city": "Wuhan",
+    "country": "CN",
+    "lat": 30.59,
+    "lng": 114.31
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "masterplanning",
+   "regeneration_waterfront",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "Chinese"
+  ],
+  "summary": "Wuhan's municipal planning institute, preparing city plans, urban renewal implementation plans and planning research.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Nihon Sekkei",
+  "website": "https://www.nihonsekkei.co.jp",
+  "careers_url": "https://www.nihonsekkei.co.jp/recruit/",
+  "evidence_url": "https://www.nihonsekkei.co.jp/service/architecture_plan/",
+  "hq": {
+   "city": "Tokyo",
+   "country": "JP"
+  },
+  "offices": [
+   {
+    "city": "Tokyo",
+    "country": "JP",
+    "lat": 35.68,
+    "lng": 139.69
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "new_districts",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "Japanese"
+  ],
+  "summary": "Tokyo design firm with an urban design service line for large redevelopment districts, alongside architecture, landscape and urban infrastructure.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Yamashita Sekkei",
+  "website": "https://www.yamashitasekkei.co.jp/en/",
+  "careers_url": "https://www.yamashitasekkei.co.jp/recruit/",
+  "evidence_url": "https://www.yamashitasekkei.co.jp/en/",
+  "hq": {
+   "city": "Tokyo",
+   "country": "JP"
+  },
+  "offices": [
+   {
+    "city": "Tokyo",
+    "country": "JP",
+    "lat": 35.68,
+    "lng": 139.69
+   },
+   {
+    "city": "Osaka",
+    "country": "JP",
+    "lat": 34.69,
+    "lng": 135.5
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Japanese"
+  ],
+  "summary": "Tokyo architecture and engineering firm providing architectural and urban planning and design services.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Tange Associates",
+  "website": "https://www.tangeweb.com",
+  "careers_url": "https://www.tangeweb.com/career/",
+  "evidence_url": "https://www.tangeweb.com/",
+  "hq": {
+   "city": "Tokyo",
+   "country": "JP"
+  },
+  "offices": [
+   {
+    "city": "Tokyo",
+    "country": "JP",
+    "lat": 35.68,
+    "lng": 139.69
+   },
+   {
+    "city": "Shanghai",
+    "country": "CN",
+    "lat": 31.23,
+    "lng": 121.47
+   },
+   {
+    "city": "Taipei",
+    "country": "TW",
+    "lat": 25.03,
+    "lng": 121.57
+   },
+   {
+    "city": "Taichung",
+    "country": "TW",
+    "lat": 24.15,
+    "lng": 120.67
+   },
+   {
+    "city": "London",
+    "country": "GB",
+    "lat": 51.51,
+    "lng": -0.13
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "Japanese",
+   "English"
+  ],
+  "summary": "Architecture and urban design office continuing Kenzo Tange's practice, with city-scale masterplans and buildings in Asia.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Oriental Consultants Global",
+  "website": "https://ocglobal.jp",
+  "careers_url": "https://ocglobal.jp/careers/",
+  "evidence_url": "https://ocglobal.jp/what-we-do/projects/",
+  "hq": {
+   "city": "Tokyo",
+   "country": "JP"
+  },
+  "offices": [
+   {
+    "city": "Tokyo",
+    "country": "JP",
+    "lat": 35.68,
+    "lng": 139.69
+   },
+   {
+    "city": "Manila",
+    "country": "PH",
+    "lat": 14.6,
+    "lng": 120.98
+   },
+   {
+    "city": "Jakarta",
+    "country": "ID",
+    "lat": -6.21,
+    "lng": 106.85
+   },
+   {
+    "city": "Hanoi",
+    "country": "VN",
+    "lat": 21.03,
+    "lng": 105.85
+   },
+   {
+    "city": "Ho Chi Minh City",
+    "country": "VN",
+    "lat": 10.82,
+    "lng": 106.63
+   },
+   {
+    "city": "Bangkok",
+    "country": "TH",
+    "lat": 13.76,
+    "lng": 100.5
+   },
+   {
+    "city": "Phnom Penh",
+    "country": "KH",
+    "lat": 11.56,
+    "lng": 104.92
+   },
+   {
+    "city": "Yangon",
+    "country": "MM",
+    "lat": 16.84,
+    "lng": 96.17
+   },
+   {
+    "city": "Dhaka",
+    "country": "BD",
+    "lat": 23.81,
+    "lng": 90.41
+   },
+   {
+    "city": "Delhi",
+    "country": "IN",
+    "lat": 28.61,
+    "lng": 77.21
+   },
+   {
+    "city": "Colombo",
+    "country": "LK",
+    "lat": 6.93,
+    "lng": 79.86
+   },
+   {
+    "city": "Doha",
+    "country": "QA",
+    "lat": 25.29,
+    "lng": 51.53
+   },
+   {
+    "city": "Cairo",
+    "country": "EG",
+    "lat": 30.04,
+    "lng": 31.24
+   },
+   {
+    "city": "Tashkent",
+    "country": "UZ",
+    "lat": 41.3,
+    "lng": 69.24
+   },
+   {
+    "city": "Kuwait City",
+    "country": "KW",
+    "lat": 29.38,
+    "lng": 47.99
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "masterplanning",
+   "planning_policy",
+   "mobility",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Japanese",
+   "English"
+  ],
+  "summary": "Japanese international development consultancy preparing urban and regional development master plans and transport plans, mainly in Asia and Africa.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Oriental Consultants",
+  "website": "https://www.oriconsul.com",
+  "careers_url": "https://www.oriconsul.com/recruit/",
+  "evidence_url": "https://www.oriconsul.com/service/urban-development-architecture.html",
+  "hq": {
+   "city": "Tokyo",
+   "country": "JP"
+  },
+  "offices": [
+   {
+    "city": "Tokyo",
+    "country": "JP",
+    "lat": 35.68,
+    "lng": 139.69
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "development_planning",
+   "mobility",
+   "planning_policy",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "Japanese"
+  ],
+  "summary": "Japanese infrastructure consultancy with an urban development and architecture service for community planning and area management.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Nippon Koei Urban Space",
+  "website": "https://www.n-koei.co.jp/urbanspace/",
+  "careers_url": "https://www.n-koei.co.jp/urbanspace/recruit/",
+  "evidence_url": "https://www.n-koei.co.jp/urbanspace/aboutus/ceo/",
+  "hq": {
+   "city": "Nagoya",
+   "country": "JP"
+  },
+  "offices": [
+   {
+    "city": "Nagoya",
+    "country": "JP",
+    "lat": 35.18,
+    "lng": 136.91
+   },
+   {
+    "city": "Tokyo",
+    "country": "JP",
+    "lat": 35.68,
+    "lng": 139.69
+   },
+   {
+    "city": "Osaka",
+    "country": "JP",
+    "lat": 34.69,
+    "lng": 135.5
+   },
+   {
+    "city": "Sapporo",
+    "country": "JP",
+    "lat": 43.06,
+    "lng": 141.35
+   },
+   {
+    "city": "Sendai",
+    "country": "JP",
+    "lat": 38.27,
+    "lng": 140.87
+   },
+   {
+    "city": "Yokohama",
+    "country": "JP",
+    "lat": 35.44,
+    "lng": 139.64
+   },
+   {
+    "city": "Kyoto",
+    "country": "JP",
+    "lat": 35.01,
+    "lng": 135.77
+   },
+   {
+    "city": "Hiroshima",
+    "country": "JP",
+    "lat": 34.39,
+    "lng": 132.46
+   },
+   {
+    "city": "Fukuoka",
+    "country": "JP",
+    "lat": 33.59,
+    "lng": 130.4
+   },
+   {
+    "city": "Yangon",
+    "country": "MM",
+    "lat": 16.84,
+    "lng": 96.17
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "development_planning",
+   "masterplanning",
+   "planning_policy",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "Japanese"
+  ],
+  "summary": "ID&E group company combining civil engineering and architecture for comprehensive town development, land readjustment and urban planning.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "ALMEC Corporation",
+  "website": "https://www.almec.co.jp/en/",
+  "careers_url": null,
+  "evidence_url": "https://www.almec.co.jp/en/",
+  "hq": {
+   "city": "Tokyo",
+   "country": "JP"
+  },
+  "offices": [
+   {
+    "city": "Tokyo",
+    "country": "JP",
+    "lat": 35.68,
+    "lng": 139.69
+   },
+   {
+    "city": "Manila",
+    "country": "PH",
+    "lat": 14.6,
+    "lng": 120.98
+   },
+   {
+    "city": "Hanoi",
+    "country": "VN",
+    "lat": 21.03,
+    "lng": 105.85
+   },
+   {
+    "city": "Ulaanbaatar",
+    "country": "MN",
+    "lat": 47.89,
+    "lng": 106.91
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "mobility",
+   "masterplanning",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "Japanese",
+   "English"
+  ],
+  "summary": "Tokyo consultancy for urban, regional and transport planning, known for comprehensive city master plans in developing Asian cities.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "RIA",
+  "website": "https://www.ria.co.jp",
+  "careers_url": "https://www.ria.co.jp/recruit/",
+  "evidence_url": "https://www.ria.co.jp/town-planning-story/",
+  "hq": {
+   "city": "Tokyo",
+   "country": "JP"
+  },
+  "offices": [
+   {
+    "city": "Tokyo",
+    "country": "JP",
+    "lat": 35.68,
+    "lng": 139.69
+   },
+   {
+    "city": "Osaka",
+    "country": "JP",
+    "lat": 34.69,
+    "lng": 135.5
+   },
+   {
+    "city": "Yokohama",
+    "country": "JP",
+    "lat": 35.44,
+    "lng": 139.64
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "regeneration_waterfront",
+   "development_planning",
+   "urban_design",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "Japanese"
+  ],
+  "summary": "Japanese architecture and town planning firm specialising in urban redevelopment projects around stations and city centres.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Open A",
+  "website": "https://www.open-a.co.jp",
+  "careers_url": "https://www.open-a.co.jp/recruit/",
+  "evidence_url": "https://www.open-a.co.jp/about/",
+  "hq": {
+   "city": "Tokyo",
+   "country": "JP"
+  },
+  "offices": [
+   {
+    "city": "Tokyo",
+    "country": "JP",
+    "lat": 35.68,
+    "lng": 139.69
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "regeneration_waterfront",
+   "public_space",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "Japanese"
+  ],
+  "summary": "Tokyo office of Masataka Baba combining architecture, urban planning and area renovation, including reuse of public real estate.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "UDS",
+  "website": "https://uds-net.co.jp",
+  "careers_url": null,
+  "evidence_url": "https://uds-net.co.jp/",
+  "hq": {
+   "city": "Tokyo",
+   "country": "JP"
+  },
+  "offices": [
+   {
+    "city": "Tokyo",
+    "country": "JP",
+    "lat": 35.68,
+    "lng": 139.69
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "development_planning",
+   "urban_design",
+   "housing_neighbourhoods",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "Japanese"
+  ],
+  "summary": "Tokyo company that plans, designs and operates hotels, housing and community facilities as town-making projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "studio-L",
+  "website": "https://studio-l.org",
+  "careers_url": null,
+  "evidence_url": "https://studio-l.org/about/",
+  "hq": {
+   "city": "Osaka",
+   "country": "JP"
+  },
+  "offices": [
+   {
+    "city": "Osaka",
+    "country": "JP",
+    "lat": 34.69,
+    "lng": 135.5
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "participation",
+   "strategy_research",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "Japanese"
+  ],
+  "summary": "Community design office founded by Ryo Yamazaki, running resident participation processes for town planning, parks and public facilities.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Showa Sekkei",
+  "website": "https://www.showa-sekkei.co.jp",
+  "careers_url": null,
+  "evidence_url": "https://www.showa-sekkei.co.jp/services/develop/",
+  "hq": {
+   "city": "Osaka",
+   "country": "JP"
+  },
+  "offices": [
+   {
+    "city": "Osaka",
+    "country": "JP",
+    "lat": 34.69,
+    "lng": 135.5
+   },
+   {
+    "city": "Tokyo",
+    "country": "JP",
+    "lat": 35.68,
+    "lng": 139.69
+   },
+   {
+    "city": "Sendai",
+    "country": "JP",
+    "lat": 38.27,
+    "lng": 140.87
+   },
+   {
+    "city": "Yokohama",
+    "country": "JP",
+    "lat": 35.44,
+    "lng": 139.64
+   },
+   {
+    "city": "Kobe",
+    "country": "JP",
+    "lat": 34.69,
+    "lng": 135.2
+   },
+   {
+    "city": "Fukuoka",
+    "country": "JP",
+    "lat": 33.59,
+    "lng": 130.4
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "development_planning",
+   "regeneration_waterfront",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "Japanese"
+  ],
+  "summary": "Osaka architecture and engineering firm with an urban development service for redevelopment and district planning.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Tokyu Architects & Engineers",
+  "website": "https://www.tokyu-sekkei.co.jp",
+  "careers_url": "https://www.tokyu-sekkei.co.jp/careers/",
+  "evidence_url": "https://www.tokyu-sekkei.co.jp/",
+  "hq": {
+   "city": "Tokyo",
+   "country": "JP"
+  },
+  "offices": [
+   {
+    "city": "Tokyo",
+    "country": "JP",
+    "lat": 35.68,
+    "lng": 139.69
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "development_planning",
+   "new_districts",
+   "masterplanning",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "Japanese"
+  ],
+  "summary": "Tokyu group design consultancy for station-area development, urban planning and architecture along railway corridors.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "ARPAK (Regional Planning and Architecture Institute)",
+  "website": "https://www.arpak.co.jp",
+  "careers_url": "https://www.arpak.co.jp/recruit/",
+  "evidence_url": "https://www.arpak.co.jp/",
+  "hq": {
+   "city": "Kyoto",
+   "country": "JP"
+  },
+  "offices": [
+   {
+    "city": "Kyoto",
+    "country": "JP",
+    "lat": 35.01,
+    "lng": 135.77
+   },
+   {
+    "city": "Osaka",
+    "country": "JP",
+    "lat": 34.69,
+    "lng": 135.5
+   },
+   {
+    "city": "Nagoya",
+    "country": "JP",
+    "lat": 35.18,
+    "lng": 136.91
+   },
+   {
+    "city": "Tokyo",
+    "country": "JP",
+    "lat": 35.68,
+    "lng": 139.69
+   },
+   {
+    "city": "Fukuoka",
+    "country": "JP",
+    "lat": 33.59,
+    "lng": 130.4
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "participation",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Japanese"
+  ],
+  "summary": "Kyoto-based planning consultancy for regional and community planning, combining urban planning, architecture and local economy studies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Ichiura Housing & Planning",
+  "website": "https://www.ichiura.co.jp",
+  "careers_url": "https://www.ichiura.co.jp/recruit/",
+  "evidence_url": "https://www.ichiura.co.jp/",
+  "hq": {
+   "city": "Tokyo",
+   "country": "JP"
+  },
+  "offices": [
+   {
+    "city": "Tokyo",
+    "country": "JP",
+    "lat": 35.68,
+    "lng": 139.69
+   },
+   {
+    "city": "Osaka",
+    "country": "JP",
+    "lat": 34.69,
+    "lng": 135.5
+   },
+   {
+    "city": "Fukuoka",
+    "country": "JP",
+    "lat": 33.59,
+    "lng": 130.4
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "housing_neighbourhoods",
+   "masterplanning",
+   "regeneration_waterfront",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "Japanese"
+  ],
+  "summary": "Tokyo firm for housing estates and urban planning, working on housing regeneration, district plans and residential architecture.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Jun Mitsui & Associates",
+  "website": "https://www.jma.co.jp",
+  "careers_url": "https://www.jma.co.jp/careers/",
+  "evidence_url": "https://www.jma.co.jp/service/urban-design/",
+  "hq": {
+   "city": "Tokyo",
+   "country": "JP"
+  },
+  "offices": [
+   {
+    "city": "Tokyo",
+    "country": "JP",
+    "lat": 35.68,
+    "lng": 139.69
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "Japanese"
+  ],
+  "summary": "Tokyo architects, partner office of Pelli Clarke & Partners in Japan, with an urban design service for large mixed-use districts.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Nikken Sekkei Research Institute (NSRI)",
+  "website": "https://www.nikken-ri.com",
+  "careers_url": "https://www.nikken-ri.com/recruit/index.html",
+  "evidence_url": "https://www.nikken-ri.com/",
+  "hq": {
+   "city": "Tokyo",
+   "country": "JP"
+  },
+  "offices": [
+   {
+    "city": "Tokyo",
+    "country": "JP",
+    "lat": 35.68,
+    "lng": 139.69
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "strategy_research",
+   "planning_policy",
+   "climate_resilience",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "Japanese"
+  ],
+  "summary": "Nikken group think tank combining urban design and environmental engineering in research and consulting for sustainable cities.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Yachiyo Engineering",
+  "website": "https://www.yachiyo-eng.co.jp/e/",
+  "careers_url": "https://www.yachiyo-eng.co.jp/e/careers/",
+  "evidence_url": "https://www.yachiyo-eng.co.jp/e/government/field/urban_regionalplanning/",
+  "hq": {
+   "city": "Tokyo",
+   "country": "JP"
+  },
+  "offices": [
+   {
+    "city": "Tokyo",
+    "country": "JP",
+    "lat": 35.68,
+    "lng": 139.69
+   },
+   {
+    "city": "Osaka",
+    "country": "JP",
+    "lat": 34.69,
+    "lng": 135.5
+   },
+   {
+    "city": "Nagoya",
+    "country": "JP",
+    "lat": 35.18,
+    "lng": 136.91
+   },
+   {
+    "city": "Fukuoka",
+    "country": "JP",
+    "lat": 33.59,
+    "lng": 130.4
+   },
+   {
+    "city": "Sendai",
+    "country": "JP",
+    "lat": 38.27,
+    "lng": 140.87
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "development_planning",
+   "climate_resilience",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "Japanese"
+  ],
+  "summary": "Japanese engineering consultancy with an urban and regional planning field serving national and local governments.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Landscape Design Inc.",
+  "website": "https://www.ldc.co.jp",
+  "careers_url": null,
+  "evidence_url": "https://www.ldc.co.jp/about-us/",
+  "hq": {
+   "city": "Tokyo",
+   "country": "JP"
+  },
+  "offices": [
+   {
+    "city": "Tokyo",
+    "country": "JP",
+    "lat": 35.68,
+    "lng": 139.69
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "public_space",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "Japanese"
+  ],
+  "summary": "Tokyo landscape office that also carries out town-planning surveys, townscape assessment and landscape planning for urban developments.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Maki and Associates",
+  "website": "https://www.maki-and-associates.co.jp",
+  "careers_url": "https://www.maki-and-associates.co.jp/recruit/",
+  "evidence_url": "https://www.maki-and-associates.co.jp/projects/",
+  "hq": {
+   "city": "Tokyo",
+   "country": "JP"
+  },
+  "offices": [
+   {
+    "city": "Tokyo",
+    "country": "JP",
+    "lat": 35.68,
+    "lng": 139.69
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "Japanese"
+  ],
+  "summary": "Tokyo office founded by Fumihiko Maki, with an urban design project category including campus and district-scale work.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "UR Linkage",
+  "website": "https://www.urlk.co.jp",
+  "careers_url": "https://www.urlk.co.jp/recruit.html",
+  "evidence_url": "https://www.urlk.co.jp/",
+  "hq": {
+   "city": "Tokyo",
+   "country": "JP"
+  },
+  "offices": [
+   {
+    "city": "Tokyo",
+    "country": "JP",
+    "lat": 35.68,
+    "lng": 139.69
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "development_planning",
+   "housing_neighbourhoods",
+   "regeneration_waterfront",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "Japanese"
+  ],
+  "summary": "Tokyo consultancy supporting town and housing development projects from planning through implementation for public bodies and developers.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Ohba",
+  "website": "https://www.k-ohba.co.jp",
+  "careers_url": "https://www.k-ohba.co.jp/recruit/graduate/",
+  "evidence_url": "https://www.k-ohba.co.jp/solution/development/",
+  "hq": {
+   "city": "Tokyo",
+   "country": "JP"
+  },
+  "offices": [
+   {
+    "city": "Tokyo",
+    "country": "JP",
+    "lat": 35.68,
+    "lng": 139.69
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "development_planning",
+   "new_districts",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "Japanese"
+  ],
+  "summary": "Japanese consultancy whose core business is town development, land readjustment and urban planning, with surveying and design.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Chuo Fukken Consultants",
+  "website": "https://www.cfk.co.jp",
+  "careers_url": null,
+  "evidence_url": "https://www.cfk.co.jp/service/community-transportation",
+  "hq": {
+   "city": "Osaka",
+   "country": "JP"
+  },
+  "offices": [
+   {
+    "city": "Osaka",
+    "country": "JP",
+    "lat": 34.69,
+    "lng": 135.5
+   },
+   {
+    "city": "Tokyo",
+    "country": "JP",
+    "lat": 35.68,
+    "lng": 139.69
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "mobility",
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Japanese"
+  ],
+  "summary": "Osaka infrastructure consultancy with a community and transport planning service for cities and railway areas.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "UG Toshi Kenchiku",
+  "website": "https://www.ugtk.co.jp",
+  "careers_url": "https://www.ugtk.co.jp/recruit/",
+  "evidence_url": "https://www.ugtk.co.jp/service/",
+  "hq": {
+   "city": "Tokyo",
+   "country": "JP"
+  },
+  "offices": [
+   {
+    "city": "Tokyo",
+    "country": "JP",
+    "lat": 35.68,
+    "lng": 139.69
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "regeneration_waterfront",
+   "development_planning",
+   "urban_design",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "Japanese"
+  ],
+  "summary": "Tokyo consultancy working on urban planning, project promotion and urban regeneration, with architectural design for redevelopment.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "GK Sekkei",
+  "website": "https://www.gk-design.co.jp/sekkei/",
+  "careers_url": null,
+  "evidence_url": "https://www.gk-design.co.jp/sekkei/",
+  "hq": {
+   "city": "Tokyo",
+   "country": "JP"
+  },
+  "offices": [
+   {
+    "city": "Tokyo",
+    "country": "JP",
+    "lat": 35.68,
+    "lng": 139.69
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "public_space",
+   "urban_design",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "Japanese"
+  ],
+  "summary": "GK Design Group's environmental design office for streetscapes, station squares, street furniture and urban redevelopment districts.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Heartbeat Plan",
+  "website": "https://hbplan.jp",
+  "careers_url": "https://hbplan.jp/career/",
+  "evidence_url": "https://hbplan.jp/projects/namba/",
+  "hq": {
+   "city": "Osaka",
+   "country": "JP"
+  },
+  "offices": [
+   {
+    "city": "Osaka",
+    "country": "JP",
+    "lat": 34.69,
+    "lng": 135.5
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "public_space",
+   "participation",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "Japanese"
+  ],
+  "summary": "Osaka urban design firm for public space and riverfront activation, including the pedestrian plaza in front of Namba station.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Urban Design Center Omiya (UDCO)",
+  "website": "https://www.udco.jp",
+  "careers_url": null,
+  "evidence_url": "https://www.udco.jp/",
+  "hq": {
+   "city": "Saitama",
+   "country": "JP"
+  },
+  "offices": [
+   {
+    "city": "Saitama",
+    "country": "JP",
+    "lat": 35.86,
+    "lng": 139.65
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "urban_design",
+   "public_space",
+   "participation",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "Japanese"
+  ],
+  "summary": "Public-private-academic urban design centre steering street, public space and station-area projects in Omiya, Saitama.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Alsed Architectural Laboratory",
+  "website": "https://www.alsed.co.jp",
+  "careers_url": "https://www.alsed.co.jp/company/recruit/",
+  "evidence_url": "https://www.alsed.co.jp/town-planning/",
+  "hq": {
+   "city": "Tokyo",
+   "country": "JP"
+  },
+  "offices": [
+   {
+    "city": "Tokyo",
+    "country": "JP",
+    "lat": 35.68,
+    "lng": 139.69
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "participation",
+   "housing_neighbourhoods",
+   "heritage",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "Japanese"
+  ],
+  "summary": "Tokyo office for architecture and town planning, working on community plans, townscape and housing with local residents.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "INA Shinkenchiku Kenkyusho",
+  "website": "https://www.ina-shinkenchiku.com",
+  "careers_url": "https://www.ina-shinkenchiku.com/recruit/",
+  "evidence_url": "https://www.ina-shinkenchiku.com/about/",
+  "hq": {
+   "city": "Tokyo",
+   "country": "JP"
+  },
+  "offices": [
+   {
+    "city": "Tokyo",
+    "country": "JP",
+    "lat": 35.68,
+    "lng": 139.69
+   },
+   {
+    "city": "Osaka",
+    "country": "JP",
+    "lat": 34.69,
+    "lng": 135.5
+   },
+   {
+    "city": "Sendai",
+    "country": "JP",
+    "lat": 38.27,
+    "lng": 140.87
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "regeneration_waterfront",
+   "development_planning",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "Japanese"
+  ],
+  "summary": "Tokyo architecture firm focused on urban redevelopment projects, from district planning and coordination to building design.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Urban Design Consultants (UDC)",
+  "website": "https://www.udc-net.co.jp",
+  "careers_url": "https://www.udc-net.co.jp/recruit/",
+  "evidence_url": "https://www.udc-net.co.jp/planning/",
+  "hq": {
+   "city": "Yokohama",
+   "country": "JP"
+  },
+  "offices": [
+   {
+    "city": "Yokohama",
+    "country": "JP",
+    "lat": 35.44,
+    "lng": 139.64
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "urban_design",
+   "planning_policy",
+   "public_space",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Japanese"
+  ],
+  "summary": "Japanese consultancy for urban planning and urban design, district plans, public space design and landscape guidelines.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Itec Keikaku",
+  "website": "https://itec-plan.site",
+  "careers_url": "https://itec-plan.site/recruit/",
+  "evidence_url": "https://itec-plan.site/about/",
+  "hq": {
+   "city": "Tokyo",
+   "country": "JP"
+  },
+  "offices": [
+   {
+    "city": "Tokyo",
+    "country": "JP",
+    "lat": 35.68,
+    "lng": 139.69
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "Japanese"
+  ],
+  "summary": "Small Tokyo planning office preparing municipal urban plans, district plans and town development studies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "NTT Urban Solutions Research Institute",
+  "website": "https://www.ntt-us.com/usri/",
+  "careers_url": null,
+  "evidence_url": "https://www.ntt-us.com/usri/projects/index.html",
+  "hq": {
+   "city": "Tokyo",
+   "country": "JP"
+  },
+  "offices": [
+   {
+    "city": "Tokyo",
+    "country": "JP",
+    "lat": 35.68,
+    "lng": 139.69
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "strategy_research",
+   "development_planning",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "Japanese"
+  ],
+  "summary": "Research arm of NTT Urban Solutions, consulting on town development strategies, area management and smart city planning.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Kaihatsu Keikaku Kenkyusho (Kaiken)",
+  "website": "https://www.kaiken.co.jp",
+  "careers_url": "https://www.kaiken.co.jp/recruit/",
+  "evidence_url": "https://www.kaiken.co.jp/business/planning/",
+  "hq": {
+   "city": "Tokyo",
+   "country": "JP"
+  },
+  "offices": [
+   {
+    "city": "Tokyo",
+    "country": "JP",
+    "lat": 35.68,
+    "lng": 139.69
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "Japanese"
+  ],
+  "summary": "Japanese consultancy with a planning division for urban master plans, land use and regional development plans for municipalities.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Kanko",
+  "website": "http://www.kanko.cityis.co.jp",
+  "careers_url": "http://www.kanko.cityis.co.jp/recruitment-information/",
+  "evidence_url": "http://www.kanko.cityis.co.jp/business-performance/",
+  "hq": {
+   "city": "Osaka",
+   "country": "JP"
+  },
+  "offices": [
+   {
+    "city": "Osaka",
+    "country": "JP",
+    "lat": 34.69,
+    "lng": 135.5
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "Japanese"
+  ],
+  "summary": "Osaka planning consultancy with a long record of municipal urban plans, town development and regional planning studies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Institute of Behavioral Sciences (IBS)",
+  "website": "https://www.ibs.or.jp",
+  "careers_url": "https://www.ibs.or.jp/recruit",
+  "evidence_url": "https://www.ibs.or.jp/researchstudy/urban",
+  "hq": {
+   "city": "Tokyo",
+   "country": "JP"
+  },
+  "offices": [
+   {
+    "city": "Tokyo",
+    "country": "JP",
+    "lat": 35.68,
+    "lng": 139.69
+   },
+   {
+    "city": "Sendai",
+    "country": "JP",
+    "lat": 38.27,
+    "lng": 140.87
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research",
+   "mobility",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "Japanese"
+  ],
+  "summary": "Non-profit Tokyo research institute for urban and transport planning studies, including person-trip surveys and city planning research.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Shutoken Sogo Keikaku Kenkyusho",
+  "website": "https://www.syutoken-lab.com",
+  "careers_url": null,
+  "evidence_url": "https://www.syutoken-lab.com/aboutus/",
+  "hq": {
+   "city": "Tokyo",
+   "country": "JP"
+  },
+  "offices": [
+   {
+    "city": "Tokyo",
+    "country": "JP",
+    "lat": 35.68,
+    "lng": 139.69
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "participation",
+   "housing_neighbourhoods",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "Japanese"
+  ],
+  "summary": "Tokyo planning office for metropolitan-area town planning, working on district plans, disaster-resilient neighbourhoods and resident participation.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Shizuoka Showa Sekkei",
+  "website": "https://shizuoka-showa.co.jp",
+  "careers_url": "https://shizuoka-showa.co.jp/recruit/",
+  "evidence_url": "https://shizuoka-showa.co.jp/company/business/urbandesign/",
+  "hq": {
+   "city": "Shizuoka",
+   "country": "JP"
+  },
+  "offices": [
+   {
+    "city": "Shizuoka",
+    "country": "JP",
+    "lat": 34.98,
+    "lng": 138.38
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "urban_design",
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Japanese"
+  ],
+  "summary": "Shizuoka consultancy with urban design and planning divisions next to civil engineering design.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Soken",
+  "website": "https://www.soken.co.jp",
+  "careers_url": "https://www.soken.co.jp/recruit/",
+  "evidence_url": "https://www.soken.co.jp/jigyou-category/city1/",
+  "hq": {
+   "city": "Nagoya",
+   "country": "JP"
+  },
+  "offices": [
+   {
+    "city": "Nagoya",
+    "country": "JP",
+    "lat": 35.18,
+    "lng": 136.91
+   },
+   {
+    "city": "Tokyo",
+    "country": "JP",
+    "lat": 35.68,
+    "lng": 139.69
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "development_planning",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "Japanese"
+  ],
+  "summary": "Nagoya consultancy for regional management strategy, preparing municipal master plans, town development and public facility plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Takaha Urban Science Institute",
+  "website": "http://www.udit.co.jp",
+  "careers_url": "http://www.udit.co.jp/job/",
+  "evidence_url": "http://www.udit.co.jp/project/",
+  "hq": {
+   "city": "Tokyo",
+   "country": "JP"
+  },
+  "offices": [
+   {
+    "city": "Tokyo",
+    "country": "JP",
+    "lat": 35.68,
+    "lng": 139.69
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "regeneration_waterfront",
+   "development_planning",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "Japanese"
+  ],
+  "summary": "Tokyo consultant for urban redevelopment projects, coordinating landowners and designing redevelopment schemes.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Chiiki Keikaku Rengo (RPI)",
+  "website": "https://rpi-h.jp",
+  "careers_url": "https://rpi-h.jp/recruit/",
+  "evidence_url": "https://rpi-h.jp/service/sustainable-community/",
+  "hq": {
+   "city": "Tokyo",
+   "country": "JP"
+  },
+  "offices": [
+   {
+    "city": "Tokyo",
+    "country": "JP",
+    "lat": 35.68,
+    "lng": 139.69
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "participation",
+   "climate_resilience",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "Japanese"
+  ],
+  "summary": "Tokyo town-planning consultancy working on sustainable communities, disaster-safe urban development and resident-led planning.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Urban Research & Development Institute (Toshi Kankyo Kenkyusho)",
+  "website": "https://www.urdi.co.jp",
+  "careers_url": "https://www.urdi.co.jp/publics/index/6/",
+  "evidence_url": "https://www.urdi.co.jp/",
+  "hq": {
+   "city": "Tokyo",
+   "country": "JP"
+  },
+  "offices": [
+   {
+    "city": "Tokyo",
+    "country": "JP",
+    "lat": 35.68,
+    "lng": 139.69
+   },
+   {
+    "city": "Yokohama",
+    "country": "JP",
+    "lat": 35.44,
+    "lng": 139.64
+   },
+   {
+    "city": "Fukuoka",
+    "country": "JP",
+    "lat": 33.59,
+    "lng": 130.4
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "urban_design",
+   "planning_policy",
+   "heritage",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "Japanese"
+  ],
+  "summary": "Tokyo urban planning and design consultancy for master plans, townscape and historic district plans across Japan.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Urban Design Union (Toshi Sekkei Rengo)",
+  "website": "https://udu.co.jp",
+  "careers_url": "https://udu.co.jp/recruit/index.html",
+  "evidence_url": "https://udu.co.jp/company/thema/index.html",
+  "hq": {
+   "city": "Kobe",
+   "country": "JP"
+  },
+  "offices": [
+   {
+    "city": "Kobe",
+    "country": "JP",
+    "lat": 34.69,
+    "lng": 135.2
+   },
+   {
+    "city": "Tokyo",
+    "country": "JP",
+    "lat": 35.68,
+    "lng": 139.69
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "regeneration_waterfront",
+   "urban_design",
+   "development_planning",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "Japanese"
+  ],
+  "summary": "Kobe-based cooperative of planners and architects for urban redevelopment, housing renewal and post-disaster reconstruction planning.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Nihon Sokuchi Sekkei (NSS)",
+  "website": "https://www.nss-kk.jp",
+  "careers_url": "https://www.nss-kk.jp/recruit.html",
+  "evidence_url": "https://www.nss-kk.jp/",
+  "hq": {
+   "city": "Tokyo",
+   "country": "JP"
+  },
+  "offices": [
+   {
+    "city": "Tokyo",
+    "country": "JP",
+    "lat": 35.68,
+    "lng": 139.69
+   },
+   {
+    "city": "Sendai",
+    "country": "JP",
+    "lat": 38.27,
+    "lng": 140.87
+   },
+   {
+    "city": "Yokohama",
+    "country": "JP",
+    "lat": 35.44,
+    "lng": 139.64
+   },
+   {
+    "city": "Nagoya",
+    "country": "JP",
+    "lat": 35.18,
+    "lng": 136.91
+   },
+   {
+    "city": "Osaka",
+    "country": "JP",
+    "lat": 34.69,
+    "lng": 135.5
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "development_planning",
+   "planning_policy",
+   "climate_resilience",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "Japanese"
+  ],
+  "summary": "Tokyo consultancy for urban planning and land readjustment, including disaster-prevention town development.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Nihon Toshi Gijutsu",
+  "website": "https://www.cticd.co.jp",
+  "careers_url": "https://www.cticd.co.jp/recruit/",
+  "evidence_url": "https://www.cticd.co.jp/introduction/new_urban_area/",
+  "hq": {
+   "city": "Tokyo",
+   "country": "JP"
+  },
+  "offices": [
+   {
+    "city": "Tokyo",
+    "country": "JP",
+    "lat": 35.68,
+    "lng": 139.69
+   },
+   {
+    "city": "Hiroshima",
+    "country": "JP",
+    "lat": 34.39,
+    "lng": 132.46
+   },
+   {
+    "city": "Fukuoka",
+    "country": "JP",
+    "lat": 33.59,
+    "lng": 130.4
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "new_districts",
+   "development_planning",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "Japanese"
+  ],
+  "summary": "CTI group company for urban engineering, planning new urban areas, land readjustment and city infrastructure.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Futaba",
+  "website": "https://www.futaba-gc.co.jp",
+  "careers_url": "https://www.futaba-gc.co.jp/recruit/",
+  "evidence_url": "https://www.futaba-gc.co.jp/business/town/",
+  "hq": {
+   "city": "Tokyo",
+   "country": "JP"
+  },
+  "offices": [
+   {
+    "city": "Tokyo",
+    "country": "JP",
+    "lat": 35.68,
+    "lng": 139.69
+   },
+   {
+    "city": "Sendai",
+    "country": "JP",
+    "lat": 38.27,
+    "lng": 140.87
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "development_planning",
+   "planning_policy",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "Japanese"
+  ],
+  "summary": "Tokyo general urban planning consultancy for town development, land readjustment and survey work.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Fukken",
+  "website": "https://www.fukken.co.jp",
+  "careers_url": "https://www.fukken.co.jp/recruit/",
+  "evidence_url": "https://www.fukken.co.jp/business/keikaku/",
+  "hq": {
+   "city": "Hiroshima",
+   "country": "JP"
+  },
+  "offices": [
+   {
+    "city": "Hiroshima",
+    "country": "JP",
+    "lat": 34.39,
+    "lng": 132.46
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "mobility",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Japanese"
+  ],
+  "summary": "Hiroshima engineering consultancy with a planning division for urban, regional and transport plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "PREC Institute",
+  "website": "https://www.prec.co.jp",
+  "careers_url": "https://www.prec.co.jp/recruit/",
+  "evidence_url": "https://www.prec.co.jp/",
+  "hq": {
+   "city": "Tokyo",
+   "country": "JP"
+  },
+  "offices": [
+   {
+    "city": "Tokyo",
+    "country": "JP",
+    "lat": 35.68,
+    "lng": 139.69
+   },
+   {
+    "city": "Sendai",
+    "country": "JP",
+    "lat": 38.27,
+    "lng": 140.87
+   },
+   {
+    "city": "Nagoya",
+    "country": "JP",
+    "lat": 35.18,
+    "lng": 136.91
+   },
+   {
+    "city": "Osaka",
+    "country": "JP",
+    "lat": 34.69,
+    "lng": 135.5
+   },
+   {
+    "city": "Fukuoka",
+    "country": "JP",
+    "lat": 33.59,
+    "lng": 130.4
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "planning_policy",
+   "climate_resilience",
+   "heritage"
+  ],
+  "size": null,
+  "languages": [
+   "Japanese"
+  ],
+  "summary": "Tokyo institute for environmental and landscape planning, parks, green infrastructure and regional plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Landbrain",
+  "website": "https://www.landbrains.co.jp",
+  "careers_url": "https://www.landbrains.co.jp/hp/recruit/",
+  "evidence_url": "https://www.landbrains.co.jp/hp/achievement/",
+  "hq": {
+   "city": "Tokyo",
+   "country": "JP"
+  },
+  "offices": [
+   {
+    "city": "Tokyo",
+    "country": "JP",
+    "lat": 35.68,
+    "lng": 139.69
+   },
+   {
+    "city": "Sendai",
+    "country": "JP",
+    "lat": 38.27,
+    "lng": 140.87
+   },
+   {
+    "city": "Nagoya",
+    "country": "JP",
+    "lat": 35.18,
+    "lng": 136.91
+   },
+   {
+    "city": "Osaka",
+    "country": "JP",
+    "lat": 34.69,
+    "lng": 135.5
+   },
+   {
+    "city": "Hiroshima",
+    "country": "JP",
+    "lat": 34.39,
+    "lng": 132.46
+   },
+   {
+    "city": "Fukuoka",
+    "country": "JP",
+    "lat": 33.59,
+    "lng": 130.4
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning",
+   "regeneration_waterfront",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "Japanese"
+  ],
+  "summary": "Tokyo planning consultancy supporting municipalities with urban plans, city-centre revitalisation and public facility strategies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Haeahn Architecture",
+  "website": "https://www.haeahn.com",
+  "careers_url": null,
+  "evidence_url": "https://www.haeahn.com/index.do",
+  "hq": {
+   "city": "Seoul",
+   "country": "KR"
+  },
+  "offices": [
+   {
+    "city": "Seoul",
+    "country": "KR",
+    "lat": 37.57,
+    "lng": 126.98
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "Korean",
+   "English"
+  ],
+  "summary": "One of Korea's largest architecture firms, with an urban design service and project category for new towns and complexes.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Kunwon",
+  "website": "https://www.kunwon.com",
+  "careers_url": null,
+  "evidence_url": "https://www.kunwon.com/page/?M2_IDX=40835",
+  "hq": {
+   "city": "Seoul",
+   "country": "KR"
+  },
+  "offices": [
+   {
+    "city": "Seoul",
+    "country": "KR",
+    "lat": 37.57,
+    "lng": 126.98
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "housing_neighbourhoods",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "Korean"
+  ],
+  "summary": "Seoul architecture firm with an urban planning and masterplan expertise area for residential and mixed-use districts.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "dA Group",
+  "website": "https://dagroup.kr",
+  "careers_url": "https://dagroup.kr/careers/culture.php",
+  "evidence_url": "https://dagroup.kr/",
+  "hq": {
+   "city": "Seoul",
+   "country": "KR"
+  },
+  "offices": [
+   {
+    "city": "Seoul",
+    "country": "KR",
+    "lat": 37.57,
+    "lng": 126.98
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "urban_design",
+   "housing_neighbourhoods",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "Korean"
+  ],
+  "summary": "Seoul urban architecture firm combining architecture, urban design and housing, including redevelopment complexes.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Dongmyeong Engineering",
+  "website": "https://www.dmec.co.kr",
+  "careers_url": "https://www.dmec.co.kr/recruitment/recruitment.php",
+  "evidence_url": "https://www.dmec.co.kr/business/city.php",
+  "hq": {
+   "city": "Seoul",
+   "country": "KR"
+  },
+  "offices": [
+   {
+    "city": "Seoul",
+    "country": "KR",
+    "lat": 37.57,
+    "lng": 126.98
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "new_districts",
+   "development_planning",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "Korean"
+  ],
+  "summary": "Korean engineering consultancy with an urban division for city planning, site design and landscape.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Dohwa Engineering",
+  "website": "https://www.dohwa.co.kr",
+  "careers_url": "https://www.dohwa.co.kr/recruit/procedure",
+  "evidence_url": "https://www.dohwa.co.kr/?lang=en",
+  "hq": {
+   "city": "Seoul",
+   "country": "KR"
+  },
+  "offices": [
+   {
+    "city": "Seoul",
+    "country": "KR",
+    "lat": 37.57,
+    "lng": 126.98
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "new_districts",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Korean",
+   "English"
+  ],
+  "summary": "Korean engineering company with an urban sector covering urban planning and development, landscape and smart cities.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Yooshin Engineering",
+  "website": "https://www.yooshin.com",
+  "careers_url": "https://www.yooshin.com/career/career_opportunities",
+  "evidence_url": "https://www.yooshin.com/focus/harmony/urban_planning_n_development",
+  "hq": {
+   "city": "Seoul",
+   "country": "KR"
+  },
+  "offices": [
+   {
+    "city": "Seoul",
+    "country": "KR",
+    "lat": 37.57,
+    "lng": 126.98
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "new_districts",
+   "masterplanning",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Korean"
+  ],
+  "summary": "Korean engineering firm with an urban planning and development group, including new city master plans abroad.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Kunhwa Engineering & Consulting",
+  "website": "https://www.kunhwaeng.co.kr",
+  "careers_url": null,
+  "evidence_url": "https://www.kunhwaeng.co.kr/사업분야/국토개발/?tab=도시개발",
+  "hq": {
+   "city": "Seoul",
+   "country": "KR"
+  },
+  "offices": [
+   {
+    "city": "Seoul",
+    "country": "KR",
+    "lat": 37.57,
+    "lng": 126.98
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "new_districts",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Korean"
+  ],
+  "summary": "Korean engineering consultancy whose urban development group plans cities, new towns and industrial complexes.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Hanmac Engineering",
+  "website": "https://www.hanmaceng.co.kr",
+  "careers_url": "https://www.hanmaceng.co.kr/hm_recruit/index.html",
+  "evidence_url": "https://www.hanmaceng.co.kr/ko/business_urban.html",
+  "hq": {
+   "city": "Seoul",
+   "country": "KR"
+  },
+  "offices": [
+   {
+    "city": "Seoul",
+    "country": "KR",
+    "lat": 37.57,
+    "lng": 126.98
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "development_planning",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "Korean"
+  ],
+  "summary": "Korean engineering consultancy with an urban planning division for district plans, development plans and site design.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "IROJE Architects & Planners",
+  "website": "https://iroje.com",
+  "careers_url": null,
+  "evidence_url": "https://iroje.com/works/projects/",
+  "hq": {
+   "city": "Seoul",
+   "country": "KR"
+  },
+  "offices": [
+   {
+    "city": "Seoul",
+    "country": "KR",
+    "lat": 37.57,
+    "lng": 126.98
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "heritage"
+  ],
+  "size": null,
+  "languages": [
+   "Korean"
+  ],
+  "summary": "Seoul office of Seung H-Sang, with urban and masterplan projects next to cultural and residential architecture.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "dmp",
+  "website": "https://www.dmppartners.com",
+  "careers_url": null,
+  "evidence_url": "https://www.dmppartners.com/works/",
+  "hq": {
+   "city": "Seoul",
+   "country": "KR"
+  },
+  "offices": [
+   {
+    "city": "Seoul",
+    "country": "KR",
+    "lat": 37.57,
+    "lng": 126.98
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "Korean"
+  ],
+  "summary": "Seoul architecture firm with a masterplan portfolio category alongside housing, healthcare and commercial work.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "POSCO A&C",
+  "website": "https://www.poscoanc.com",
+  "careers_url": null,
+  "evidence_url": "https://www.poscoanc.com/kr/business/design_area.do?p=2",
+  "hq": {
+   "city": "Incheon",
+   "country": "KR"
+  },
+  "offices": [
+   {
+    "city": "Incheon",
+    "country": "KR",
+    "lat": 37.46,
+    "lng": 126.71
+   },
+   {
+    "city": "Seoul",
+    "country": "KR",
+    "lat": 37.57,
+    "lng": 126.98
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "masterplanning",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "Korean"
+  ],
+  "summary": "POSCO group design and construction management firm with an architecture and urban planning design area.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Architecture & Urban Research Institute (AURI)",
+  "website": "https://www.auri.re.kr",
+  "careers_url": "https://www.auri.re.kr/menu.es?mid=a10403010000",
+  "evidence_url": "https://www.auri.re.kr/menu.es?mid=a10202060000",
+  "hq": {
+   "city": "Sejong",
+   "country": "KR"
+  },
+  "offices": [
+   {
+    "city": "Sejong",
+    "country": "KR",
+    "lat": 36.48,
+    "lng": 127.29
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research",
+   "planning_policy",
+   "urban_design",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "Korean"
+  ],
+  "summary": "Korean government-funded institute researching policy for architecture and urban space, including smart city planning.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Korea Research Institute for Human Settlements (KRIHS)",
+  "website": "https://www.krihs.re.kr",
+  "careers_url": "https://www.krihs.re.kr/menu.es?mid=a10601010000",
+  "evidence_url": "https://www.krihs.re.kr/",
+  "hq": {
+   "city": "Sejong",
+   "country": "KR"
+  },
+  "offices": [
+   {
+    "city": "Sejong",
+    "country": "KR",
+    "lat": 36.48,
+    "lng": 127.29
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research",
+   "planning_policy",
+   "housing_neighbourhoods",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "Korean"
+  ],
+  "summary": "National research institute for territorial, urban and housing policy, including data-driven urban planning research.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "ONG&ONG",
+  "website": "https://www.ong-ong.com",
+  "careers_url": null,
+  "evidence_url": "https://www.ong-ong.com/",
+  "hq": {
+   "city": "Singapore",
+   "country": "SG"
+  },
+  "offices": [
+   {
+    "city": "Singapore",
+    "country": "SG",
+    "lat": 1.35,
+    "lng": 103.82
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "landscape_urbanism",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Singapore multidisciplinary firm with a masterplanning discipline alongside architecture, landscape and engineering across Asia.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "ADDP Architects",
+  "website": "https://addp.sg",
+  "careers_url": null,
+  "evidence_url": "https://addp.sg/about-us/",
+  "hq": {
+   "city": "Singapore",
+   "country": "SG"
+  },
+  "offices": [
+   {
+    "city": "Singapore",
+    "country": "SG",
+    "lat": 1.35,
+    "lng": 103.82
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "planning_policy",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Singapore practice with experience in master and urban planning as well as residential and mixed-use architecture.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "WOHA",
+  "website": "https://woha.net",
+  "careers_url": null,
+  "evidence_url": "https://woha.net/projects/",
+  "hq": {
+   "city": "Singapore",
+   "country": "SG"
+  },
+  "offices": [
+   {
+    "city": "Singapore",
+    "country": "SG",
+    "lat": 1.35,
+    "lng": 103.82
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "climate_resilience",
+   "housing_neighbourhoods",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Singapore architects known for green high-density design, with masterplan and conceptual city projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Meinhardt Group",
+  "website": "https://meinhardtgroup.com",
+  "careers_url": "https://meinhardtgroup.com/careers/",
+  "evidence_url": "https://meinhardtgroup.com/services/urban-planning/",
+  "hq": {
+   "city": "Singapore",
+   "country": "SG"
+  },
+  "offices": [
+   {
+    "city": "Singapore",
+    "country": "SG",
+    "lat": 1.35,
+    "lng": 103.82
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "masterplanning",
+   "new_districts",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Singapore-headquartered engineering group with an urban planning service for city, township and infrastructure master plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Participate in Design (P!D)",
+  "website": "https://participateindesign.org",
+  "careers_url": null,
+  "evidence_url": "https://participateindesign.org/about-pid-our-approach",
+  "hq": {
+   "city": "Singapore",
+   "country": "SG"
+  },
+  "offices": [
+   {
+    "city": "Singapore",
+    "country": "SG",
+    "lat": 1.35,
+    "lng": 103.82
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "participation",
+   "public_space",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Singapore non-profit running participatory neighbourhood planning, public space design and community engagement.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Tierra Design",
+  "website": "https://tierradesign.com.sg",
+  "careers_url": null,
+  "evidence_url": "https://tierradesign.com.sg/all-projects/urban-design/",
+  "hq": {
+   "city": "Singapore",
+   "country": "SG"
+  },
+  "offices": [
+   {
+    "city": "Singapore",
+    "country": "SG",
+    "lat": 1.35,
+    "lng": 103.82
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "urban_design",
+   "masterplanning",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Singapore landscape and architecture studio with masterplanning and urban design project portfolios.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "LOOK Architects",
+  "website": "https://www.lookarchitects.com",
+  "careers_url": null,
+  "evidence_url": "https://www.lookarchitects.com/en/works/urban-design.html",
+  "hq": {
+   "city": "Singapore",
+   "country": "SG"
+  },
+  "offices": [
+   {
+    "city": "Singapore",
+    "country": "SG",
+    "lat": 1.35,
+    "lng": 103.82
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "public_space",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Singapore practice with an urban design portfolio of promenades, public spaces and neighbourhood renewal schemes.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "SCDA Architects",
+  "website": "https://scdaarchitects.com",
+  "careers_url": "https://scdaarchitects.com/careers",
+  "evidence_url": "https://scdaarchitects.com/about",
+  "hq": {
+   "city": "Singapore",
+   "country": "SG"
+  },
+  "offices": [
+   {
+    "city": "Singapore",
+    "country": "SG",
+    "lat": 1.35,
+    "lng": 103.82
+   },
+   {
+    "city": "Shanghai",
+    "country": "CN",
+    "lat": 31.23,
+    "lng": 121.47
+   },
+   {
+    "city": "New York",
+    "country": "US",
+    "lat": 40.71,
+    "lng": -74.01
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "housing_neighbourhoods",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Singapore practice whose portfolio ranges from master planning to resorts, mixed-use and residential towers.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "MKPL Architects",
+  "website": "https://mkpl.sg",
+  "careers_url": null,
+  "evidence_url": "https://mkpl.sg/about-us.html",
+  "hq": {
+   "city": "Singapore",
+   "country": "SG"
+  },
+  "offices": [
+   {
+    "city": "Singapore",
+    "country": "SG",
+    "lat": 1.35,
+    "lng": 103.82
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Design-led Singapore practice working across architecture, urban design and master planning.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Pomeroy Studio",
+  "website": "https://www.pomeroystudio.sg",
+  "careers_url": null,
+  "evidence_url": "https://www.pomeroystudio.sg/masterplanning",
+  "hq": {
+   "city": "Singapore",
+   "country": "SG"
+  },
+  "offices": [
+   {
+    "city": "Singapore",
+    "country": "SG",
+    "lat": 1.35,
+    "lng": 103.82
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "climate_resilience",
+   "strategy_research",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Singapore sustainable design studio with masterplanning projects and research on green, low-carbon urbanism.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "SPARK Architects",
+  "website": "https://www.sparkarchitects.com",
+  "careers_url": null,
+  "evidence_url": "https://www.sparkarchitects.com/what",
+  "hq": {
+   "city": "Singapore",
+   "country": "SG"
+  },
+  "offices": [
+   {
+    "city": "Singapore",
+    "country": "SG",
+    "lat": 1.35,
+    "lng": 103.82
+   },
+   {
+    "city": "Shanghai",
+    "country": "CN",
+    "lat": 31.23,
+    "lng": 121.47
+   },
+   {
+    "city": "London",
+    "country": "GB",
+    "lat": 51.51,
+    "lng": -0.13
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "public_space",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Singapore-headquartered studio doing planning, placemaking and waterfront projects alongside mixed-use architecture.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "URBNarc",
+  "website": "https://urbnarc.com",
+  "careers_url": null,
+  "evidence_url": "https://urbnarc.com/planning/",
+  "hq": {
+   "city": "Singapore",
+   "country": "SG"
+  },
+  "offices": [
+   {
+    "city": "Singapore",
+    "country": "SG",
+    "lat": 1.35,
+    "lng": 103.82
+   },
+   {
+    "city": "Bangalore",
+    "country": "IN",
+    "lat": 12.97,
+    "lng": 77.59
+   },
+   {
+    "city": "Chennai",
+    "country": "IN",
+    "lat": 13.08,
+    "lng": 80.27
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "new_districts",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Singapore architecture and planning firm with township and resort masterplans in India, Malaysia and Southeast Asia.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "ICN Design International",
+  "website": "https://www.icn-design.com.sg",
+  "careers_url": null,
+  "evidence_url": "https://www.icn-design.com.sg/work/",
+  "hq": {
+   "city": "Singapore",
+   "country": "SG"
+  },
+  "offices": [
+   {
+    "city": "Singapore",
+    "country": "SG",
+    "lat": 1.35,
+    "lng": 103.82
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "masterplanning",
+   "public_space",
+   "heritage"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Singapore landscape practice with masterplan, park and heritage landscape projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Zarch Collaboratives",
+  "website": "https://www.zarch.com.sg",
+  "careers_url": "https://www.zarch.com.sg/join-us",
+  "evidence_url": "https://www.zarch.com.sg/landscape-urbanism-and-planning",
+  "hq": {
+   "city": "Singapore",
+   "country": "SG"
+  },
+  "offices": [
+   {
+    "city": "Singapore",
+    "country": "SG",
+    "lat": 1.35,
+    "lng": 103.82
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "masterplanning",
+   "urban_design",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Singapore studio with a landscape urbanism and planning practice alongside architecture.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "SAA Architects",
+  "website": "https://www.saaarchitects.com.sg",
+  "careers_url": null,
+  "evidence_url": "https://www.saaarchitects.com.sg/projects/?filters=urban-design",
+  "hq": {
+   "city": "Singapore",
+   "country": "SG"
+  },
+  "offices": [
+   {
+    "city": "Singapore",
+    "country": "SG",
+    "lat": 1.35,
+    "lng": 103.82
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "mobility",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Singapore architects with urban design, master planning and transit-oriented development project categories.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "ARC Studio Architecture + Urbanism",
+  "website": "https://arcstudio.com.sg",
+  "careers_url": null,
+  "evidence_url": "https://arcstudio.com.sg/projects/urban-streams/",
+  "hq": {
+   "city": "Singapore",
+   "country": "SG"
+  },
+  "offices": [
+   {
+    "city": "Singapore",
+    "country": "SG",
+    "lat": 1.35,
+    "lng": 103.82
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "housing_neighbourhoods",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Singapore practice for architecture and urbanism, known for public housing and connected urban district proposals.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Shophouse & Co",
+  "website": "https://www.shophouseandco.com",
+  "careers_url": null,
+  "evidence_url": "https://www.shophouseandco.com/",
+  "hq": {
+   "city": "Singapore",
+   "country": "SG"
+  },
+  "offices": [
+   {
+    "city": "Singapore",
+    "country": "SG",
+    "lat": 1.35,
+    "lng": 103.82
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "public_space",
+   "participation",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Singapore placemaking consultancy that researches, programmes and activates public and transitional urban spaces.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "LOPELAB",
+  "website": "https://www.lopelab.com",
+  "careers_url": null,
+  "evidence_url": "https://www.lopelab.com/about",
+  "hq": {
+   "city": "Singapore",
+   "country": "SG"
+  },
+  "offices": [
+   {
+    "city": "Singapore",
+    "country": "SG",
+    "lat": 1.35,
+    "lng": 103.82
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "public_space",
+   "participation",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Singapore studio reimagining urban spaces through placemaking, street activations and tactical urbanism.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Centre for Liveable Cities",
+  "website": "https://www.clc.gov.sg",
+  "careers_url": null,
+  "evidence_url": "https://www.clc.gov.sg/",
+  "hq": {
+   "city": "Singapore",
+   "country": "SG"
+  },
+  "offices": [
+   {
+    "city": "Singapore",
+    "country": "SG",
+    "lat": 1.35,
+    "lng": 103.82
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research",
+   "planning_policy",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Singapore government knowledge centre researching and sharing urban planning and governance practice for liveable, sustainable cities.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "VERITAS Design Group",
+  "website": "https://www.theveritasdesigngroup.com",
+  "careers_url": "https://www.theveritasdesigngroup.com/careers/",
+  "evidence_url": "https://www.theveritasdesigngroup.com/planning/",
+  "hq": {
+   "city": "Kuala Lumpur",
+   "country": "MY"
+  },
+  "offices": [
+   {
+    "city": "Kuala Lumpur",
+    "country": "MY",
+    "lat": 3.14,
+    "lng": 101.69
+   },
+   {
+    "city": "George Town",
+    "country": "MY",
+    "lat": 5.41,
+    "lng": 100.33
+   },
+   {
+    "city": "Johor Bahru",
+    "country": "MY",
+    "lat": 1.49,
+    "lng": 103.74
+   },
+   {
+    "city": "Kota Kinabalu",
+    "country": "MY",
+    "lat": 5.98,
+    "lng": 116.07
+   },
+   {
+    "city": "Kuching",
+    "country": "MY",
+    "lat": 1.55,
+    "lng": 110.34
+   },
+   {
+    "city": "Singapore",
+    "country": "SG",
+    "lat": 1.35,
+    "lng": 103.82
+   },
+   {
+    "city": "Ho Chi Minh City",
+    "country": "VN",
+    "lat": 10.82,
+    "lng": 106.63
+   },
+   {
+    "city": "Jakarta",
+    "country": "ID",
+    "lat": -6.21,
+    "lng": 106.85
+   },
+   {
+    "city": "Dhaka",
+    "country": "BD",
+    "lat": 23.81,
+    "lng": 90.41
+   },
+   {
+    "city": "Dubai",
+    "country": "AE",
+    "lat": 25.2,
+    "lng": 55.27
+   },
+   {
+    "city": "Tokyo",
+    "country": "JP",
+    "lat": 35.68,
+    "lng": 139.69
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "new_districts",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Malay"
+  ],
+  "summary": "Malaysian design group whose VERITAS Planning division specialises in masterplanning and urban design.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "NRY Architects",
+  "website": "https://nry.com.my",
+  "careers_url": null,
+  "evidence_url": "https://nry.com.my/projects/masterplan/",
+  "hq": {
+   "city": "Kuala Lumpur",
+   "country": "MY"
+  },
+  "offices": [
+   {
+    "city": "Kuala Lumpur",
+    "country": "MY",
+    "lat": 3.14,
+    "lng": 101.69
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "new_districts",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Malay"
+  ],
+  "summary": "Kuala Lumpur architecture firm with a masterplan portfolio for townships, campuses and healthcare districts.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "zlgdesign",
+  "website": "https://zlgdesign.com",
+  "careers_url": null,
+  "evidence_url": "https://zlgdesign.com/",
+  "hq": {
+   "city": "Kuala Lumpur",
+   "country": "MY"
+  },
+  "offices": [
+   {
+    "city": "Kuala Lumpur",
+    "country": "MY",
+    "lat": 3.14,
+    "lng": 101.69
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Malay"
+  ],
+  "summary": "Kuala Lumpur architecture practice that lists masterplanning and urban design among its services.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Arkitek MAA",
+  "website": "https://www.arkitekmaa.com",
+  "careers_url": null,
+  "evidence_url": "https://www.arkitekmaa.com/master-planning",
+  "hq": {
+   "city": "Kuala Lumpur",
+   "country": "MY"
+  },
+  "offices": [
+   {
+    "city": "Kuala Lumpur",
+    "country": "MY",
+    "lat": 3.14,
+    "lng": 101.69
+   },
+   {
+    "city": "Johor Bahru",
+    "country": "MY",
+    "lat": 1.49,
+    "lng": 103.74
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "new_districts",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Malay"
+  ],
+  "summary": "Malaysian architecture firm with a master planning service for townships and mixed developments.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "PAB Architecture (Perunding Alam Bina)",
+  "website": "https://pab.com.my",
+  "careers_url": "https://pab.com.my/careers/",
+  "evidence_url": "https://pab.com.my/category/portfolio/masterplanning-urban-design/",
+  "hq": {
+   "city": "Kuala Lumpur",
+   "country": "MY"
+  },
+  "offices": [
+   {
+    "city": "Kuala Lumpur",
+    "country": "MY",
+    "lat": 3.14,
+    "lng": 101.69
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Malay"
+  ],
+  "summary": "Kuala Lumpur practice for architecture, urban planning and landscape, with a masterplanning and urban design portfolio.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "L49 (Landscape Architects 49)",
+  "website": "https://www.l49.co.th",
+  "careers_url": "https://www.l49.co.th/Careers",
+  "evidence_url": "https://l49.co.th/Projects/view/428",
+  "hq": {
+   "city": "Bangkok",
+   "country": "TH"
+  },
+  "offices": [
+   {
+    "city": "Bangkok",
+    "country": "TH",
+    "lat": 13.76,
+    "lng": 100.5
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "masterplanning",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "Thai",
+   "English"
+  ],
+  "summary": "Bangkok landscape firm of the 49 Group delivering landscape design and master planning for campuses and developments.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "TK Studio",
+  "website": "https://www.tkstudio.co.th",
+  "careers_url": null,
+  "evidence_url": "https://www.tkstudio.co.th/",
+  "hq": {
+   "city": "Bangkok",
+   "country": "TH"
+  },
+  "offices": [
+   {
+    "city": "Bangkok",
+    "country": "TH",
+    "lat": 13.76,
+    "lng": 100.5
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "masterplanning",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "Thai",
+   "English"
+  ],
+  "summary": "Bangkok landscape architecture and masterplan design practice.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Landscape Collaboration",
+  "website": "https://www.landscapecollaboration.com",
+  "careers_url": "https://www.landscapecollaboration.com/career/",
+  "evidence_url": "https://www.landscapecollaboration.com/works/projectlist/",
+  "hq": {
+   "city": "Bangkok",
+   "country": "TH"
+  },
+  "offices": [
+   {
+    "city": "Bangkok",
+    "country": "TH",
+    "lat": 13.76,
+    "lng": 100.5
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "masterplanning",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "Thai",
+   "English"
+  ],
+  "summary": "Bangkok landscape practice with masterplan, park and mixed-use landscape projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Cloud-floor",
+  "website": "https://cloud-floor.com",
+  "careers_url": null,
+  "evidence_url": "https://cloud-floor.com/",
+  "hq": {
+   "city": "Bangkok",
+   "country": "TH"
+  },
+  "offices": [
+   {
+    "city": "Bangkok",
+    "country": "TH",
+    "lat": 13.76,
+    "lng": 100.5
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "public_space",
+   "urban_design",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "Thai",
+   "English"
+  ],
+  "summary": "Bangkok studio working across architecture, urban and placemaking projects, exhibitions and spatial experiments in public space.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "we!park",
+  "website": "https://wepark.co",
+  "careers_url": null,
+  "evidence_url": "https://wepark.co/",
+  "hq": {
+   "city": "Bangkok",
+   "country": "TH"
+  },
+  "offices": [
+   {
+    "city": "Bangkok",
+    "country": "TH",
+    "lat": 13.76,
+    "lng": 100.5
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "public_space",
+   "participation",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "Thai",
+   "English"
+  ],
+  "summary": "Bangkok platform that turns leftover plots into small green public spaces through participatory design.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Healthy Space Forum",
+  "website": "https://healthyspaceforum.org",
+  "careers_url": null,
+  "evidence_url": "https://healthyspaceforum.org/projects/",
+  "hq": {
+   "city": "Bangkok",
+   "country": "TH"
+  },
+  "offices": [
+   {
+    "city": "Bangkok",
+    "country": "TH",
+    "lat": 13.76,
+    "lng": 100.5
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "urban_design",
+   "planning_policy",
+   "public_space",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "Thai",
+   "English"
+  ],
+  "summary": "Bangkok centre with urban design, urban planning and masterplan projects aimed at healthy, active public spaces.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Tandem Architects",
+  "website": "https://www.tandemarchitects.com",
+  "careers_url": "https://www.tandemarchitects.com/en/careers",
+  "evidence_url": "https://www.tandemarchitects.com/en/",
+  "hq": {
+   "city": "Bangkok",
+   "country": "TH"
+  },
+  "offices": [
+   {
+    "city": "Bangkok",
+    "country": "TH",
+    "lat": 13.76,
+    "lng": 100.5
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "Thai",
+   "English"
+  ],
+  "summary": "Bangkok architecture firm listing masterplanning as an area of expertise next to architecture and interiors.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Vietnam Institute for Urban and Rural Planning (VIUP)",
+  "website": "https://viup.vn",
+  "careers_url": null,
+  "evidence_url": "https://viup.vn/vn/Gioi-thieu-chung-int22-Gioi-thieu-chung-d12.html",
+  "hq": {
+   "city": "Hanoi",
+   "country": "VN"
+  },
+  "offices": [
+   {
+    "city": "Hanoi",
+    "country": "VN",
+    "lat": 21.03,
+    "lng": 105.85
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "masterplanning",
+   "strategy_research",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "Vietnamese"
+  ],
+  "summary": "National planning institute under Vietnam's Ministry of Construction, preparing regional, provincial and city plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "VNCC (Vietnam National Construction Consultants)",
+  "website": "https://vncc.vn",
+  "careers_url": "https://vncc.vn/tuyen-dung/",
+  "evidence_url": "https://vncc.vn/gioi-thieu/dich-vu/",
+  "hq": {
+   "city": "Hanoi",
+   "country": "VN"
+  },
+  "offices": [
+   {
+    "city": "Hanoi",
+    "country": "VN",
+    "lat": 21.03,
+    "lng": 105.85
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "masterplanning",
+   "development_planning",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "Vietnamese"
+  ],
+  "summary": "Large Hanoi design consultancy offering planning and infrastructure design alongside architecture and engineering.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "PDW Architects",
+  "website": "https://www.pdw-architects.com",
+  "careers_url": null,
+  "evidence_url": "https://www.pdw-architects.com/portfolio.php?proj=URBAN%20DESIGN",
+  "hq": {
+   "city": "Jakarta",
+   "country": "ID"
+  },
+  "offices": [
+   {
+    "city": "Jakarta",
+    "country": "ID",
+    "lat": -6.21,
+    "lng": 106.85
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "Indonesian",
+   "English"
+  ],
+  "summary": "Jakarta practice founded by urban design professor Mohammad Danisworo, with an urban design portfolio for public and government projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "SHAU",
+  "website": "https://www.shau.nl",
+  "careers_url": null,
+  "evidence_url": "https://www.shau.nl/en/projects",
+  "hq": {
+   "city": "Bandung",
+   "country": "ID"
+  },
+  "offices": [
+   {
+    "city": "Bandung",
+    "country": "ID",
+    "lat": -6.92,
+    "lng": 107.61
+   },
+   {
+    "city": "Rotterdam",
+    "country": "NL",
+    "lat": 51.92,
+    "lng": 4.48
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "public_space",
+   "housing_neighbourhoods",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "Indonesian",
+   "English"
+  ],
+  "summary": "Architecture and urban planning office based in Bandung, known for micro-libraries, public space and kampung projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Airmas Asri",
+  "website": "https://www.airmasasri.com",
+  "careers_url": null,
+  "evidence_url": "https://www.airmasasri.com/projects",
+  "hq": {
+   "city": "Jakarta",
+   "country": "ID"
+  },
+  "offices": [
+   {
+    "city": "Jakarta",
+    "country": "ID",
+    "lat": -6.21,
+    "lng": 106.85
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "new_districts",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "Indonesian",
+   "English"
+  ],
+  "summary": "Jakarta architecture firm with masterplan projects alongside mixed-use, residential and office buildings.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Rujak Center for Urban Studies",
+  "website": "https://rujak.org",
+  "careers_url": null,
+  "evidence_url": "https://rujak.org/about/",
+  "hq": {
+   "city": "Jakarta",
+   "country": "ID"
+  },
+  "offices": [
+   {
+    "city": "Jakarta",
+    "country": "ID",
+    "lat": -6.21,
+    "lng": 106.85
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research",
+   "participation",
+   "housing_neighbourhoods",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "Indonesian",
+   "English"
+  ],
+  "summary": "Jakarta think-and-act tank working with communities on sustainable urban planning, kampung upgrading and civic advocacy.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Urban and Regional Development Institute (URDI)",
+  "website": "https://www.urdi.org",
+  "careers_url": null,
+  "evidence_url": "https://www.urdi.org/",
+  "hq": {
+   "city": "Jakarta",
+   "country": "ID"
+  },
+  "offices": [
+   {
+    "city": "Jakarta",
+    "country": "ID",
+    "lat": -6.21,
+    "lng": 106.85
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research",
+   "planning_policy",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "Indonesian",
+   "English"
+  ],
+  "summary": "Independent non-profit research organisation in Jakarta working on urban and regional development policy since 1995.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Resilience Development Initiative (RDI)",
+  "website": "https://www.rdiglobal.org",
+  "careers_url": "https://www.rdiglobal.org/contact/vacancy",
+  "evidence_url": "https://www.rdiglobal.org/cluster/urip",
+  "hq": {
+   "city": "Bandung",
+   "country": "ID"
+  },
+  "offices": [
+   {
+    "city": "Bandung",
+    "country": "ID",
+    "lat": -6.92,
+    "lng": 107.61
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research",
+   "climate_resilience",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "Indonesian",
+   "English"
+  ],
+  "summary": "Bandung think tank with an urban and regional planning research cluster focused on resilience and sustainable development.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "WTA Architecture and Design Studio",
+  "website": "https://www.wtadesignstudio.com",
+  "careers_url": "https://www.wtadesignstudio.com/careers",
+  "evidence_url": "https://www.wtadesignstudio.com/master-planning",
+  "hq": {
+   "city": "Manila",
+   "country": "PH"
+  },
+  "offices": [
+   {
+    "city": "Manila",
+    "country": "PH",
+    "lat": 14.6,
+    "lng": 120.98
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "public_space",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Filipino"
+  ],
+  "summary": "Manila studio with master planning projects and social architecture such as riverfront and public space proposals.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Aidea",
+  "website": "https://aidea.co",
+  "careers_url": null,
+  "evidence_url": "https://aidea.co/about",
+  "hq": {
+   "city": "Makati",
+   "country": "PH"
+  },
+  "offices": [
+   {
+    "city": "Makati",
+    "country": "PH",
+    "lat": 14.55,
+    "lng": 121.02
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "masterplanning",
+   "new_districts",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Filipino"
+  ],
+  "summary": "Philippine integrated design firm offering masterplanning alongside architecture, interiors and experience design.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "PLANADES (Planning and Development Research Foundation)",
+  "website": "https://planades.org",
+  "careers_url": "https://planades.org/opportunities/",
+  "evidence_url": "https://planades.org/company-profile/",
+  "hq": {
+   "city": "Quezon City",
+   "country": "PH"
+  },
+  "offices": [
+   {
+    "city": "Quezon City",
+    "country": "PH",
+    "lat": 14.68,
+    "lng": 121.04
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Filipino"
+  ],
+  "summary": "Planning research foundation linked to the University of the Philippines, preparing regional and urban master plans.",
+  "open_roles": [],
+  "careers_checked": false
+ }
+]

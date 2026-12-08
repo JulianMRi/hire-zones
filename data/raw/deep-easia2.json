@@ -1,0 +1,1724 @@
+[
+ {
+  "name": "The Urbanists Collaborative (都市里人規劃設計)",
+  "website": "https://urbancollab.com/",
+  "careers_url": "https://urbancollab.com/frontend/Career?type=urbanists",
+  "evidence_url": "https://urbancollab.com/frontend/UrbanistsCollaborative",
+  "hq": {
+   "city": "Taipei",
+   "country": "TW"
+  },
+  "offices": [
+   {
+    "city": "Taipei",
+    "country": "TW",
+    "lat": 25.03,
+    "lng": 121.56
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "planning_policy",
+   "participation",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "Chinese"
+  ],
+  "summary": "Taipei planning and design team founded 2013 doing urban plans, urban design guidelines, new-town planning and participatory community planning.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Motif Planning & Design Consultants (太研規劃設計)",
+  "website": "https://www.motifla.com.tw/",
+  "careers_url": null,
+  "evidence_url": "https://www.motifla.com.tw/article-about.html",
+  "hq": {
+   "city": "Taipei",
+   "country": "TW"
+  },
+  "offices": [
+   {
+    "city": "Taipei",
+    "country": "TW",
+    "lat": 25.03,
+    "lng": 121.56
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "public_space",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "Chinese",
+   "English"
+  ],
+  "summary": "Taipei landscape planning consultancy working from a landscape-urbanism approach on parks, urban spaces and large-scale master plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "OURs – Organization of Urban Re-s (專業者都市改革組織)",
+  "website": "https://www.ours.org.tw/",
+  "careers_url": null,
+  "evidence_url": "https://www.ours.org.tw/",
+  "hq": {
+   "city": "Taipei",
+   "country": "TW"
+  },
+  "offices": [
+   {
+    "city": "Taipei",
+    "country": "TW",
+    "lat": 25.03,
+    "lng": 121.56
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "housing_neighbourhoods",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "Chinese"
+  ],
+  "summary": "Taipei non-profit of planning and design professionals working on urban planning reform, urban renewal policy and social housing.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "MAA Group Consulting Engineers",
+  "website": "https://www.maaconsultants.com/",
+  "careers_url": null,
+  "evidence_url": "https://www.maaconsultants.com/",
+  "hq": {
+   "city": "Taipei",
+   "country": "TW"
+  },
+  "offices": [
+   {
+    "city": "Taipei",
+    "country": "TW",
+    "lat": 25.03,
+    "lng": 121.56
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "new_districts",
+   "development_planning",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "Chinese",
+   "English"
+  ],
+  "summary": "Taipei engineering group whose architecture and planning services cover new towns and communities, land development and urban renewal.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "China Urban Construction Design & Research Institute (CUCD)",
+  "website": "https://www.cucd.cn/",
+  "careers_url": null,
+  "evidence_url": "https://www.cucd.cn/",
+  "hq": {
+   "city": "Beijing",
+   "country": "CN"
+  },
+  "offices": [
+   {
+    "city": "Beijing",
+    "country": "CN",
+    "lat": 39.9,
+    "lng": 116.41
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "urban_design",
+   "regeneration_waterfront",
+   "masterplanning",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "Chinese"
+  ],
+  "summary": "Beijing state design institute with an urban and rural planning division producing old-town renewal urban designs, master plans and street regeneration.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "ECADI – East China Architectural Design & Research Institute",
+  "website": "https://www.ecadi.com/",
+  "careers_url": "https://app.mokahr.com/social-recruitment/ecadi/43996",
+  "evidence_url": "https://www.ecadi.com/",
+  "hq": {
+   "city": "Shanghai",
+   "country": "CN"
+  },
+  "offices": [
+   {
+    "city": "Shanghai",
+    "country": "CN",
+    "lat": 31.23,
+    "lng": 121.47
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "masterplanning",
+   "new_districts",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "Chinese",
+   "English"
+  ],
+  "summary": "Large Shanghai design institute whose planning teams win city master plan competitions, including the new capital plan for Kharkhorum, Mongolia.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "GOA (大象设计)",
+  "website": "https://www.goa.com.cn/",
+  "careers_url": "https://www.goa.com.cn/join",
+  "evidence_url": "https://www.goa.com.cn/projects/urban_renewal",
+  "hq": {
+   "city": "Hangzhou",
+   "country": "CN"
+  },
+  "offices": [
+   {
+    "city": "Hangzhou",
+    "country": "CN",
+    "lat": 30.27,
+    "lng": 120.16
+   },
+   {
+    "city": "Shanghai",
+    "country": "CN",
+    "lat": 31.23,
+    "lng": 121.47
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "regeneration_waterfront",
+   "urban_design",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "Chinese",
+   "English"
+  ],
+  "summary": "Hangzhou architecture practice with a dedicated urban renewal and urban-rural portfolio of district regeneration and characteristic town projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "ZAO/standardarchitecture (标准营造)",
+  "website": "https://www.standardarchitecture.cn/",
+  "careers_url": null,
+  "evidence_url": "https://www.standardarchitecture.cn/",
+  "hq": {
+   "city": "Beijing",
+   "country": "CN"
+  },
+  "offices": [
+   {
+    "city": "Beijing",
+    "country": "CN",
+    "lat": 39.9,
+    "lng": 116.41
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "heritage",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "Chinese",
+   "English"
+  ],
+  "summary": "Beijing office of Zhang Ke covering urban planning, landscape and urban design, known for hutong micro-regeneration work.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Crossboundaries",
+  "website": "https://www.crossboundaries.com/",
+  "careers_url": null,
+  "evidence_url": "https://www.crossboundaries.com/about/",
+  "hq": {
+   "city": "Beijing",
+   "country": "CN"
+  },
+  "offices": [
+   {
+    "city": "Beijing",
+    "country": "CN",
+    "lat": 39.9,
+    "lng": 116.41
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "Chinese",
+   "English",
+   "German"
+  ],
+  "summary": "Beijing multidisciplinary practice whose work spans urban planning, master planning and urban regeneration alongside architecture.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Mooyoung Architects & Engineers (무영건축)",
+  "website": "https://www.mooyoung.com/",
+  "careers_url": null,
+  "evidence_url": "http://www.mooyoung.com/service/urban-design.asp",
+  "hq": {
+   "city": "Seoul",
+   "country": "KR"
+  },
+  "offices": [
+   {
+    "city": "Seoul",
+    "country": "KR",
+    "lat": 37.57,
+    "lng": 126.98
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "development_planning",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "Korean"
+  ],
+  "summary": "Seoul architecture firm with an urban design service doing master plans, district unit plans and urban redevelopment plans such as Dongtan 2 new town.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Shanghai Urban & Rural Architectural Design Institute (上海城乡建筑设计院)",
+  "website": "http://www.scadi.com.cn/",
+  "careers_url": null,
+  "evidence_url": "http://www.scadi.com.cn/",
+  "hq": {
+   "city": "Shanghai",
+   "country": "CN"
+  },
+  "offices": [
+   {
+    "city": "Shanghai",
+    "country": "CN",
+    "lat": 31.23,
+    "lng": 121.47
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "regeneration_waterfront",
+   "urban_design",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "Chinese"
+  ],
+  "summary": "Shanghai design institute with an urban renewal portfolio alongside residential and commercial projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "NODE Architecture & Urbanism",
+  "website": "http://www.nodeoffice.com/",
+  "careers_url": null,
+  "evidence_url": "http://www.nodeoffice.com/about/",
+  "hq": {
+   "city": "Shenzhen",
+   "country": "CN"
+  },
+  "offices": [
+   {
+    "city": "Shenzhen",
+    "country": "CN",
+    "lat": 22.54,
+    "lng": 114.06
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "strategy_research",
+   "regeneration_waterfront"
+  ],
+  "size": "11-50",
+  "languages": [
+   "Chinese",
+   "English"
+  ],
+  "summary": "Shenzhen practice led by Doreen Heng Liu doing architecture and urban design research across the Pearl River Delta.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "CAPOL International & Associates (华阳国际)",
+  "website": "http://www.capol.cn/",
+  "careers_url": null,
+  "evidence_url": "http://www.capol.cn/",
+  "hq": {
+   "city": "Shenzhen",
+   "country": "CN"
+  },
+  "offices": [
+   {
+    "city": "Shenzhen",
+    "country": "CN",
+    "lat": 22.54,
+    "lng": 114.06
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "masterplanning",
+   "regeneration_waterfront",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "Chinese"
+  ],
+  "summary": "Shenzhen-listed design group with an urban planning business line and an urban renewal and mixed-use project portfolio.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "9m Design (九米设计)",
+  "website": "https://www.9m-design.com/",
+  "careers_url": "https://www.9m-design.com/contact?p=join",
+  "evidence_url": "https://www.9m-design.com/projects/list/0",
+  "hq": {
+   "city": "Hangzhou",
+   "country": "CN"
+  },
+  "offices": [
+   {
+    "city": "Hangzhou",
+    "country": "CN",
+    "lat": 30.27,
+    "lng": 120.16
+   },
+   {
+    "city": "Beijing",
+    "country": "CN",
+    "lat": 39.9,
+    "lng": 116.41
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "regeneration_waterfront",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "Chinese"
+  ],
+  "summary": "Hangzhou architecture studio with Urban Planning & Design and Urban Renewal project categories alongside its housing work.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Qiuhua Planning & Architectural Design (秋华规划建筑设计)",
+  "website": "http://www.tongjiqiuhua.com/",
+  "careers_url": "http://www.tongjiqiuhua.com/join/index",
+  "evidence_url": "http://www.tongjiqiuhua.com/join/index",
+  "hq": {
+   "city": "Shanghai",
+   "country": "CN"
+  },
+  "offices": [
+   {
+    "city": "Shanghai",
+    "country": "CN",
+    "lat": 31.23,
+    "lng": 121.47
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "Chinese"
+  ],
+  "summary": "Shanghai planning consultancy producing territorial spatial plans, detailed regulatory plans, urban designs and rural revitalisation plans.",
+  "open_roles": [
+   {
+    "title": "城市规划设计师 (Urban Planning Designer)",
+    "city": "Shanghai",
+    "country": "CN",
+    "url": "http://www.tongjiqiuhua.com/join/index"
+   },
+   {
+    "title": "城市规划设计师助理 (Assistant Urban Planner)",
+    "city": "Shanghai",
+    "country": "CN",
+    "url": "http://www.tongjiqiuhua.com/join/index"
+   }
+  ],
+  "careers_checked": true
+ },
+ {
+  "name": "Junglim Architecture (정림건축)",
+  "website": "https://junglim.com/",
+  "careers_url": "https://junglim.com/recruit/",
+  "evidence_url": "https://junglim.com/business/",
+  "hq": {
+   "city": "Seoul",
+   "country": "KR"
+  },
+  "offices": [
+   {
+    "city": "Seoul",
+    "country": "KR",
+    "lat": 37.57,
+    "lng": 126.98
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "regeneration_waterfront",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Korean",
+   "English"
+  ],
+  "summary": "Seoul architecture firm with dedicated urban design and urban regeneration units producing master plans, renewal plans and district unit plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Gansam Architects & Partners (간삼건축)",
+  "website": "http://www.gansam.com/",
+  "careers_url": null,
+  "evidence_url": "http://www.gansam.com/about/service.php",
+  "hq": {
+   "city": "Seoul",
+   "country": "KR"
+  },
+  "offices": [
+   {
+    "city": "Seoul",
+    "country": "KR",
+    "lat": 37.57,
+    "lng": 126.98
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Korean"
+  ],
+  "summary": "Seoul architecture practice whose services include urban planning and master planning alongside building and landscape design.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "SIAPLAN Architects & Planners",
+  "website": "https://www.siaplan.com/",
+  "careers_url": null,
+  "evidence_url": "https://www.siaplan.com/",
+  "hq": {
+   "city": "Seoul",
+   "country": "KR"
+  },
+  "offices": [
+   {
+    "city": "Seoul",
+    "country": "KR",
+    "lat": 37.57,
+    "lng": 126.98
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "new_districts",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "Korean",
+   "English"
+  ],
+  "summary": "Seoul architects and planners with a residential and masterplan practice covering large mixed-use and district developments.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Tomoon Architects & Engineers (토문건축)",
+  "website": "https://www.tomoon.co.kr/",
+  "careers_url": "https://www.tomoon.co.kr/career_recruit.php",
+  "evidence_url": "https://www.tomoon.co.kr/service.php?service=002",
+  "hq": {
+   "city": "Seoul",
+   "country": "KR"
+  },
+  "offices": [
+   {
+    "city": "Seoul",
+    "country": "KR",
+    "lat": 37.57,
+    "lng": 126.98
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "housing_neighbourhoods",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Korean"
+  ],
+  "summary": "Seoul architecture firm offering urban design and development planning services next to architecture and construction management.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Sunjin Engineering & Architecture (선진엔지니어링)",
+  "website": "https://www.sunjin.co.kr/",
+  "careers_url": null,
+  "evidence_url": "https://www.sunjin.co.kr/ourworks/engineering/engineering-urban/all/",
+  "hq": {
+   "city": "Seoul",
+   "country": "KR"
+  },
+  "offices": [
+   {
+    "city": "Seoul",
+    "country": "KR",
+    "lat": 37.57,
+    "lng": 126.98
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "development_planning",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "Korean",
+   "English"
+  ],
+  "summary": "Seoul engineering and architecture firm with an urban planning engineering portfolio of development and land-use plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Space Group (공간그룹)",
+  "website": "https://www.spacea.com/",
+  "careers_url": null,
+  "evidence_url": "https://www.spacea.com/renew/about.html",
+  "hq": {
+   "city": "Seoul",
+   "country": "KR"
+  },
+  "offices": [
+   {
+    "city": "Seoul",
+    "country": "KR",
+    "lat": 37.57,
+    "lng": 126.98
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "housing_neighbourhoods",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "Korean",
+   "English"
+  ],
+  "summary": "Seoul architecture group founded 1960 that runs an urban design practice for integrated city and housing plans in Korea and abroad.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Seoul Urban Solutions Agency (SUSA)",
+  "website": "https://www.seoulsolution.kr/",
+  "careers_url": null,
+  "evidence_url": "https://www.seoulsolution.kr/ko/seoul-urban-solutions-agency",
+  "hq": {
+   "city": "Seoul",
+   "country": "KR"
+  },
+  "offices": [
+   {
+    "city": "Seoul",
+    "country": "KR",
+    "lat": 37.57,
+    "lng": 126.98
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "Korean",
+   "English"
+  ],
+  "summary": "Seoul city agency that shares Seoul's urban planning, regeneration and transport policies with foreign cities through consulting and projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Dowon Urban & Architecture (도시건축도원)",
+  "website": "https://www.bcdowon.co.kr/",
+  "careers_url": null,
+  "evidence_url": "https://www.bcdowon.co.kr/sub/about.php",
+  "hq": {
+   "city": "Seoul",
+   "country": "KR"
+  },
+  "offices": [
+   {
+    "city": "Seoul",
+    "country": "KR",
+    "lat": 37.57,
+    "lng": 126.98
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "new_districts",
+   "urban_design",
+   "regeneration_waterfront",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Korean"
+  ],
+  "summary": "Seoul urban planning and design consultancy with planning and urban design divisions covering new towns, redevelopment and district unit plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Cheil Engineering (제일엔지니어링)",
+  "website": "https://www.cheileng.com/",
+  "careers_url": null,
+  "evidence_url": "https://www.cheileng.com/business_field/planning/urban_planning_development.php",
+  "hq": {
+   "city": "Seoul",
+   "country": "KR"
+  },
+  "offices": [
+   {
+    "city": "Seoul",
+    "country": "KR",
+    "lat": 37.57,
+    "lng": 126.98
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "new_districts",
+   "regeneration_waterfront",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Korean"
+  ],
+  "summary": "Seoul engineering consultancy whose planning division prepares city master plans, district unit plans, new-town plans and urban regeneration strategies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Kunyoung C&P (건영씨앤피)",
+  "website": "http://www.kycnp.com/",
+  "careers_url": null,
+  "evidence_url": "http://www.kycnp.com/",
+  "hq": {
+   "city": "Seoul",
+   "country": "KR"
+  },
+  "offices": [
+   {
+    "city": "Seoul",
+    "country": "KR",
+    "lat": 37.57,
+    "lng": 126.98
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "regeneration_waterfront",
+   "development_planning",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "Korean"
+  ],
+  "summary": "Seoul urban planning firm specialising in redevelopment plans, district unit plans, townscape plans and development plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "INTO Engineering Urban & Architecture (인토엔지니어링)",
+  "website": "https://www.intoeng.com/",
+  "careers_url": null,
+  "evidence_url": "https://www.intoeng.com/html/sub01/sub01_0105.php",
+  "hq": {
+   "city": "Seoul",
+   "country": "KR"
+  },
+  "offices": [
+   {
+    "city": "Seoul",
+    "country": "KR",
+    "lat": 37.57,
+    "lng": 126.98
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "urban_design",
+   "regeneration_waterfront",
+   "masterplanning",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "Korean"
+  ],
+  "summary": "Seoul urban design firm founded 2003 producing district unit plans, new-town master plans such as Gwacheon and urban regeneration plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Dajung Engineering (다정엔지니어링)",
+  "website": "http://www.da2004.com/",
+  "careers_url": null,
+  "evidence_url": "http://www.da2004.com/m3_2.htm",
+  "hq": {
+   "city": "Anyang",
+   "country": "KR"
+  },
+  "offices": [
+   {
+    "city": "Anyang",
+    "country": "KR",
+    "lat": 37.39,
+    "lng": 126.95
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "development_planning",
+   "planning_policy",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "Korean"
+  ],
+  "summary": "Gyeonggi engineering firm planning national land, urban development and district unit plans plus regeneration activation plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Dodam E&C (도담이앤씨)",
+  "website": "http://www.dodamenc.co.kr/",
+  "careers_url": null,
+  "evidence_url": "http://www.dodamenc.co.kr/sub/sub02_02_02.php",
+  "hq": {
+   "city": "Incheon",
+   "country": "KR"
+  },
+  "offices": [
+   {
+    "city": "Incheon",
+    "country": "KR",
+    "lat": 37.46,
+    "lng": 126.71
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "development_planning",
+   "regeneration_waterfront",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "Korean"
+  ],
+  "summary": "Incheon planning firm doing urban plans, site plans, district unit plans and regeneration activation plans for Incheon and the capital region.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "UTOP E&C (유탑이엔씨)",
+  "website": "http://utopenc.co.kr/",
+  "careers_url": null,
+  "evidence_url": "http://utopenc.co.kr/content.php?f=business&p=portfolio01",
+  "hq": {
+   "city": "Busan",
+   "country": "KR"
+  },
+  "offices": [
+   {
+    "city": "Busan",
+    "country": "KR",
+    "lat": 35.18,
+    "lng": 129.08
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "development_planning",
+   "regeneration_waterfront",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "Korean"
+  ],
+  "summary": "Busan engineering firm with an urban planning division preparing district unit plans, redevelopment zone plans and industrial estate plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Site Planning Architects (싸이트플래닝건축사사무소)",
+  "website": "http://www.siteplanning.co.kr/",
+  "careers_url": "http://www.siteplanning.co.kr/bbs/board.php?bo_table=jobopen&top=5&sub=3",
+  "evidence_url": "http://www.siteplanning.co.kr/page/sub5.php?top=2&sub=1",
+  "hq": {
+   "city": "Busan",
+   "country": "KR"
+  },
+  "offices": [
+   {
+    "city": "Busan",
+    "country": "KR",
+    "lat": 35.18,
+    "lng": 129.08
+   },
+   {
+    "city": "Seoul",
+    "country": "KR",
+    "lat": 37.57,
+    "lng": 126.98
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "regeneration_waterfront",
+   "masterplanning",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "Korean"
+  ],
+  "summary": "Busan urban design office doing spatial strategies, master plans, district unit plans, townscape guidelines and urban regeneration consulting.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "SAC International (서울건축)",
+  "website": "http://www.sacarch.co.kr/",
+  "careers_url": null,
+  "evidence_url": "http://www.sacarch.co.kr/",
+  "hq": {
+   "city": "Seoul",
+   "country": "KR"
+  },
+  "offices": [
+   {
+    "city": "Seoul",
+    "country": "KR",
+    "lat": 37.57,
+    "lng": 126.98
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "heritage"
+  ],
+  "size": null,
+  "languages": [
+   "Korean",
+   "English"
+  ],
+  "summary": "Seoul architecture practice with an urban planning and master planning portfolio, including Insadong district urban design and campus master plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Terra Urban & Architecture (테라도시건축)",
+  "website": "https://terraasso.com/",
+  "careers_url": null,
+  "evidence_url": "https://terraasso.com/%EB%A7%88%EC%8A%A4%ED%84%B0%ED%94%8C%EB%9E%9C-Masterplanning",
+  "hq": {
+   "city": "Seoul",
+   "country": "KR"
+  },
+  "offices": [
+   {
+    "city": "Seoul",
+    "country": "KR",
+    "lat": 37.57,
+    "lng": 126.98
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "new_districts",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "Korean"
+  ],
+  "summary": "Seoul urban and architecture office doing master plans, new-town and regeneration design, district unit plans and townscape plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "dudiem architects (디자인유니트디엠)",
+  "website": "https://www.dudiem.com/",
+  "careers_url": null,
+  "evidence_url": "https://www.dudiem.com/",
+  "hq": {
+   "city": "Seoul",
+   "country": "KR"
+  },
+  "offices": [
+   {
+    "city": "Seoul",
+    "country": "KR",
+    "lat": 37.57,
+    "lng": 126.98
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "Korean"
+  ],
+  "summary": "Small Seoul architecture studio listing urban design among its services alongside housing, interiors and remodelling.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "City of Hope – Urban Strategy Group (꿈꾸는도시)",
+  "website": "https://cityofhope.kr/",
+  "careers_url": null,
+  "evidence_url": "https://cityofhope.kr/",
+  "hq": {
+   "city": "Seoul",
+   "country": "KR"
+  },
+  "offices": [
+   {
+    "city": "Seoul",
+    "country": "KR",
+    "lat": 37.57,
+    "lng": 126.98
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "regeneration_waterfront",
+   "strategy_research",
+   "planning_policy",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "Korean"
+  ],
+  "summary": "Seoul urban strategy consultancy preparing regeneration strategies and activation plans, regional development plans and rural space plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "PMA – Placemaking Associates",
+  "website": "https://www.placemaking.co.kr/",
+  "careers_url": null,
+  "evidence_url": "https://www.placemaking.co.kr/PROJECT",
+  "hq": {
+   "city": "Seoul",
+   "country": "KR"
+  },
+  "offices": [
+   {
+    "city": "Seoul",
+    "country": "KR",
+    "lat": 37.57,
+    "lng": 126.98
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "urban_design",
+   "regeneration_waterfront",
+   "planning_policy",
+   "heritage"
+  ],
+  "size": null,
+  "languages": [
+   "Korean"
+  ],
+  "summary": "Seoul urban design consultancy producing district unit plans, redevelopment plans, regeneration plans and policy research for Seoul and its districts.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Sooyun Architects & Urban Design (수연종합건축사사무소)",
+  "website": "https://www.sooyun.kr/",
+  "careers_url": null,
+  "evidence_url": "https://www.sooyun.kr/URBAN-PLANNING",
+  "hq": {
+   "city": "Seoul",
+   "country": "KR"
+  },
+  "offices": [
+   {
+    "city": "Seoul",
+    "country": "KR",
+    "lat": 37.57,
+    "lng": 126.98
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "planning_policy",
+   "regeneration_waterfront",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "Korean"
+  ],
+  "summary": "Seoul practice with urban design, urban planning and regeneration teams doing district unit plans, station-area master plans and regeneration strategies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "INNERCITY (이너시티)",
+  "website": "https://www.innercity.co.kr/",
+  "careers_url": null,
+  "evidence_url": "https://www.innercity.co.kr/",
+  "hq": {
+   "city": "Seoul",
+   "country": "KR"
+  },
+  "offices": [
+   {
+    "city": "Seoul",
+    "country": "KR",
+    "lat": 37.57,
+    "lng": 126.98
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "regeneration_waterfront",
+   "development_planning",
+   "planning_policy",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "Korean"
+  ],
+  "summary": "Seoul urban planning consultancy since 2006 covering redevelopment, district unit plans, regeneration, station-area plans and development consulting.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Guangzhou Urban Planning & Design Co. (广州市城市规划设计有限公司)",
+  "website": "http://www.gzupdc.com/",
+  "careers_url": null,
+  "evidence_url": "http://www.gzupdc.com/AboutUs/index.aspx",
+  "hq": {
+   "city": "Guangzhou",
+   "country": "CN"
+  },
+  "offices": [
+   {
+    "city": "Guangzhou",
+    "country": "CN",
+    "lat": 23.13,
+    "lng": 113.26
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "urban_design",
+   "regeneration_waterfront",
+   "heritage",
+   "mobility"
+  ],
+  "size": "201-1000",
+  "languages": [
+   "Chinese"
+  ],
+  "summary": "Guangzhou state-owned planning firm of 450+ staff doing urban design, detailed plans, urban renewal, heritage protection and TOD planning across the Greater Bay Area.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "China Urban Development Planning & Design Consulting (中国城市发展规划设计咨询有限公司)",
+  "website": "https://cupd.cctc.cn/",
+  "careers_url": null,
+  "evidence_url": "https://cupd.cctc.cn/bmfc/urban_planning_and_design_research_center/COMPREHENSIVE_PLANNING_SECTION/ywtd/ghsjcxs/index.shtml",
+  "hq": {
+   "city": "Beijing",
+   "country": "CN"
+  },
+  "offices": [
+   {
+    "city": "Beijing",
+    "country": "CN",
+    "lat": 39.9,
+    "lng": 116.41
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "urban_design",
+   "regeneration_waterfront",
+   "planning_policy",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "Chinese"
+  ],
+  "summary": "Beijing planning consultancy whose studios produce urban designs, urban renewal plans, territorial master plans and detailed plans for cities across China.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "CAUPD Beijing Planning & Design Consultants (中规院（北京）规划设计有限公司)",
+  "website": "https://www.caupdbj.com/",
+  "careers_url": null,
+  "evidence_url": "https://www.caupdbj.com/wwwportal/index.php?option=com_content&view=article&id=53&Itemid=149",
+  "hq": {
+   "city": "Beijing",
+   "country": "CN"
+  },
+  "offices": [
+   {
+    "city": "Beijing",
+    "country": "CN",
+    "lat": 39.9,
+    "lng": 116.41
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "urban_design",
+   "planning_policy",
+   "regeneration_waterfront",
+   "masterplanning"
+  ],
+  "size": "201-1000",
+  "languages": [
+   "Chinese"
+  ],
+  "summary": "Beijing subsidiary of the China Academy of Urban Planning & Design with 700+ staff doing territorial master plans, urban design and urban renewal.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Shanghai Yingyi Urban Planning & Design (上海营邑城市规划设计)",
+  "website": "http://www.shyygh.com/",
+  "careers_url": null,
+  "evidence_url": "http://www.shyygh.com/",
+  "hq": {
+   "city": "Shanghai",
+   "country": "CN"
+  },
+  "offices": [
+   {
+    "city": "Shanghai",
+    "country": "CN",
+    "lat": 31.23,
+    "lng": 121.47
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "masterplanning",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "Chinese"
+  ],
+  "summary": "Shanghai urban planning company holding a national class-A planning licence, working on urban and rural, municipal and transport plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Peking University (Shenzhen) Planning & Design Institute (北京大学（深圳）规划设计研究中心)",
+  "website": "https://lupdi.pkusz.edu.cn/",
+  "careers_url": null,
+  "evidence_url": "https://lupdi.pkusz.edu.cn/zxjj.htm",
+  "hq": {
+   "city": "Shenzhen",
+   "country": "CN"
+  },
+  "offices": [
+   {
+    "city": "Shenzhen",
+    "country": "CN",
+    "lat": 22.54,
+    "lng": 114.06
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "Chinese",
+   "English"
+  ],
+  "summary": "Shenzhen university planning institute doing urban and land-use planning research and design focused on Pearl River Delta urbanisation.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Changfeng Engineering Consultants (長豐工程顧問)",
+  "website": "http://cf-group.com.tw/",
+  "careers_url": null,
+  "evidence_url": "http://cf-group.com.tw/%E9%83%BD%E5%B8%82%E8%A8%88%E7%95%AB%E9%80%9A%E7%9B%A4%E6%AA%A2%E8%A8%8E/",
+  "hq": {
+   "city": "Taipei",
+   "country": "TW"
+  },
+  "offices": [
+   {
+    "city": "Taipei",
+    "country": "TW",
+    "lat": 25.03,
+    "lng": 121.56
+   },
+   {
+    "city": "Taichung",
+    "country": "TW",
+    "lat": 24.15,
+    "lng": 120.67
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "climate_resilience",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "Chinese"
+  ],
+  "summary": "Taiwanese planning consultancy with Taipei and Taichung offices preparing urban plan comprehensive reviews and territorial spatial plans for Tainan, Changhua and Taichung Port.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Fieldoffice Architects (田中央聯合建築師事務所)",
+  "website": "https://www.fieldoffice-architects.com/",
+  "careers_url": null,
+  "evidence_url": "https://www.fieldoffice-architects.com/",
+  "hq": {
+   "city": "Yilan",
+   "country": "TW"
+  },
+  "offices": [
+   {
+    "city": "Yilan",
+    "country": "TW",
+    "lat": 24.76,
+    "lng": 121.75
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "public_space",
+   "regeneration_waterfront",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "Chinese",
+   "English"
+  ],
+  "summary": "Yilan practice of Huang Sheng-Yuan known for long-term urban public space, infrastructure and regeneration work across Yilan county.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "THE HIM E&C (더힘이앤씨)",
+  "website": "https://www.thehimenc.com/",
+  "careers_url": null,
+  "evidence_url": "https://www.thehimenc.com/urban-planning-design",
+  "hq": {
+   "city": "Seoul",
+   "country": "KR"
+  },
+  "offices": [
+   {
+    "city": "Seoul",
+    "country": "KR",
+    "lat": 37.57,
+    "lng": 126.98
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "development_planning",
+   "regeneration_waterfront",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "Korean"
+  ],
+  "summary": "Seoul planning consultancy preparing redevelopment zone plans, district unit plans, regeneration-linked projects and pedestrian environment studies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "UrbanDATA",
+  "website": "http://www.urbandata.net/",
+  "careers_url": null,
+  "evidence_url": "http://www.urbandata.net/",
+  "hq": {
+   "city": "Shanghai",
+   "country": "CN"
+  },
+  "offices": [
+   {
+    "city": "Shanghai",
+    "country": "CN",
+    "lat": 31.23,
+    "lng": 121.47
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "regeneration_waterfront",
+   "public_space",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "Chinese",
+   "English"
+  ],
+  "summary": "Shanghai urban design and planning studio founded 2004, known for Suzhou Creek and Yangpu shipyard waterfront regeneration projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Shengjiang (Xiamen) Group (圣匠集团)",
+  "website": "https://en.xmshengjiang.com/",
+  "careers_url": null,
+  "evidence_url": "https://en.xmshengjiang.com/",
+  "hq": {
+   "city": "Xiamen",
+   "country": "CN"
+  },
+  "offices": [
+   {
+    "city": "Xiamen",
+    "country": "CN",
+    "lat": 24.48,
+    "lng": 118.09
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "masterplanning",
+   "heritage",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "Chinese",
+   "English"
+  ],
+  "summary": "Xiamen design group doing urban spatial planning, historic block and industry-city integration plans plus cultural tourism planning.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Design Group C&C Architects (디자인그룹 씨앤씨)",
+  "website": "http://www.dgcnc.co.kr/",
+  "careers_url": null,
+  "evidence_url": "http://www.dgcnc.co.kr/%EA%B1%B4%EC%B6%95%EC%84%A4%EA%B3%84/%EB%8F%84%EC%8B%9C%EC%84%A4%EA%B3%84/",
+  "hq": {
+   "city": "Seoul",
+   "country": "KR"
+  },
+  "offices": [
+   {
+    "city": "Seoul",
+    "country": "KR",
+    "lat": 37.57,
+    "lng": 126.98
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "new_districts",
+   "masterplanning",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Korean"
+  ],
+  "summary": "Seoul architecture office with an urban design service covering new-town plans, large-site master plans and district unit plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Urbane Design Group (도시건축종합건축사사무소)",
+  "website": "https://seonwookpark.wixsite.com/mysite",
+  "careers_url": null,
+  "evidence_url": "https://seonwookpark.wixsite.com/mysite",
+  "hq": {
+   "city": "Busan",
+   "country": "KR"
+  },
+  "offices": [
+   {
+    "city": "Busan",
+    "country": "KR",
+    "lat": 35.18,
+    "lng": 129.08
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "public_space",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "Korean",
+   "English"
+  ],
+  "summary": "Small Busan practice in Haeundae offering urban design, architecture and landscape design services and consulting.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Shinsung Engineering (신성엔지니어링)",
+  "website": "http://www.sseng.co.kr/",
+  "careers_url": null,
+  "evidence_url": "http://www.sseng.co.kr/Planning3.php",
+  "hq": {
+   "city": "Anyang",
+   "country": "KR"
+  },
+  "offices": [
+   {
+    "city": "Anyang",
+    "country": "KR",
+    "lat": 37.39,
+    "lng": 126.95
+   },
+   {
+    "city": "Seoul",
+    "country": "KR",
+    "lat": 37.57,
+    "lng": 126.98
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "development_planning",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "Korean"
+  ],
+  "summary": "Gyeonggi engineering group with an urban planning and site planning division preparing city master plans and district unit plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Urban Insite (어반인사이트)",
+  "website": "https://urbaninsite.co.kr/",
+  "careers_url": "https://urbaninsite.co.kr/recruit",
+  "evidence_url": "https://urbaninsite.co.kr/about",
+  "hq": {
+   "city": "Seoul",
+   "country": "KR"
+  },
+  "offices": [
+   {
+    "city": "Seoul",
+    "country": "KR",
+    "lat": 37.57,
+    "lng": 126.98
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "new_districts",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "Korean"
+  ],
+  "summary": "Seoul studio founded 2019 combining urban design and architecture, with new-town urban design work such as Namyangju Wangsuk 2.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Urban Place Architects (어반플레이스종합건축사사무소)",
+  "website": "https://urbanplace.net/",
+  "careers_url": null,
+  "evidence_url": "https://urbanplace.net/",
+  "hq": {
+   "city": "Seoul",
+   "country": "KR"
+  },
+  "offices": [
+   {
+    "city": "Seoul",
+    "country": "KR",
+    "lat": 37.57,
+    "lng": 126.98
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "regeneration_waterfront",
+   "development_planning",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "Korean"
+  ],
+  "summary": "Seoul office working across urban planning, architecture and townscape, preparing redevelopment plans and development concepts in Seoul and Gyeonggi.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "ANU Design Group (에이앤유디자인그룹)",
+  "website": "http://www.anudg.com/",
+  "careers_url": "https://anudg.recruiter.co.kr/appsite/company/index",
+  "evidence_url": "http://www.anudg.com/",
+  "hq": {
+   "city": "Seoul",
+   "country": "KR"
+  },
+  "offices": [
+   {
+    "city": "Seoul",
+    "country": "KR",
+    "lat": 37.57,
+    "lng": 126.98
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "development_planning",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "Korean"
+  ],
+  "summary": "Seoul architecture and urban design group offering urban design, planning and development services alongside building design.",
+  "open_roles": [],
+  "careers_checked": false
+ }
+]

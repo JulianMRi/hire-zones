@@ -1,0 +1,3393 @@
+[
+ {
+  "name": "Metrogramma",
+  "website": "https://www.metrogramma.com",
+  "careers_url": null,
+  "evidence_url": "https://www.metrogramma.com/",
+  "hq": {
+   "city": "Milan",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Milan",
+    "country": "IT",
+    "lat": 45.46,
+    "lng": 9.19
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "Italian"
+  ],
+  "summary": "Milan studio combining architecture with urban design and urban planning projects for Italian cities.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Lombardini22",
+  "website": "https://lombardini22.com",
+  "careers_url": "https://lombardini22.com/en/careers",
+  "evidence_url": "https://lombardini22.com/en/services/masterplanning",
+  "hq": {
+   "city": "Milan",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Milan",
+    "country": "IT",
+    "lat": 45.46,
+    "lng": 9.19
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "masterplanning",
+   "regeneration_waterfront",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "Italian"
+  ],
+  "summary": "Milan architecture and engineering group with a masterplanning service covering campus, regeneration and mixed-use districts.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Studio Fuksas",
+  "website": "https://fuksas.com",
+  "careers_url": null,
+  "evidence_url": "https://fuksas.com/portfolio-item/doriana-and-massimiliano-fuksas-for-the-masterplan-of-nusco-citye-2024-march/",
+  "hq": {
+   "city": "Rome",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Rome",
+    "country": "IT",
+    "lat": 41.9,
+    "lng": 12.5
+   },
+   {
+    "city": "Shenzhen",
+    "country": "CN",
+    "lat": 22.54,
+    "lng": 114.06
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "regeneration_waterfront",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "Italian"
+  ],
+  "summary": "Rome-based architecture practice that also produces town masterplans and urban regeneration schemes in Italy and abroad.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Hydea",
+  "website": "https://www.hydea.it",
+  "careers_url": "https://www.hydea.it/en/careers/",
+  "evidence_url": "https://www.hydea.it/en/2023/03/09/urban-development-and-capacity-building-in-djibouti/",
+  "hq": {
+   "city": "Florence",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Florence",
+    "country": "IT",
+    "lat": 43.77,
+    "lng": 11.26
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "regeneration_waterfront",
+   "heritage",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Italian"
+  ],
+  "summary": "Florence integrated design company working on urban regeneration, historic centre revitalisation and urban development programmes in Italy and abroad.",
+  "open_roles": [],
+  "careers_checked": true
+ },
+ {
+  "name": "StudioSilva",
+  "website": "https://www.studiosilva.it",
+  "careers_url": null,
+  "evidence_url": "https://www.studiosilva.it/",
+  "hq": {
+   "city": "Bologna",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Bologna",
+    "country": "IT",
+    "lat": 44.49,
+    "lng": 11.34
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "regeneration_waterfront",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "Italian"
+  ],
+  "summary": "Bologna engineering and planning firm handling territorial planning and urban regeneration projects for Italian municipalities.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Ambiente Italia",
+  "website": "https://www.ambienteitalia.it",
+  "careers_url": null,
+  "evidence_url": "https://www.ambienteitalia.it/servizi/rigenerazione-urbana-strategie/",
+  "hq": {
+   "city": "Milan",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Milan",
+    "country": "IT",
+    "lat": 45.46,
+    "lng": 9.19
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "regeneration_waterfront",
+   "climate_resilience",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "Italian"
+  ],
+  "summary": "Milan environmental consultancy offering urban regeneration strategies and sustainable urban and energy planning for public authorities.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "ABDR Architetti Associati",
+  "website": "https://www.abdr.it",
+  "careers_url": null,
+  "evidence_url": "https://www.abdr.it/progetti/riqualificazione-urbana-dellarea-ex-fim",
+  "hq": {
+   "city": "Rome",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Rome",
+    "country": "IT",
+    "lat": 41.9,
+    "lng": 12.5
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "regeneration_waterfront",
+   "masterplanning",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "Italian"
+  ],
+  "summary": "Rome practice whose work includes urban redevelopment of former industrial areas and masterplans for transformation districts in Rome.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Ipostudio",
+  "website": "https://www.ipostudio.it",
+  "careers_url": null,
+  "evidence_url": "https://www.ipostudio.it/archive/2023-urban-restoration-of-via-grande/",
+  "hq": {
+   "city": "Florence",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Florence",
+    "country": "IT",
+    "lat": 43.77,
+    "lng": 11.26
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "public_space",
+   "regeneration_waterfront",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "Italian"
+  ],
+  "summary": "Florence architecture firm with urban restoration, urban park and suburban regeneration projects alongside buildings.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Iotti + Pavarani Architetti",
+  "website": "https://www.iotti-pavarani.com",
+  "careers_url": null,
+  "evidence_url": "https://www.iotti-pavarani.com/work/sanremo-strategic-urban-areas",
+  "hq": {
+   "city": "Reggio Emilia",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Reggio Emilia",
+    "country": "IT",
+    "lat": 44.7,
+    "lng": 10.63
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "regeneration_waterfront",
+   "masterplanning",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "Italian"
+  ],
+  "summary": "Reggio Emilia studio designing urban requalification plans, strategic urban areas and masterplans for Italian towns.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Sintagma",
+  "website": "https://sintagma-ingegneria.it",
+  "careers_url": null,
+  "evidence_url": "https://sintagma-ingegneria.it/portfolio/piano-urbano-di-mobilita-sostenibile-del-comune-di-napoli/",
+  "hq": {
+   "city": "Perugia",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Perugia",
+    "country": "IT",
+    "lat": 43.11,
+    "lng": 12.39
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "mobility",
+   "planning_policy",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "Italian"
+  ],
+  "summary": "Perugia engineering consultancy preparing sustainable urban mobility plans, reconstruction plans and territorial planning for Italian cities.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "CRA – Carlo Ratti Associati",
+  "website": "https://carloratti.com",
+  "careers_url": null,
+  "evidence_url": "https://carloratti.com/",
+  "hq": {
+   "city": "Turin",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Turin",
+    "country": "IT",
+    "lat": 45.07,
+    "lng": 7.69
+   },
+   {
+    "city": "New York",
+    "country": "US",
+    "lat": 40.71,
+    "lng": -74.01
+   },
+   {
+    "city": "London",
+    "country": "GB",
+    "lat": 51.51,
+    "lng": -0.13
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "strategy_research",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "Italian"
+  ],
+  "summary": "Turin design and innovation office working on urban planning, masterplans and technology-driven urban design projects worldwide.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Arassociati",
+  "website": "https://arassociati.it",
+  "careers_url": "https://arassociati.it/lavora-con-noi/",
+  "evidence_url": "https://arassociati.it/tipologia-di-progetto/master-planning/",
+  "hq": {
+   "city": "Milan",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Milan",
+    "country": "IT",
+    "lat": 45.46,
+    "lng": 9.19
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "new_districts",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "Italian"
+  ],
+  "summary": "Milan architecture studio with a dedicated master planning portfolio of resort, urban and mixed-use schemes.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Open Project",
+  "website": "https://www.openproject.it",
+  "careers_url": null,
+  "evidence_url": "https://www.openproject.it/news/territori-in-rete",
+  "hq": {
+   "city": "Bologna",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Bologna",
+    "country": "IT",
+    "lat": 44.49,
+    "lng": 11.34
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "regeneration_waterfront",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "Italian"
+  ],
+  "summary": "Bologna architecture and engineering firm involved in urban regeneration and municipal planning instruments such as PUG.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Piuarch",
+  "website": "https://piuarch.it",
+  "careers_url": null,
+  "evidence_url": "https://piuarch.it/",
+  "hq": {
+   "city": "Milan",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Milan",
+    "country": "IT",
+    "lat": 45.46,
+    "lng": 9.19
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "regeneration_waterfront",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "Italian"
+  ],
+  "summary": "Milan architecture and urban planning studio working on masterplans and urban regeneration alongside office and retail buildings.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "SCAPE Architecture",
+  "website": "https://www.scape.it",
+  "careers_url": null,
+  "evidence_url": "https://www.scape.it/office/",
+  "hq": {
+   "city": "Paris",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.35
+   },
+   {
+    "city": "Rome",
+    "country": "IT",
+    "lat": 41.9,
+    "lng": 12.5
+   },
+   {
+    "city": "Milan",
+    "country": "IT",
+    "lat": 45.46,
+    "lng": 9.19
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "mobility",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Practice founded in Rome, now headquartered in Paris with a Milan branch, combining architecture with urbanism and infrastructure projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Studio Transit",
+  "website": "https://www.studiotransit.com",
+  "careers_url": "https://www.studiotransit.com/careers/",
+  "evidence_url": "https://www.studiotransit.com/",
+  "hq": {
+   "city": "Rome",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Rome",
+    "country": "IT",
+    "lat": 41.9,
+    "lng": 12.5
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "strategy_research",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "Italian"
+  ],
+  "summary": "Rome multidisciplinary team of architects, urbanists and engineers working on research-led urban and architectural projects.",
+  "open_roles": [],
+  "careers_checked": true
+ },
+ {
+  "name": "Polinomia",
+  "website": "https://www.polinomia.it",
+  "careers_url": null,
+  "evidence_url": "https://www.polinomia.it/",
+  "hq": {
+   "city": "Milan",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Milan",
+    "country": "IT",
+    "lat": 45.46,
+    "lng": 9.19
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "mobility",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "Italian"
+  ],
+  "summary": "Milan consultancy for transport and mobility planning that supports municipal urban plans such as PGT and mobility plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "OFL Architecture",
+  "website": "https://www.oflarchitecture.com",
+  "careers_url": null,
+  "evidence_url": "https://www.oflarchitecture.com/",
+  "hq": {
+   "city": "Rome",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Rome",
+    "country": "IT",
+    "lat": 41.9,
+    "lng": 12.5
+   },
+   {
+    "city": "Palermo",
+    "country": "IT",
+    "lat": 38.12,
+    "lng": 13.36
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "public_space",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "Italian"
+  ],
+  "summary": "Italian studio whose portfolio includes urban design and community garden projects next to architecture and interiors.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Mirizzi Architetti Associati",
+  "website": "https://www.mirizziarchitetti.it",
+  "careers_url": null,
+  "evidence_url": "https://www.mirizziarchitetti.it/",
+  "hq": {
+   "city": "Bari",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Bari",
+    "country": "IT",
+    "lat": 41.12,
+    "lng": 16.87
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy",
+   "regeneration_waterfront",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "Italian"
+  ],
+  "summary": "Bari studio working on urban requalification, territorial planning and public space projects in Puglia.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "SMALL – Soft Metropolitan Architecture & Landscape Lab",
+  "website": "https://www.smallab.it",
+  "careers_url": null,
+  "evidence_url": "https://www.smallab.it/ns/",
+  "hq": {
+   "city": "Bari",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Bari",
+    "country": "IT",
+    "lat": 41.12,
+    "lng": 16.87
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space",
+   "masterplanning",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "Italian"
+  ],
+  "summary": "Bari lab working on urbanism, masterplans and public space regeneration at metropolitan and landscape scale.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "FeRiMa",
+  "website": "https://ferima.it",
+  "careers_url": null,
+  "evidence_url": "https://ferima.it/",
+  "hq": {
+   "city": "Bari",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Bari",
+    "country": "IT",
+    "lat": 41.12,
+    "lng": 16.87
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy",
+   "public_space",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "Italian"
+  ],
+  "summary": "Bari architecture studio active in urban planning, territorial planning and urban regeneration of public spaces.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Netti Architetti",
+  "website": "https://www.nettiarchitetti.it",
+  "careers_url": null,
+  "evidence_url": "https://www.nettiarchitetti.it/",
+  "hq": {
+   "city": "Bari",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Bari",
+    "country": "IT",
+    "lat": 41.12,
+    "lng": 16.87
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "regeneration_waterfront",
+   "housing_neighbourhoods",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "Italian"
+  ],
+  "summary": "Bari practice with integrated urban requalification programmes for peripheries and planning work alongside architecture.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "3C+t Capolei Cavalli Architetti Associati",
+  "website": "https://www.capoleicavalli.it",
+  "careers_url": null,
+  "evidence_url": "https://www.capoleicavalli.it/planning/",
+  "hq": {
+   "city": "Rome",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Rome",
+    "country": "IT",
+    "lat": 41.9,
+    "lng": 12.5
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "Italian"
+  ],
+  "summary": "Rome studio with a planning practice covering urbanism and masterplans alongside architectural projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Studio Valle",
+  "website": "https://www.studiovalle.com",
+  "careers_url": null,
+  "evidence_url": "https://www.studiovalle.com/",
+  "hq": {
+   "city": "Rome",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Rome",
+    "country": "IT",
+    "lat": 41.9,
+    "lng": 12.5
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy",
+   "masterplanning",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "Italian"
+  ],
+  "summary": "Long-established Rome practice whose work includes town planning, regulatory plans and urban projects as well as buildings.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Studio 421",
+  "website": "https://www.studio421.it",
+  "careers_url": null,
+  "evidence_url": "https://www.studio421.it/",
+  "hq": {
+   "city": "Turin",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Turin",
+    "country": "IT",
+    "lat": 45.07,
+    "lng": 7.69
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy",
+   "regeneration_waterfront",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "Italian"
+  ],
+  "summary": "Turin studio of architecture and urban planning focused on urban regeneration and residential projects in the city fabric.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Corvino + Multari",
+  "website": "https://corvinoemultari.com",
+  "careers_url": null,
+  "evidence_url": "https://corvinoemultari.com/",
+  "hq": {
+   "city": "Naples",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Naples",
+    "country": "IT",
+    "lat": 40.85,
+    "lng": 14.27
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "regeneration_waterfront",
+   "urban_design",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "Italian"
+  ],
+  "summary": "Naples practice led by urban design specialists, working on urban transformation and regeneration of abandoned areas.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "b720 Fermín Vázquez Arquitectos",
+  "website": "https://b720.com",
+  "careers_url": null,
+  "evidence_url": "https://b720.com/project-type/urbandesign/",
+  "hq": {
+   "city": "Barcelona",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Barcelona",
+    "country": "ES",
+    "lat": 41.39,
+    "lng": 2.17
+   },
+   {
+    "city": "Madrid",
+    "country": "ES",
+    "lat": 40.42,
+    "lng": -3.7
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "public_space",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish",
+   "Catalan"
+  ],
+  "summary": "Barcelona and Madrid practice with an urban design line including award-winning public space remodelling and urban plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "OAB Office of Architecture in Barcelona",
+  "website": "https://ferrater.com",
+  "careers_url": null,
+  "evidence_url": "https://ferrater.com/project/urban-planning-for-garellano-bilbao/",
+  "hq": {
+   "city": "Barcelona",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Barcelona",
+    "country": "ES",
+    "lat": 41.39,
+    "lng": 2.17
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "regeneration_waterfront",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish",
+   "Catalan"
+  ],
+  "summary": "Barcelona office of Carlos Ferrater producing urban plans and waterfront masterplans such as Garellano in Bilbao and Las Palmas port.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "TYPSA",
+  "website": "https://www.typsa.com",
+  "careers_url": null,
+  "evidence_url": "https://www.typsa.com/en/urban-design-of-superblocks-in-tbilisi-georgia/",
+  "hq": {
+   "city": "Madrid",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Madrid",
+    "country": "ES",
+    "lat": 40.42,
+    "lng": -3.7
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "urban_design",
+   "mobility",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish"
+  ],
+  "summary": "Madrid engineering and architecture group whose urban work includes superblock urban design, master plans and urban mobility planning.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Ayesa",
+  "website": "https://www.ayesa.com",
+  "careers_url": "https://www.ayesa.com/en/careers/vacancies/",
+  "evidence_url": "https://www.ayesa.com/en/sectors/buildings-cities/urban-planning-and-landscaping/",
+  "hq": {
+   "city": "Seville",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Seville",
+    "country": "ES",
+    "lat": 37.39,
+    "lng": -5.98
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "masterplanning",
+   "regeneration_waterfront",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish"
+  ],
+  "summary": "Seville engineering group with an urban planning and landscaping sector producing masterplans and urban regeneration projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "GEA21",
+  "website": "https://www.gea21.com",
+  "careers_url": null,
+  "evidence_url": "https://www.gea21.com/proyectos/urbanismo-y-territorio/",
+  "hq": {
+   "city": "Madrid",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Madrid",
+    "country": "ES",
+    "lat": 40.42,
+    "lng": -3.7
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "mobility",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish"
+  ],
+  "summary": "Madrid research consultancy on urbanism and territory, feminist urbanism, mobility and urban regeneration for public administrations.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "BCQ Arquitectura",
+  "website": "https://bcq.es",
+  "careers_url": null,
+  "evidence_url": "https://bcq.es/urban-design/",
+  "hq": {
+   "city": "Barcelona",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Barcelona",
+    "country": "ES",
+    "lat": 41.39,
+    "lng": 2.17
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "public_space",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish",
+   "Catalan"
+  ],
+  "summary": "Barcelona studio with an urban design practice covering streets, squares and historic centre interventions.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Magén Arquitectos",
+  "website": "https://magenarquitectos.com",
+  "careers_url": null,
+  "evidence_url": "https://magenarquitectos.com/urbanismo-paisajes-2/",
+  "hq": {
+   "city": "Zaragoza",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Zaragoza",
+    "country": "ES",
+    "lat": 41.65,
+    "lng": -0.89
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "public_space",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish"
+  ],
+  "summary": "Zaragoza practice with an urbanism and landscape line including masterplans, planning and public space design.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Recetas Urbanas",
+  "website": "https://recetasurbanas.net",
+  "careers_url": null,
+  "evidence_url": "https://recetasurbanas.net/",
+  "hq": {
+   "city": "Seville",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Seville",
+    "country": "ES",
+    "lat": 37.39,
+    "lng": -5.98
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "participation",
+   "public_space",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish"
+  ],
+  "summary": "Seville studio of Santiago Cirugeda developing participatory urban interventions and self-built public space projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Lola Domènech",
+  "website": "https://www.loladomenech.com",
+  "careers_url": null,
+  "evidence_url": "https://www.loladomenech.com/en/project/urban-design_fence-bdu/",
+  "hq": {
+   "city": "Barcelona",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Barcelona",
+    "country": "ES",
+    "lat": 41.39,
+    "lng": 2.17
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "public_space",
+   "urban_design",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish",
+   "Catalan"
+  ],
+  "summary": "Barcelona architect specialised in public space, street urbanisation and urban design projects across Catalonia.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "VAUMM",
+  "website": "https://www.vaumm.com",
+  "careers_url": "https://www.vaumm.com/jobs/",
+  "evidence_url": "https://www.vaumm.com/tag/urbanismo/",
+  "hq": {
+   "city": "San Sebastián",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "San Sebastián",
+    "country": "ES",
+    "lat": 43.32,
+    "lng": -1.98
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "public_space",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish",
+   "Basque"
+  ],
+  "summary": "San Sebastián office for architecture and urbanism (arkitektura eta hirigintza) working on urban spaces and micro-urbanism.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Todo por la Praxis",
+  "website": "https://todoporlapraxis.es",
+  "careers_url": null,
+  "evidence_url": "https://todoporlapraxis.es/urbanismo-tactico/",
+  "hq": {
+   "city": "Madrid",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Madrid",
+    "country": "ES",
+    "lat": 40.42,
+    "lng": -3.7
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "participation",
+   "public_space",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish"
+  ],
+  "summary": "Madrid collective working on tactical urbanism, self-managed urban voids and participatory public space projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Arnaiz",
+  "website": "https://www.a-arnaiz.es",
+  "careers_url": null,
+  "evidence_url": "https://www.a-arnaiz.es/",
+  "hq": {
+   "city": "Madrid",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Madrid",
+    "country": "ES",
+    "lat": 40.42,
+    "lng": -3.7
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "development_planning",
+   "urban_design",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish"
+  ],
+  "summary": "Madrid firm with fifty years in urban planning and land development, offering urbanism, urban design and territorial technology services.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "L35 Arquitectos",
+  "website": "https://www.l35.com",
+  "careers_url": null,
+  "evidence_url": "https://www.l35.com/",
+  "hq": {
+   "city": "Barcelona",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Barcelona",
+    "country": "ES",
+    "lat": 41.39,
+    "lng": 2.17
+   },
+   {
+    "city": "Madrid",
+    "country": "ES",
+    "lat": 40.42,
+    "lng": -3.7
+   },
+   {
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.35
+   },
+   {
+    "city": "Milan",
+    "country": "IT",
+    "lat": 45.46,
+    "lng": 9.19
+   },
+   {
+    "city": "Mexico City",
+    "country": "MX",
+    "lat": 19.43,
+    "lng": -99.13
+   },
+   {
+    "city": "Bogotá",
+    "country": "CO",
+    "lat": 4.71,
+    "lng": -74.07
+   },
+   {
+    "city": "Santiago",
+    "country": "CL",
+    "lat": -33.45,
+    "lng": -70.67
+   },
+   {
+    "city": "Istanbul",
+    "country": "TR",
+    "lat": 41.01,
+    "lng": 28.98
+   },
+   {
+    "city": "Abu Dhabi",
+    "country": "AE",
+    "lat": 24.45,
+    "lng": 54.38
+   },
+   {
+    "city": "Sotogrande",
+    "country": "ES",
+    "lat": 36.29,
+    "lng": -5.28
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "new_districts",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish",
+   "Catalan"
+  ],
+  "summary": "International architecture, urbanism and design studio producing master plans for mixed-use and commercial developments.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "GCA Architects",
+  "website": "https://gcaarchitects.com",
+  "careers_url": null,
+  "evidence_url": "https://gcaarchitects.com/contact/",
+  "hq": {
+   "city": "Barcelona",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Barcelona",
+    "country": "ES",
+    "lat": 41.39,
+    "lng": 2.17
+   },
+   {
+    "city": "Madrid",
+    "country": "ES",
+    "lat": 40.42,
+    "lng": -3.7
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish",
+   "Catalan"
+  ],
+  "summary": "Barcelona architecture firm with an urbanism line alongside hospitality, office and residential work.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Carlos Arroyo Architects",
+  "website": "https://www.carlosarroyo.net",
+  "careers_url": null,
+  "evidence_url": "https://www.carlosarroyo.net/",
+  "hq": {
+   "city": "Madrid",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Madrid",
+    "country": "ES",
+    "lat": 40.42,
+    "lng": -3.7
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "regeneration_waterfront",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish"
+  ],
+  "summary": "Madrid studio producing master plans, urban regeneration and public space projects across Europe.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Eptisa",
+  "website": "https://www.eptisa.com",
+  "careers_url": null,
+  "evidence_url": "https://www.eptisa.com/actividad/ciudades-y-territorios/",
+  "hq": {
+   "city": "Madrid",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Madrid",
+    "country": "ES",
+    "lat": 40.42,
+    "lng": -3.7
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "regeneration_waterfront",
+   "public_space",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish"
+  ],
+  "summary": "Madrid engineering multinational with a cities and territories line covering urban regeneration and public space.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Estudio Seguí",
+  "website": "https://www.estudiosegui.com",
+  "careers_url": null,
+  "evidence_url": "https://www.estudiosegui.com/",
+  "hq": {
+   "city": "Málaga",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Málaga",
+    "country": "ES",
+    "lat": 36.72,
+    "lng": -4.42
+   },
+   {
+    "city": "Madrid",
+    "country": "ES",
+    "lat": 40.42,
+    "lng": -3.7
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "masterplanning",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish"
+  ],
+  "summary": "Málaga and Madrid studio of architect José Seguí dedicated to urban planning, general plans and planning management.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Ortiz León Arquitectos",
+  "website": "https://www.ortizleon.com",
+  "careers_url": null,
+  "evidence_url": "https://www.ortizleon.com/proyectos/oria-innovation-campus-regeneracion-urbana-oficinas-madrid/",
+  "hq": {
+   "city": "Madrid",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Madrid",
+    "country": "ES",
+    "lat": 40.42,
+    "lng": -3.7
+   },
+   {
+    "city": "Lisbon",
+    "country": "PT",
+    "lat": 38.72,
+    "lng": -9.14
+   },
+   {
+    "city": "Shanghai",
+    "country": "CN",
+    "lat": 31.23,
+    "lng": 121.47
+   },
+   {
+    "city": "Miami",
+    "country": "US",
+    "lat": 25.76,
+    "lng": -80.19
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "regeneration_waterfront",
+   "urban_design",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish"
+  ],
+  "summary": "Madrid architecture firm whose portfolio includes urban regeneration campuses and urban design alongside offices.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "TESEU – Taller d'Estudis i Serveis d'Estratègies Urbanes",
+  "website": "https://www.teseu.cat",
+  "careers_url": null,
+  "evidence_url": "https://www.teseu.cat/projectes/normes-planejament-urbanistic-teia/",
+  "hq": {
+   "city": "Barcelona",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Barcelona",
+    "country": "ES",
+    "lat": 41.39,
+    "lng": 2.17
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish",
+   "Catalan"
+  ],
+  "summary": "Barcelona interdisciplinary team drafting municipal urban plans (POUM) and urban strategies for Catalan municipalities.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "PAU SLP",
+  "website": "https://www.pausl.com",
+  "careers_url": null,
+  "evidence_url": "https://www.pausl.com/urbanismo",
+  "hq": {
+   "city": "Valencia",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Valencia",
+    "country": "ES",
+    "lat": 39.47,
+    "lng": -0.38
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish"
+  ],
+  "summary": "Valencia office drafting general, partial and special urban plans and handling urban management.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Planes y Gestión Urbana",
+  "website": "https://pgurbana.com",
+  "careers_url": null,
+  "evidence_url": "https://pgurbana.com/",
+  "hq": {
+   "city": "Valencia",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Valencia",
+    "country": "ES",
+    "lat": 39.47,
+    "lng": -0.38
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish"
+  ],
+  "summary": "Valencia studio of urbanism and architecture preparing general and detailed plans, environmental assessment and urban management.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Boreas Consultoría",
+  "website": "https://boreas-consultoria.com",
+  "careers_url": null,
+  "evidence_url": "https://boreas-consultoria.com/urbanismo-valencia/",
+  "hq": {
+   "city": "Valencia",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Valencia",
+    "country": "ES",
+    "lat": 39.47,
+    "lng": -0.38
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish"
+  ],
+  "summary": "Valencia engineering and architecture consultancy that drafts and processes general plans, partial plans and detailed studies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "jmmeléndez arquitectos",
+  "website": "https://melendezarquitectos.es",
+  "careers_url": null,
+  "evidence_url": "https://melendezarquitectos.es/urbanismo/",
+  "hq": {
+   "city": "Seville",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Seville",
+    "country": "ES",
+    "lat": 37.39,
+    "lng": -5.98
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish"
+  ],
+  "summary": "Seville architecture and urbanism studio with three decades of municipal general plans and territorial planning.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "EDDEA Arquitectura y Urbanismo",
+  "website": "https://www.eddea.es",
+  "careers_url": null,
+  "evidence_url": "https://www.eddea.es/urbanismo-y-paisaje",
+  "hq": {
+   "city": "Seville",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Seville",
+    "country": "ES",
+    "lat": 37.39,
+    "lng": -5.98
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "planning_policy",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish"
+  ],
+  "summary": "Seville studio since 1992 doing urban planning, master plans and landscape and public space projects in Spain and abroad.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "mrpr arquitectos",
+  "website": "https://mrprarquitectos.com",
+  "careers_url": null,
+  "evidence_url": "https://mrprarquitectos.com/category/proyectos/urbanismo-urban-planning/",
+  "hq": {
+   "city": "Seville",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Seville",
+    "country": "ES",
+    "lat": 37.39,
+    "lng": -5.98
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy",
+   "masterplanning",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish"
+  ],
+  "summary": "Seville office specialised in urban planning and planning law, producing plans and masterplans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "PRP Arquitectos",
+  "website": "https://www.prparquitectos.com",
+  "careers_url": null,
+  "evidence_url": "https://www.prparquitectos.com/urbanismo/",
+  "hq": {
+   "city": "Seville",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Seville",
+    "country": "ES",
+    "lat": 37.39,
+    "lng": -5.98
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy",
+   "development_planning",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish"
+  ],
+  "summary": "Seville architects offering urban planning instruments, planning advice and urban viability studies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "ERM Arquitectos",
+  "website": "https://www.ermarquitectos.es",
+  "careers_url": null,
+  "evidence_url": "https://www.ermarquitectos.es/urbanismo",
+  "hq": {
+   "city": "Seville",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Seville",
+    "country": "ES",
+    "lat": 37.39,
+    "lng": -5.98
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish"
+  ],
+  "summary": "Seville-area studio working on general and development planning, management instruments and urbanisation projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "TAPER Arkitektura",
+  "website": "https://taperarkitektura.com",
+  "careers_url": null,
+  "evidence_url": "https://taperarkitektura.com/urbanismo/",
+  "hq": {
+   "city": "Bilbao",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Bilbao",
+    "country": "ES",
+    "lat": 43.26,
+    "lng": -2.93
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish",
+   "Basque"
+  ],
+  "summary": "Bilbao studio since 2015 doing territorial and urban planning and public space interventions for public administrations.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Bilbao y Gallastegi Arquitectos",
+  "website": "https://bilbaoygallastegi.com",
+  "careers_url": null,
+  "evidence_url": "https://bilbaoygallastegi.com/index.php/es/",
+  "hq": {
+   "city": "Bilbao",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Bilbao",
+    "country": "ES",
+    "lat": 43.26,
+    "lng": -2.93
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy",
+   "development_planning",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish",
+   "Basque"
+  ],
+  "summary": "Bilbao practice with urbanism services covering planning, urban management and landscaping.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Estudio dCorta",
+  "website": "https://dcorta.com",
+  "careers_url": null,
+  "evidence_url": "https://dcorta.com/contacto/",
+  "hq": {
+   "city": "San Sebastián",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "San Sebastián",
+    "country": "ES",
+    "lat": 43.32,
+    "lng": -1.98
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish",
+   "Basque"
+  ],
+  "summary": "San Sebastián firm with over 45 years in consulting, urban planning, urban design and architecture in the Basque Country.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Bieme Arquitectura",
+  "website": "https://bieme.es",
+  "careers_url": null,
+  "evidence_url": "https://bieme.es/proyectos/",
+  "hq": {
+   "city": "San Sebastián",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "San Sebastián",
+    "country": "ES",
+    "lat": 43.32,
+    "lng": -1.98
+   },
+   {
+    "city": "Bilbao",
+    "country": "ES",
+    "lat": 43.26,
+    "lng": -2.93
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish",
+   "Basque"
+  ],
+  "summary": "Basque studio with planning and urban management projects such as plan modifications in Donostia.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Marco Arquitectura",
+  "website": "https://www.marcoarquitectura.com",
+  "careers_url": null,
+  "evidence_url": "https://www.marcoarquitectura.com/urbanismo/",
+  "hq": {
+   "city": "Madrid",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Madrid",
+    "country": "ES",
+    "lat": 40.42,
+    "lng": -3.7
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy",
+   "development_planning",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish"
+  ],
+  "summary": "Madrid studio since 1990 drafting general and partial plans, urbanisation and reparcelling projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "GPA Arquitectos",
+  "website": "https://gpa-arquitectos.com",
+  "careers_url": null,
+  "evidence_url": "https://gpa-arquitectos.com/urbanismo/",
+  "hq": {
+   "city": "Madrid",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Madrid",
+    "country": "ES",
+    "lat": 40.42,
+    "lng": -3.7
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish"
+  ],
+  "summary": "Madrid studio drafting general, partial and special plans for developers and public administrations.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Genil Arquitectura",
+  "website": "https://www.genilarquitectura.com",
+  "careers_url": null,
+  "evidence_url": "https://www.genilarquitectura.com/urbanismo.html",
+  "hq": {
+   "city": "Madrid",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Madrid",
+    "country": "ES",
+    "lat": 40.42,
+    "lng": -3.7
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "development_planning",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish"
+  ],
+  "summary": "Madrid architecture office with urbanism specialists preparing partial plans, detailed studies and reparcelling projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "OAOB Arquitectura",
+  "website": "https://oaobarquitectura.com",
+  "careers_url": null,
+  "evidence_url": "https://oaobarquitectura.com/proyectos-de-urbanizacion/",
+  "hq": {
+   "city": "Madrid",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Madrid",
+    "country": "ES",
+    "lat": 40.42,
+    "lng": -3.7
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "development_planning",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish"
+  ],
+  "summary": "Madrid architects preparing planning instruments, urbanisation projects and urban design consulting.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Raons Cooperativa",
+  "website": "https://raons.coop",
+  "careers_url": null,
+  "evidence_url": "https://raons.coop/",
+  "hq": {
+   "city": "Barcelona",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Barcelona",
+    "country": "ES",
+    "lat": 41.39,
+    "lng": 2.17
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "participation",
+   "public_space",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish",
+   "Catalan"
+  ],
+  "summary": "Barcelona non-profit cooperative running participatory processes to collectively design and transform urban spaces since 2009.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Guillermo Vázquez Consuegra",
+  "website": "https://www.vazquezconsuegra.com",
+  "careers_url": null,
+  "evidence_url": "https://www.vazquezconsuegra.com/mep-reestructuracion-del-conjunto-urbano-de-cornavin/",
+  "hq": {
+   "city": "Seville",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Seville",
+    "country": "ES",
+    "lat": 37.39,
+    "lng": -5.98
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "public_space",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish"
+  ],
+  "summary": "Seville architect whose work includes urban restructuring and public space projects alongside cultural buildings.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Broadway Malyan",
+  "website": "https://www.broadwaymalyan.com",
+  "careers_url": "https://www.broadwaymalyan.com/careers/",
+  "evidence_url": "https://www.broadwaymalyan.com/projects/kallang-masterplan/",
+  "hq": {
+   "city": "London",
+   "country": "GB"
+  },
+  "offices": [
+   {
+    "city": "London",
+    "country": "GB",
+    "lat": 51.51,
+    "lng": -0.13
+   },
+   {
+    "city": "Lisbon",
+    "country": "PT",
+    "lat": 38.72,
+    "lng": -9.14
+   },
+   {
+    "city": "Porto",
+    "country": "PT",
+    "lat": 41.15,
+    "lng": -8.61
+   },
+   {
+    "city": "Madrid",
+    "country": "ES",
+    "lat": 40.42,
+    "lng": -3.7
+   },
+   {
+    "city": "Birmingham",
+    "country": "GB",
+    "lat": 52.49,
+    "lng": -1.89
+   },
+   {
+    "city": "Abu Dhabi",
+    "country": "AE",
+    "lat": 24.45,
+    "lng": 54.38
+   },
+   {
+    "city": "Dubai",
+    "country": "AE",
+    "lat": 25.2,
+    "lng": 55.27
+   },
+   {
+    "city": "Mumbai",
+    "country": "IN",
+    "lat": 19.08,
+    "lng": 72.88
+   },
+   {
+    "city": "São Paulo",
+    "country": "BR",
+    "lat": -23.55,
+    "lng": -46.63
+   },
+   {
+    "city": "Shanghai",
+    "country": "CN",
+    "lat": 31.23,
+    "lng": 121.47
+   },
+   {
+    "city": "Singapore",
+    "country": "SG",
+    "lat": 1.35,
+    "lng": 103.82
+   },
+   {
+    "city": "Warsaw",
+    "country": "PL",
+    "lat": 52.23,
+    "lng": 21.01
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Global architecture, urbanism and design practice with Lisbon, Porto and Madrid studios producing masterplans worldwide.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Risco",
+  "website": "https://www.risco.org",
+  "careers_url": null,
+  "evidence_url": "https://www.risco.org/pt/projects/desenho-urbano",
+  "hq": {
+   "city": "Lisbon",
+   "country": "PT"
+  },
+  "offices": [
+   {
+    "city": "Lisbon",
+    "country": "PT",
+    "lat": 38.72,
+    "lng": -9.14
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "public_space",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "Portuguese"
+  ],
+  "summary": "Lisbon practice of architecture and urban design known for detailed plans and public space projects in Portuguese cities.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Topiaris",
+  "website": "https://www.topiaris.com",
+  "careers_url": null,
+  "evidence_url": "https://www.topiaris.com/",
+  "hq": {
+   "city": "Lisbon",
+   "country": "PT"
+  },
+  "offices": [
+   {
+    "city": "Lisbon",
+    "country": "PT",
+    "lat": 38.72,
+    "lng": -9.14
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space",
+   "masterplanning",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "Portuguese"
+  ],
+  "summary": "Lisbon landscape architecture studio designing public spaces and landscape master plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "CVDB Arquitectos",
+  "website": "https://www.cvdbarquitectos.com",
+  "careers_url": null,
+  "evidence_url": "https://www.cvdbarquitectos.com/arranjo-urbanstco-mono",
+  "hq": {
+   "city": "Lisbon",
+   "country": "PT"
+  },
+  "offices": [
+   {
+    "city": "Lisbon",
+    "country": "PT",
+    "lat": 38.72,
+    "lng": -9.14
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "Portuguese"
+  ],
+  "summary": "Lisbon architecture office with urban design and masterplan projects in Portugal and abroad.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "MASSLAB",
+  "website": "https://www.masslab.pt",
+  "careers_url": null,
+  "evidence_url": "https://www.masslab.pt/",
+  "hq": {
+   "city": "Porto",
+   "country": "PT"
+  },
+  "offices": [
+   {
+    "city": "Porto",
+    "country": "PT",
+    "lat": 41.15,
+    "lng": -8.61
+   },
+   {
+    "city": "Lisbon",
+    "country": "PT",
+    "lat": 38.72,
+    "lng": -9.14
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "housing_neighbourhoods",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "Portuguese"
+  ],
+  "summary": "Porto and Lisbon architecture and urbanism firm designing from urban plans to buildings and landscapes.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Lugar do Plano",
+  "website": "https://www.lugardoplano.pt",
+  "careers_url": null,
+  "evidence_url": "https://www.lugardoplano.pt/empresa",
+  "hq": {
+   "city": "Aveiro",
+   "country": "PT"
+  },
+  "offices": [
+   {
+    "city": "Aveiro",
+    "country": "PT",
+    "lat": 40.64,
+    "lng": -8.65
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "Portuguese"
+  ],
+  "summary": "Aveiro consultancy supporting municipalities with municipal master plans, regional plans and territorial planning.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "RURB Planning",
+  "website": "https://rurb.pt",
+  "careers_url": null,
+  "evidence_url": "https://rurb.pt/",
+  "hq": {
+   "city": "Matosinhos",
+   "country": "PT"
+  },
+  "offices": [
+   {
+    "city": "Matosinhos",
+    "country": "PT",
+    "lat": 41.18,
+    "lng": -8.69
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "Portuguese"
+  ],
+  "summary": "Matosinhos consultancy in territorial planning and urbanism, including spatial plans and strategic environmental assessments.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Urban Soul Project",
+  "website": "https://usp.gr",
+  "careers_url": null,
+  "evidence_url": "https://usp.gr/",
+  "hq": {
+   "city": "Athens",
+   "country": "GR"
+  },
+  "offices": [
+   {
+    "city": "Athens",
+    "country": "GR",
+    "lat": 37.98,
+    "lng": 23.73
+   },
+   {
+    "city": "Thessaloniki",
+    "country": "GR",
+    "lat": 40.64,
+    "lng": 22.94
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "public_space",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "Greek"
+  ],
+  "summary": "Greek architecture practice with masterplans, spatial planning and public space work alongside workplace and hospitality projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "PILA",
+  "website": "https://pila.studio",
+  "careers_url": null,
+  "evidence_url": "https://pila.studio/category/masterplan/",
+  "hq": {
+   "city": "Athens",
+   "country": "GR"
+  },
+  "offices": [
+   {
+    "city": "Athens",
+    "country": "GR",
+    "lat": 37.98,
+    "lng": 23.73
+   },
+   {
+    "city": "New York",
+    "country": "US",
+    "lat": 40.71,
+    "lng": -74.01
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "Greek"
+  ],
+  "summary": "Athens and New York studio whose portfolio includes campus and coastal masterplans as well as buildings.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Tsolakis + Partners Architects",
+  "website": "https://www.tsolakisarchitects.gr",
+  "careers_url": null,
+  "evidence_url": "https://www.tsolakisarchitects.gr/our-office/",
+  "hq": {
+   "city": "Athens",
+   "country": "GR"
+  },
+  "offices": [
+   {
+    "city": "Athens",
+    "country": "GR",
+    "lat": 37.98,
+    "lng": 23.73
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "public_space",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "Greek"
+  ],
+  "summary": "Athens architecture office and consultancy with masterplan and square redesign competition work in Greece and Cyprus.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "AP Valletta",
+  "website": "https://www.apvalletta.eu",
+  "careers_url": null,
+  "evidence_url": "https://www.apvalletta.eu/typology/urban-landscapes-and-waterfronts",
+  "hq": {
+   "city": "Valletta",
+   "country": "MT"
+  },
+  "offices": [
+   {
+    "city": "Valletta",
+    "country": "MT",
+    "lat": 35.9,
+    "lng": 14.51
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "regeneration_waterfront",
+   "heritage",
+   "masterplanning"
+  ],
+  "size": "11-50",
+  "languages": [
+   "English",
+   "Maltese"
+  ],
+  "summary": "Valletta practice for sustainable heritage with masterplanning, urban design and waterfront regeneration projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Studjurban",
+  "website": "https://www.studjurban.com",
+  "careers_url": null,
+  "evidence_url": "https://www.studjurban.com/",
+  "hq": {
+   "city": "Mosta",
+   "country": "MT"
+  },
+  "offices": [
+   {
+    "city": "Mosta",
+    "country": "MT",
+    "lat": 35.91,
+    "lng": 14.43
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "public_space",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Maltese"
+  ],
+  "summary": "Maltese studio focused on urban design and public space projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "A+ Studio Architetti Associati",
+  "website": "https://www.apiuarchitetti.it",
+  "careers_url": null,
+  "evidence_url": "https://www.apiuarchitetti.it/",
+  "hq": {
+   "city": "Mestre",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Mestre",
+    "country": "IT",
+    "lat": 45.49,
+    "lng": 12.24
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "Italian"
+  ],
+  "summary": "Venice-Mestre studio offering urban planning and architectural design for complex projects in protected contexts.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Beraldo & Marras Architetti Associati",
+  "website": "https://www.beraldoemarras.it",
+  "careers_url": null,
+  "evidence_url": "https://www.beraldoemarras.it/riqualificazione-urbana-di-piazza-13-ottobre-1944/",
+  "hq": {
+   "city": "Venice",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Venice",
+    "country": "IT",
+    "lat": 45.44,
+    "lng": 12.32
+   },
+   {
+    "city": "Nuoro",
+    "country": "IT",
+    "lat": 40.32,
+    "lng": 9.33
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "public_space",
+   "planning_policy",
+   "heritage"
+  ],
+  "size": null,
+  "languages": [
+   "Italian"
+  ],
+  "summary": "Venice practice working on architecture, restoration and urban planning, including urban requalification of public squares.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Studio Tomasello Architetti Associati",
+  "website": "https://www.studiotomasello.com",
+  "careers_url": null,
+  "evidence_url": "https://www.studiotomasello.com/intervento/urbanistica/",
+  "hq": {
+   "city": "Rome",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Rome",
+    "country": "IT",
+    "lat": 41.9,
+    "lng": 12.5
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "Italian"
+  ],
+  "summary": "Rome architecture and urban planning studio with masterplans and urban planning interventions.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Cecchetto & Associati",
+  "website": "https://www.cecchettoassociati.com",
+  "careers_url": null,
+  "evidence_url": "https://www.cecchettoassociati.com/en/about/",
+  "hq": {
+   "city": "Mestre",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Mestre",
+    "country": "IT",
+    "lat": 45.49,
+    "lng": 12.24
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy",
+   "masterplanning",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "Italian"
+  ],
+  "summary": "Venice-Mestre studio with over 40 urban plans including regulatory plans, masterplans and implementation plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "MOR Studio Associato",
+  "website": "https://morstudioassociato.com",
+  "careers_url": null,
+  "evidence_url": "https://morstudioassociato.com/en/architecture/",
+  "hq": {
+   "city": "Genoa",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Genoa",
+    "country": "IT",
+    "lat": 44.41,
+    "lng": 8.93
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Italian"
+  ],
+  "summary": "Genoa engineering and architecture studio drawing up general urban plans, implementation tools and environmental assessments.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "KARD Architects",
+  "website": "https://kardarchitects.com",
+  "careers_url": null,
+  "evidence_url": "https://kardarchitects.com/project/masterplan-m-thessaloniki/",
+  "hq": {
+   "city": "Thessaloniki",
+   "country": "GR"
+  },
+  "offices": [
+   {
+    "city": "Thessaloniki",
+    "country": "GR",
+    "lat": 40.64,
+    "lng": 22.94
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "planning_policy",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "Greek"
+  ],
+  "summary": "Thessaloniki practice founded by an urban planner, producing strategic urban plans and city masterplans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Gaia SA Meleton",
+  "website": "https://gaiasa.gr",
+  "careers_url": null,
+  "evidence_url": "https://gaiasa.gr/",
+  "hq": {
+   "city": "Thessaloniki",
+   "country": "GR"
+  },
+  "offices": [
+   {
+    "city": "Thessaloniki",
+    "country": "GR",
+    "lat": 40.64,
+    "lng": 22.94
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Greek"
+  ],
+  "summary": "Thessaloniki engineering consultancy preparing local urban plans and urban planning studies for Greek municipalities.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Estudio Metro Arquitectura y Urbanismo",
+  "website": "https://estudiometroarquitectura.com",
+  "careers_url": null,
+  "evidence_url": "https://estudiometroarquitectura.com/urbanismo/",
+  "hq": {
+   "city": "Zaragoza",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Zaragoza",
+    "country": "ES",
+    "lat": 41.65,
+    "lng": -0.89
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish"
+  ],
+  "summary": "Zaragoza firm since 1991 drafting general, partial and special plans, detailed studies and urbanisation projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "A4 Arquitectos",
+  "website": "https://www.a4arquitectos.es",
+  "careers_url": null,
+  "evidence_url": "https://www.a4arquitectos.es/proyecto-tipo/planeamiento/",
+  "hq": {
+   "city": "Zaragoza",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Zaragoza",
+    "country": "ES",
+    "lat": 41.65,
+    "lng": -0.89
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish"
+  ],
+  "summary": "Zaragoza architecture studio with a planning portfolio and experience in urban developments.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "NCuadra Arquitectura",
+  "website": "https://ncuadra.com",
+  "careers_url": null,
+  "evidence_url": "https://ncuadra.com/",
+  "hq": {
+   "city": "Zaragoza",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Zaragoza",
+    "country": "ES",
+    "lat": 41.65,
+    "lng": -0.89
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish"
+  ],
+  "summary": "Zaragoza office providing municipal urban planning, detailed studies, reparcelling and technical urban planning advice.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Enrique Mañas Arquitecto",
+  "website": "https://www.enriquemanasarquitecto.com",
+  "careers_url": null,
+  "evidence_url": "https://www.enriquemanasarquitecto.com/",
+  "hq": {
+   "city": "Málaga",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Málaga",
+    "country": "ES",
+    "lat": 36.72,
+    "lng": -4.42
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish"
+  ],
+  "summary": "Málaga architecture and urbanism studio with over 35 years of planning and urban management projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "arquitecturaestudio",
+  "website": "https://www.arquitecturaestudio.com",
+  "careers_url": null,
+  "evidence_url": "https://www.arquitecturaestudio.com/servicios",
+  "hq": {
+   "city": "Málaga",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Málaga",
+    "country": "ES",
+    "lat": 36.72,
+    "lng": -4.42
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "development_planning",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish"
+  ],
+  "summary": "Málaga office offering detailed studies, special and partial plans and urbanisation projects alongside buildings.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Tense Architecture Network",
+  "website": "https://www.tensearchitecture.net",
+  "careers_url": null,
+  "evidence_url": "https://www.tensearchitecture.net/",
+  "hq": {
+   "city": "Athens",
+   "country": "GR"
+  },
+  "offices": [
+   {
+    "city": "Athens",
+    "country": "GR",
+    "lat": 37.98,
+    "lng": 23.73
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "regeneration_waterfront",
+   "public_space",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "Greek"
+  ],
+  "summary": "Athens practice that won competitions for regenerating the Athens city centre and metro station public spaces.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Io Carydi Architects",
+  "website": "https://iocarydi.com",
+  "careers_url": null,
+  "evidence_url": "https://iocarydi.com/",
+  "hq": {
+   "city": "Athens",
+   "country": "GR"
+  },
+  "offices": [
+   {
+    "city": "Athens",
+    "country": "GR",
+    "lat": 37.98,
+    "lng": 23.73
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "landscape_urbanism",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "Greek"
+  ],
+  "summary": "Athens architecture and urban design studio researching landscape, winner of the Drapetsona port-industrial regeneration ideas competition.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "PAN Associati",
+  "website": "https://www.panassociati.it",
+  "careers_url": null,
+  "evidence_url": "https://www.panassociati.it/",
+  "hq": {
+   "city": "Milan",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Milan",
+    "country": "IT",
+    "lat": 45.46,
+    "lng": 9.19
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space",
+   "regeneration_waterfront",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "Italian"
+  ],
+  "summary": "Milan landscape and architecture studio working on urban planning, public space and urban regeneration projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Divercity Architects",
+  "website": "https://www.divercityarchitects.com",
+  "careers_url": null,
+  "evidence_url": "https://www.divercityarchitects.com/",
+  "hq": {
+   "city": "Athens",
+   "country": "GR"
+  },
+  "offices": [
+   {
+    "city": "Athens",
+    "country": "GR",
+    "lat": 37.98,
+    "lng": 23.73
+   },
+   {
+    "city": "London",
+    "country": "GB",
+    "lat": 51.51,
+    "lng": -0.13
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "public_space",
+   "urban_design",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "Greek"
+  ],
+  "summary": "Athens and London practice whose work spans public space and urban design alongside architecture.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "MUTU coop",
+  "website": "https://mutu.coop",
+  "careers_url": null,
+  "evidence_url": "https://mutu.coop/es/cooperativa/",
+  "hq": {
+   "city": "Barcelona",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Barcelona",
+    "country": "ES",
+    "lat": 41.39,
+    "lng": 2.17
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "participation",
+   "regeneration_waterfront",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish",
+   "Catalan"
+  ],
+  "summary": "Barcelona architecture and urbanism cooperative working on urban regeneration, co-design and participatory processes.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "ACPA Ana Coello Paisaje y Arquitectura",
+  "website": "https://acpa.com.es",
+  "careers_url": null,
+  "evidence_url": "https://acpa.com.es/contacte/",
+  "hq": {
+   "city": "Barcelona",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Barcelona",
+    "country": "ES",
+    "lat": 41.39,
+    "lng": 2.17
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "public_space",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish",
+   "Catalan"
+  ],
+  "summary": "Barcelona interdisciplinary studio working on landscape, urbanism and territorial planning at many scales.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Ceregeiro",
+  "website": "https://ceregeiro.com",
+  "careers_url": null,
+  "evidence_url": "https://ceregeiro.com/en/urban-design",
+  "hq": {
+   "city": "Lisbon",
+   "country": "PT"
+  },
+  "offices": [
+   {
+    "city": "Lisbon",
+    "country": "PT",
+    "lat": 38.72,
+    "lng": -9.14
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space",
+   "urban_design",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "Portuguese"
+  ],
+  "summary": "Lisbon landscape architecture atelier with an urban design line of urban parks, squares and market plazas.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "STOA Studio of Architecture",
+  "website": "https://www.stoarch.com",
+  "careers_url": null,
+  "evidence_url": "https://www.stoarch.com/en/work/urban-regeneration-of-athens-city-center/",
+  "hq": {
+   "city": "Athens",
+   "country": "GR"
+  },
+  "offices": [
+   {
+    "city": "Athens",
+    "country": "GR",
+    "lat": 37.98,
+    "lng": 23.73
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "regeneration_waterfront",
+   "public_space",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "Greek"
+  ],
+  "summary": "Athens studio with urban design work such as a prize-winning regeneration scheme for the Athens city centre.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Studio75",
+  "website": "https://studio75.gr",
+  "careers_url": null,
+  "evidence_url": "https://studio75.gr/",
+  "hq": {
+   "city": "Athens",
+   "country": "GR"
+  },
+  "offices": [
+   {
+    "city": "Athens",
+    "country": "GR",
+    "lat": 37.98,
+    "lng": 23.73
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "development_planning",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "Greek"
+  ],
+  "summary": "Athens office preparing urban design studies from spatial planning scale to residential area development.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Geomeletitiki",
+  "website": "https://www.geomeletitiki.gr",
+  "careers_url": null,
+  "evidence_url": "https://www.geomeletitiki.gr/",
+  "hq": {
+   "city": "Thessaloniki",
+   "country": "GR"
+  },
+  "offices": [
+   {
+    "city": "Thessaloniki",
+    "country": "GR",
+    "lat": 40.64,
+    "lng": 22.94
+   },
+   {
+    "city": "Athens",
+    "country": "GR",
+    "lat": 37.98,
+    "lng": 23.73
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Greek"
+  ],
+  "summary": "Greek consultancy with a dedicated division for general and local urban plans and spatial planning studies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Mov180",
+  "website": "https://mov180.pt",
+  "careers_url": null,
+  "evidence_url": "https://mov180.pt/projetos/planos-urbanismo-2",
+  "hq": {
+   "city": "Vila Real",
+   "country": "PT"
+  },
+  "offices": [
+   {
+    "city": "Vila Real",
+    "country": "PT",
+    "lat": 41.3,
+    "lng": -7.75
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "participation",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "Portuguese"
+  ],
+  "summary": "Portuguese planning and sustainability consultancy preparing urban plans, detailed plans and participatory planning processes.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "URUK",
+  "website": "https://uruk.pt",
+  "careers_url": null,
+  "evidence_url": "https://uruk.pt/",
+  "hq": {
+   "city": "Lisbon",
+   "country": "PT"
+  },
+  "offices": [
+   {
+    "city": "Lisbon",
+    "country": "PT",
+    "lat": 38.72,
+    "lng": -9.14
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "planning_policy",
+   "regeneration_waterfront",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "Portuguese"
+  ],
+  "summary": "Lisbon atelier of two urbanist architects preparing municipal master plans, urbanisation plans and detailed plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Prointec",
+  "website": "https://www.prointec.es",
+  "careers_url": null,
+  "evidence_url": "https://www.prointec.es/es/area/desarrollo-urbano",
+  "hq": {
+   "city": "Madrid",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Madrid",
+    "country": "ES",
+    "lat": 40.42,
+    "lng": -3.7
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "masterplanning",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish"
+  ],
+  "summary": "Madrid engineering consultancy whose urban development area drafts general plans, master plans and urban renewal plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "DOYMO",
+  "website": "https://doymo.com",
+  "careers_url": null,
+  "evidence_url": "https://doymo.com/",
+  "hq": {
+   "city": "Barcelona",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Barcelona",
+    "country": "ES",
+    "lat": 41.39,
+    "lng": 2.17
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "mobility",
+   "development_planning",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish",
+   "Catalan"
+  ],
+  "summary": "Barcelona consultancy in mobility, planning and urban development management with over forty years of experience.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Ebrópolis",
+  "website": "https://ebropolis.es",
+  "careers_url": null,
+  "evidence_url": "https://ebropolis.es/estrategia/agenda-urbana-zaragoza/",
+  "hq": {
+   "city": "Zaragoza",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Zaragoza",
+    "country": "ES",
+    "lat": 41.65,
+    "lng": -0.89
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research",
+   "planning_policy",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish"
+  ],
+  "summary": "Zaragoza association for strategic planning that coordinates the city's urban agenda and metropolitan strategy.",
+  "open_roles": [],
+  "careers_checked": false
+ }
+]

@@ -1,0 +1,2256 @@
+[
+ {
+  "name": "LPPA Design Group",
+  "website": "https://www.lppadesign.com.ph",
+  "careers_url": "https://www.lppadesign.com.ph/careers/",
+  "evidence_url": "https://www.lppadesign.com.ph/type/urbanism-masterplan/",
+  "hq": {
+   "city": "Makati",
+   "country": "PH"
+  },
+  "offices": [
+   {
+    "city": "Makati",
+    "country": "PH",
+    "lat": 14.55,
+    "lng": 121.02
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "en",
+   "tl"
+  ],
+  "summary": "Manila practice with a dedicated urbanism and masterplan portfolio alongside architecture for Philippine developers.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "HAAD Architects (Hanoi Urban Architecture Development)",
+  "website": "https://haad.vn",
+  "careers_url": null,
+  "evidence_url": "https://haad.vn/",
+  "hq": {
+   "city": "Hanoi",
+   "country": "VN"
+  },
+  "offices": [
+   {
+    "city": "Hanoi",
+    "country": "VN",
+    "lat": 21.03,
+    "lng": 105.85
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "new_districts",
+   "heritage"
+  ],
+  "size": null,
+  "languages": [
+   "vi",
+   "en"
+  ],
+  "summary": "Hanoi firm producing urban planning, urban design and landscape plans for new urban areas, winning Vietnamese national planning awards.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Doh Eain",
+  "website": "https://www.doheain.com",
+  "careers_url": "https://www.doheain.com/careers",
+  "evidence_url": "https://www.doheain.com/portfolio?service=urban-design",
+  "hq": {
+   "city": "Yangon",
+   "country": "MM"
+  },
+  "offices": [
+   {
+    "city": "Yangon",
+    "country": "MM",
+    "lat": 16.84,
+    "lng": 96.17
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "public_space",
+   "heritage",
+   "participation",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "my",
+   "en"
+  ],
+  "summary": "Yangon social-impact practice designing public spaces, streets and neighbourhood infrastructure and restoring heritage buildings with communities.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Akitek Jururancang (AJM)",
+  "website": "https://ajm.com.my",
+  "careers_url": null,
+  "evidence_url": "https://ajm.com.my/categories-master-planning/",
+  "hq": {
+   "city": "Kuala Lumpur",
+   "country": "MY"
+  },
+  "offices": [
+   {
+    "city": "Kuala Lumpur",
+    "country": "MY",
+    "lat": 3.14,
+    "lng": 101.69
+   },
+   {
+    "city": "Johor Bahru",
+    "country": "MY",
+    "lat": 1.49,
+    "lng": 103.74
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "en",
+   "ms"
+  ],
+  "summary": "Kuala Lumpur architects with a master planning portfolio, historically responsible for planning the Subang Jaya township.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "HIJJAS Architects + Planners",
+  "website": "https://www.hijjas.com",
+  "careers_url": null,
+  "evidence_url": "https://www.hijjas.com/expertise/",
+  "hq": {
+   "city": "Kuala Lumpur",
+   "country": "MY"
+  },
+  "offices": [
+   {
+    "city": "Kuala Lumpur",
+    "country": "MY",
+    "lat": 3.14,
+    "lng": 101.69
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "en",
+   "ms"
+  ],
+  "summary": "Kuala Lumpur practice whose masterplanning team works on urban planning, mobility and liveability for resilient Malaysian cities.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Garis Architects",
+  "website": "https://garis.com.my",
+  "careers_url": "https://garis.com.my/careers/",
+  "evidence_url": "https://garis.com.my/portfolio/master-planning/",
+  "hq": {
+   "city": "Petaling Jaya",
+   "country": "MY"
+  },
+  "offices": [
+   {
+    "city": "Petaling Jaya",
+    "country": "MY",
+    "lat": 3.11,
+    "lng": 101.61
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "en",
+   "ms"
+  ],
+  "summary": "Selangor architects with master layout plans and urban design for townships and waterfronts in Malaysia, India, Vietnam and Libya.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "A49 (Architects 49)",
+  "website": "https://a49.co.th",
+  "careers_url": "https://a49.co.th/Careers",
+  "evidence_url": "https://a49.co.th/About",
+  "hq": {
+   "city": "Bangkok",
+   "country": "TH"
+  },
+  "offices": [
+   {
+    "city": "Bangkok",
+    "country": "TH",
+    "lat": 13.76,
+    "lng": 100.5
+   },
+   {
+    "city": "Chiang Mai",
+    "country": "TH",
+    "lat": 18.79,
+    "lng": 98.98
+   },
+   {
+    "city": "Phuket",
+    "country": "TH",
+    "lat": 7.88,
+    "lng": 98.39
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "th",
+   "en"
+  ],
+  "summary": "Large Bangkok practice listing master planning as a core expertise alongside architecture, with studies of urban development.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Integrated Field",
+  "website": "https://www.integratedfield.com",
+  "careers_url": "https://www.integratedfield.com/career",
+  "evidence_url": "https://www.integratedfield.com/",
+  "hq": {
+   "city": "Bangkok",
+   "country": "TH"
+  },
+  "offices": [
+   {
+    "city": "Bangkok",
+    "country": "TH",
+    "lat": 13.76,
+    "lng": 100.5
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "th",
+   "en"
+  ],
+  "summary": "Bangkok design firm with a master plan project category next to cultural, hospitality and residential work.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Urban Ally (Silpakorn University)",
+  "website": "https://www.urbanally.org",
+  "careers_url": null,
+  "evidence_url": "https://www.urbanally.org/",
+  "hq": {
+   "city": "Bangkok",
+   "country": "TH"
+  },
+  "offices": [
+   {
+    "city": "Bangkok",
+    "country": "TH",
+    "lat": 13.76,
+    "lng": 100.5
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research",
+   "public_space",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "th",
+   "en"
+  ],
+  "summary": "Bangkok urban lab running urban action projects, open urban data and public-space experiments with communities.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "ZEAL",
+  "website": "https://zeal.co.id",
+  "careers_url": null,
+  "evidence_url": "https://zeal.co.id/about/",
+  "hq": {
+   "city": "Bandung",
+   "country": "ID"
+  },
+  "offices": [
+   {
+    "city": "Bandung",
+    "country": "ID",
+    "lat": -6.92,
+    "lng": 107.62
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "new_districts"
+  ],
+  "size": "1-10",
+  "languages": [
+   "id",
+   "en"
+  ],
+  "summary": "Bandung master planning and design consultancy covering visioning, city-scale master plans, landscape and architecture.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "PLANMalaysia (Department of Town and Country Planning)",
+  "website": "https://www.planmalaysia.gov.my",
+  "careers_url": null,
+  "evidence_url": "https://www.planmalaysia.gov.my/",
+  "hq": {
+   "city": "Putrajaya",
+   "country": "MY"
+  },
+  "offices": [
+   {
+    "city": "Putrajaya",
+    "country": "MY",
+    "lat": 2.93,
+    "lng": 101.69
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "development_planning",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "ms",
+   "en"
+  ],
+  "summary": "Federal Malaysian town and country planning department preparing national, regional and local land-use plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "MUA (Multiverse Architecture)",
+  "website": "https://mua.ge",
+  "careers_url": null,
+  "evidence_url": "https://mua.ge/en/about-us",
+  "hq": {
+   "city": "Tbilisi",
+   "country": "GE"
+  },
+  "offices": [
+   {
+    "city": "Tbilisi",
+    "country": "GE",
+    "lat": 41.72,
+    "lng": 44.79
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "public_space",
+   "masterplanning"
+  ],
+  "size": "11-50",
+  "languages": [
+   "ka",
+   "en"
+  ],
+  "summary": "Tbilisi architecture and placemaking office providing urban design and spatial design for medium and large projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "City Institute Georgia",
+  "website": "https://cityinstitute.ge",
+  "careers_url": null,
+  "evidence_url": "https://cityinstitute.ge/en/about",
+  "hq": {
+   "city": "Tbilisi",
+   "country": "GE"
+  },
+  "offices": [
+   {
+    "city": "Tbilisi",
+    "country": "GE",
+    "lat": 41.72,
+    "lng": 44.79
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "masterplanning",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "ka",
+   "en"
+  ],
+  "summary": "Tbilisi spatial and urban planning consultancy that developed the award-winning Tbilisi General Plan and municipal master plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Studio 9",
+  "website": "https://studio9.ge",
+  "careers_url": null,
+  "evidence_url": "https://studio9.ge/",
+  "hq": {
+   "city": "Tbilisi",
+   "country": "GE"
+  },
+  "offices": [
+   {
+    "city": "Tbilisi",
+    "country": "GE",
+    "lat": 41.72,
+    "lng": 44.79
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "ka",
+   "en"
+  ],
+  "summary": "Tbilisi studio combining architecture, construction and an urban planning service line with masterplan projects in Georgia.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Urban Forum Kazakhstan",
+  "website": "https://urbanforum.kz",
+  "careers_url": null,
+  "evidence_url": "https://urbanforum.kz/about",
+  "hq": {
+   "city": "Almaty",
+   "country": "KZ"
+  },
+  "offices": [
+   {
+    "city": "Almaty",
+    "country": "KZ",
+    "lat": 43.24,
+    "lng": 76.89
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "participation",
+   "strategy_research",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "ru",
+   "kk"
+  ],
+  "summary": "Almaty urbanism foundation researching Kazakh cities and running public debate on general plans since 2015.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Parisar",
+  "website": "https://www.parisar.org",
+  "careers_url": null,
+  "evidence_url": "https://www.parisar.org/what-we-do/urban-planning/urban-design",
+  "hq": {
+   "city": "Pune",
+   "country": "IN"
+  },
+  "offices": [
+   {
+    "city": "Pune",
+    "country": "IN",
+    "lat": 18.52,
+    "lng": 73.86
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "mobility",
+   "urban_design",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "en",
+   "mr"
+  ],
+  "summary": "Pune civic organisation working on urban planning advocacy, core-city rejuvenation, urban design and sustainable mobility.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Kunal Shah Architects",
+  "website": "https://www.kunalshaharchitects.com",
+  "careers_url": null,
+  "evidence_url": "https://www.kunalshaharchitects.com/greenland-master-planning-ahmedabad/",
+  "hq": {
+   "city": "Ahmedabad",
+   "country": "IN"
+  },
+  "offices": [
+   {
+    "city": "Ahmedabad",
+    "country": "IN",
+    "lat": 23.03,
+    "lng": 72.58
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "en",
+   "gu"
+  ],
+  "summary": "Ahmedabad architects offering master planning and urban planning for townships and eco-villages in Gujarat and West Bengal.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Footprints E.A.R.T.H.",
+  "website": "https://footprintsearth.com",
+  "careers_url": null,
+  "evidence_url": "https://footprintsearth.com/projectscategories/urban/",
+  "hq": {
+   "city": "Ahmedabad",
+   "country": "IN"
+  },
+  "offices": [
+   {
+    "city": "Ahmedabad",
+    "country": "IN",
+    "lat": 23.03,
+    "lng": 72.58
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "housing_neighbourhoods",
+   "heritage"
+  ],
+  "size": null,
+  "languages": [
+   "en",
+   "gu"
+  ],
+  "summary": "Ahmedabad practice led by Yatin Pandya working on urban design, mass housing and conservation projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "ITDP India",
+  "website": "https://itdp.in",
+  "careers_url": "https://itdp.in/careers/",
+  "evidence_url": "https://itdp.in/resource/better-streets-better-cities-a-guide-to-street-design-in-urban-india/",
+  "hq": {
+   "city": "Chennai",
+   "country": "IN"
+  },
+  "offices": [
+   {
+    "city": "Chennai",
+    "country": "IN",
+    "lat": 13.08,
+    "lng": 80.27
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "mobility",
+   "public_space",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "en",
+   "ta"
+  ],
+  "summary": "Chennai-based non-profit helping Indian cities with street design, public transport and transit-oriented urban development.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Hyderabad Urban Lab",
+  "website": "https://hydlab.in",
+  "careers_url": null,
+  "evidence_url": "https://hydlab.in/",
+  "hq": {
+   "city": "Hyderabad",
+   "country": "IN"
+  },
+  "offices": [
+   {
+    "city": "Hyderabad",
+    "country": "IN",
+    "lat": 17.39,
+    "lng": 78.49
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "en",
+   "te"
+  ],
+  "summary": "Hyderabad research collective studying urban infrastructure, ecology and livelihoods to make urban questions actionable.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "GerHub",
+  "website": "https://www.gerhub.org",
+  "careers_url": null,
+  "evidence_url": "https://www.gerhub.org/",
+  "hq": {
+   "city": "Ulaanbaatar",
+   "country": "MN"
+  },
+  "offices": [
+   {
+    "city": "Ulaanbaatar",
+    "country": "MN",
+    "lat": 47.92,
+    "lng": 106.92
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "participation",
+   "housing_neighbourhoods",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "mn",
+   "en"
+  ],
+  "summary": "Ulaanbaatar urban lab co-creating solutions with ger-district communities for sustainable urban transformation.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "MSH Atelier",
+  "website": "https://www.mshatelier.com",
+  "careers_url": null,
+  "evidence_url": "https://www.mshatelier.com",
+  "hq": {
+   "city": "Dhaka",
+   "country": "BD"
+  },
+  "offices": [
+   {
+    "city": "Dhaka",
+    "country": "BD",
+    "lat": 23.81,
+    "lng": 90.41
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "bn",
+   "en"
+  ],
+  "summary": "Bangladeshi atelier working across architecture, urbanism and landscape design with research on the delta.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "AJC Planning Consultants",
+  "website": "https://www.ajc.com.my",
+  "careers_url": null,
+  "evidence_url": "https://www.ajc.com.my/",
+  "hq": {
+   "city": "Petaling Jaya",
+   "country": "MY"
+  },
+  "offices": [
+   {
+    "city": "Petaling Jaya",
+    "country": "MY",
+    "lat": 3.11,
+    "lng": 101.61
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "development_planning",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "en",
+   "ms"
+  ],
+  "summary": "Selangor town planning firm with 35 years of strategic and master planning, streetscapes, urban design and land-use studies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Mahila Housing Trust",
+  "website": "https://www.mahilahousingtrust.org",
+  "careers_url": "https://www.mahilahousingtrust.org/careers/",
+  "evidence_url": "https://www.mahilahousingtrust.org/practice-areas/advancing-participation-in-governance-and-planning/",
+  "hq": {
+   "city": "Ahmedabad",
+   "country": "IN"
+  },
+  "offices": [
+   {
+    "city": "Ahmedabad",
+    "country": "IN",
+    "lat": 23.03,
+    "lng": 72.58
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "participation",
+   "housing_neighbourhoods",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "en",
+   "gu",
+   "hi"
+  ],
+  "summary": "Ahmedabad grassroots organisation helping women in informal settlements shape city planning, infrastructure, public space and heat action plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Benny Kuriakose & Associates",
+  "website": "https://www.bennykuriakose.com",
+  "careers_url": null,
+  "evidence_url": "https://www.bennykuriakose.com/muziris-heritage-project",
+  "hq": {
+   "city": "Chennai",
+   "country": "IN"
+  },
+  "offices": [
+   {
+    "city": "Chennai",
+    "country": "IN",
+    "lat": 13.08,
+    "lng": 80.27
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "heritage",
+   "masterplanning",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "en",
+   "ta",
+   "ml"
+  ],
+  "summary": "Chennai conservation architects behind heritage-led area plans such as the Muziris Heritage Project and Alappuzha heritage regeneration.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "IPE Global",
+  "website": "https://www.ipeglobal.com",
+  "careers_url": "https://www.ipeglobal.com/careers/",
+  "evidence_url": "https://www.ipeglobal.com/",
+  "hq": {
+   "city": "New Delhi",
+   "country": "IN"
+  },
+  "offices": [
+   {
+    "city": "New Delhi",
+    "country": "IN",
+    "lat": 28.61,
+    "lng": 77.21
+   },
+   {
+    "city": "Phnom Penh",
+    "country": "KH",
+    "lat": 11.56,
+    "lng": 104.92
+   },
+   {
+    "city": "Pasig",
+    "country": "PH",
+    "lat": 14.58,
+    "lng": 121.06
+   },
+   {
+    "city": "Nairobi",
+    "country": "KE",
+    "lat": -1.29,
+    "lng": 36.82
+   },
+   {
+    "city": "Addis Ababa",
+    "country": "ET",
+    "lat": 9.03,
+    "lng": 38.74
+   },
+   {
+    "city": "London",
+    "country": "GB",
+    "lat": 51.51,
+    "lng": -0.13
+   },
+   {
+    "city": "Hamburg",
+    "country": "DE",
+    "lat": 53.55,
+    "lng": 9.99
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "climate_resilience",
+   "strategy_research"
+  ],
+  "size": "1000+",
+  "languages": [
+   "en",
+   "hi"
+  ],
+  "summary": "Delhi development consultancy whose infrastructure practice provides urban planning and management advice to Indian and Asian governments.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Pune Metropolitan Region Development Authority (PMRDA)",
+  "website": "https://www.pmrda.gov.in",
+  "careers_url": null,
+  "evidence_url": "https://www.pmrda.gov.in/planning-department-2",
+  "hq": {
+   "city": "Pune",
+   "country": "IN"
+  },
+  "offices": [
+   {
+    "city": "Pune",
+    "country": "IN",
+    "lat": 18.52,
+    "lng": 73.86
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "development_planning",
+   "planning_policy",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "mr",
+   "en"
+  ],
+  "summary": "Pune metropolitan authority preparing the regional development plan and town planning schemes for the growing Pune region.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "PT Virama Karya (Persero)",
+  "website": "https://www.viramakarya.co.id",
+  "careers_url": null,
+  "evidence_url": "https://www.viramakarya.co.id/",
+  "hq": {
+   "city": "Jakarta",
+   "country": "ID"
+  },
+  "offices": [
+   {
+    "city": "Jakarta",
+    "country": "ID",
+    "lat": -6.21,
+    "lng": 106.85
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "masterplanning",
+   "development_planning",
+   "planning_policy"
+  ],
+  "size": "1000+",
+  "languages": [
+   "id"
+  ],
+  "summary": "Indonesian state consultancy preparing spatial plans, settlement plans and area master plans such as industrial estates.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Southern Institute for Urban and Rural Planning (SISP)",
+  "website": "https://www.sisp.vn",
+  "careers_url": null,
+  "evidence_url": "https://www.sisp.vn/",
+  "hq": {
+   "city": "Ho Chi Minh City",
+   "country": "VN"
+  },
+  "offices": [
+   {
+    "city": "Ho Chi Minh City",
+    "country": "VN",
+    "lat": 10.82,
+    "lng": 106.63
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "masterplanning",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "vi"
+  ],
+  "summary": "Ho Chi Minh City state planning institute preparing urban and regional construction plans for southern Vietnam.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Urban Studies Lab (SusInfra)",
+  "website": "https://susinfra.com",
+  "careers_url": null,
+  "evidence_url": "https://susinfra.com/about-usl",
+  "hq": {
+   "city": "Ho Chi Minh City",
+   "country": "VN"
+  },
+  "offices": [
+   {
+    "city": "Ho Chi Minh City",
+    "country": "VN",
+    "lat": 10.82,
+    "lng": 106.63
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research",
+   "climate_resilience",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "vi",
+   "en"
+  ],
+  "summary": "Ho Chi Minh City research lab studying urbanisation, infrastructure and policy in Vietnamese cities.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Murty & Manyam Architects",
+  "website": "https://murtyandmanyam.com",
+  "careers_url": "https://murtyandmanyam.com/careers/",
+  "evidence_url": "https://murtyandmanyam.com/master-plan/",
+  "hq": {
+   "city": "Hyderabad",
+   "country": "IN"
+  },
+  "offices": [
+   {
+    "city": "Hyderabad",
+    "country": "IN",
+    "lat": 17.39,
+    "lng": 78.49
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "en",
+   "te"
+  ],
+  "summary": "Hyderabad architecture and engineering practice offering master planning and urban design for campuses and townships in Telangana.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Almatygenplan Research Institute",
+  "website": "https://almatygenplan.kz",
+  "careers_url": null,
+  "evidence_url": "https://almatygenplan.kz/",
+  "hq": {
+   "city": "Almaty",
+   "country": "KZ"
+  },
+  "offices": [
+   {
+    "city": "Almaty",
+    "country": "KZ",
+    "lat": 43.24,
+    "lng": 76.89
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "masterplanning",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "ru",
+   "kk"
+  ],
+  "summary": "Almaty research and design institute that prepared the Almaty General Plan 2040 and detailed planning projects for the city.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Cross Works",
+  "website": "https://cross-works.com",
+  "careers_url": null,
+  "evidence_url": "https://cross-works.com/",
+  "hq": {
+   "city": "London",
+   "country": "GB"
+  },
+  "offices": [
+   {
+    "city": "London",
+    "country": "GB",
+    "lat": 51.51,
+    "lng": -0.13
+   },
+   {
+    "city": "Riyadh",
+    "country": "SA",
+    "lat": 24.71,
+    "lng": 46.68
+   },
+   {
+    "city": "Tashkent",
+    "country": "UZ",
+    "lat": 41.3,
+    "lng": 69.24
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "new_districts",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "en",
+   "ru",
+   "uz"
+  ],
+  "summary": "Design and technology firm leading the New Tashkent masterplan and Tashkent Code, combining urban design with urban analytics.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Urbanlab Yerevan",
+  "website": "https://www.urbanlab.am",
+  "careers_url": null,
+  "evidence_url": "https://urbanlab.am/en/who/",
+  "hq": {
+   "city": "Yerevan",
+   "country": "AM"
+  },
+  "offices": [
+   {
+    "city": "Yerevan",
+    "country": "AM",
+    "lat": 40.18,
+    "lng": 44.51
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research",
+   "participation",
+   "heritage"
+  ],
+  "size": null,
+  "languages": [
+   "hy",
+   "en"
+  ],
+  "summary": "Yerevan urban research institute consulting communities and stakeholders on urban planning, public space and heritage.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "AJM Planning and Urban Design Group (APUDG)",
+  "website": "https://www.apudgsb.com",
+  "careers_url": "https://www.apudgsb.com/career",
+  "evidence_url": "https://apudgsb.com",
+  "hq": {
+   "city": "Petaling Jaya",
+   "country": "MY"
+  },
+  "offices": [
+   {
+    "city": "Petaling Jaya",
+    "country": "MY",
+    "lat": 3.11,
+    "lng": 101.61
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "planning_policy",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "en",
+   "ms"
+  ],
+  "summary": "Petaling Jaya team of town planners and urban designers working on master and strategic plans for Malaysian towns and regions since 1993.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "RSP Architects Planners & Engineers",
+  "website": "https://rspkl.com",
+  "careers_url": "https://rspkl.com/careers/",
+  "evidence_url": "https://rspkl.com/project-type/masterplan/",
+  "hq": {
+   "city": "Singapore",
+   "country": "SG"
+  },
+  "offices": [
+   {
+    "city": "Singapore",
+    "country": "SG",
+    "lat": 1.29,
+    "lng": 103.85
+   },
+   {
+    "city": "Kuala Lumpur",
+    "country": "MY",
+    "lat": 3.14,
+    "lng": 101.69
+   },
+   {
+    "city": "George Town",
+    "country": "MY",
+    "lat": 5.41,
+    "lng": 100.33
+   },
+   {
+    "city": "Mumbai",
+    "country": "IN",
+    "lat": 19.08,
+    "lng": 72.88
+   },
+   {
+    "city": "Bengaluru",
+    "country": "IN",
+    "lat": 12.97,
+    "lng": 77.59
+   },
+   {
+    "city": "Gurugram",
+    "country": "IN",
+    "lat": 28.46,
+    "lng": 77.03
+   },
+   {
+    "city": "Chennai",
+    "country": "IN",
+    "lat": 13.08,
+    "lng": 80.27
+   },
+   {
+    "city": "Hanoi",
+    "country": "VN",
+    "lat": 21.03,
+    "lng": 105.85
+   },
+   {
+    "city": "Ho Chi Minh City",
+    "country": "VN",
+    "lat": 10.82,
+    "lng": 106.63
+   },
+   {
+    "city": "Dubai",
+    "country": "AE",
+    "lat": 25.2,
+    "lng": 55.27
+   },
+   {
+    "city": "Beijing",
+    "country": "CN",
+    "lat": 39.9,
+    "lng": 116.4
+   },
+   {
+    "city": "Shanghai",
+    "country": "CN",
+    "lat": 31.23,
+    "lng": 121.47
+   },
+   {
+    "city": "Hangzhou",
+    "country": "CN",
+    "lat": 30.27,
+    "lng": 120.16
+   },
+   {
+    "city": "Chongqing",
+    "country": "CN",
+    "lat": 29.56,
+    "lng": 106.55
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "masterplanning",
+   "new_districts",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Singapore-founded architects, planners and engineers with masterplan work across Malaysia, India, Vietnam, China and the Gulf.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Asian Consulting Engineers (AsCE)",
+  "website": "https://asiancon.com",
+  "careers_url": "https://asiancon.com/careers/",
+  "evidence_url": "https://asiancon.com/urban-planning-master-planning/",
+  "hq": {
+   "city": "Lahore",
+   "country": "PK"
+  },
+  "offices": [
+   {
+    "city": "Lahore",
+    "country": "PK",
+    "lat": 31.55,
+    "lng": 74.34
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "masterplanning",
+   "new_districts",
+   "regeneration_waterfront",
+   "development_planning"
+  ],
+  "size": "201-1000",
+  "languages": [
+   "en",
+   "ur"
+  ],
+  "summary": "Lahore consultancy whose urban planning department prepares new city plans, regeneration and land-use strategies for Pakistani clients.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "PSPPR Universitas Gadjah Mada",
+  "website": "https://psppr.ugm.ac.id",
+  "careers_url": null,
+  "evidence_url": "https://psppr.ugm.ac.id/",
+  "hq": {
+   "city": "Yogyakarta",
+   "country": "ID"
+  },
+  "offices": [
+   {
+    "city": "Yogyakarta",
+    "country": "ID",
+    "lat": -7.8,
+    "lng": 110.36
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "development_planning",
+   "planning_policy",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "id"
+  ],
+  "summary": "Yogyakarta university centre preparing regional development plans and strategic spatial studies for Indonesian regencies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "MMP (Mott MacDonald Pakistan)",
+  "website": "https://mmpakistan.com",
+  "careers_url": "https://mmpakistan.com/careers/",
+  "evidence_url": "https://mmpakistan.com/sectors/urban-and-infrastructure/",
+  "hq": {
+   "city": "Lahore",
+   "country": "PK"
+  },
+  "offices": [
+   {
+    "city": "Lahore",
+    "country": "PK",
+    "lat": 31.55,
+    "lng": 74.34
+   },
+   {
+    "city": "Karachi",
+    "country": "PK",
+    "lat": 24.86,
+    "lng": 67.01
+   },
+   {
+    "city": "Islamabad",
+    "country": "PK",
+    "lat": 33.68,
+    "lng": 73.05
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "masterplanning",
+   "development_planning",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "en",
+   "ur"
+  ],
+  "summary": "Lahore engineering consultancy providing town and master planning and mixed land-use planning for public and private clients.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Capital Development Authority (CDA) Islamabad",
+  "website": "https://www.cda.gov.pk",
+  "careers_url": "https://www.cda.gov.pk/public/career",
+  "evidence_url": "https://www.cda.gov.pk/",
+  "hq": {
+   "city": "Islamabad",
+   "country": "PK"
+  },
+  "offices": [
+   {
+    "city": "Islamabad",
+    "country": "PK",
+    "lat": 33.68,
+    "lng": 73.05
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "development_planning",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "en",
+   "ur"
+  ],
+  "summary": "Islamabad development authority whose Planning and Design Wing manages the capital master plan and sector planning.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Ministry of Land Management, Urban Planning and Construction (MLMUPC)",
+  "website": "https://mlmupc.gov.kh",
+  "careers_url": null,
+  "evidence_url": "https://mlmupc.gov.kh/",
+  "hq": {
+   "city": "Phnom Penh",
+   "country": "KH"
+  },
+  "offices": [
+   {
+    "city": "Phnom Penh",
+    "country": "KH",
+    "lat": 11.56,
+    "lng": 104.92
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "development_planning",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "km",
+   "en"
+  ],
+  "summary": "Cambodian ministry responsible for land management, national urban planning policy and city master plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Thimphu Thromde",
+  "website": "https://www.thimphucity.bt",
+  "careers_url": null,
+  "evidence_url": "https://www.thimphucity.bt/",
+  "hq": {
+   "city": "Thimphu",
+   "country": "BT"
+  },
+  "offices": [
+   {
+    "city": "Thimphu",
+    "country": "BT",
+    "lat": 27.47,
+    "lng": 89.64
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "development_planning",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "dz",
+   "en"
+  ],
+  "summary": "Thimphu municipal government with an Urban Planning Division preparing local area plans for the Bhutanese capital.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Urban Development Authority of Sri Lanka (UDA)",
+  "website": "https://www.uda.gov.lk",
+  "careers_url": null,
+  "evidence_url": "https://www.uda.gov.lk/development-projects.html",
+  "hq": {
+   "city": "Colombo",
+   "country": "LK"
+  },
+  "offices": [
+   {
+    "city": "Colombo",
+    "country": "LK",
+    "lat": 6.93,
+    "lng": 79.86
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "development_planning",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "si",
+   "ta",
+   "en"
+  ],
+  "summary": "Sri Lankan national authority preparing city development plans, regulations and urban regeneration projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Hyderabad Metropolitan Development Authority (HMDA)",
+  "website": "https://www.hmda.gov.in",
+  "careers_url": null,
+  "evidence_url": "https://www.hmda.gov.in/",
+  "hq": {
+   "city": "Hyderabad",
+   "country": "IN"
+  },
+  "offices": [
+   {
+    "city": "Hyderabad",
+    "country": "IN",
+    "lat": 17.39,
+    "lng": 78.49
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "development_planning",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "en",
+   "te"
+  ],
+  "summary": "Metropolitan authority preparing the Hyderabad master plan, land-use regulation and planning permissions.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "DCKTRP DKI Jakarta (Dinas Cipta Karya, Tata Ruang dan Pertanahan)",
+  "website": "https://dcktrp.jakarta.go.id",
+  "careers_url": null,
+  "evidence_url": "https://dcktrp.jakarta.go.id/",
+  "hq": {
+   "city": "Jakarta",
+   "country": "ID"
+  },
+  "offices": [
+   {
+    "city": "Jakarta",
+    "country": "ID",
+    "lat": -6.21,
+    "lng": 106.85
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "development_planning",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "id"
+  ],
+  "summary": "Jakarta provincial agency for spatial planning, detailed zoning plans (RDTR) and building and land management.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Iskandar Regional Development Authority (IRDA)",
+  "website": "https://irda.com.my",
+  "careers_url": null,
+  "evidence_url": "https://irda.com.my/",
+  "hq": {
+   "city": "Johor Bahru",
+   "country": "MY"
+  },
+  "offices": [
+   {
+    "city": "Johor Bahru",
+    "country": "MY",
+    "lat": 1.49,
+    "lng": 103.74
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "development_planning",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "ms",
+   "en"
+  ],
+  "summary": "Federal statutory body planning and coordinating the development of the Iskandar Malaysia economic region in Johor.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "PLANSelangor (Selangor Town and Country Planning Department)",
+  "website": "https://www.jpbdselangor.gov.my",
+  "careers_url": null,
+  "evidence_url": "https://www.jpbdselangor.gov.my/",
+  "hq": {
+   "city": "Shah Alam",
+   "country": "MY"
+  },
+  "offices": [
+   {
+    "city": "Shah Alam",
+    "country": "MY",
+    "lat": 3.07,
+    "lng": 101.52
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "ms"
+  ],
+  "summary": "Selangor state town and country planning department preparing state structure plans and local plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Department of Urban Development and Building Construction (DUDBC)",
+  "website": "https://www.dudbc.gov.np",
+  "careers_url": null,
+  "evidence_url": "https://www.dudbc.gov.np/",
+  "hq": {
+   "city": "Kathmandu",
+   "country": "NP"
+  },
+  "offices": [
+   {
+    "city": "Kathmandu",
+    "country": "NP",
+    "lat": 27.72,
+    "lng": 85.32
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "development_planning",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "ne",
+   "en"
+  ],
+  "summary": "Nepali government department responsible for urban development planning, new towns and public building construction.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "National Capital District Commission (NCDC)",
+  "website": "https://www.ncdc.gov.pg",
+  "careers_url": null,
+  "evidence_url": "https://www.ncdc.gov.pg/",
+  "hq": {
+   "city": "Port Moresby",
+   "country": "PG"
+  },
+  "offices": [
+   {
+    "city": "Port Moresby",
+    "country": "PG",
+    "lat": -9.44,
+    "lng": 147.18
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "en",
+   "tpi"
+  ],
+  "summary": "Port Moresby city authority with a physical planning unit and the National Capital District urban development plan.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Department of Town and Country Planning, Fiji",
+  "website": "https://www.fiji.gov.fj",
+  "careers_url": null,
+  "evidence_url": "https://www.fiji.gov.fj/sop-launched-for-town-country-planning-dept/",
+  "hq": {
+   "city": "Suva",
+   "country": "FJ"
+  },
+  "offices": [
+   {
+    "city": "Suva",
+    "country": "FJ",
+    "lat": -18.14,
+    "lng": 178.44
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "en",
+   "fj"
+  ],
+  "summary": "Fiji government department administering town planning schemes and development applications with municipal councils.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "ITDP Indonesia",
+  "website": "https://itdp-indonesia.org",
+  "careers_url": null,
+  "evidence_url": "https://itdp-indonesia.org/",
+  "hq": {
+   "city": "Jakarta",
+   "country": "ID"
+  },
+  "offices": [
+   {
+    "city": "Jakarta",
+    "country": "ID",
+    "lat": -6.21,
+    "lng": 106.85
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "mobility",
+   "public_space",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "id",
+   "en"
+  ],
+  "summary": "Jakarta non-profit advising Indonesian cities on public transport, walking and cycling streets and inclusive urban development.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Yerevan Municipality - Urban Development",
+  "website": "https://www.yerevan.am",
+  "careers_url": null,
+  "evidence_url": "https://www.yerevan.am/en/urban-development/",
+  "hq": {
+   "city": "Yerevan",
+   "country": "AM"
+  },
+  "offices": [
+   {
+    "city": "Yerevan",
+    "country": "AM",
+    "lat": 40.18,
+    "lng": 44.51
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "masterplanning",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "hy",
+   "en"
+  ],
+  "summary": "Yerevan city government department implementing the general plan, zoning plans and public space projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "State Committee on Urban Planning and Architecture of Azerbaijan (ARXKOM)",
+  "website": "https://arxkom.gov.az",
+  "careers_url": null,
+  "evidence_url": "https://arxkom.gov.az/en",
+  "hq": {
+   "city": "Baku",
+   "country": "AZ"
+  },
+  "offices": [
+   {
+    "city": "Baku",
+    "country": "AZ",
+    "lat": 40.41,
+    "lng": 49.87
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "masterplanning",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "az",
+   "en",
+   "ru"
+  ],
+  "summary": "Azerbaijani state committee steering the Baku master plan to 2040 and urban planning across the country.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Karachi Development Authority (KDA)",
+  "website": "https://www.kda.gos.pk",
+  "careers_url": null,
+  "evidence_url": "https://www.kda.gos.pk/",
+  "hq": {
+   "city": "Karachi",
+   "country": "PK"
+  },
+  "offices": [
+   {
+    "city": "Karachi",
+    "country": "PK",
+    "lat": 24.86,
+    "lng": 67.01
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "development_planning",
+   "urban_design",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "ur",
+   "en"
+  ],
+  "summary": "Karachi development authority responsible for planning schemes, urban design and land development in the metropolis.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Punjab Housing and Town Planning Agency (PHATA)",
+  "website": "https://phata.punjab.gov.pk",
+  "careers_url": null,
+  "evidence_url": "https://phata.punjab.gov.pk/",
+  "hq": {
+   "city": "Lahore",
+   "country": "PK"
+  },
+  "offices": [
+   {
+    "city": "Lahore",
+    "country": "PK",
+    "lat": 31.55,
+    "lng": 74.34
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "housing_neighbourhoods",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "ur",
+   "en"
+  ],
+  "summary": "Punjab government agency preparing town planning schemes, outline development plans and housing projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Ministry of Agrarian Affairs and Spatial Planning (ATR/BPN)",
+  "website": "https://www.atrbpn.go.id",
+  "careers_url": null,
+  "evidence_url": "https://www.atrbpn.go.id/",
+  "hq": {
+   "city": "Jakarta",
+   "country": "ID"
+  },
+  "offices": [
+   {
+    "city": "Jakarta",
+    "country": "ID",
+    "lat": -6.21,
+    "lng": 106.85
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "id"
+  ],
+  "summary": "Indonesian national ministry responsible for spatial planning policy, detailed spatial plans and land administration.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Ministry of Public Works and Transport - Department of Housing and Urban Planning (Laos)",
+  "website": "https://mpwt.gov.la",
+  "careers_url": null,
+  "evidence_url": "https://mpwt.gov.la/",
+  "hq": {
+   "city": "Vientiane",
+   "country": "LA"
+  },
+  "offices": [
+   {
+    "city": "Vientiane",
+    "country": "LA",
+    "lat": 17.98,
+    "lng": 102.63
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "development_planning",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "lo",
+   "en"
+  ],
+  "summary": "Lao ministry whose Department of Housing and Urban Planning prepares national urban planning policy and town plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "PT Encona Inti Industri",
+  "website": "https://www.encona.co.id",
+  "careers_url": null,
+  "evidence_url": "https://www.encona.co.id/",
+  "hq": {
+   "city": "Jakarta",
+   "country": "ID"
+  },
+  "offices": [
+   {
+    "city": "Jakarta",
+    "country": "ID",
+    "lat": -6.21,
+    "lng": 106.85
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "development_planning",
+   "masterplanning",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "id",
+   "en"
+  ],
+  "summary": "Jakarta engineering group keeping in-house urban and regional planning expertise alongside architecture and transport since 1970.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Greater Cochin Development Authority (GCDA)",
+  "website": "https://gcda.kerala.gov.in",
+  "careers_url": null,
+  "evidence_url": "https://gcda.kerala.gov.in/departments/planning",
+  "hq": {
+   "city": "Kochi",
+   "country": "IN"
+  },
+  "offices": [
+   {
+    "city": "Kochi",
+    "country": "IN",
+    "lat": 9.93,
+    "lng": 76.27
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "development_planning",
+   "planning_policy",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "ml",
+   "en"
+  ],
+  "summary": "Planning and development authority for metropolitan Kochi, preparing town planning schemes and public space renewal projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Shelter Associates",
+  "website": "https://shelter-associates.org",
+  "careers_url": null,
+  "evidence_url": "https://shelter-associates.org/about-us/",
+  "hq": {
+   "city": "Pune",
+   "country": "IN"
+  },
+  "offices": [
+   {
+    "city": "Pune",
+    "country": "IN",
+    "lat": 18.52,
+    "lng": 73.86
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "housing_neighbourhoods",
+   "participation",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "en",
+   "mr"
+  ],
+  "summary": "Pune non-profit using GIS mapping and community engagement to plan housing and sanitation upgrades in informal settlements.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Lumanti Support Group for Shelter",
+  "website": "https://www.lumanti.org.np",
+  "careers_url": "https://www.lumanti.org.np/career",
+  "evidence_url": "https://www.lumanti.org.np/news-detail/community-planning-workshop-in-khesrol-jeetpursimara",
+  "hq": {
+   "city": "Lalitpur",
+   "country": "NP"
+  },
+  "offices": [
+   {
+    "city": "Lalitpur",
+    "country": "NP",
+    "lat": 27.67,
+    "lng": 85.32
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "housing_neighbourhoods",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "ne",
+   "en"
+  ],
+  "summary": "Nepali shelter organisation running community planning workshops, collective housing and urban governance programmes with low-income communities.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "MRN Associates",
+  "website": "https://www.mrn.co.in",
+  "careers_url": null,
+  "evidence_url": "https://www.mrn.co.in/",
+  "hq": {
+   "city": "Chennai",
+   "country": "IN"
+  },
+  "offices": [
+   {
+    "city": "Chennai",
+    "country": "IN",
+    "lat": 13.08,
+    "lng": 80.27
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "en",
+   "ta"
+  ],
+  "summary": "Chennai team of architects, master planners and urban designers offering urban design and planning alongside buildings.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Trikon Architects",
+  "website": "https://www.trikonarchitects.com",
+  "careers_url": "https://www.trikonarchitects.com/career/",
+  "evidence_url": "https://www.trikonarchitects.com/expertise/",
+  "hq": {
+   "city": "Dhaka",
+   "country": "BD"
+  },
+  "offices": [
+   {
+    "city": "Dhaka",
+    "country": "BD",
+    "lat": 23.81,
+    "lng": 90.41
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "bn",
+   "en"
+  ],
+  "summary": "Dhaka practice of architects, engineers and urbanists offering masterplanning and planning with integrated engineering.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "ArchDoers",
+  "website": "https://archdoers.com",
+  "careers_url": null,
+  "evidence_url": "https://archdoers.com/about-us/",
+  "hq": {
+   "city": "Dhaka",
+   "country": "BD"
+  },
+  "offices": [
+   {
+    "city": "Dhaka",
+    "country": "BD",
+    "lat": 23.81,
+    "lng": 90.41
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "bn",
+   "en"
+  ],
+  "summary": "Dhaka multidisciplinary firm founded in 2012 covering urban planning and master planning alongside architecture and landscape.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Wunderwerk",
+  "website": "https://wunderwerk.ge",
+  "careers_url": null,
+  "evidence_url": "https://wunderwerk.ge/about/",
+  "hq": {
+   "city": "Tbilisi",
+   "country": "GE"
+  },
+  "offices": [
+   {
+    "city": "Tbilisi",
+    "country": "GE",
+    "lat": 41.72,
+    "lng": 44.79
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "ka",
+   "en"
+  ],
+  "summary": "Tbilisi office founded in 2013 working across architecture, urbanism and research.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Office AT (Office of Architectural Transition)",
+  "website": "https://www.officeat.com",
+  "careers_url": null,
+  "evidence_url": "https://www.officeat.com/",
+  "hq": {
+   "city": "Bangkok",
+   "country": "TH"
+  },
+  "offices": [
+   {
+    "city": "Bangkok",
+    "country": "TH",
+    "lat": 13.76,
+    "lng": 100.5
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "th",
+   "en"
+  ],
+  "summary": "Bangkok practice presenting expertise in architecture, interior design, master planning and research.",
+  "open_roles": [],
+  "careers_checked": false
+ }
+]

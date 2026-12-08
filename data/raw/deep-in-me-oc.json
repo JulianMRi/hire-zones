@@ -1,0 +1,7268 @@
+[
+ {
+  "name": "MGS Architects",
+  "website": "https://mgsarchitects.com.au",
+  "careers_url": null,
+  "evidence_url": "https://mgsarchitects.com.au/",
+  "hq": {
+   "city": "Melbourne",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Melbourne",
+    "country": "AU",
+    "lat": -37.81,
+    "lng": 144.96
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "housing_neighbourhoods",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Socially engaged Melbourne practice combining architecture and urban design, known for precinct structure plans, housing strategies and campus masterplans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Jasmax",
+  "website": "https://jasmax.com",
+  "careers_url": "https://jasmax.com/careers",
+  "evidence_url": "https://jasmax.com/practice",
+  "hq": {
+   "city": "Auckland",
+   "country": "NZ"
+  },
+  "offices": [
+   {
+    "city": "Auckland",
+    "country": "NZ",
+    "lat": -36.85,
+    "lng": 174.76
+   },
+   {
+    "city": "Wellington",
+    "country": "NZ",
+    "lat": -41.29,
+    "lng": 174.78
+   },
+   {
+    "city": "Christchurch",
+    "country": "NZ",
+    "lat": -43.53,
+    "lng": 172.64
+   },
+   {
+    "city": "Queenstown",
+    "country": "NZ",
+    "lat": -45.03,
+    "lng": 168.66
+   },
+   {
+    "city": "Sydney",
+    "country": "AU",
+    "lat": -33.87,
+    "lng": 151.21
+   },
+   {
+    "city": "Melbourne",
+    "country": "AU",
+    "lat": -37.81,
+    "lng": 144.96
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "public_space",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Large New Zealand design practice with an urban design team working on transit precincts, city centre masterplans and public realm.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Cox Architecture",
+  "website": "https://www.coxarchitecture.com.au",
+  "careers_url": "https://www.coxarchitecture.com.au/opportunities/current-opportunities/",
+  "evidence_url": "https://www.coxarchitecture.com.au/projects/",
+  "hq": {
+   "city": "Sydney",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Sydney",
+    "country": "AU",
+    "lat": -33.87,
+    "lng": 151.21
+   },
+   {
+    "city": "Melbourne",
+    "country": "AU",
+    "lat": -37.81,
+    "lng": 144.96
+   },
+   {
+    "city": "Brisbane",
+    "country": "AU",
+    "lat": -27.47,
+    "lng": 153.03
+   },
+   {
+    "city": "Perth",
+    "country": "AU",
+    "lat": -31.95,
+    "lng": 115.86
+   },
+   {
+    "city": "Adelaide",
+    "country": "AU",
+    "lat": -34.93,
+    "lng": 138.6
+   },
+   {
+    "city": "Canberra",
+    "country": "AU",
+    "lat": -35.28,
+    "lng": 149.13
+   },
+   {
+    "city": "Auckland",
+    "country": "NZ",
+    "lat": -36.85,
+    "lng": 174.76
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "regeneration_waterfront",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Australian architecture practice with a planning and urban design discipline delivering precinct masterplans, waterfront renewal and city-shaping projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Woods Bagot",
+  "website": "https://www.woodsbagot.com",
+  "careers_url": "https://www.woodsbagot.com/global-studio/careers/",
+  "evidence_url": "https://www.woodsbagot.com/journal/more-with-less-lean-cities/",
+  "hq": {
+   "city": "Adelaide",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Adelaide",
+    "country": "AU",
+    "lat": -34.93,
+    "lng": 138.6
+   },
+   {
+    "city": "Sydney",
+    "country": "AU",
+    "lat": -33.87,
+    "lng": 151.21
+   },
+   {
+    "city": "Melbourne",
+    "country": "AU",
+    "lat": -37.81,
+    "lng": 144.96
+   },
+   {
+    "city": "Brisbane",
+    "country": "AU",
+    "lat": -27.47,
+    "lng": 153.03
+   },
+   {
+    "city": "Perth",
+    "country": "AU",
+    "lat": -31.95,
+    "lng": 115.86
+   },
+   {
+    "city": "Auckland",
+    "country": "NZ",
+    "lat": -36.85,
+    "lng": 174.76
+   },
+   {
+    "city": "London",
+    "country": "GB",
+    "lat": 51.51,
+    "lng": -0.13
+   },
+   {
+    "city": "Abu Dhabi",
+    "country": "AE",
+    "lat": 24.45,
+    "lng": 54.38
+   },
+   {
+    "city": "Dubai",
+    "country": "AE",
+    "lat": 25.2,
+    "lng": 55.27
+   },
+   {
+    "city": "Riyadh",
+    "country": "SA",
+    "lat": 24.71,
+    "lng": 46.68
+   },
+   {
+    "city": "Los Angeles",
+    "country": "US",
+    "lat": 34.05,
+    "lng": -118.24
+   },
+   {
+    "city": "New York",
+    "country": "US",
+    "lat": 40.71,
+    "lng": -74.01
+   },
+   {
+    "city": "San Francisco",
+    "country": "US",
+    "lat": 37.77,
+    "lng": -122.42
+   },
+   {
+    "city": "Beijing",
+    "country": "CN",
+    "lat": 39.9,
+    "lng": 116.41
+   },
+   {
+    "city": "Hong Kong",
+    "country": "HK",
+    "lat": 22.32,
+    "lng": 114.17
+   },
+   {
+    "city": "Shanghai",
+    "country": "CN",
+    "lat": 31.23,
+    "lng": 121.47
+   },
+   {
+    "city": "Shenzhen",
+    "country": "CN",
+    "lat": 22.54,
+    "lng": 114.06
+   },
+   {
+    "city": "Singapore",
+    "country": "SG",
+    "lat": 1.35,
+    "lng": 103.82
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "new_districts",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Global studio founded in Adelaide whose cities and places teams design mixed-use precincts, masterplans and urban strategies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Bates Smart",
+  "website": "https://www.batessmart.com",
+  "careers_url": null,
+  "evidence_url": "https://www.batessmart.com/",
+  "hq": {
+   "city": "Melbourne",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Melbourne",
+    "country": "AU",
+    "lat": -37.81,
+    "lng": 144.96
+   },
+   {
+    "city": "Sydney",
+    "country": "AU",
+    "lat": -33.87,
+    "lng": 151.21
+   },
+   {
+    "city": "Brisbane",
+    "country": "AU",
+    "lat": -27.47,
+    "lng": 153.03
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "regeneration_waterfront",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "City-making practice combining architecture, interior design and urban design on precinct masterplans and urban renewal sites.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "fjcstudio",
+  "website": "https://fjcstudio.com",
+  "careers_url": "https://fjcstudio.com/studio/careers/",
+  "evidence_url": "https://fjcstudio.com/urban/",
+  "hq": {
+   "city": "Sydney",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Sydney",
+    "country": "AU",
+    "lat": -33.87,
+    "lng": 151.21
+   },
+   {
+    "city": "Melbourne",
+    "country": "AU",
+    "lat": -37.81,
+    "lng": 144.96
+   },
+   {
+    "city": "Brisbane",
+    "country": "AU",
+    "lat": -27.47,
+    "lng": 153.03
+   },
+   {
+    "city": "London",
+    "country": "GB",
+    "lat": 51.51,
+    "lng": -0.13
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "public_space",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Sydney-based design studio with dedicated urban, masterplanning and place teams working on civic precincts and public domain.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Deicke Richards",
+  "website": "https://deickerichards.com.au",
+  "careers_url": "https://deickerichards.com.au/work-with-us/",
+  "evidence_url": "https://deickerichards.com.au/about/",
+  "hq": {
+   "city": "Brisbane",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Brisbane",
+    "country": "AU",
+    "lat": -27.47,
+    "lng": 153.03
+   },
+   {
+    "city": "Darwin",
+    "country": "AU",
+    "lat": -12.46,
+    "lng": 130.84
+   },
+   {
+    "city": "Melbourne",
+    "country": "AU",
+    "lat": -37.81,
+    "lng": 144.96
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "participation",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Brisbane architecture and urban design practice known for enquiry-by-design workshops, town centre plans and community masterplans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Archipelago",
+  "website": "https://www.archipelago.com.au",
+  "careers_url": "https://www.archipelago.com.au/people/careers",
+  "evidence_url": "https://www.archipelago.com.au/project/aura-central-urban-village",
+  "hq": {
+   "city": "Brisbane",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Brisbane",
+    "country": "AU",
+    "lat": -27.47,
+    "lng": 153.03
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "new_districts",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Brisbane design practice delivering city-shaping master plans, people-oriented precincts and urban villages across Queensland.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Mesh Planning",
+  "website": "https://www.meshplanning.com.au",
+  "careers_url": null,
+  "evidence_url": "https://www.meshplanning.com.au/our-work/",
+  "hq": {
+   "city": "Melbourne",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Melbourne",
+    "country": "AU",
+    "lat": -37.81,
+    "lng": 144.96
+   },
+   {
+    "city": "Geelong",
+    "country": "AU",
+    "lat": -38.15,
+    "lng": 144.36
+   },
+   {
+    "city": "Launceston",
+    "country": "AU",
+    "lat": -41.43,
+    "lng": 147.14
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "new_districts",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Team of planners, urban designers and landscape architects preparing structure plans, growth area frameworks and development approvals.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Ratio Consultants",
+  "website": "https://ratio.com.au",
+  "careers_url": "https://ratio.com.au/careers/",
+  "evidence_url": "https://ratio.com.au/services/planning/",
+  "hq": {
+   "city": "Melbourne",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Melbourne",
+    "country": "AU",
+    "lat": -37.81,
+    "lng": 144.96
+   },
+   {
+    "city": "Geelong",
+    "country": "AU",
+    "lat": -38.15,
+    "lng": 144.36
+   },
+   {
+    "city": "Sydney",
+    "country": "AU",
+    "lat": -33.87,
+    "lng": 151.21
+   },
+   {
+    "city": "Brisbane",
+    "country": "AU",
+    "lat": -27.47,
+    "lng": 153.03
+   },
+   {
+    "city": "Hobart",
+    "country": "AU",
+    "lat": -42.88,
+    "lng": 147.33
+   },
+   {
+    "city": "Adelaide",
+    "country": "AU",
+    "lat": -34.93,
+    "lng": 138.6
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "mobility",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Consultancy integrating statutory and strategic planning, urban design, transport and landscape architecture for development projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Hodyl & Co",
+  "website": "https://hodyl.co",
+  "careers_url": null,
+  "evidence_url": "https://hodyl.co/about/director/",
+  "hq": {
+   "city": "Melbourne",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Melbourne",
+    "country": "AU",
+    "lat": -37.81,
+    "lng": 144.96
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "strategy_research",
+   "housing_neighbourhoods",
+   "planning_policy"
+  ],
+  "size": "1-10",
+  "languages": [
+   "English"
+  ],
+  "summary": "Small Melbourne urban design and strategy studio advising governments on density, housing and built form policy.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "OCULUS",
+  "website": "https://www.oculus.info",
+  "careers_url": null,
+  "evidence_url": "https://www.oculus.info/",
+  "hq": {
+   "city": "Melbourne",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Melbourne",
+    "country": "AU",
+    "lat": -37.81,
+    "lng": 144.96
+   },
+   {
+    "city": "Sydney",
+    "country": "AU",
+    "lat": -33.87,
+    "lng": 151.21
+   },
+   {
+    "city": "Canberra",
+    "country": "AU",
+    "lat": -35.28,
+    "lng": 149.13
+   },
+   {
+    "city": "Washington, DC",
+    "country": "US",
+    "lat": 38.91,
+    "lng": -77.04
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "urban_design",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Landscape architecture and urban design studio shaping streets, parks, campuses and civic spaces in Australia and the United States.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "TCL (Taylor Cullity Lethlean)",
+  "website": "https://tcl.net.au",
+  "careers_url": null,
+  "evidence_url": "https://tcl.net.au/services",
+  "hq": {
+   "city": "Melbourne",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Melbourne",
+    "country": "AU",
+    "lat": -37.81,
+    "lng": 144.96
+   },
+   {
+    "city": "Adelaide",
+    "country": "AU",
+    "lat": -34.93,
+    "lng": 138.6
+   },
+   {
+    "city": "Sydney",
+    "country": "AU",
+    "lat": -33.87,
+    "lng": 151.21
+   },
+   {
+    "city": "Brisbane",
+    "country": "AU",
+    "lat": -27.47,
+    "lng": 153.03
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "urban_design",
+   "public_space",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Landscape architecture and urban design practice behind major waterfronts, civic squares and city park masterplans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "REALMstudios",
+  "website": "https://www.realmstudios.com",
+  "careers_url": null,
+  "evidence_url": "https://www.realmstudios.com/projects/exchange-innovation-precinct",
+  "hq": {
+   "city": "Melbourne",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Melbourne",
+    "country": "AU",
+    "lat": -37.81,
+    "lng": 144.96
+   },
+   {
+    "city": "Sydney",
+    "country": "AU",
+    "lat": -33.87,
+    "lng": 151.21
+   },
+   {
+    "city": "Perth",
+    "country": "AU",
+    "lat": -31.95,
+    "lng": 115.86
+   },
+   {
+    "city": "Brisbane",
+    "country": "AU",
+    "lat": -27.47,
+    "lng": 153.03
+   },
+   {
+    "city": "Hobart",
+    "country": "AU",
+    "lat": -42.88,
+    "lng": 147.33
+   },
+   {
+    "city": "Adelaide",
+    "country": "AU",
+    "lat": -34.93,
+    "lng": 138.6
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "urban_design",
+   "climate_resilience",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Landscape architects and urban designers working on water-sensitive precincts, green infrastructure and public realm strategies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Jensen PLUS",
+  "website": "https://www.jensenplus.com.au",
+  "careers_url": null,
+  "evidence_url": "https://www.jensenplus.com.au/category/projects/",
+  "hq": {
+   "city": "Adelaide",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Adelaide",
+    "country": "AU",
+    "lat": -34.93,
+    "lng": 138.6
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "landscape_urbanism",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Adelaide studio combining planning, urban design, landscape architecture and social planning for main streets, towns and precincts.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Oxigen",
+  "website": "https://www.oxigen.net.au",
+  "careers_url": null,
+  "evidence_url": "https://www.oxigen.net.au/how-we-work",
+  "hq": {
+   "city": "Adelaide",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Adelaide",
+    "country": "AU",
+    "lat": -34.93,
+    "lng": 138.6
+   },
+   {
+    "city": "Canberra",
+    "country": "AU",
+    "lat": -35.28,
+    "lng": 149.13
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "urban_design",
+   "masterplanning",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Adelaide landscape architecture, urban design and planning studio delivering city streets, river parks and precinct masterplans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "URPS",
+  "website": "https://urps.com.au",
+  "careers_url": "https://urps.com.au/careers/",
+  "evidence_url": "https://urps.com.au/projects/hillier-residential-park-master-plan/",
+  "hq": {
+   "city": "Adelaide",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Adelaide",
+    "country": "AU",
+    "lat": -34.93,
+    "lng": 138.6
+   },
+   {
+    "city": "Melbourne",
+    "country": "AU",
+    "lat": -37.81,
+    "lng": 144.96
+   },
+   {
+    "city": "Perth",
+    "country": "AU",
+    "lat": -31.95,
+    "lng": 115.86
+   },
+   {
+    "city": "Brisbane",
+    "country": "AU",
+    "lat": -27.47,
+    "lng": 153.03
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "participation",
+   "urban_design",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Planning consultancy offering strategy, policy, engagement, design and master plans to councils and state agencies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Holmes Dyer",
+  "website": "https://www.holmesdyer.com.au",
+  "careers_url": null,
+  "evidence_url": "https://www.holmesdyer.com.au/",
+  "hq": {
+   "city": "Adelaide",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Adelaide",
+    "country": "AU",
+    "lat": -34.93,
+    "lng": 138.6
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "development_planning",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Adelaide strategic planning and urban design firm handling code amendments, master plans and development facilitation.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Future Urban",
+  "website": "https://futureurban.com.au",
+  "careers_url": null,
+  "evidence_url": "https://futureurban.com.au/",
+  "hq": {
+   "city": "Adelaide",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Adelaide",
+    "country": "AU",
+    "lat": -34.93,
+    "lng": 138.6
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Adelaide urban planning consultancy guiding development applications, rezonings and planning strategy.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "MasterPlan",
+  "website": "https://masterplan.com.au",
+  "careers_url": null,
+  "evidence_url": "https://masterplan.com.au/project-service/statutory-and-land-use-planning/",
+  "hq": {
+   "city": "Adelaide",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Adelaide",
+    "country": "AU",
+    "lat": -34.93,
+    "lng": 138.6
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Long-standing Adelaide planning and development consultancy covering statutory approvals, land-use planning and community planning.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Taylor Burrell Barnett",
+  "website": "https://tbbplanning.com.au",
+  "careers_url": "https://tbbplanning.com.au/work-with-us/",
+  "evidence_url": "https://tbbplanning.com.au/our-specialism/masterplanning/",
+  "hq": {
+   "city": "Perth",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Perth",
+    "country": "AU",
+    "lat": -31.95,
+    "lng": 115.86
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "planning_policy",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Perth town planning and urban design firm preparing structure plans, masterplans and precinct plans across Western Australia.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "CLE Town Planning + Design",
+  "website": "https://www.cleplan.com.au",
+  "careers_url": "https://www.cleplan.com.au/cle-careers",
+  "evidence_url": "https://www.cleplan.com.au/cle-masterplanning",
+  "hq": {
+   "city": "Perth",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Perth",
+    "country": "AU",
+    "lat": -31.95,
+    "lng": 115.86
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "masterplanning",
+   "planning_policy",
+   "new_districts",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Perth planning and design practice specialising in masterplanned estates, structure plans and subdivision design.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Rowe Group",
+  "website": "https://rowegroup.com.au",
+  "careers_url": null,
+  "evidence_url": "https://rowegroup.com.au/services/town-planning/",
+  "hq": {
+   "city": "Perth",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Perth",
+    "country": "AU",
+    "lat": -31.95,
+    "lng": 115.86
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Western Australian consultancy offering town planning, urban design and project delivery for land development.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "UDLA",
+  "website": "https://www.udla.com.au",
+  "careers_url": "https://www.udla.com.au/careers",
+  "evidence_url": "https://www.udla.com.au/about",
+  "hq": {
+   "city": "Fremantle",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Fremantle",
+    "country": "AU",
+    "lat": -32.06,
+    "lng": 115.75
+   },
+   {
+    "city": "Melbourne",
+    "country": "AU",
+    "lat": -37.81,
+    "lng": 144.96
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "urban_design",
+   "public_space",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Fremantle landscape architecture and urban design studio working with communities and First Nations groups on public places.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Mackay Urbandesign",
+  "website": "https://www.mackayurbandesign.com.au",
+  "careers_url": null,
+  "evidence_url": "https://www.mackayurbandesign.com.au/what-do-we-do/urban-design-and-master-planning",
+  "hq": {
+   "city": "Perth",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Perth",
+    "country": "AU",
+    "lat": -31.95,
+    "lng": 115.86
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "planning_policy"
+  ],
+  "size": "1-10",
+  "languages": [
+   "English"
+  ],
+  "summary": "Boutique Western Australian urban design practice providing master planning, design guidance and design review.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Emerge Associates",
+  "website": "https://www.emergeassociates.com.au",
+  "careers_url": null,
+  "evidence_url": "https://www.emergeassociates.com.au/projects/",
+  "hq": {
+   "city": "Perth",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Perth",
+    "country": "AU",
+    "lat": -31.95,
+    "lng": 115.86
+   },
+   {
+    "city": "Melbourne",
+    "country": "AU",
+    "lat": -37.81,
+    "lng": 144.96
+   },
+   {
+    "city": "Margaret River",
+    "country": "AU",
+    "lat": -33.95,
+    "lng": 115.07
+   },
+   {
+    "city": "Geelong",
+    "country": "AU",
+    "lat": -38.15,
+    "lng": 144.36
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "masterplanning",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Environmental and landscape architecture consultancy contributing placemaking and master planning to new communities.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Allen Jack+Cottier (AJC)",
+  "website": "https://architectsajc.com",
+  "careers_url": "https://architectsajc.com/carla-mamaril-joins-ajc-as-studio-director-urban-design/",
+  "evidence_url": "https://architectsajc.com/carla-mamaril-joins-ajc-as-studio-director-urban-design/",
+  "hq": {
+   "city": "Sydney",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Sydney",
+    "country": "AU",
+    "lat": -33.87,
+    "lng": 151.21
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "housing_neighbourhoods",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Sydney architecture practice with an urban design studio masterplanning urban growth and renewal precincts.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "GroupGSA",
+  "website": "https://groupgsa.com",
+  "careers_url": null,
+  "evidence_url": "https://groupgsa.com/work/kurnell-master-plan",
+  "hq": {
+   "city": "Sydney",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Sydney",
+    "country": "AU",
+    "lat": -33.87,
+    "lng": 151.21
+   },
+   {
+    "city": "Melbourne",
+    "country": "AU",
+    "lat": -37.81,
+    "lng": 144.96
+   },
+   {
+    "city": "Brisbane",
+    "country": "AU",
+    "lat": -27.47,
+    "lng": 153.03
+   },
+   {
+    "city": "Ho Chi Minh City",
+    "country": "VN",
+    "lat": 10.82,
+    "lng": 106.63
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "landscape_urbanism",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Integrated practice offering architecture, urban design and landscape architecture, including town and precinct master plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "GMU (GM Urban Design & Architecture)",
+  "website": "https://gmu.com.au",
+  "careers_url": "https://gmu.com.au/careers/",
+  "evidence_url": "https://gmu.com.au/projects/urban-design/",
+  "hq": {
+   "city": "Sydney",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Sydney",
+    "country": "AU",
+    "lat": -33.87,
+    "lng": 151.21
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "planning_policy",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Sydney urban design specialists producing development control plans, urban design studies and expert design reviews.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "OLSSON Architecture Urban Projects",
+  "website": "https://www.olssonassociates.com.au/",
+  "careers_url": null,
+  "evidence_url": "https://www.olssonassociates.com.au/eastwood-planning-study/",
+  "hq": {
+   "city": "Sydney",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Sydney",
+    "country": "AU",
+    "lat": -33.87,
+    "lng": 151.21
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "planning_policy",
+   "masterplanning"
+  ],
+  "size": "1-10",
+  "languages": [
+   "English"
+  ],
+  "summary": "Surry Hills architecture and urban design firm preparing centre planning studies and built form controls.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Conybeare Morrison (CM+)",
+  "website": "https://cmplus.com.au",
+  "careers_url": null,
+  "evidence_url": "https://cmplus.com.au/projects/",
+  "hq": {
+   "city": "Sydney",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Sydney",
+    "country": "AU",
+    "lat": -33.87,
+    "lng": 151.21
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "public_space",
+   "heritage"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Sydney practice of architects, urban designers and landscape architects active in public domain, infrastructure and precinct planning.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Turf Design Studio",
+  "website": "https://turfdesign.com",
+  "careers_url": null,
+  "evidence_url": "https://turfdesign.com/about",
+  "hq": {
+   "city": "Sydney",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Sydney",
+    "country": "AU",
+    "lat": -33.87,
+    "lng": 151.21
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "urban_design",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Sydney landscape architecture and urban design studio recognised for parks, public domain and urban design awards.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Clouston Associates",
+  "website": "https://clouston.com.au",
+  "careers_url": "https://clouston.com.au/jobs/",
+  "evidence_url": "https://clouston.com.au/projects/",
+  "hq": {
+   "city": "Sydney",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Sydney",
+    "country": "AU",
+    "lat": -33.87,
+    "lng": 151.21
+   },
+   {
+    "city": "Darwin",
+    "country": "AU",
+    "lat": -12.46,
+    "lng": 130.84
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "urban_design",
+   "masterplanning",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Landscape architects, urban designers and landscape planners working on open space, waterways and urban design frameworks.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Arcadia Landscape Architecture",
+  "website": "https://arcadiala.com.au",
+  "careers_url": "https://arcadiala.com.au/careers/",
+  "evidence_url": "https://arcadiala.com.au/projects/master-planning-urban-design/newmarket/",
+  "hq": {
+   "city": "Sydney",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Sydney",
+    "country": "AU",
+    "lat": -33.87,
+    "lng": 151.21
+   },
+   {
+    "city": "Melbourne",
+    "country": "AU",
+    "lat": -37.81,
+    "lng": 144.96
+   },
+   {
+    "city": "Canberra",
+    "country": "AU",
+    "lat": -35.28,
+    "lng": 149.13
+   },
+   {
+    "city": "Brisbane",
+    "country": "AU",
+    "lat": -27.47,
+    "lng": 153.03
+   },
+   {
+    "city": "Sunshine Coast",
+    "country": "AU",
+    "lat": -26.65,
+    "lng": 153.07
+   },
+   {
+    "city": "Gold Coast",
+    "country": "AU",
+    "lat": -28.02,
+    "lng": 153.4
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "urban_design",
+   "masterplanning",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Landscape architecture and urban design practice delivering master planning and public domain projects along Australia's east coast.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Gyde Consulting",
+  "website": "https://www.gyde.com.au",
+  "careers_url": null,
+  "evidence_url": "https://www.gyde.com.au/services/strategic-planning/",
+  "hq": {
+   "city": "Sydney",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Sydney",
+    "country": "AU",
+    "lat": -33.87,
+    "lng": 151.21
+   },
+   {
+    "city": "Newcastle",
+    "country": "AU",
+    "lat": -32.93,
+    "lng": 151.78
+   },
+   {
+    "city": "Canberra",
+    "country": "AU",
+    "lat": -35.28,
+    "lng": 149.13
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "masterplanning",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Planning consultancy providing strategic planning, statutory approvals and design and master planning services.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Mecone",
+  "website": "https://mecone.com.au",
+  "careers_url": "https://mecone.com.au/careers/",
+  "evidence_url": "https://mecone.com.au/services/",
+  "hq": {
+   "city": "Sydney",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Sydney",
+    "country": "AU",
+    "lat": -33.87,
+    "lng": 151.21
+   },
+   {
+    "city": "Melbourne",
+    "country": "AU",
+    "lat": -37.81,
+    "lng": 144.96
+   },
+   {
+    "city": "Brisbane",
+    "country": "AU",
+    "lat": -27.47,
+    "lng": 153.03
+   },
+   {
+    "city": "Newcastle",
+    "country": "AU",
+    "lat": -32.93,
+    "lng": 151.78
+   },
+   {
+    "city": "Parramatta",
+    "country": "AU",
+    "lat": -33.81,
+    "lng": 151.0
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "development_planning",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Urban planning and development advisory firm with urban design, strategic planning and approvals teams.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "E8urban",
+  "website": "https://www.e8urban.com",
+  "careers_url": null,
+  "evidence_url": "https://www.e8urban.com/projects",
+  "hq": {
+   "city": "Sydney",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Sydney",
+    "country": "AU",
+    "lat": -33.87,
+    "lng": 151.21
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "new_districts"
+  ],
+  "size": "1-10",
+  "languages": [
+   "English"
+  ],
+  "summary": "Sydney collective design studio and specialist master planner blending urban design and architecture.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Hill Thalis Architecture + Urban Projects",
+  "website": "https://www.hillthalis.com.au",
+  "careers_url": null,
+  "evidence_url": "https://www.hillthalis.com.au/projects",
+  "hq": {
+   "city": "Sydney",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Sydney",
+    "country": "AU",
+    "lat": -33.87,
+    "lng": 151.21
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "housing_neighbourhoods",
+   "public_space",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Sydney architecture and urban projects practice known for public domain plans, housing and urban frameworks.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "CHROFI",
+  "website": "https://www.chrofi.com",
+  "careers_url": null,
+  "evidence_url": "https://www.chrofi.com/projects?category=Urban",
+  "hq": {
+   "city": "Sydney",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Sydney",
+    "country": "AU",
+    "lat": -33.87,
+    "lng": 151.21
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "public_space",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Sydney architecture studio with an urban project portfolio spanning public spaces, town centres and precinct plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "DKO Architecture",
+  "website": "https://dko.com.au",
+  "careers_url": "https://dko.com.au/careers/",
+  "evidence_url": "https://dko.com.au/",
+  "hq": {
+   "city": "Melbourne",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Melbourne",
+    "country": "AU",
+    "lat": -37.81,
+    "lng": 144.96
+   },
+   {
+    "city": "Sydney",
+    "country": "AU",
+    "lat": -33.87,
+    "lng": 151.21
+   },
+   {
+    "city": "Brisbane",
+    "country": "AU",
+    "lat": -27.47,
+    "lng": 153.03
+   },
+   {
+    "city": "Adelaide",
+    "country": "AU",
+    "lat": -34.93,
+    "lng": 138.6
+   },
+   {
+    "city": "Perth",
+    "country": "AU",
+    "lat": -31.95,
+    "lng": 115.86
+   },
+   {
+    "city": "Auckland",
+    "country": "NZ",
+    "lat": -36.85,
+    "lng": 174.76
+   },
+   {
+    "city": "Ho Chi Minh City",
+    "country": "VN",
+    "lat": 10.82,
+    "lng": 106.63
+   },
+   {
+    "city": "Jakarta",
+    "country": "ID",
+    "lat": -6.21,
+    "lng": 106.85
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "housing_neighbourhoods",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Architecture, interior and urban design firm masterplanning residential communities and mixed-use precincts.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "ClarkeHopkinsClarke",
+  "website": "https://www.chc.com.au",
+  "careers_url": "https://www.chc.com.au/careers",
+  "evidence_url": "https://www.chc.com.au/project/tatu-city-masterplan",
+  "hq": {
+   "city": "Melbourne",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Melbourne",
+    "country": "AU",
+    "lat": -37.81,
+    "lng": 144.96
+   },
+   {
+    "city": "Sydney",
+    "country": "AU",
+    "lat": -33.87,
+    "lng": 151.21
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "new_districts",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Architecture practice with an urban design team masterplanning town centres, new communities and mixed-use precincts.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Denton Corker Marshall",
+  "website": "https://dentoncorkermarshall.com",
+  "careers_url": null,
+  "evidence_url": "https://dentoncorkermarshall.com/experience/masterplanning-urban-design/",
+  "hq": {
+   "city": "Melbourne",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Melbourne",
+    "country": "AU",
+    "lat": -37.81,
+    "lng": 144.96
+   },
+   {
+    "city": "Sydney",
+    "country": "AU",
+    "lat": -33.87,
+    "lng": 151.21
+   },
+   {
+    "city": "London",
+    "country": "GB",
+    "lat": 51.51,
+    "lng": -0.13
+   },
+   {
+    "city": "Manchester",
+    "country": "GB",
+    "lat": 53.48,
+    "lng": -2.24
+   },
+   {
+    "city": "Jakarta",
+    "country": "ID",
+    "lat": -6.21,
+    "lng": 106.85
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Architecture and urban design practice with masterplanning experience from civic precincts to embassies and campuses.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Urban Initiatives (Australia)",
+  "website": "https://www.urbaninitiatives.com.au",
+  "careers_url": null,
+  "evidence_url": "https://www.urbaninitiatives.com.au/projects/urban-design/",
+  "hq": {
+   "city": "Melbourne",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Melbourne",
+    "country": "AU",
+    "lat": -37.81,
+    "lng": 144.96
+   },
+   {
+    "city": "Hobart",
+    "country": "AU",
+    "lat": -42.88,
+    "lng": 147.33
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "urban_design",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Melbourne landscape architecture and urban design studio focused on streetscapes, civic spaces and urban design frameworks.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Niche Planning Studio",
+  "website": "https://nicheplanningstudio.com.au",
+  "careers_url": null,
+  "evidence_url": "https://nicheplanningstudio.com.au/projects-and-services/",
+  "hq": {
+   "city": "Melbourne",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Melbourne",
+    "country": "AU",
+    "lat": -37.81,
+    "lng": 144.96
+   },
+   {
+    "city": "Ballarat",
+    "country": "AU",
+    "lat": -37.56,
+    "lng": 143.85
+   },
+   {
+    "city": "Perth",
+    "country": "AU",
+    "lat": -31.95,
+    "lng": 115.86
+   },
+   {
+    "city": "Hobart",
+    "country": "AU",
+    "lat": -42.88,
+    "lng": 147.33
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "masterplanning",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Planning and urban design consultancy preparing precinct structure plans and masterplans for growth areas.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Taylors",
+  "website": "https://www.taylorsds.com.au",
+  "careers_url": "https://www.taylorsds.com.au/join-our-team.html",
+  "evidence_url": "https://www.taylorsds.com.au/",
+  "hq": {
+   "city": "Melbourne",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Melbourne",
+    "country": "AU",
+    "lat": -37.81,
+    "lng": 144.96
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "development_planning",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Development consultancy whose urban planning and urban design teams shape land development and infrastructure projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Spiire",
+  "website": "https://www.spiire.com.au",
+  "careers_url": "https://www.spiire.com.au/careers/",
+  "evidence_url": "https://www.spiire.com.au/townsville/",
+  "hq": {
+   "city": "Melbourne",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Melbourne",
+    "country": "AU",
+    "lat": -37.81,
+    "lng": 144.96
+   },
+   {
+    "city": "Brisbane",
+    "country": "AU",
+    "lat": -27.47,
+    "lng": 153.03
+   },
+   {
+    "city": "Adelaide",
+    "country": "AU",
+    "lat": -34.93,
+    "lng": 138.6
+   },
+   {
+    "city": "Canberra",
+    "country": "AU",
+    "lat": -35.28,
+    "lng": 149.13
+   },
+   {
+    "city": "Geelong",
+    "country": "AU",
+    "lat": -38.15,
+    "lng": 144.36
+   },
+   {
+    "city": "Ballarat",
+    "country": "AU",
+    "lat": -37.56,
+    "lng": 143.85
+   },
+   {
+    "city": "Bendigo",
+    "country": "AU",
+    "lat": -36.76,
+    "lng": 144.28
+   },
+   {
+    "city": "Shepparton",
+    "country": "AU",
+    "lat": -36.38,
+    "lng": 145.4
+   },
+   {
+    "city": "Albury",
+    "country": "AU",
+    "lat": -36.08,
+    "lng": 146.92
+   },
+   {
+    "city": "Townsville",
+    "country": "AU",
+    "lat": -19.26,
+    "lng": 146.82
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "urban_design",
+   "planning_policy",
+   "landscape_urbanism",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Multidisciplinary consultancy with town planning, urban design and landscape architecture teams serving land development.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Beveridge Williams",
+  "website": "https://beveridgewilliams.com.au",
+  "careers_url": "https://beveridgewilliams.com.au/careers/",
+  "evidence_url": "https://beveridgewilliams.com.au/services/urban-design/",
+  "hq": {
+   "city": "Melbourne",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Melbourne",
+    "country": "AU",
+    "lat": -37.81,
+    "lng": 144.96
+   },
+   {
+    "city": "Ballarat",
+    "country": "AU",
+    "lat": -37.56,
+    "lng": 143.85
+   },
+   {
+    "city": "Geelong",
+    "country": "AU",
+    "lat": -38.15,
+    "lng": 144.36
+   },
+   {
+    "city": "Traralgon",
+    "country": "AU",
+    "lat": -38.2,
+    "lng": 146.54
+   },
+   {
+    "city": "Sydney",
+    "country": "AU",
+    "lat": -33.87,
+    "lng": 151.21
+   },
+   {
+    "city": "Newcastle",
+    "country": "AU",
+    "lat": -32.93,
+    "lng": 151.78
+   },
+   {
+    "city": "Wollongong",
+    "country": "AU",
+    "lat": -34.42,
+    "lng": 150.89
+   },
+   {
+    "city": "Darwin",
+    "country": "AU",
+    "lat": -12.46,
+    "lng": 130.84
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "urban_design",
+   "planning_policy",
+   "new_districts",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Land development consultancy with dedicated urban design and town planning teams for new communities.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "ERA Advisory",
+  "website": "https://www.era-advisory.com.au",
+  "careers_url": null,
+  "evidence_url": "https://www.era-advisory.com.au/projects",
+  "hq": {
+   "city": "Hobart",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Hobart",
+    "country": "AU",
+    "lat": -42.88,
+    "lng": 147.33
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Tasmanian planning and environment consultancy preparing structure plans, approvals and strategic planning studies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Ireneinc Planning & Urban Design",
+  "website": "https://ireneinc.com.au",
+  "careers_url": null,
+  "evidence_url": "https://ireneinc.com.au/our-services/",
+  "hq": {
+   "city": "Hobart",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Hobart",
+    "country": "AU",
+    "lat": -42.88,
+    "lng": 147.33
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Hobart consultancy for statutory planning, strategic planning and urban design.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Purdon Planning",
+  "website": "https://www.purdon.com.au",
+  "careers_url": null,
+  "evidence_url": "https://www.purdon.com.au/urban-planning",
+  "hq": {
+   "city": "Canberra",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Canberra",
+    "country": "AU",
+    "lat": -35.28,
+    "lng": 149.13
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Canberra urban planning and project management firm handling development approvals, master plans and engagement.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Canberra Town Planning",
+  "website": "https://www.canberratownplanning.com.au",
+  "careers_url": null,
+  "evidence_url": "https://www.canberratownplanning.com.au/",
+  "hq": {
+   "city": "Canberra",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Canberra",
+    "country": "AU",
+    "lat": -35.28,
+    "lng": 149.13
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Local town planning consultancy advising on development applications and planning strategy in the ACT.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Spacelab",
+  "website": "https://spacelab.net.au",
+  "careers_url": null,
+  "evidence_url": "https://spacelab.net.au/about/",
+  "hq": {
+   "city": "Canberra",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Canberra",
+    "country": "AU",
+    "lat": -35.28,
+    "lng": 149.13
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "planning_policy",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Canberra studio combining urban design, town planning and landscape architecture.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Saunders Havill Group",
+  "website": "https://www.saundershavill.com",
+  "careers_url": "https://www.saundershavill.com/careers",
+  "evidence_url": "https://www.saundershavill.com/town-planning",
+  "hq": {
+   "city": "Brisbane",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Brisbane",
+    "country": "AU",
+    "lat": -27.47,
+    "lng": 153.03
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "landscape_urbanism",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Brisbane consultancy integrating town planning, urban design, landscape architecture and environmental management for land development.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Urbicus",
+  "website": "https://urbicus.com.au",
+  "careers_url": null,
+  "evidence_url": "https://urbicus.com.au/",
+  "hq": {
+   "city": "Brisbane",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Brisbane",
+    "country": "AU",
+    "lat": -27.47,
+    "lng": 153.03
+   },
+   {
+    "city": "Gold Coast",
+    "country": "AU",
+    "lat": -28.02,
+    "lng": 153.4
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Queensland town planning consultancy partnering with property owners and developers on approvals.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Meridian Urban",
+  "website": "https://www.meridianurban.com",
+  "careers_url": null,
+  "evidence_url": "https://www.meridianurban.com/projects/",
+  "hq": {
+   "city": "Brisbane",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Brisbane",
+    "country": "AU",
+    "lat": -27.47,
+    "lng": 153.03
+   },
+   {
+    "city": "Sydney",
+    "country": "AU",
+    "lat": -33.87,
+    "lng": 151.21
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "climate_resilience",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Planning consultancy specialising in resilience, natural hazard planning and strategic land-use policy.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "StudioSC (formerly Scott Carver)",
+  "website": "https://studiosc.com.au",
+  "careers_url": null,
+  "evidence_url": "https://studiosc.com.au/projects",
+  "hq": {
+   "city": "Sydney",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Sydney",
+    "country": "AU",
+    "lat": -33.87,
+    "lng": 151.21
+   },
+   {
+    "city": "Melbourne",
+    "country": "AU",
+    "lat": -37.81,
+    "lng": 144.96
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Design practice (now StudioSC) spanning architecture, landscape architecture, masterplanning and urban design.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Turner",
+  "website": "https://turnerstudio.com.au",
+  "careers_url": "https://turnerstudio.com.au/studio/?l=6",
+  "evidence_url": "https://turnerstudio.com.au/bradfield-city-centre-masterplan-vision/",
+  "hq": {
+   "city": "Sydney",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Sydney",
+    "country": "AU",
+    "lat": -33.87,
+    "lng": 151.21
+   },
+   {
+    "city": "London",
+    "country": "GB",
+    "lat": 51.51,
+    "lng": -0.13
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "housing_neighbourhoods",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Sydney architecture studio masterplanning urban renewal and new city centres such as Bradfield.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "PTW Architects",
+  "website": "https://www.ptw.com.au",
+  "careers_url": "https://www.ptw.com.au/careers",
+  "evidence_url": "https://www.ptw.com.au/project/walsh-bay-redevelopment-masterplan",
+  "hq": {
+   "city": "Sydney",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Sydney",
+    "country": "AU",
+    "lat": -33.87,
+    "lng": 151.21
+   },
+   {
+    "city": "Hanoi",
+    "country": "VN",
+    "lat": 21.03,
+    "lng": 105.85
+   },
+   {
+    "city": "Beijing",
+    "country": "CN",
+    "lat": 39.9,
+    "lng": 116.41
+   },
+   {
+    "city": "Shanghai",
+    "country": "CN",
+    "lat": 31.23,
+    "lng": 121.47
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Sydney architecture firm with masterplanning work including the Walsh Bay redevelopment and Asian new districts.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "DesignInc",
+  "website": "https://www.designinc.com.au",
+  "careers_url": "https://www.designinc.com.au/careers",
+  "evidence_url": "https://www.designinc.com.au/services/master-planning",
+  "hq": {
+   "city": "Sydney",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Sydney",
+    "country": "AU",
+    "lat": -33.87,
+    "lng": 151.21
+   },
+   {
+    "city": "Melbourne",
+    "country": "AU",
+    "lat": -37.81,
+    "lng": 144.96
+   },
+   {
+    "city": "Brisbane",
+    "country": "AU",
+    "lat": -27.47,
+    "lng": 153.03
+   },
+   {
+    "city": "Adelaide",
+    "country": "AU",
+    "lat": -34.93,
+    "lng": 138.6
+   },
+   {
+    "city": "Darwin",
+    "country": "AU",
+    "lat": -12.46,
+    "lng": 130.84
+   },
+   {
+    "city": "Townsville",
+    "country": "AU",
+    "lat": -19.26,
+    "lng": 146.82
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "mobility"
+  ],
+  "size": "51-200",
+  "languages": [
+   "English"
+  ],
+  "summary": "National design practice offering master planning and urban design for transport, health and education precincts.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "AE Design Partnership",
+  "website": "https://www.aedesignstudio.com.au",
+  "careers_url": null,
+  "evidence_url": "https://www.aedesignstudio.com.au/about-us",
+  "hq": {
+   "city": "Sydney",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Sydney",
+    "country": "AU",
+    "lat": -33.87,
+    "lng": 151.21
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "planning_policy",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "New South Wales urban design and architecture studio producing urban design reports, planning proposals and masterplans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Urbanco",
+  "website": "https://urbanco.com.au",
+  "careers_url": null,
+  "evidence_url": "https://urbanco.com.au/our-services/",
+  "hq": {
+   "city": "Sydney",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Sydney",
+    "country": "AU",
+    "lat": -33.87,
+    "lng": 151.21
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "urban_design",
+   "planning_policy",
+   "masterplanning",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Integrated urban design and planning firm working on residential communities and planning proposals.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Cred Consulting",
+  "website": "https://credconsulting.com.au",
+  "careers_url": null,
+  "evidence_url": "https://credconsulting.com.au/services/",
+  "hq": {
+   "city": "Sydney",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Sydney",
+    "country": "AU",
+    "lat": -33.87,
+    "lng": 151.21
+   },
+   {
+    "city": "Brisbane",
+    "country": "AU",
+    "lat": -27.47,
+    "lng": 153.03
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "participation",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Social planning consultancy preparing community infrastructure, open space and place strategies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Tyrrell Studio",
+  "website": "https://tyrrellstudio.com",
+  "careers_url": null,
+  "evidence_url": "https://tyrrellstudio.com/project/cockatoo-island-masterplan/",
+  "hq": {
+   "city": "Sydney",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Sydney",
+    "country": "AU",
+    "lat": -33.87,
+    "lng": 151.21
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "urban_design",
+   "masterplanning",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Landscape architecture and urban design studio masterplanning parklands, green grids and harbour sites.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Human Habitats",
+  "website": "https://www.humanhabitats.com.au",
+  "careers_url": null,
+  "evidence_url": "https://www.humanhabitats.com.au/hhwp/portfolio/sewells-road-master-plan/",
+  "hq": {
+   "city": "Melbourne",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Melbourne",
+    "country": "AU",
+    "lat": -37.81,
+    "lng": 144.96
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Melbourne town planning and urban design consultancy for development approvals and master plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Millar Merrigan",
+  "website": "https://www.millarmerrigan.com.au",
+  "careers_url": "https://www.millarmerrigan.com.au/careers/",
+  "evidence_url": "https://www.millarmerrigan.com.au/services/urban-design/",
+  "hq": {
+   "city": "Melbourne",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Melbourne",
+    "country": "AU",
+    "lat": -37.81,
+    "lng": 144.96
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "urban_design",
+   "planning_policy",
+   "landscape_urbanism",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Land development consultancy with urban design, town planning and landscape architecture services.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Openwork",
+  "website": "https://openwork.info",
+  "careers_url": null,
+  "evidence_url": "https://openwork.info/profile/",
+  "hq": {
+   "city": "Melbourne",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Melbourne",
+    "country": "AU",
+    "lat": -37.81,
+    "lng": 144.96
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "urban_design",
+   "strategy_research"
+  ],
+  "size": "1-10",
+  "languages": [
+   "English"
+  ],
+  "summary": "Melbourne studio for landscape architecture, urban design and research.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Lyons",
+  "website": "https://www.lyonsarch.com.au",
+  "careers_url": null,
+  "evidence_url": "https://www.lyonsarch.com.au/idea/building-the-city/",
+  "hq": {
+   "city": "Melbourne",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Melbourne",
+    "country": "AU",
+    "lat": -37.81,
+    "lng": 144.96
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Melbourne practice specialising in public architecture and urban design, including campus and precinct masterplans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "LatStudios",
+  "website": "https://www.latstudios.com.au",
+  "careers_url": "https://www.latstudios.com.au/careers",
+  "evidence_url": "https://www.latstudios.com.au/projects",
+  "hq": {
+   "city": "Brisbane",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Brisbane",
+    "country": "AU",
+    "lat": -27.47,
+    "lng": 153.03
+   },
+   {
+    "city": "Melbourne",
+    "country": "AU",
+    "lat": -37.81,
+    "lng": 144.96
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "urban_design",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Landscape architecture, urban design and master planning practice.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Vee Design",
+  "website": "https://veedesign.com.au",
+  "careers_url": null,
+  "evidence_url": "https://veedesign.com.au/what/newrybar-streetscape-master-plan/",
+  "hq": {
+   "city": "Brisbane",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Brisbane",
+    "country": "AU",
+    "lat": -27.47,
+    "lng": 153.03
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "masterplanning",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Brisbane landscape architecture studio delivering streetscape master plans and public realm upgrades.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Warren and Mahoney",
+  "website": "https://wam.studio",
+  "careers_url": "https://wam.studio/careers",
+  "evidence_url": "https://wam.studio/work",
+  "hq": {
+   "city": "Auckland",
+   "country": "NZ"
+  },
+  "offices": [
+   {
+    "city": "Auckland",
+    "country": "NZ",
+    "lat": -36.85,
+    "lng": 174.76
+   },
+   {
+    "city": "Wellington",
+    "country": "NZ",
+    "lat": -41.29,
+    "lng": 174.78
+   },
+   {
+    "city": "Christchurch",
+    "country": "NZ",
+    "lat": -43.53,
+    "lng": 172.64
+   },
+   {
+    "city": "Queenstown",
+    "country": "NZ",
+    "lat": -45.03,
+    "lng": 168.66
+   },
+   {
+    "city": "Tauranga",
+    "country": "NZ",
+    "lat": -37.69,
+    "lng": 176.17
+   },
+   {
+    "city": "Sydney",
+    "country": "AU",
+    "lat": -33.87,
+    "lng": 151.21
+   },
+   {
+    "city": "Melbourne",
+    "country": "AU",
+    "lat": -37.81,
+    "lng": 144.96
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "regeneration_waterfront",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Trans-Tasman practice whose services include urban design and masterplanning for precincts, campuses and city centres.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Athfield Architects",
+  "website": "https://athfieldarchitects.co.nz",
+  "careers_url": "https://athfieldarchitects.co.nz/studio/careers/",
+  "evidence_url": "https://athfieldarchitects.co.nz/projects/urban-design-open-space/",
+  "hq": {
+   "city": "Wellington",
+   "country": "NZ"
+  },
+  "offices": [
+   {
+    "city": "Wellington",
+    "country": "NZ",
+    "lat": -41.29,
+    "lng": 174.78
+   },
+   {
+    "city": "Christchurch",
+    "country": "NZ",
+    "lat": -43.53,
+    "lng": 172.64
+   },
+   {
+    "city": "Auckland",
+    "country": "NZ",
+    "lat": -36.85,
+    "lng": 174.76
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "public_space",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Wellington architecture practice with an urban design and open space portfolio including waterfront and civic projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Studio Pacific Architecture",
+  "website": "https://www.studiopacific.co.nz",
+  "careers_url": "https://www.studiopacific.co.nz/careers",
+  "evidence_url": "https://www.studiopacific.co.nz/about",
+  "hq": {
+   "city": "Wellington",
+   "country": "NZ"
+  },
+  "offices": [
+   {
+    "city": "Wellington",
+    "country": "NZ",
+    "lat": -41.29,
+    "lng": 174.78
+   },
+   {
+    "city": "Auckland",
+    "country": "NZ",
+    "lat": -36.85,
+    "lng": 174.76
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "landscape_urbanism",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Cross-disciplinary architecture, landscape and urban design practice shaping Wellington's waterfront and town centres.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Urbanismplus",
+  "website": "https://www.urbanismplus.com",
+  "careers_url": "https://www.urbanismplus.com/topic/employment/",
+  "evidence_url": "https://www.urbanismplus.com/",
+  "hq": {
+   "city": "Auckland",
+   "country": "NZ"
+  },
+  "offices": [
+   {
+    "city": "Auckland",
+    "country": "NZ",
+    "lat": -36.85,
+    "lng": 174.76
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "planning_policy",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Auckland urban design and planning consultancy running collaborative workshops for town centres, growth strategies and transport-integrated plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Reset Urban Design",
+  "website": "https://reset.co.nz",
+  "careers_url": null,
+  "evidence_url": "https://reset.co.nz/practice",
+  "hq": {
+   "city": "Auckland",
+   "country": "NZ"
+  },
+  "offices": [
+   {
+    "city": "Auckland",
+    "country": "NZ",
+    "lat": -36.85,
+    "lng": 174.76
+   },
+   {
+    "city": "Wānaka",
+    "country": "NZ",
+    "lat": -44.7,
+    "lng": 169.13
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "urban_design",
+   "landscape_urbanism",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Urban design and landscape architecture studio designing streetscapes, town centres and public spaces.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Resilio Studio",
+  "website": "https://resiliostudio.nz",
+  "careers_url": null,
+  "evidence_url": "https://resiliostudio.nz/projects",
+  "hq": {
+   "city": "Auckland",
+   "country": "NZ"
+  },
+  "offices": [
+   {
+    "city": "Auckland",
+    "country": "NZ",
+    "lat": -36.85,
+    "lng": 174.76
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "urban_design",
+   "climate_resilience",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Auckland landscape architecture and urban design studio focused on regenerative, community-led places.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Motu Design",
+  "website": "https://www.motudesign.co.nz",
+  "careers_url": null,
+  "evidence_url": "https://www.motudesign.co.nz/about-us",
+  "hq": {
+   "city": "Auckland",
+   "country": "NZ"
+  },
+  "offices": [
+   {
+    "city": "Auckland",
+    "country": "NZ",
+    "lat": -36.85,
+    "lng": 174.76
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "planning_policy"
+  ],
+  "size": "1-10",
+  "languages": [
+   "English"
+  ],
+  "summary": "Specialist urban design consultancy offering design review, assessments and masterplanning advice.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "McIndoe Urban",
+  "website": "https://www.mcindoeurban.co.nz",
+  "careers_url": null,
+  "evidence_url": "https://www.mcindoeurban.co.nz/about",
+  "hq": {
+   "city": "Wellington",
+   "country": "NZ"
+  },
+  "offices": [
+   {
+    "city": "Wellington",
+    "country": "NZ",
+    "lat": -41.29,
+    "lng": 174.78
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "planning_policy",
+   "masterplanning"
+  ],
+  "size": "1-10",
+  "languages": [
+   "English"
+  ],
+  "summary": "Wellington urban design specialists leading design guides, frameworks and masterplans for towns and cities.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Wraight + Associates",
+  "website": "https://www.waal.co.nz",
+  "careers_url": null,
+  "evidence_url": "https://www.waal.co.nz/public",
+  "hq": {
+   "city": "Wellington",
+   "country": "NZ"
+  },
+  "offices": [
+   {
+    "city": "Wellington",
+    "country": "NZ",
+    "lat": -41.29,
+    "lng": 174.78
+   },
+   {
+    "city": "Auckland",
+    "country": "NZ",
+    "lat": -36.85,
+    "lng": 174.76
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "urban_design",
+   "public_space",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Landscape architecture and urban design studio known for waterfronts and public spaces.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Novo Group",
+  "website": "https://www.novogroup.co.nz",
+  "careers_url": "https://www.novogroup.co.nz/join-our-team/",
+  "evidence_url": "https://www.novogroup.co.nz/urban-design/",
+  "hq": {
+   "city": "Christchurch",
+   "country": "NZ"
+  },
+  "offices": [
+   {
+    "city": "Christchurch",
+    "country": "NZ",
+    "lat": -43.53,
+    "lng": 172.64
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Christchurch consultancy combining planning, traffic engineering and urban design.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "RMM Landscape Architects",
+  "website": "https://rmmla.co.nz",
+  "careers_url": null,
+  "evidence_url": "https://rmmla.co.nz/what-we-do",
+  "hq": {
+   "city": "Christchurch",
+   "country": "NZ"
+  },
+  "offices": [
+   {
+    "city": "Christchurch",
+    "country": "NZ",
+    "lat": -43.53,
+    "lng": 172.64
+   },
+   {
+    "city": "Auckland",
+    "country": "NZ",
+    "lat": -36.85,
+    "lng": 174.76
+   },
+   {
+    "city": "Nelson",
+    "country": "NZ",
+    "lat": -41.27,
+    "lng": 173.28
+   },
+   {
+    "city": "Wānaka",
+    "country": "NZ",
+    "lat": -44.7,
+    "lng": 169.13
+   },
+   {
+    "city": "Dunedin",
+    "country": "NZ",
+    "lat": -45.87,
+    "lng": 170.5
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "urban_design",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Landscape architecture, urban design and landscape planning practice across New Zealand.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "DCM Urban Design",
+  "website": "https://dcmurban.com",
+  "careers_url": null,
+  "evidence_url": "https://dcmurban.com/projects",
+  "hq": {
+   "city": "Christchurch",
+   "country": "NZ"
+  },
+  "offices": [
+   {
+    "city": "Christchurch",
+    "country": "NZ",
+    "lat": -43.53,
+    "lng": 172.64
+   },
+   {
+    "city": "Wānaka",
+    "country": "NZ",
+    "lat": -44.7,
+    "lng": 169.13
+   },
+   {
+    "city": "Wellington",
+    "country": "NZ",
+    "lat": -41.29,
+    "lng": 174.78
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "urban_design",
+   "landscape_urbanism",
+   "masterplanning",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Urban design and landscape architecture studio delivering masterplans, subdivisions and public spaces.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Harrison Grierson",
+  "website": "https://www.harrisongrierson.com",
+  "careers_url": "https://www.harrisongrierson.com/careers/careers",
+  "evidence_url": "https://www.harrisongrierson.com/services/planning",
+  "hq": {
+   "city": "Auckland",
+   "country": "NZ"
+  },
+  "offices": [
+   {
+    "city": "Auckland",
+    "country": "NZ",
+    "lat": -36.85,
+    "lng": 174.76
+   },
+   {
+    "city": "Hamilton",
+    "country": "NZ",
+    "lat": -37.79,
+    "lng": 175.28
+   },
+   {
+    "city": "Tauranga",
+    "country": "NZ",
+    "lat": -37.69,
+    "lng": 176.17
+   },
+   {
+    "city": "Wellington",
+    "country": "NZ",
+    "lat": -41.29,
+    "lng": 174.78
+   },
+   {
+    "city": "Christchurch",
+    "country": "NZ",
+    "lat": -43.53,
+    "lng": 172.64
+   },
+   {
+    "city": "Queenstown",
+    "country": "NZ",
+    "lat": -45.03,
+    "lng": 168.66
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "landscape_urbanism",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Engineering and design consultancy with planning, urban design and landscape architecture teams for land development.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Woods",
+  "website": "https://woods.co.nz",
+  "careers_url": "https://woods.co.nz/careers",
+  "evidence_url": "https://woods.co.nz/planning-and-urban-design",
+  "hq": {
+   "city": "Auckland",
+   "country": "NZ"
+  },
+  "offices": [
+   {
+    "city": "Auckland",
+    "country": "NZ",
+    "lat": -36.85,
+    "lng": 174.76
+   },
+   {
+    "city": "Hamilton",
+    "country": "NZ",
+    "lat": -37.79,
+    "lng": 175.28
+   },
+   {
+    "city": "Tauranga",
+    "country": "NZ",
+    "lat": -37.69,
+    "lng": 176.17
+   },
+   {
+    "city": "Napier",
+    "country": "NZ",
+    "lat": -39.49,
+    "lng": 176.92
+   },
+   {
+    "city": "Christchurch",
+    "country": "NZ",
+    "lat": -43.53,
+    "lng": 172.64
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "new_districts",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Land development consultancy with a planning and urban design team masterplanning new communities.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Construkt",
+  "website": "https://construkt.nz",
+  "careers_url": "https://construkt.nz/careers",
+  "evidence_url": "https://construkt.nz/projects/masterplanning",
+  "hq": {
+   "city": "Auckland",
+   "country": "NZ"
+  },
+  "offices": [
+   {
+    "city": "Auckland",
+    "country": "NZ",
+    "lat": -36.85,
+    "lng": 174.76
+   },
+   {
+    "city": "Hamilton",
+    "country": "NZ",
+    "lat": -37.79,
+    "lng": 175.28
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Auckland architects focused on masterplanning and urban design for housing-led neighbourhoods.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Brewer Davidson",
+  "website": "https://www.brewerdavidson.co.nz",
+  "careers_url": null,
+  "evidence_url": "https://www.brewerdavidson.co.nz/our-work?urban",
+  "hq": {
+   "city": "Auckland",
+   "country": "NZ"
+  },
+  "offices": [
+   {
+    "city": "Auckland",
+    "country": "NZ",
+    "lat": -36.85,
+    "lng": 174.76
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Auckland architecture and urban design practice masterplanning town centres and housing neighbourhoods.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Baxter Design",
+  "website": "https://baxterdesign.co.nz",
+  "careers_url": null,
+  "evidence_url": "https://baxterdesign.co.nz/project-gallery",
+  "hq": {
+   "city": "Queenstown",
+   "country": "NZ"
+  },
+  "offices": [
+   {
+    "city": "Queenstown",
+    "country": "NZ",
+    "lat": -45.03,
+    "lng": 168.66
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "urban_design",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Queenstown landscape architecture, urban design and masterplanning studio.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Urban Edge Planning",
+  "website": "https://www.urbanedgeplanning.co.nz",
+  "careers_url": null,
+  "evidence_url": "https://www.urbanedgeplanning.co.nz/services/landscape-architecture-and-urban-design/",
+  "hq": {
+   "city": "Wellington",
+   "country": "NZ"
+  },
+  "offices": [
+   {
+    "city": "Wellington",
+    "country": "NZ",
+    "lat": -41.29,
+    "lng": 174.78
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Wellington region planning consultancy that also offers landscape architecture and urban design.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Planning Solutions",
+  "website": "https://www.planningsolutions.com.au",
+  "careers_url": null,
+  "evidence_url": "https://www.planningsolutions.com.au/expertise/",
+  "hq": {
+   "city": "Perth",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Perth",
+    "country": "AU",
+    "lat": -31.95,
+    "lng": 115.86
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Perth town planning practice advising on approvals, structure planning and planning strategy.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Urbanista Town Planning",
+  "website": "https://urbanistaplanning.com.au",
+  "careers_url": "https://urbanistaplanning.com.au/service/development-assessment-panel-applications/",
+  "evidence_url": "https://urbanistaplanning.com.au/",
+  "hq": {
+   "city": "Perth",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Perth",
+    "country": "AU",
+    "lat": -31.95,
+    "lng": 115.86
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Perth town planning specialists for development applications and planning advice.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Tonkin Zulaikha Greer",
+  "website": "https://tzg.com.au",
+  "careers_url": null,
+  "evidence_url": "https://tzg.com.au/studio/",
+  "hq": {
+   "city": "Sydney",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Sydney",
+    "country": "AU",
+    "lat": -33.87,
+    "lng": 151.21
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "heritage",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Sydney architecture studio with urban design, public domain and adaptive reuse projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Jackson Teece",
+  "website": "https://jacksonteece.com",
+  "careers_url": "https://jacksonteece.com/careers/",
+  "evidence_url": "https://jacksonteece.com/practice/",
+  "hq": {
+   "city": "Sydney",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Sydney",
+    "country": "AU",
+    "lat": -33.87,
+    "lng": 151.21
+   },
+   {
+    "city": "Brisbane",
+    "country": "AU",
+    "lat": -27.47,
+    "lng": 153.03
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "heritage"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Sydney architecture, urban design and masterplanning practice.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Stewart Architecture",
+  "website": "https://www.stewartarchitecture.com.au",
+  "careers_url": null,
+  "evidence_url": "https://www.stewartarchitecture.com.au/project/green-square-library-and-plaza",
+  "hq": {
+   "city": "Canberra",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Canberra",
+    "country": "AU",
+    "lat": -35.28,
+    "lng": 149.13
+   },
+   {
+    "city": "Sydney",
+    "country": "AU",
+    "lat": -33.87,
+    "lng": 151.21
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Canberra and Sydney practice working across architecture, urban design and civic plazas.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Tzannes",
+  "website": "https://tzannes.com.au",
+  "careers_url": null,
+  "evidence_url": "https://tzannes.com.au/places/?category=urban-design",
+  "hq": {
+   "city": "Sydney",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Sydney",
+    "country": "AU",
+    "lat": -33.87,
+    "lng": 151.21
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Sydney architecture practice with an urban design portfolio of precinct plans and renewal sites.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Kennedy Associates Architects",
+  "website": "https://kennedyassociates.com.au",
+  "careers_url": null,
+  "evidence_url": "https://kennedyassociates.com.au/",
+  "hq": {
+   "city": "Sydney",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Sydney",
+    "country": "AU",
+    "lat": -33.87,
+    "lng": 151.21
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "planning_policy"
+  ],
+  "size": "1-10",
+  "languages": [
+   "English"
+  ],
+  "summary": "Architecture and urban design firm providing design review and urban design advice.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Atlas Urban",
+  "website": "https://www.atlasurban.com",
+  "careers_url": null,
+  "evidence_url": "https://www.atlasurban.com/masterplanning",
+  "hq": {
+   "city": "Sydney",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Sydney",
+    "country": "AU",
+    "lat": -33.87,
+    "lng": 151.21
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Urban design studio offering masterplanning, urban design and design advisory services.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "JOC Consulting",
+  "website": "https://www.jocconsulting.com.au",
+  "careers_url": null,
+  "evidence_url": "https://www.jocconsulting.com.au/planning-strategy/",
+  "hq": {
+   "city": "Sydney",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Sydney",
+    "country": "AU",
+    "lat": -33.87,
+    "lng": 151.21
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "participation",
+   "planning_policy",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Community engagement and urban planning consultancy preparing place strategies and social plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "GLN Planning",
+  "website": "https://glnplanning.com.au",
+  "careers_url": null,
+  "evidence_url": "https://glnplanning.com.au/services/",
+  "hq": {
+   "city": "Sydney",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Sydney",
+    "country": "AU",
+    "lat": -33.87,
+    "lng": 151.21
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Sydney town planning consultancy covering strategic planning, approvals and infrastructure contributions.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Bennett and Trimble",
+  "website": "https://bennettandtrimble.com",
+  "careers_url": null,
+  "evidence_url": "https://bennettandtrimble.com/category/04-urbanism/",
+  "hq": {
+   "city": "Sydney",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Sydney",
+    "country": "AU",
+    "lat": -33.87,
+    "lng": 151.21
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "public_space",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Sydney architecture studio with an urbanism portfolio of masterplans and public domain projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Fender Katsalidis",
+  "website": "https://fkaustralia.com",
+  "careers_url": "https://fkaustralia.com/work-with-us/",
+  "evidence_url": "https://fkaustralia.com/projects/",
+  "hq": {
+   "city": "Melbourne",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Melbourne",
+    "country": "AU",
+    "lat": -37.81,
+    "lng": 144.96
+   },
+   {
+    "city": "Sydney",
+    "country": "AU",
+    "lat": -33.87,
+    "lng": 151.21
+   },
+   {
+    "city": "Brisbane",
+    "country": "AU",
+    "lat": -27.47,
+    "lng": 153.03
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Architecture practice with masterplanning work on large mixed-use and waterfront precincts.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Jackson Clements Burrows",
+  "website": "https://jcba.com.au",
+  "careers_url": "https://jcba.com.au/employment",
+  "evidence_url": "https://jcba.com.au/projects?project=master-planning",
+  "hq": {
+   "city": "Melbourne",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Melbourne",
+    "country": "AU",
+    "lat": -37.81,
+    "lng": 144.96
+   },
+   {
+    "city": "Brisbane",
+    "country": "AU",
+    "lat": -27.47,
+    "lng": 153.03
+   },
+   {
+    "city": "Adelaide",
+    "country": "AU",
+    "lat": -34.93,
+    "lng": 138.6
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Architecture, interior and urban design practice with a master planning portfolio.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Bird de la Coeur",
+  "website": "https://www.birddelacoeur.com.au",
+  "careers_url": null,
+  "evidence_url": "https://birddelacoeur.com.au/projects/list/category/masterplanning",
+  "hq": {
+   "city": "Melbourne",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Melbourne",
+    "country": "AU",
+    "lat": -37.81,
+    "lng": 144.96
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "housing_neighbourhoods",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Melbourne architects with masterplanning work on housing renewal and mixed communities.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "bureau^proberts",
+  "website": "https://bureauproberts.com.au",
+  "careers_url": "https://bureauproberts.com.au/join-our-team/",
+  "evidence_url": "https://bureauproberts.com.au/projects/",
+  "hq": {
+   "city": "Brisbane",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Brisbane",
+    "country": "AU",
+    "lat": -27.47,
+    "lng": 153.03
+   },
+   {
+    "city": "Sydney",
+    "country": "AU",
+    "lat": -33.87,
+    "lng": 151.21
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Brisbane architecture studio whose projects include urban design and precinct masterplans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "ThomsonAdsett",
+  "website": "https://thomsonadsett.com",
+  "careers_url": "https://thomsonadsett.com/careers/",
+  "evidence_url": "https://thomsonadsett.com/solution/masterplanning/",
+  "hq": {
+   "city": "Brisbane",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Brisbane",
+    "country": "AU",
+    "lat": -27.47,
+    "lng": 153.03
+   },
+   {
+    "city": "Sydney",
+    "country": "AU",
+    "lat": -33.87,
+    "lng": 151.21
+   },
+   {
+    "city": "Melbourne",
+    "country": "AU",
+    "lat": -37.81,
+    "lng": 144.96
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Architecture practice offering masterplanning for seniors living, education and community precincts.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "JFP Urban Consultants",
+  "website": "https://www.jfp.com.au",
+  "careers_url": "https://www.jfp.com.au/2026/11/join-our-team/",
+  "evidence_url": "https://www.jfp.com.au/services/town-planning/",
+  "hq": {
+   "city": "Brisbane",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Brisbane",
+    "country": "AU",
+    "lat": -27.47,
+    "lng": 153.03
+   },
+   {
+    "city": "Sunshine Coast",
+    "country": "AU",
+    "lat": -26.65,
+    "lng": 153.07
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "masterplanning",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Queensland consultancy for planning, urban design, master planning and surveying.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Mewing Planning Consultants",
+  "website": "https://www.mewing.com.au",
+  "careers_url": null,
+  "evidence_url": "https://www.mewing.com.au/services",
+  "hq": {
+   "city": "Brisbane",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Brisbane",
+    "country": "AU",
+    "lat": -27.47,
+    "lng": 153.03
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Brisbane town planning consultancy for development approvals and strategy.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Urban Strategies Pty Ltd (Australia)",
+  "website": "https://www.urbanstrategies.com.au",
+  "careers_url": null,
+  "evidence_url": "https://www.urbanstrategies.com.au/services/",
+  "hq": {
+   "city": "Brisbane",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Brisbane",
+    "country": "AU",
+    "lat": -27.47,
+    "lng": 153.03
+   },
+   {
+    "city": "Gold Coast",
+    "country": "AU",
+    "lat": -28.02,
+    "lng": 153.4
+   },
+   {
+    "city": "Sydney",
+    "country": "AU",
+    "lat": -33.87,
+    "lng": 151.21
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Development consultants providing town planning and urban design services.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Planit Consulting",
+  "website": "https://planitconsulting.com.au",
+  "careers_url": "https://planitconsulting.com.au/careers/",
+  "evidence_url": "https://planitconsulting.com.au/services/town-planning/",
+  "hq": {
+   "city": "Gold Coast",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Gold Coast",
+    "country": "AU",
+    "lat": -28.02,
+    "lng": 153.4
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Town planning, engineering, landscape and design consultancy serving the Gold Coast and northern New South Wales.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Zone Planning Group",
+  "website": "https://zoneplanning.com.au",
+  "careers_url": "https://zoneplanning.com.au/careers/",
+  "evidence_url": "https://zoneplanning.com.au/services/",
+  "hq": {
+   "city": "Gold Coast",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Gold Coast",
+    "country": "AU",
+    "lat": -28.02,
+    "lng": 153.4
+   },
+   {
+    "city": "Sydney",
+    "country": "AU",
+    "lat": -33.87,
+    "lng": 151.21
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Town planning consultants handling development applications and planning strategy.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Project Urban",
+  "website": "https://www.projecturban.com.au",
+  "careers_url": null,
+  "evidence_url": "https://www.projecturban.com.au/urban-services/",
+  "hq": {
+   "city": "Sunshine Coast",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Sunshine Coast",
+    "country": "AU",
+    "lat": -26.65,
+    "lng": 153.07
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Urban planning and development consultancy working across Queensland and New South Wales.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Moir Studio",
+  "website": "https://moirstudio.com.au",
+  "careers_url": null,
+  "evidence_url": "https://moirstudio.com.au/what-we-do/",
+  "hq": {
+   "city": "Newcastle",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Newcastle",
+    "country": "AU",
+    "lat": -32.93,
+    "lng": 151.78
+   },
+   {
+    "city": "Sydney",
+    "country": "AU",
+    "lat": -33.87,
+    "lng": 151.21
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "urban_design",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Landscape architecture and urban design studio (Moir Studio) working on public domain and visual assessment.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "ADW Johnson",
+  "website": "https://www.adwjohnson.com.au",
+  "careers_url": "https://www.adwjohnson.com.au/employment-developments/",
+  "evidence_url": "https://www.adwjohnson.com.au/town-planning/",
+  "hq": {
+   "city": "Central Coast",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Central Coast",
+    "country": "AU",
+    "lat": -33.43,
+    "lng": 151.34
+   },
+   {
+    "city": "Sydney",
+    "country": "AU",
+    "lat": -33.87,
+    "lng": 151.21
+   },
+   {
+    "city": "Newcastle",
+    "country": "AU",
+    "lat": -32.93,
+    "lng": 151.78
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "new_districts",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Development consultancy with town planning, urban design and landscape architecture teams.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Redbox Design Group",
+  "website": "https://redboxdesigngroup.com.au",
+  "careers_url": "https://redboxdesigngroup.com.au/careers/",
+  "evidence_url": "https://redboxdesigngroup.com.au/sectors/streets-town-centres/",
+  "hq": {
+   "city": "Canberra",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Canberra",
+    "country": "AU",
+    "lat": -35.28,
+    "lng": 149.13
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "urban_design",
+   "masterplanning",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Canberra landscape architecture, urban design and masterplanning studio for streets, town centres and estates.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Inspiring Place",
+  "website": "https://www.inspiringplace.com.au",
+  "careers_url": null,
+  "evidence_url": "https://www.inspiringplace.com.au/landscape-architecture",
+  "hq": {
+   "city": "Hobart",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Hobart",
+    "country": "AU",
+    "lat": -42.88,
+    "lng": 147.33
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "planning_policy",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Hobart landscape architecture, planning and recreation consultancy.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Playstreet",
+  "website": "https://playstreet.com.au",
+  "careers_url": null,
+  "evidence_url": "https://playstreet.com.au/project-category/master-planning/",
+  "hq": {
+   "city": "Hobart",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Hobart",
+    "country": "AU",
+    "lat": -42.88,
+    "lng": 147.33
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "masterplanning",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Hobart landscape architecture and urban design studio with master planning for civic landscapes.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Ekistics",
+  "website": "https://ekistics.com.au",
+  "careers_url": null,
+  "evidence_url": "https://ekistics.com.au/services/",
+  "hq": {
+   "city": "Adelaide",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Adelaide",
+    "country": "AU",
+    "lat": -34.93,
+    "lng": 138.6
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Adelaide planning and design consultancy offering statutory planning, strategy and urban design.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Intermethod",
+  "website": "https://intermethod.com.au",
+  "careers_url": null,
+  "evidence_url": "https://intermethod.com.au/expertise-and-projects/urban-and-regional-planning/",
+  "hq": {
+   "city": "Adelaide",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Adelaide",
+    "country": "AU",
+    "lat": -34.93,
+    "lng": 138.6
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "mobility",
+   "participation",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Adelaide consultancy for urban and regional planning, transport planning, street design and engagement.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "WAX Design",
+  "website": "https://waxdesign.com.au",
+  "careers_url": "https://waxdesign.com.au/join-our-mailing-list/",
+  "evidence_url": "https://waxdesign.com.au/projects/streaky-bay-township-master-plans/",
+  "hq": {
+   "city": "Adelaide",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Adelaide",
+    "country": "AU",
+    "lat": -34.93,
+    "lng": 138.6
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "urban_design",
+   "masterplanning",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Adelaide landscape architecture and urban design studio preparing township master plans and public spaces.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "City Collective",
+  "website": "https://citycollective.com.au",
+  "careers_url": "https://citycollective.com.au/join-city-chats/",
+  "evidence_url": "https://citycollective.com.au/",
+  "hq": {
+   "city": "Adelaide",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Adelaide",
+    "country": "AU",
+    "lat": -34.93,
+    "lng": 138.6
+   },
+   {
+    "city": "Melbourne",
+    "country": "AU",
+    "lat": -37.81,
+    "lng": 144.96
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "regeneration_waterfront",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Design practice offering urban design and city planning alongside architecture and landscape architecture.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "JPE Design Studio",
+  "website": "https://www.jpe.com.au",
+  "careers_url": null,
+  "evidence_url": "https://www.jpe.com.au/studio/expertise/urban-design/",
+  "hq": {
+   "city": "Adelaide",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Adelaide",
+    "country": "AU",
+    "lat": -34.93,
+    "lng": 138.6
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "landscape_urbanism",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Adelaide studio integrating architecture, landscape architecture, interior design and urban design.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Harley Dykstra",
+  "website": "https://www.harleydykstra.com.au",
+  "careers_url": "https://www.harleydykstra.com.au/careers",
+  "evidence_url": "https://www.harleydykstra.com.au/town-planning",
+  "hq": {
+   "city": "Perth",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Perth",
+    "country": "AU",
+    "lat": -31.95,
+    "lng": 115.86
+   },
+   {
+    "city": "Bunbury",
+    "country": "AU",
+    "lat": -33.33,
+    "lng": 115.64
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Western Australian town planning and surveying consultancy for land development.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Burgess Design Group",
+  "website": "https://bdgplanning.com.au",
+  "careers_url": null,
+  "evidence_url": "https://bdgplanning.com.au/about-us/our-team/",
+  "hq": {
+   "city": "Perth",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Perth",
+    "country": "AU",
+    "lat": -31.95,
+    "lng": 115.86
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "new_districts",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Perth town planning and urban design consultancy for structure plans and subdivisions.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Allerding & Associates",
+  "website": "https://www.allerdingassoc.com",
+  "careers_url": null,
+  "evidence_url": "https://www.allerdingassoc.com/about.html",
+  "hq": {
+   "city": "Perth",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Perth",
+    "country": "AU",
+    "lat": -31.95,
+    "lng": 115.86
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Perth town planning consultancy for strategic and statutory planning advice.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "EPCAD",
+  "website": "https://epcad.com.au",
+  "careers_url": null,
+  "evidence_url": "https://epcad.com.au/who-we-are/",
+  "hq": {
+   "city": "Perth",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Perth",
+    "country": "AU",
+    "lat": -31.95,
+    "lng": 115.86
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "urban_design",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Perth landscape architecture and urban design consultancy.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Site Office",
+  "website": "https://www.siteoffice.com.au",
+  "careers_url": null,
+  "evidence_url": "https://www.siteoffice.com.au/",
+  "hq": {
+   "city": "Melbourne",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Melbourne",
+    "country": "AU",
+    "lat": -37.81,
+    "lng": 144.96
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "urban_design",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Melbourne landscape architecture and urban design studio for public places and community precincts.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Outlines Landscape Architecture",
+  "website": "https://www.outlinesla.com.au",
+  "careers_url": null,
+  "evidence_url": "https://www.outlinesla.com.au/services/",
+  "hq": {
+   "city": "Melbourne",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Melbourne",
+    "country": "AU",
+    "lat": -37.81,
+    "lng": 144.96
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "urban_design",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Melbourne studio connecting landscape architecture and urban design from city to local scale.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "KLM Spatial",
+  "website": "https://klms.com.au",
+  "careers_url": "https://klms.com.au/careers/",
+  "evidence_url": "https://klms.com.au/town-planning/",
+  "hq": {
+   "city": "Melbourne",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Melbourne",
+    "country": "AU",
+    "lat": -37.81,
+    "lng": 144.96
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Melbourne land development consultancy with town planning and urban design services.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Victorian Planning Authority",
+  "website": "https://vpa.vic.gov.au",
+  "careers_url": null,
+  "evidence_url": "https://vpa.vic.gov.au/about/vpa-leadership-team/",
+  "hq": {
+   "city": "Melbourne",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Melbourne",
+    "country": "AU",
+    "lat": -37.81,
+    "lng": 144.96
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "new_districts",
+   "masterplanning",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "State agency preparing precinct structure plans and frameworks for growth areas and urban renewal in Victoria.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "i2C Architects",
+  "website": "https://i2c.com.au",
+  "careers_url": "https://i2c.com.au/careers-i2c/",
+  "evidence_url": "https://i2c.com.au/projects/eastern-creek-masterplan/",
+  "hq": {
+   "city": "Melbourne",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Melbourne",
+    "country": "AU",
+    "lat": -37.81,
+    "lng": 144.96
+   },
+   {
+    "city": "Sydney",
+    "country": "AU",
+    "lat": -33.87,
+    "lng": 151.21
+   },
+   {
+    "city": "Perth",
+    "country": "AU",
+    "lat": -31.95,
+    "lng": 115.86
+   },
+   {
+    "city": "Brisbane",
+    "country": "AU",
+    "lat": -27.47,
+    "lng": 153.03
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Architecture firm masterplanning retail-led town centres and mixed-use precincts.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "NMBW Architecture Studio",
+  "website": "https://www.nmbw.com.au",
+  "careers_url": "https://www.nmbw.com.au/archive/infill-opportunities",
+  "evidence_url": "https://www.nmbw.com.au/profile",
+  "hq": {
+   "city": "Melbourne",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Melbourne",
+    "country": "AU",
+    "lat": -37.81,
+    "lng": 144.96
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "strategy_research",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Melbourne studio working on urban and landscape environments, infill housing research and public projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Village Well",
+  "website": "https://www.villagewell.org",
+  "careers_url": null,
+  "evidence_url": "https://www.villagewell.org/projects/rmit-masterplan",
+  "hq": {
+   "city": "Melbourne",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Melbourne",
+    "country": "AU",
+    "lat": -37.81,
+    "lng": 144.96
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "participation",
+   "public_space",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Melbourne placemaking consultancy shaping place visions and activation strategies for precincts and masterplans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Fieldwork",
+  "website": "https://fieldwork.au",
+  "careers_url": "https://fieldwork.au/careers/",
+  "evidence_url": "https://fieldwork.au/services/",
+  "hq": {
+   "city": "Melbourne",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Melbourne",
+    "country": "AU",
+    "lat": -37.81,
+    "lng": 144.96
+   },
+   {
+    "city": "Adelaide",
+    "country": "AU",
+    "lat": -34.93,
+    "lng": 138.6
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Architecture and urban design practice focused on housing, precincts and circular neighbourhoods.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Lovell Chen",
+  "website": "https://www.lovellchen.com.au",
+  "careers_url": "https://www.lovellchen.com.au/practice/careers",
+  "evidence_url": "https://www.lovellchen.com.au/expertise/masterplanning-placemaking",
+  "hq": {
+   "city": "Melbourne",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Melbourne",
+    "country": "AU",
+    "lat": -37.81,
+    "lng": 144.96
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "heritage",
+   "masterplanning",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Architecture and heritage practice with masterplanning and placemaking expertise for historic precincts.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Ignite Architects",
+  "website": "https://www.ignitearchitects.com",
+  "careers_url": "https://www.ignitearchitects.com/careers",
+  "evidence_url": "https://www.ignitearchitects.com/service/master-planning",
+  "hq": {
+   "city": "Auckland",
+   "country": "NZ"
+  },
+  "offices": [
+   {
+    "city": "Auckland",
+    "country": "NZ",
+    "lat": -36.85,
+    "lng": 174.76
+   },
+   {
+    "city": "Christchurch",
+    "country": "NZ",
+    "lat": -43.53,
+    "lng": 172.64
+   },
+   {
+    "city": "Tauranga",
+    "country": "NZ",
+    "lat": -37.69,
+    "lng": 176.17
+   },
+   {
+    "city": "Wellington",
+    "country": "NZ",
+    "lat": -41.29,
+    "lng": 174.78
+   },
+   {
+    "city": "Queenstown",
+    "country": "NZ",
+    "lat": -45.03,
+    "lng": 168.66
+   },
+   {
+    "city": "Sydney",
+    "country": "AU",
+    "lat": -33.87,
+    "lng": 151.21
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "New Zealand architecture practice offering master planning for retail, mixed-use and town centre projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Cheshire Architects",
+  "website": "https://www.cheshirearchitects.com",
+  "careers_url": null,
+  "evidence_url": "https://www.cheshirearchitects.com/work/masterplanning-development",
+  "hq": {
+   "city": "Auckland",
+   "country": "NZ"
+  },
+  "offices": [
+   {
+    "city": "Auckland",
+    "country": "NZ",
+    "lat": -36.85,
+    "lng": 174.76
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Auckland studio known for masterplanning and development of the Britomart precinct.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Chow:Hill",
+  "website": "https://www.chowhill.co.nz",
+  "careers_url": null,
+  "evidence_url": "https://www.chowhill.co.nz/projects",
+  "hq": {
+   "city": "Hamilton",
+   "country": "NZ"
+  },
+  "offices": [
+   {
+    "city": "Hamilton",
+    "country": "NZ",
+    "lat": -37.79,
+    "lng": 175.28
+   },
+   {
+    "city": "Auckland",
+    "country": "NZ",
+    "lat": -36.85,
+    "lng": 174.76
+   },
+   {
+    "city": "Christchurch",
+    "country": "NZ",
+    "lat": -43.53,
+    "lng": 172.64
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Architecture, urban design and landscape architecture practice.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Eliot Sinclair",
+  "website": "https://www.eliotsinclair.co.nz",
+  "careers_url": "https://www.eliotsinclair.co.nz/careers-3",
+  "evidence_url": "https://www.eliotsinclair.co.nz/our-locations/queenstown",
+  "hq": {
+   "city": "Christchurch",
+   "country": "NZ"
+  },
+  "offices": [
+   {
+    "city": "Christchurch",
+    "country": "NZ",
+    "lat": -43.53,
+    "lng": 172.64
+   },
+   {
+    "city": "Nelson",
+    "country": "NZ",
+    "lat": -41.27,
+    "lng": 173.28
+   },
+   {
+    "city": "Wānaka",
+    "country": "NZ",
+    "lat": -44.7,
+    "lng": 169.13
+   },
+   {
+    "city": "Queenstown",
+    "country": "NZ",
+    "lat": -45.03,
+    "lng": 168.66
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "urban_design",
+   "landscape_urbanism",
+   "planning_policy",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "South Island consultancy with urban design, landscape and planning teams for land development.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Planz Consultants",
+  "website": "https://planzconsultants.co.nz",
+  "careers_url": "https://planzconsultants.co.nz/careers/",
+  "evidence_url": "https://planzconsultants.co.nz/",
+  "hq": {
+   "city": "Christchurch",
+   "country": "NZ"
+  },
+  "offices": [
+   {
+    "city": "Christchurch",
+    "country": "NZ",
+    "lat": -43.53,
+    "lng": 172.64
+   },
+   {
+    "city": "Dunedin",
+    "country": "NZ",
+    "lat": -45.87,
+    "lng": 170.5
+   },
+   {
+    "city": "Nelson",
+    "country": "NZ",
+    "lat": -41.27,
+    "lng": 173.28
+   },
+   {
+    "city": "Whangārei",
+    "country": "NZ",
+    "lat": -35.73,
+    "lng": 174.32
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Planning consultancy for resource consents, policy development and plan changes.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Town Planning Group",
+  "website": "https://www.townplanning.co.nz",
+  "careers_url": "https://www.townplanning.co.nz/jobs/",
+  "evidence_url": "https://www.townplanning.co.nz/projects/",
+  "hq": {
+   "city": "Christchurch",
+   "country": "NZ"
+  },
+  "offices": [
+   {
+    "city": "Christchurch",
+    "country": "NZ",
+    "lat": -43.53,
+    "lng": 172.64
+   },
+   {
+    "city": "Queenstown",
+    "country": "NZ",
+    "lat": -45.03,
+    "lng": 168.66
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Resource management and town planning consultancy.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "The Urban Advisory",
+  "website": "https://www.theurbanadvisory.com",
+  "careers_url": null,
+  "evidence_url": "https://www.theurbanadvisory.com/project-experience",
+  "hq": {
+   "city": "Auckland",
+   "country": "NZ"
+  },
+  "offices": [
+   {
+    "city": "Auckland",
+    "country": "NZ",
+    "lat": -36.85,
+    "lng": 174.76
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "strategy_research",
+   "planning_policy",
+   "housing_neighbourhoods",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Urban strategy consultancy advising on housing, neighbourhood regeneration and city-making governance.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Matakohe Architecture + Urbanism",
+  "website": "https://www.matakohe.co.nz",
+  "careers_url": "https://www.matakohe.co.nz/work-with-us",
+  "evidence_url": "https://www.matakohe.co.nz/our-work",
+  "hq": {
+   "city": "Whangārei",
+   "country": "NZ"
+  },
+  "offices": [
+   {
+    "city": "Whangārei",
+    "country": "NZ",
+    "lat": -35.73,
+    "lng": 174.32
+   },
+   {
+    "city": "Auckland",
+    "country": "NZ",
+    "lat": -36.85,
+    "lng": 174.76
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Kaupapa Māori architecture and urbanism studio designing community masterplans and public places.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Glasson Huxtable",
+  "website": "https://www.ghla.co.nz",
+  "careers_url": null,
+  "evidence_url": "https://www.ghla.co.nz/masterplanning-urban-design",
+  "hq": {
+   "city": "Christchurch",
+   "country": "NZ"
+  },
+  "offices": [
+   {
+    "city": "Christchurch",
+    "country": "NZ",
+    "lat": -43.53,
+    "lng": 172.64
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "masterplanning",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Christchurch landscape architects offering masterplanning and urban design.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Morphogenesis",
+  "website": "https://www.morphogenesis.org",
+  "careers_url": "https://www.morphogenesis.org/careers/",
+  "evidence_url": "https://www.morphogenesis.org/m-master-planning/",
+  "hq": {
+   "city": "New Delhi",
+   "country": "IN"
+  },
+  "offices": [
+   {
+    "city": "New Delhi",
+    "country": "IN",
+    "lat": 28.61,
+    "lng": 77.21
+   },
+   {
+    "city": "Mumbai",
+    "country": "IN",
+    "lat": 19.08,
+    "lng": 72.88
+   },
+   {
+    "city": "Bengaluru",
+    "country": "IN",
+    "lat": 12.97,
+    "lng": 77.59
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "climate_resilience",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Hindi"
+  ],
+  "summary": "Leading Indian architecture practice with a master planning studio for townships, campuses and sustainable urban districts.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "PK Das & Associates",
+  "website": "https://pkdas.com",
+  "careers_url": "https://pkdas.com/careers.php",
+  "evidence_url": "https://pkdas.com/profile.php",
+  "hq": {
+   "city": "Mumbai",
+   "country": "IN"
+  },
+  "offices": [
+   {
+    "city": "Mumbai",
+    "country": "IN",
+    "lat": 19.08,
+    "lng": 72.88
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "public_space",
+   "regeneration_waterfront",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Hindi"
+  ],
+  "summary": "Mumbai architects and urban designers behind waterfront promenades, open space plans and slum rehabilitation.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Urban Design Research Institute (UDRI)",
+  "website": "https://udri.org",
+  "careers_url": "https://udri.org/careers/",
+  "evidence_url": "https://udri.org/about-us/",
+  "hq": {
+   "city": "Mumbai",
+   "country": "IN"
+  },
+  "offices": [
+   {
+    "city": "Mumbai",
+    "country": "IN",
+    "lat": 19.08,
+    "lng": 72.88
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research",
+   "planning_policy",
+   "heritage",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Hindi"
+  ],
+  "summary": "Mumbai non-profit researching and advocating on urban design, development plans and conservation.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "SNK Somaya Sampat",
+  "website": "https://www.snkindia.com",
+  "careers_url": null,
+  "evidence_url": "https://www.snkindia.com/",
+  "hq": {
+   "city": "Mumbai",
+   "country": "IN"
+  },
+  "offices": [
+   {
+    "city": "Mumbai",
+    "country": "IN",
+    "lat": 19.08,
+    "lng": 72.88
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "heritage",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Hindi"
+  ],
+  "summary": "Mumbai practice (Somaya Sampat) for architecture, planning, conservation and urban design.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Edifice Consultants",
+  "website": "https://www.edifice.co.in",
+  "careers_url": "https://www.edifice.co.in/Careers",
+  "evidence_url": "https://www.edifice.co.in/Category/Urban-Design",
+  "hq": {
+   "city": "Mumbai",
+   "country": "IN"
+  },
+  "offices": [
+   {
+    "city": "Mumbai",
+    "country": "IN",
+    "lat": 19.08,
+    "lng": 72.88
+   },
+   {
+    "city": "Bengaluru",
+    "country": "IN",
+    "lat": 12.97,
+    "lng": 77.59
+   },
+   {
+    "city": "New Delhi",
+    "country": "IN",
+    "lat": 28.61,
+    "lng": 77.21
+   },
+   {
+    "city": "Chennai",
+    "country": "IN",
+    "lat": 13.08,
+    "lng": 80.27
+   },
+   {
+    "city": "Hyderabad",
+    "country": "IN",
+    "lat": 17.39,
+    "lng": 78.49
+   },
+   {
+    "city": "Kolkata",
+    "country": "IN",
+    "lat": 22.57,
+    "lng": 88.36
+   },
+   {
+    "city": "Pune",
+    "country": "IN",
+    "lat": 18.52,
+    "lng": 73.86
+   },
+   {
+    "city": "Kochi",
+    "country": "IN",
+    "lat": 9.93,
+    "lng": 76.27
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "new_districts"
+  ],
+  "size": "201-1000",
+  "languages": [
+   "English",
+   "Hindi"
+  ],
+  "summary": "Large Indian architecture firm with an urban design team for townships, campuses and mixed-use masterplans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "IMK Architects",
+  "website": "https://imkarchitects.com",
+  "careers_url": null,
+  "evidence_url": "https://imkarchitects.com/urban-planning.php",
+  "hq": {
+   "city": "Mumbai",
+   "country": "IN"
+  },
+  "offices": [
+   {
+    "city": "Mumbai",
+    "country": "IN",
+    "lat": 19.08,
+    "lng": 72.88
+   },
+   {
+    "city": "Bengaluru",
+    "country": "IN",
+    "lat": 12.97,
+    "lng": 77.59
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Hindi"
+  ],
+  "summary": "Mumbai architecture practice offering urban planning and master planning for townships and institutional campuses.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "urbz",
+  "website": "https://urbz.net",
+  "careers_url": null,
+  "evidence_url": "https://urbz.net/projects",
+  "hq": {
+   "city": "Mumbai",
+   "country": "IN"
+  },
+  "offices": [
+   {
+    "city": "Mumbai",
+    "country": "IN",
+    "lat": 19.08,
+    "lng": 72.88
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "participation",
+   "strategy_research",
+   "housing_neighbourhoods",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Hindi"
+  ],
+  "summary": "Experimental urban research and action collective specialising in participatory planning and design in Dharavi and beyond.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Bombay61 Studio",
+  "website": "https://www.bombay61.com",
+  "careers_url": null,
+  "evidence_url": "https://www.bombay61.com/copy-of-about-us-1",
+  "hq": {
+   "city": "Mumbai",
+   "country": "IN"
+  },
+  "offices": [
+   {
+    "city": "Mumbai",
+    "country": "IN",
+    "lat": 19.08,
+    "lng": 72.88
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "participation",
+   "strategy_research"
+  ],
+  "size": "1-10",
+  "languages": [
+   "English",
+   "Hindi"
+  ],
+  "summary": "Mumbai studio for architecture and urban design working with fishing villages, public spaces and community-led projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Urban Management Centre",
+  "website": "https://home.umcasia.org",
+  "careers_url": "https://home.umcasia.org/work-with-us",
+  "evidence_url": "https://home.umcasia.org/climate-change-initiatives",
+  "hq": {
+   "city": "Ahmedabad",
+   "country": "IN"
+  },
+  "offices": [
+   {
+    "city": "Ahmedabad",
+    "country": "IN",
+    "lat": 23.02,
+    "lng": 72.57
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "climate_resilience",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Hindi"
+  ],
+  "summary": "Ahmedabad non-profit supporting city governments on urban management, sanitation, heritage and climate-resilient planning.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "CEPT Research and Development Foundation",
+  "website": "https://crdf.org.in",
+  "careers_url": "https://crdf.org.in/work-with-us",
+  "evidence_url": "https://crdf.org.in/center/center-for-research-on-architecture-and-urbanism",
+  "hq": {
+   "city": "Ahmedabad",
+   "country": "IN"
+  },
+  "offices": [
+   {
+    "city": "Ahmedabad",
+    "country": "IN",
+    "lat": 23.02,
+    "lng": 72.57
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research",
+   "planning_policy",
+   "urban_design",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Hindi"
+  ],
+  "summary": "Research and advisory arm of CEPT University with centres for urban planning, policy and urbanism.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Creative Group",
+  "website": "https://www.creativegroup.co.in",
+  "careers_url": "https://www.creativegroup.co.in/career",
+  "evidence_url": "https://www.creativegroup.co.in/project/master-planing",
+  "hq": {
+   "city": "New Delhi",
+   "country": "IN"
+  },
+  "offices": [
+   {
+    "city": "New Delhi",
+    "country": "IN",
+    "lat": 28.61,
+    "lng": 77.21
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "new_districts",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Hindi"
+  ],
+  "summary": "New Delhi architecture firm with master planning work on airports, campuses and urban districts.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Venkataramanan Associates",
+  "website": "https://www.vagroup.com",
+  "careers_url": "https://www.vagroup.com/career/",
+  "evidence_url": "https://www.vagroup.com/project-listing/",
+  "hq": {
+   "city": "Bengaluru",
+   "country": "IN"
+  },
+  "offices": [
+   {
+    "city": "Bengaluru",
+    "country": "IN",
+    "lat": 12.97,
+    "lng": 77.59
+   },
+   {
+    "city": "Pune",
+    "country": "IN",
+    "lat": 18.52,
+    "lng": 73.86
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Hindi"
+  ],
+  "summary": "Bengaluru architecture practice with master planning projects for campuses and business parks.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "CCBA Designs",
+  "website": "https://www.ccba.in",
+  "careers_url": "https://www.ccba.in/careers",
+  "evidence_url": "https://www.ccba.in/about",
+  "hq": {
+   "city": "Pune",
+   "country": "IN"
+  },
+  "offices": [
+   {
+    "city": "Pune",
+    "country": "IN",
+    "lat": 18.52,
+    "lng": 73.86
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "planning_policy",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Hindi"
+  ],
+  "summary": "Pune practice founded by Christopher Benninger, covering architecture, urban planning and campus master plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Shilpa Architects",
+  "website": "https://shilpaarchitects.com",
+  "careers_url": "https://shilpaarchitects.com/careers/",
+  "evidence_url": "https://shilpaarchitects.com/Shilpa_Portfolio/a-new-town-in-dubai/",
+  "hq": {
+   "city": "Chennai",
+   "country": "IN"
+  },
+  "offices": [
+   {
+    "city": "Chennai",
+    "country": "IN",
+    "lat": 13.08,
+    "lng": 80.27
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Hindi"
+  ],
+  "summary": "Chennai architects, planners and designers with master plans for new towns and campuses.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "CRN Architects",
+  "website": "https://crn.co.in",
+  "careers_url": null,
+  "evidence_url": "https://crn.co.in/services/master-planning-urban-design/",
+  "hq": {
+   "city": "Chennai",
+   "country": "IN"
+  },
+  "offices": [
+   {
+    "city": "Chennai",
+    "country": "IN",
+    "lat": 13.08,
+    "lng": 80.27
+   },
+   {
+    "city": "Bengaluru",
+    "country": "IN",
+    "lat": 12.97,
+    "lng": 77.59
+   },
+   {
+    "city": "Pune",
+    "country": "IN",
+    "lat": 18.52,
+    "lng": 73.86
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Hindi"
+  ],
+  "summary": "Chennai architecture and engineering firm with a master planning and urban design service.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Sponge Collaborative",
+  "website": "https://www.spongecollaborative.com",
+  "careers_url": null,
+  "evidence_url": "https://www.spongecollaborative.com/",
+  "hq": {
+   "city": "Chennai",
+   "country": "IN"
+  },
+  "offices": [
+   {
+    "city": "Chennai",
+    "country": "IN",
+    "lat": 13.08,
+    "lng": 80.27
+   },
+   {
+    "city": "Bengaluru",
+    "country": "IN",
+    "lat": 12.97,
+    "lng": 77.59
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "landscape_urbanism",
+   "climate_resilience"
+  ],
+  "size": "1-10",
+  "languages": [
+   "English",
+   "Hindi"
+  ],
+  "summary": "Urban design, architecture and landscape collective focused on water-sensitive, climate-resilient public spaces.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Stapati",
+  "website": "https://stapati.com",
+  "careers_url": null,
+  "evidence_url": "https://stapati.com/projects/",
+  "hq": {
+   "city": "Kozhikode",
+   "country": "IN"
+  },
+  "offices": [
+   {
+    "city": "Kozhikode",
+    "country": "IN",
+    "lat": 11.26,
+    "lng": 75.78
+   },
+   {
+    "city": "Kochi",
+    "country": "IN",
+    "lat": 9.93,
+    "lng": 76.27
+   },
+   {
+    "city": "Bengaluru",
+    "country": "IN",
+    "lat": 12.97,
+    "lng": 77.59
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Hindi"
+  ],
+  "summary": "Kerala architecture practice with master planning projects alongside buildings.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Centre for Heritage, Environment and Development (C-HED)",
+  "website": "https://c-hed.org",
+  "careers_url": "https://c-hed.org/vacancy-field-cum-office-assistant/",
+  "evidence_url": "https://c-hed.org/kochi-city-of-design/",
+  "hq": {
+   "city": "Kochi",
+   "country": "IN"
+  },
+  "offices": [
+   {
+    "city": "Kochi",
+    "country": "IN",
+    "lat": 9.93,
+    "lng": 76.27
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research",
+   "heritage",
+   "climate_resilience",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Hindi"
+  ],
+  "summary": "Research and planning centre of Kochi Municipal Corporation working on heritage, environment and climate-resilient city planning.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "MOD Foundation",
+  "website": "https://mod.org.in",
+  "careers_url": null,
+  "evidence_url": "https://mod.org.in/",
+  "hq": {
+   "city": "Bengaluru",
+   "country": "IN"
+  },
+  "offices": [
+   {
+    "city": "Bengaluru",
+    "country": "IN",
+    "lat": 12.97,
+    "lng": 77.59
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research",
+   "urban_design",
+   "public_space",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Hindi"
+  ],
+  "summary": "Bengaluru interdisciplinary foundation running urban research, lake and public space design projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Sensing Local",
+  "website": "https://www.sensinglocal.in",
+  "careers_url": "https://www.sensinglocal.in/jobs",
+  "evidence_url": "https://www.sensinglocal.in/about-us",
+  "hq": {
+   "city": "Bengaluru",
+   "country": "IN"
+  },
+  "offices": [
+   {
+    "city": "Bengaluru",
+    "country": "IN",
+    "lat": 12.97,
+    "lng": 77.59
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "strategy_research",
+   "participation",
+   "mobility",
+   "public_space"
+  ],
+  "size": "1-10",
+  "languages": [
+   "English",
+   "Hindi"
+  ],
+  "summary": "Bengaluru urban living lab combining planning, design and data on mobility, waste and public spaces.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "CnT Architects",
+  "website": "https://cnt.co.in",
+  "careers_url": null,
+  "evidence_url": "https://cnt.co.in/work",
+  "hq": {
+   "city": "Bengaluru",
+   "country": "IN"
+  },
+  "offices": [
+   {
+    "city": "Bengaluru",
+    "country": "IN",
+    "lat": 12.97,
+    "lng": 77.59
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Hindi"
+  ],
+  "summary": "Bengaluru architecture firm whose work includes urban design and master planning.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Integrated Design (INDE)",
+  "website": "https://www.integrateddesign.org",
+  "careers_url": null,
+  "evidence_url": "https://www.integrateddesign.org/india-urban-lab-ranchi-workshop",
+  "hq": {
+   "city": "Bengaluru",
+   "country": "IN"
+  },
+  "offices": [
+   {
+    "city": "Bengaluru",
+    "country": "IN",
+    "lat": 12.97,
+    "lng": 77.59
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "masterplanning",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Hindi"
+  ],
+  "summary": "Bengaluru urbanism and planning practice preparing regional plans, urban labs and inclusive city strategies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Anagram Architects",
+  "website": "https://anagramarchitects.com",
+  "careers_url": null,
+  "evidence_url": "https://anagramarchitects.com/?portfolio_category=urbanism",
+  "hq": {
+   "city": "New Delhi",
+   "country": "IN"
+  },
+  "offices": [
+   {
+    "city": "New Delhi",
+    "country": "IN",
+    "lat": 28.61,
+    "lng": 77.21
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "strategy_research",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Hindi"
+  ],
+  "summary": "New Delhi studio with an urbanism portfolio of public space and city research projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "DADA Partners",
+  "website": "https://dadapartners.com",
+  "careers_url": null,
+  "evidence_url": "https://dadapartners.com/home-urban-design/",
+  "hq": {
+   "city": "Gurugram",
+   "country": "IN"
+  },
+  "offices": [
+   {
+    "city": "Gurugram",
+    "country": "IN",
+    "lat": 28.46,
+    "lng": 77.03
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Hindi"
+  ],
+  "summary": "Architecture firm with an urban design portfolio of townships and mixed-use masterplans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "DDF Consultants",
+  "website": "https://www.ddfgroup.com",
+  "careers_url": "https://www.ddfgroup.com/careers.html",
+  "evidence_url": "https://www.ddfgroup.com/architecture-planning.html",
+  "hq": {
+   "city": "New Delhi",
+   "country": "IN"
+  },
+  "offices": [
+   {
+    "city": "New Delhi",
+    "country": "IN",
+    "lat": 28.61,
+    "lng": 77.21
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "masterplanning",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Hindi"
+  ],
+  "summary": "Infrastructure consultancy whose architecture and planning arm prepares regional plans, master plans and settlement designs.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "SpaceMatters",
+  "website": "https://www.spacematters.in",
+  "careers_url": "https://www.spacematters.in/careers",
+  "evidence_url": "https://www.spacematters.in/",
+  "hq": {
+   "city": "New Delhi",
+   "country": "IN"
+  },
+  "offices": [
+   {
+    "city": "New Delhi",
+    "country": "IN",
+    "lat": 28.61,
+    "lng": 77.21
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "heritage",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Hindi"
+  ],
+  "summary": "New Delhi studio for architecture, interiors and urban design.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "RMA Architects",
+  "website": "https://rmaarchitects.com",
+  "careers_url": null,
+  "evidence_url": "https://rmaarchitects.com/rahul-mehrotra/",
+  "hq": {
+   "city": "Mumbai",
+   "country": "IN"
+  },
+  "offices": [
+   {
+    "city": "Mumbai",
+    "country": "IN",
+    "lat": 19.08,
+    "lng": 72.88
+   },
+   {
+    "city": "Boston",
+    "country": "US",
+    "lat": 42.36,
+    "lng": -71.06
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "strategy_research",
+   "heritage"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Hindi"
+  ],
+  "summary": "Rahul Mehrotra's practice combining architecture with urban research, conservation and city advocacy.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Abraham John Architects",
+  "website": "https://www.abrahamjohnarchitects.com",
+  "careers_url": null,
+  "evidence_url": "https://www.abrahamjohnarchitects.com/about.html",
+  "hq": {
+   "city": "Mumbai",
+   "country": "IN"
+  },
+  "offices": [
+   {
+    "city": "Mumbai",
+    "country": "IN",
+    "lat": 19.08,
+    "lng": 72.88
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "public_space",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Hindi"
+  ],
+  "summary": "Mumbai studio offering architecture, landscape and urban design, including self-initiated public space proposals.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Tata Consulting Engineers",
+  "website": "https://www.tataconsultingengineers.com",
+  "careers_url": null,
+  "evidence_url": "https://www.tataconsultingengineers.com/architecture-planning/",
+  "hq": {
+   "city": "Mumbai",
+   "country": "IN"
+  },
+  "offices": [
+   {
+    "city": "Mumbai",
+    "country": "IN",
+    "lat": 19.08,
+    "lng": 72.88
+   },
+   {
+    "city": "Navi Mumbai",
+    "country": "IN",
+    "lat": 19.03,
+    "lng": 73.03
+   },
+   {
+    "city": "Bengaluru",
+    "country": "IN",
+    "lat": 12.97,
+    "lng": 77.59
+   },
+   {
+    "city": "Pune",
+    "country": "IN",
+    "lat": 18.52,
+    "lng": 73.86
+   },
+   {
+    "city": "New Delhi",
+    "country": "IN",
+    "lat": 28.61,
+    "lng": 77.21
+   },
+   {
+    "city": "Noida",
+    "country": "IN",
+    "lat": 28.54,
+    "lng": 77.39
+   },
+   {
+    "city": "Kolkata",
+    "country": "IN",
+    "lat": 22.57,
+    "lng": 88.36
+   },
+   {
+    "city": "Vadodara",
+    "country": "IN",
+    "lat": 22.31,
+    "lng": 73.18
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "masterplanning",
+   "planning_policy",
+   "new_districts"
+  ],
+  "size": "1000+",
+  "languages": [
+   "English",
+   "Hindi"
+  ],
+  "summary": "Engineering consultancy with an architecture and planning unit for industrial cities, townships and urban infrastructure.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "National Institute of Urban Affairs",
+  "website": "https://niua.in",
+  "careers_url": null,
+  "evidence_url": "https://niua.in/journal_urban_international",
+  "hq": {
+   "city": "New Delhi",
+   "country": "IN"
+  },
+  "offices": [
+   {
+    "city": "New Delhi",
+    "country": "IN",
+    "lat": 28.61,
+    "lng": 77.21
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research",
+   "planning_policy",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Hindi"
+  ],
+  "summary": "National think tank supporting Indian cities on urban policy, planning and capacity building.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Centre for Urban and Regional Excellence (CURE)",
+  "website": "https://cureindia.org",
+  "careers_url": null,
+  "evidence_url": "https://cureindia.org/participatoryplanning.html",
+  "hq": {
+   "city": "New Delhi",
+   "country": "IN"
+  },
+  "offices": [
+   {
+    "city": "New Delhi",
+    "country": "IN",
+    "lat": 28.61,
+    "lng": 77.21
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "participation",
+   "housing_neighbourhoods",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Hindi"
+  ],
+  "summary": "Non-profit working on participatory planning and upgrading of informal settlements.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Janaagraha",
+  "website": "https://www.janaagraha.org",
+  "careers_url": "https://www.janaagraha.org/careers/",
+  "evidence_url": "https://www.janaagraha.org/what-we-do/planning-and-design/",
+  "hq": {
+   "city": "Bengaluru",
+   "country": "IN"
+  },
+  "offices": [
+   {
+    "city": "Bengaluru",
+    "country": "IN",
+    "lat": 12.97,
+    "lng": 77.59
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "public_space",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Hindi"
+  ],
+  "summary": "Bengaluru non-profit with a planning and design programme for streets, neighbourhoods and city systems.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Arcop Associates",
+  "website": "https://www.arcop.co.in",
+  "careers_url": "https://www.arcop.co.in/careers.php",
+  "evidence_url": "https://www.arcop.co.in/expertise-services.php",
+  "hq": {
+   "city": "New Delhi",
+   "country": "IN"
+  },
+  "offices": [
+   {
+    "city": "New Delhi",
+    "country": "IN",
+    "lat": 28.61,
+    "lng": 77.21
+   },
+   {
+    "city": "Gurugram",
+    "country": "IN",
+    "lat": 28.46,
+    "lng": 77.03
+   },
+   {
+    "city": "Bengaluru",
+    "country": "IN",
+    "lat": 12.97,
+    "lng": 77.59
+   },
+   {
+    "city": "Mumbai",
+    "country": "IN",
+    "lat": 19.08,
+    "lng": 72.88
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Hindi"
+  ],
+  "summary": "Architecture firm providing master planning and urban design for townships, IT parks and institutions.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Gian P Mathur & Associates",
+  "website": "https://gpmindia.com",
+  "careers_url": null,
+  "evidence_url": "https://gpmindia.com/",
+  "hq": {
+   "city": "New Delhi",
+   "country": "IN"
+  },
+  "offices": [
+   {
+    "city": "New Delhi",
+    "country": "IN",
+    "lat": 28.61,
+    "lng": 77.21
+   },
+   {
+    "city": "Noida",
+    "country": "IN",
+    "lat": 28.54,
+    "lng": 77.39
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Hindi"
+  ],
+  "summary": "New Delhi architecture practice with urban planning and master planning projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Design Cell",
+  "website": "https://www.designcell.in",
+  "careers_url": null,
+  "evidence_url": "https://www.designcell.in/home-1-1",
+  "hq": {
+   "city": "Gurugram",
+   "country": "IN"
+  },
+  "offices": [
+   {
+    "city": "Gurugram",
+    "country": "IN",
+    "lat": 28.46,
+    "lng": 77.03
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "masterplanning",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Hindi"
+  ],
+  "summary": "Landscape, planning and urban design practice.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "City Collab",
+  "website": "https://www.citycollab.in",
+  "careers_url": null,
+  "evidence_url": "https://www.citycollab.in/case-study-2",
+  "hq": {
+   "city": "Ahmedabad",
+   "country": "IN"
+  },
+  "offices": [
+   {
+    "city": "Ahmedabad",
+    "country": "IN",
+    "lat": 23.02,
+    "lng": 72.57
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "strategy_research",
+   "participation",
+   "planning_policy"
+  ],
+  "size": "1-10",
+  "languages": [
+   "English",
+   "Hindi"
+  ],
+  "summary": "Ahmedabad urban research and communication studio working with built-environment non-profits and agencies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "WRI India (Cities)",
+  "website": "https://www.wricitiesindia.org",
+  "careers_url": null,
+  "evidence_url": "https://www.wricitiesindia.org/content/data-led-urban-planning",
+  "hq": {
+   "city": "New Delhi",
+   "country": "IN"
+  },
+  "offices": [
+   {
+    "city": "New Delhi",
+    "country": "IN",
+    "lat": 28.61,
+    "lng": 77.21
+   },
+   {
+    "city": "Bengaluru",
+    "country": "IN",
+    "lat": 12.97,
+    "lng": 77.59
+   },
+   {
+    "city": "Mumbai",
+    "country": "IN",
+    "lat": 19.08,
+    "lng": 72.88
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research",
+   "planning_policy",
+   "mobility",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Hindi"
+  ],
+  "summary": "Research organisation whose cities programme works on data-led urban planning, transport and housing.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "NESPAK",
+  "website": "https://nespak.com.pk",
+  "careers_url": null,
+  "evidence_url": "https://nespak.com.pk/sectors/architecture-planning.html",
+  "hq": {
+   "city": "Lahore",
+   "country": "PK"
+  },
+  "offices": [
+   {
+    "city": "Lahore",
+    "country": "PK",
+    "lat": 31.55,
+    "lng": 74.34
+   },
+   {
+    "city": "Islamabad",
+    "country": "PK",
+    "lat": 33.69,
+    "lng": 73.06
+   },
+   {
+    "city": "Karachi",
+    "country": "PK",
+    "lat": 24.86,
+    "lng": 67.01
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "masterplanning",
+   "planning_policy",
+   "new_districts"
+  ],
+  "size": "1000+",
+  "languages": [
+   "English",
+   "Urdu"
+  ],
+  "summary": "Pakistan's state engineering consultancy with an architecture and planning sector for master plans and new towns.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Osmani & Company",
+  "website": "https://osmani.com",
+  "careers_url": "https://osmani.com/opportunities/",
+  "evidence_url": "https://osmani.com/planning/",
+  "hq": {
+   "city": "Karachi",
+   "country": "PK"
+  },
+  "offices": [
+   {
+    "city": "Karachi",
+    "country": "PK",
+    "lat": 24.86,
+    "lng": 67.01
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "masterplanning",
+   "planning_policy",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Urdu"
+  ],
+  "summary": "Karachi consulting engineers with a planning division for city master plans and regional development.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "The Urban Unit",
+  "website": "https://urbanunit.gov.pk",
+  "careers_url": "https://urbanunit.gov.pk/careers",
+  "evidence_url": "https://urbanunit.gov.pk/projects/Index/1",
+  "hq": {
+   "city": "Lahore",
+   "country": "PK"
+  },
+  "offices": [
+   {
+    "city": "Lahore",
+    "country": "PK",
+    "lat": 31.55,
+    "lng": 74.34
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "masterplanning",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Urdu"
+  ],
+  "summary": "Punjab government-owned company providing urban planning, urban design and GIS services to cities.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Urban Resource Centre Karachi",
+  "website": "https://urckarachi.org",
+  "careers_url": null,
+  "evidence_url": "https://urckarachi.org/karachi-master-plans/",
+  "hq": {
+   "city": "Karachi",
+   "country": "PK"
+  },
+  "offices": [
+   {
+    "city": "Karachi",
+    "country": "PK",
+    "lat": 24.86,
+    "lng": 67.01
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research",
+   "participation",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Urdu"
+  ],
+  "summary": "Karachi non-profit documenting and debating master plans, evictions and community alternatives.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Sheher Saaz",
+  "website": "https://shehersaaz.com",
+  "careers_url": "https://shehersaaz.com/careers/",
+  "evidence_url": "https://shehersaaz.com/master-planning/",
+  "hq": {
+   "city": "Lahore",
+   "country": "PK"
+  },
+  "offices": [
+   {
+    "city": "Lahore",
+    "country": "PK",
+    "lat": 31.55,
+    "lng": 74.34
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "masterplanning",
+   "planning_policy",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Urdu"
+  ],
+  "summary": "Lahore urban planning and architecture consultants preparing master plans and development plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Bengal Institute for Architecture, Landscapes and Settlements",
+  "website": "https://bengal.institute",
+  "careers_url": null,
+  "evidence_url": "https://bengal.institute/research/a-new-urban-district-for-rasadnik-skopje-in-macedonia-competition-entry-2022-competition-canceled/",
+  "hq": {
+   "city": "Dhaka",
+   "country": "BD"
+  },
+  "offices": [
+   {
+    "city": "Dhaka",
+    "country": "BD",
+    "lat": 23.81,
+    "lng": 90.41
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research",
+   "urban_design",
+   "landscape_urbanism",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "Bengali",
+   "English"
+  ],
+  "summary": "Dhaka institute for architecture, landscapes and settlements running urban design research and city plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Vitti Sthapati Brindo",
+  "website": "https://vitti.com.bd",
+  "careers_url": "https://vitti.com.bd/career/",
+  "evidence_url": "https://vitti.com.bd/studio/",
+  "hq": {
+   "city": "Dhaka",
+   "country": "BD"
+  },
+  "offices": [
+   {
+    "city": "Dhaka",
+    "country": "BD",
+    "lat": 23.81,
+    "lng": 90.41
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "Bengali",
+   "English"
+  ],
+  "summary": "Dhaka architecture practice with planning and public space projects including Hatirjheel.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Development Design Consultants (DDC)",
+  "website": "https://www.ddclbd.com",
+  "careers_url": null,
+  "evidence_url": "https://www.ddclbd.com/sectors/building-and-planning",
+  "hq": {
+   "city": "Dhaka",
+   "country": "BD"
+  },
+  "offices": [
+   {
+    "city": "Dhaka",
+    "country": "BD",
+    "lat": 23.81,
+    "lng": 90.41
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "Bengali",
+   "English"
+  ],
+  "summary": "Dhaka consultancy with a building and planning sector covering urban plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Sevanatha Urban Resource Centre",
+  "website": "https://sevanatha.org.lk",
+  "careers_url": null,
+  "evidence_url": "https://sevanatha.org.lk/about/",
+  "hq": {
+   "city": "Colombo",
+   "country": "LK"
+  },
+  "offices": [
+   {
+    "city": "Colombo",
+    "country": "LK",
+    "lat": 6.93,
+    "lng": 79.86
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "participation",
+   "housing_neighbourhoods",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Sinhala"
+  ],
+  "summary": "Colombo urban resource centre working on participatory settlement upgrading.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Surath Wickramasinghe Associates",
+  "website": "https://www.swa.lk",
+  "careers_url": null,
+  "evidence_url": "https://www.swa.lk/about-us",
+  "hq": {
+   "city": "Colombo",
+   "country": "LK"
+  },
+  "offices": [
+   {
+    "city": "Colombo",
+    "country": "LK",
+    "lat": 6.93,
+    "lng": 79.86
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Sinhala"
+  ],
+  "summary": "Colombo chartered architects with urban design and planning work.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Total Management Services (TMS)",
+  "website": "https://www.tms.com.np",
+  "careers_url": "https://www.tms.com.np/project/loan-no-2111-nep-skills-for-employme",
+  "evidence_url": "https://www.tms.com.np/sector/urban-development",
+  "hq": {
+   "city": "Kathmandu",
+   "country": "NP"
+  },
+  "offices": [
+   {
+    "city": "Kathmandu",
+    "country": "NP",
+    "lat": 27.72,
+    "lng": 85.32
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Nepali",
+   "English"
+  ],
+  "summary": "Kathmandu consultancy with an urban development sector for municipal plans.",
+  "open_roles": [],
+  "careers_checked": false
+ }
+]

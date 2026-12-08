@@ -1,0 +1,2654 @@
+[
+ {
+  "name": "WXCA",
+  "website": "https://wxca.pl",
+  "careers_url": null,
+  "evidence_url": "https://wxca.pl/projects",
+  "hq": {
+   "city": "Warsaw",
+   "country": "PL"
+  },
+  "offices": [
+   {
+    "city": "Warsaw",
+    "country": "PL",
+    "lat": 52.23,
+    "lng": 21.01
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "public_space",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "pl",
+   "en"
+  ],
+  "summary": "Warsaw practice whose portfolio includes masterplans, revitalisation and public-space schemes such as the Vistula boulevards and Pole Mokotowskie.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Instytut Rozwoju Miast i Regionów (IRMiR)",
+  "website": "https://irmir.pl",
+  "careers_url": "https://irmir.pl/o-irmir/aktualne-oferty-pracy/",
+  "evidence_url": "https://irmir.pl/o-irmir/o-nas/",
+  "hq": {
+   "city": "Kraków",
+   "country": "PL"
+  },
+  "offices": [
+   {
+    "city": "Kraków",
+    "country": "PL",
+    "lat": 50.06,
+    "lng": 19.94
+   },
+   {
+    "city": "Warsaw",
+    "country": "PL",
+    "lat": 52.23,
+    "lng": 21.01
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "regeneration_waterfront",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "pl"
+  ],
+  "summary": "National research institute working on spatial planning reform, urban regeneration, housing policy and digital planning standards for Polish municipalities.",
+  "open_roles": [],
+  "careers_checked": true
+ },
+ {
+  "name": "Mazowieckie Biuro Planowania Regionalnego",
+  "website": "https://mbpr.pl",
+  "careers_url": "https://mbpr.pl/kategoria/oferty-pracy/",
+  "evidence_url": "https://mbpr.pl/kategoria/plany-zagospodarowania/",
+  "hq": {
+   "city": "Warsaw",
+   "country": "PL"
+  },
+  "offices": [
+   {
+    "city": "Warsaw",
+    "country": "PL",
+    "lat": 52.23,
+    "lng": 21.01
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "pl"
+  ],
+  "summary": "Regional planning office preparing the spatial development plan and development strategy of the Masovian Voivodeship.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Wielkopolskie Biuro Planowania Przestrzennego",
+  "website": "https://wbpp.poznan.pl",
+  "careers_url": null,
+  "evidence_url": "https://wbpp.poznan.pl/75/o-nas.html",
+  "hq": {
+   "city": "Poznań",
+   "country": "PL"
+  },
+  "offices": [
+   {
+    "city": "Poznań",
+    "country": "PL",
+    "lat": 52.41,
+    "lng": 16.93
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "pl"
+  ],
+  "summary": "Regional planning bureau producing the Wielkopolska voivodeship spatial plan, landscape audit and regional planning studies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Fundacja Sendzimira",
+  "website": "https://sendzimir.org.pl",
+  "careers_url": null,
+  "evidence_url": "https://sendzimir.org.pl",
+  "hq": {
+   "city": "Kraków",
+   "country": "PL"
+  },
+  "offices": [
+   {
+    "city": "Kraków",
+    "country": "PL",
+    "lat": 50.06,
+    "lng": 19.94
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "climate_resilience",
+   "participation",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "pl",
+   "en"
+  ],
+  "summary": "Foundation advising Polish cities on blue-green infrastructure, climate adaptation, urban greenery management and participatory planning.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Aspectus Pracownia Urbanistyczna",
+  "website": "https://aspectus.com.pl",
+  "careers_url": null,
+  "evidence_url": "https://aspectus.com.pl",
+  "hq": {
+   "city": "Grudziądz",
+   "country": "PL"
+  },
+  "offices": [
+   {
+    "city": "Grudziądz",
+    "country": "PL",
+    "lat": 53.48,
+    "lng": 18.75
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "pl"
+  ],
+  "summary": "Urban planning studio preparing general plans, local zoning plans (MPZP) and integrated investment plans for municipalities across Poland.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Archteam",
+  "website": "https://www.archteam.cz",
+  "careers_url": null,
+  "evidence_url": "https://www.archteam.cz/urbanismus/",
+  "hq": {
+   "city": "Prague",
+   "country": "CZ"
+  },
+  "offices": [
+   {
+    "city": "Prague",
+    "country": "CZ",
+    "lat": 50.08,
+    "lng": 14.44
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "cs"
+  ],
+  "summary": "Czech studio combining architecture with land-use plans for towns and villages, spatial analyses and urban studies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "AR projekt",
+  "website": "https://www.arprojekt.cz",
+  "careers_url": null,
+  "evidence_url": "https://www.arprojekt.cz",
+  "hq": {
+   "city": "Brno",
+   "country": "CZ"
+  },
+  "offices": [
+   {
+    "city": "Brno",
+    "country": "CZ",
+    "lat": 49.2,
+    "lng": 16.61
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "cs"
+  ],
+  "summary": "Brno planning office preparing municipal land-use plans, regulatory plans, territorial studies and development studies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "SURPMO",
+  "website": "https://www.surpmo.cz",
+  "careers_url": "https://www.surpmo.cz/kariera/",
+  "evidence_url": "https://www.surpmo.cz/o-nas/uzemni-planovani-a-regionalni-rozvoj/",
+  "hq": {
+   "city": "Prague",
+   "country": "CZ"
+  },
+  "offices": [
+   {
+    "city": "Prague",
+    "country": "CZ",
+    "lat": 50.08,
+    "lng": 14.44
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "heritage"
+  ],
+  "size": null,
+  "languages": [
+   "cs"
+  ],
+  "summary": "Prague company with a long-running spatial planning and regional development department alongside design and building management services.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Atelier T-plan",
+  "website": "https://t-plan.cz",
+  "careers_url": "https://t-plan.cz/cs/kariera/",
+  "evidence_url": "https://t-plan.cz/cs/sluzby/uzemni-planovani/",
+  "hq": {
+   "city": "Prague",
+   "country": "CZ"
+  },
+  "offices": [
+   {
+    "city": "Prague",
+    "country": "CZ",
+    "lat": 50.08,
+    "lng": 14.44
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "mobility",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "cs"
+  ],
+  "summary": "Prague consultancy for urbanism and spatial planning, regional and municipal plans, transport planning, landscape and GIS.",
+  "open_roles": [],
+  "careers_checked": true
+ },
+ {
+  "name": "A8000",
+  "website": "https://www.a8000.cz",
+  "careers_url": "https://www.a8000.cz/kariera/",
+  "evidence_url": "https://www.a8000.cz/planning/",
+  "hq": {
+   "city": "Prague",
+   "country": "CZ"
+  },
+  "offices": [
+   {
+    "city": "Prague",
+    "country": "CZ",
+    "lat": 50.08,
+    "lng": 14.44
+   },
+   {
+    "city": "Brno",
+    "country": "CZ",
+    "lat": 49.2,
+    "lng": 16.61
+   },
+   {
+    "city": "České Budějovice",
+    "country": "CZ",
+    "lat": 48.97,
+    "lng": 14.47
+   },
+   {
+    "city": "Český Krumlov",
+    "country": "CZ",
+    "lat": 48.81,
+    "lng": 14.32
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "strategy_research",
+   "public_space",
+   "masterplanning"
+  ],
+  "size": "51-200",
+  "languages": [
+   "cs"
+  ],
+  "summary": "Multidisciplinary Czech studio linking architecture, urbanism, public space, landscape and strategic development of towns and regions.",
+  "open_roles": [],
+  "careers_checked": true
+ },
+ {
+  "name": "Biuro Planowania Rozwoju Warszawy",
+  "website": "https://bprw.pl",
+  "careers_url": "https://bprw.pl/2022/12/20/dolacz-do-nas/",
+  "evidence_url": "https://bprw.pl/o-nas/",
+  "hq": {
+   "city": "Warsaw",
+   "country": "PL"
+  },
+  "offices": [
+   {
+    "city": "Warsaw",
+    "country": "PL",
+    "lat": 52.23,
+    "lng": 21.01
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "mobility",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "pl"
+  ],
+  "summary": "Warsaw planning company with 50 years of spatial planning, transport and infrastructure planning and environmental studies for the capital and other municipalities.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Regionalne Biuro Gospodarki Przestrzennej Województwa Zachodniopomorskiego",
+  "website": "https://www.rbgp.pl",
+  "careers_url": null,
+  "evidence_url": "https://www.rbgp.pl",
+  "hq": {
+   "city": "Szczecin",
+   "country": "PL"
+  },
+  "offices": [
+   {
+    "city": "Szczecin",
+    "country": "PL",
+    "lat": 53.43,
+    "lng": 14.55
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "pl"
+  ],
+  "summary": "Regional spatial planning office preparing the West Pomeranian voivodeship plan, functional-area studies and landscape audit.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Warmińsko-Mazurskie Biuro Planowania Przestrzennego",
+  "website": "https://www.wmbpp.olsztyn.pl",
+  "careers_url": null,
+  "evidence_url": "https://www.wmbpp.olsztyn.pl",
+  "hq": {
+   "city": "Olsztyn",
+   "country": "PL"
+  },
+  "offices": [
+   {
+    "city": "Olsztyn",
+    "country": "PL",
+    "lat": 53.78,
+    "lng": 20.48
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "pl"
+  ],
+  "summary": "Regional planning office in Olsztyn responsible for the voivodeship spatial plan, transport plan and landscape audit.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Świętokrzyskie Biuro Rozwoju Regionalnego",
+  "website": "https://sbrr.pl",
+  "careers_url": null,
+  "evidence_url": "https://sbrr.pl",
+  "hq": {
+   "city": "Kielce",
+   "country": "PL"
+  },
+  "offices": [
+   {
+    "city": "Kielce",
+    "country": "PL",
+    "lat": 50.87,
+    "lng": 20.63
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "pl"
+  ],
+  "summary": "Regional development office in Kielce that prepares the Świętokrzyskie voivodeship spatial development plan and landscape audit.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Biuro Planowania Przestrzennego Miasta Szczecin",
+  "website": "https://bppm.szczecin.pl",
+  "careers_url": null,
+  "evidence_url": "https://bppm.szczecin.pl",
+  "hq": {
+   "city": "Szczecin",
+   "country": "PL"
+  },
+  "offices": [
+   {
+    "city": "Szczecin",
+    "country": "PL",
+    "lat": 53.43,
+    "lng": 14.55
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "pl"
+  ],
+  "summary": "Municipal planning office drafting Szczecin's general plan and local zoning plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Biuro Planowania Regionalnego Województwa Łódzkiego",
+  "website": "https://bprwl.lodzkie.pl",
+  "careers_url": null,
+  "evidence_url": "https://bprwl.lodzkie.pl",
+  "hq": {
+   "city": "Łódź",
+   "country": "PL"
+  },
+  "offices": [
+   {
+    "city": "Łódź",
+    "country": "PL",
+    "lat": 51.76,
+    "lng": 19.46
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "pl"
+  ],
+  "summary": "Regional planning unit of the Łódź voivodeship producing the regional spatial plan and territorial monitoring studies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Podlaskie Biuro Planowania Przestrzennego",
+  "website": "https://pbpp.podlaskie.eu",
+  "careers_url": null,
+  "evidence_url": "https://pbpp.podlaskie.eu",
+  "hq": {
+   "city": "Białystok",
+   "country": "PL"
+  },
+  "offices": [
+   {
+    "city": "Białystok",
+    "country": "PL",
+    "lat": 53.13,
+    "lng": 23.16
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "pl"
+  ],
+  "summary": "Regional planning office in Białystok preparing the Podlaskie voivodeship spatial development plan.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Miejska Pracownia Urbanistyczna w Bydgoszczy",
+  "website": "https://www.mpu.bydgoszcz.pl",
+  "careers_url": null,
+  "evidence_url": "https://www.mpu.bydgoszcz.pl",
+  "hq": {
+   "city": "Bydgoszcz",
+   "country": "PL"
+  },
+  "offices": [
+   {
+    "city": "Bydgoszcz",
+    "country": "PL",
+    "lat": 53.12,
+    "lng": 18.01
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "pl"
+  ],
+  "summary": "Municipal urban planning studio drafting Bydgoszcz's general plan, local plans and integrated investment plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Miejska Pracownia Urbanistyczna w Toruniu",
+  "website": "https://mpu-torun.pl",
+  "careers_url": null,
+  "evidence_url": "https://mpu-torun.pl",
+  "hq": {
+   "city": "Toruń",
+   "country": "PL"
+  },
+  "offices": [
+   {
+    "city": "Toruń",
+    "country": "PL",
+    "lat": 53.01,
+    "lng": 18.6
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "heritage"
+  ],
+  "size": null,
+  "languages": [
+   "pl"
+  ],
+  "summary": "City planning studio preparing local zoning plans and planning studies for Toruń.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Neopolis",
+  "website": "https://neopolis.com.pl",
+  "careers_url": null,
+  "evidence_url": "https://neopolis.com.pl",
+  "hq": {
+   "city": "Głogów",
+   "country": "PL"
+  },
+  "offices": [
+   {
+    "city": "Głogów",
+    "country": "PL",
+    "lat": 51.66,
+    "lng": 16.08
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "pl"
+  ],
+  "summary": "Urban planning studio producing local zoning plans, general plans and housing-estate concepts for municipalities and investors.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Koncept Pracownia Urbanistyczna",
+  "website": "https://www.konceptpracownia.pl",
+  "careers_url": null,
+  "evidence_url": "https://www.konceptpracownia.pl/index.php/realizacje",
+  "hq": {
+   "city": "Poznań",
+   "country": "PL"
+  },
+  "offices": [
+   {
+    "city": "Poznań",
+    "country": "PL",
+    "lat": 52.41,
+    "lng": 16.93
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": "1-10",
+  "languages": [
+   "pl"
+  ],
+  "summary": "Poznań planning studio that has prepared numerous local zoning plans and general plans for municipalities across Poland.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "EQD Góra Projekt",
+  "website": "https://www.projektowanieurbanistyczne.pl",
+  "careers_url": null,
+  "evidence_url": "https://www.projektowanieurbanistyczne.pl",
+  "hq": {
+   "city": "Gdańsk",
+   "country": "PL"
+  },
+  "offices": [
+   {
+    "city": "Gdańsk",
+    "country": "PL",
+    "lat": 54.35,
+    "lng": 18.65
+   },
+   {
+    "city": "Olsztyn",
+    "country": "PL",
+    "lat": 53.78,
+    "lng": 20.48
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "pl"
+  ],
+  "summary": "Spatial planning firm preparing local and general plans for dozens of municipalities in Masovia, Warmia-Masuria and Podlasie.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "MASTERPLAN Urbanistyka i Planowanie Przestrzenne",
+  "website": "http://www.master-plan.com.pl",
+  "careers_url": null,
+  "evidence_url": "http://www.master-plan.com.pl",
+  "hq": {
+   "city": "Wrocław",
+   "country": "PL"
+  },
+  "offices": [
+   {
+    "city": "Wrocław",
+    "country": "PL",
+    "lat": 51.11,
+    "lng": 17.03
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "pl"
+  ],
+  "summary": "Wrocław team of urban planners preparing general plans, local plans and integrated investment plans since 2015.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "MJ Architekci",
+  "website": "https://mjarchitekci.pl",
+  "careers_url": null,
+  "evidence_url": "https://mjarchitekci.pl/oferta/projekty-urbanistyczne-i-masterplany/",
+  "hq": {
+   "city": "Kraków",
+   "country": "PL"
+  },
+  "offices": [
+   {
+    "city": "Kraków",
+    "country": "PL",
+    "lat": 50.06,
+    "lng": 19.94
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "pl"
+  ],
+  "summary": "Kraków practice preparing site concepts and masterplans for housing estates and resorts, including green and stormwater networks.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Szeszuła Architekci",
+  "website": "https://szeszula.pl",
+  "careers_url": null,
+  "evidence_url": "https://szeszula.pl/urbanistyka/",
+  "hq": {
+   "city": "Poznań",
+   "country": "PL"
+  },
+  "offices": [
+   {
+    "city": "Poznań",
+    "country": "PL",
+    "lat": 52.41,
+    "lng": 16.93
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "housing_neighbourhoods"
+  ],
+  "size": "1-10",
+  "languages": [
+   "pl"
+  ],
+  "summary": "Poznań studio producing housing-estate concepts and urban design competition entries alongside architecture.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Kancelaria Urbanistyczna",
+  "website": "https://www.kancelariaurbanistyczna.pl",
+  "careers_url": null,
+  "evidence_url": "https://www.kancelariaurbanistyczna.pl",
+  "hq": {
+   "city": "Poznań",
+   "country": "PL"
+  },
+  "offices": [
+   {
+    "city": "Poznań",
+    "country": "PL",
+    "lat": 52.41,
+    "lng": 16.93
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "development_planning",
+   "planning_policy",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "pl"
+  ],
+  "summary": "Poznań planning practice preparing urban concepts, zoning analyses and local plan inputs for investors and municipalities.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "ATELIER-URBI (Brno)",
+  "website": "http://www.atelier-urbi.cz",
+  "careers_url": null,
+  "evidence_url": "http://www.atelier-urbi.cz/?action=default&presenter=Reference",
+  "hq": {
+   "city": "Brno",
+   "country": "CZ"
+  },
+  "offices": [
+   {
+    "city": "Brno",
+    "country": "CZ",
+    "lat": 49.2,
+    "lng": 16.61
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "cs"
+  ],
+  "summary": "Brno studio that has prepared land-use plans and territorial studies for dozens of Czech towns since 1991, including Chrudim and Blansko.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "STUDIO-P",
+  "website": "https://www.studio-p.cz",
+  "careers_url": null,
+  "evidence_url": "https://www.studio-p.cz",
+  "hq": {
+   "city": "Žďár nad Sázavou",
+   "country": "CZ"
+  },
+  "offices": [
+   {
+    "city": "Žďár nad Sázavou",
+    "country": "CZ",
+    "lat": 49.56,
+    "lng": 15.94
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": "1-10",
+  "languages": [
+   "cs"
+  ],
+  "summary": "Specialised planning studio producing municipal land-use and regulatory plans, territorial and urban studies in the Vysočina region.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "UP 24 urbanistický atelier",
+  "website": "https://www.up24.cz",
+  "careers_url": null,
+  "evidence_url": "https://www.up24.cz",
+  "hq": {
+   "city": "Prague",
+   "country": "CZ"
+  },
+  "offices": [
+   {
+    "city": "Prague",
+    "country": "CZ",
+    "lat": 50.08,
+    "lng": 14.44
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "participation",
+   "landscape_urbanism"
+  ],
+  "size": "1-10",
+  "languages": [
+   "cs"
+  ],
+  "summary": "Prague planning atelier preparing land-use plans for towns such as Ústí nad Orlicí and Český Krumlov, regional principles and participatory studies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Trend-Terv",
+  "website": "http://www.trendterv.hu",
+  "careers_url": null,
+  "evidence_url": "http://www.trendterv.hu",
+  "hq": {
+   "city": "Győr",
+   "country": "HU"
+  },
+  "offices": [
+   {
+    "city": "Győr",
+    "country": "HU",
+    "lat": 47.69,
+    "lng": 17.63
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": "1-10",
+  "languages": [
+   "hu"
+  ],
+  "summary": "Győr-area planning office preparing settlement development concepts and settlement regulation plans for municipalities in north-west Hungary.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Struktura (Urbis)",
+  "website": "https://www.struktura.si",
+  "careers_url": null,
+  "evidence_url": "https://www.struktura.si/sl/urbis",
+  "hq": {
+   "city": "Ljubljana",
+   "country": "SI"
+  },
+  "offices": [
+   {
+    "city": "Ljubljana",
+    "country": "SI",
+    "lat": 46.06,
+    "lng": 14.51
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "masterplanning",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "sl"
+  ],
+  "summary": "Slovenian planning group whose Urbis unit prepares municipal spatial plans, detailed plans for residential and business zones and urban plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Acer Novo mesto",
+  "website": "https://www.acer-nm.si",
+  "careers_url": null,
+  "evidence_url": "https://www.acer-nm.si",
+  "hq": {
+   "city": "Novo Mesto",
+   "country": "SI"
+  },
+  "offices": [
+   {
+    "city": "Novo Mesto",
+    "country": "SI",
+    "lat": 45.8,
+    "lng": 15.17
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "sl"
+  ],
+  "summary": "Spatial planning company working for over 30 years on municipal spatial plans, detailed plans and landscape studies in Slovenia.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "URBOS",
+  "website": "https://urbos.hr",
+  "careers_url": null,
+  "evidence_url": "https://urbos.hr/reference/",
+  "hq": {
+   "city": "Split",
+   "country": "HR"
+  },
+  "offices": [
+   {
+    "city": "Split",
+    "country": "HR",
+    "lat": 43.51,
+    "lng": 16.44
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "hr"
+  ],
+  "summary": "Split office for spatial planning and urbanism that has prepared spatial, general urban and urban development plans for Dalmatian municipalities.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "URBANEX",
+  "website": "https://www.urbanex.hr",
+  "careers_url": null,
+  "evidence_url": "https://www.urbanex.hr",
+  "hq": {
+   "city": "Split",
+   "country": "HR"
+  },
+  "offices": [
+   {
+    "city": "Split",
+    "country": "HR",
+    "lat": 43.51,
+    "lng": 16.44
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "strategy_research",
+   "mobility",
+   "heritage",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "hr",
+   "en"
+  ],
+  "summary": "Split consultancy for urban strategies, sustainable urban mobility plans and UNESCO heritage management plans for Dubrovnik, Split and Zadar.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Projektni biro Cepro",
+  "website": "http://www.cepro.rs",
+  "careers_url": null,
+  "evidence_url": "http://www.cepro.rs/regulacioni-detaljni-urbanisticki-planovi.html",
+  "hq": {
+   "city": "Belgrade",
+   "country": "RS"
+  },
+  "offices": [
+   {
+    "city": "Belgrade",
+    "country": "RS",
+    "lat": 44.79,
+    "lng": 20.45
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "sr"
+  ],
+  "summary": "Belgrade design office preparing regulation and detailed urban plans, spatial plans and urban projects for municipalities and investors.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Aliquantum",
+  "website": "https://aliquantum.rs",
+  "careers_url": null,
+  "evidence_url": "https://aliquantum.rs/urbanizam/izrada-urbanistickih-planova/",
+  "hq": {
+   "city": "Novi Sad",
+   "country": "RS"
+  },
+  "offices": [
+   {
+    "city": "Novi Sad",
+    "country": "RS",
+    "lat": 45.27,
+    "lng": 19.83
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "sr"
+  ],
+  "summary": "Novi Sad engineering firm with an urbanism unit preparing urban plans, urban projects and parcellation projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Infoplan",
+  "website": "https://www.infoplan.rs",
+  "careers_url": null,
+  "evidence_url": "https://www.infoplan.rs",
+  "hq": {
+   "city": "Aranđelovac",
+   "country": "RS"
+  },
+  "offices": [
+   {
+    "city": "Aranđelovac",
+    "country": "RS",
+    "lat": 44.31,
+    "lng": 20.56
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "sr"
+  ],
+  "summary": "Serbian planning company preparing spatial and urban plans and planning data analysis for municipalities.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "JP Zavod za urbanizam Niš",
+  "website": "https://www.zurbnis.rs",
+  "careers_url": null,
+  "evidence_url": "https://www.zurbnis.rs",
+  "hq": {
+   "city": "Niš",
+   "country": "RS"
+  },
+  "offices": [
+   {
+    "city": "Niš",
+    "country": "RS",
+    "lat": 43.32,
+    "lng": 21.9
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "urban_design"
+  ],
+  "size": "51-200",
+  "languages": [
+   "sr"
+  ],
+  "summary": "Public urban planning institute founded in 1958 that prepares spatial and urban plans for the city of Niš and southern Serbia.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "JP Urbanizam Pančevo",
+  "website": "https://urbanizam.pancevo.rs",
+  "careers_url": null,
+  "evidence_url": "https://urbanizam.pancevo.rs",
+  "hq": {
+   "city": "Pančevo",
+   "country": "RS"
+  },
+  "offices": [
+   {
+    "city": "Pančevo",
+    "country": "RS",
+    "lat": 44.87,
+    "lng": 20.64
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "sr"
+  ],
+  "summary": "Municipal public enterprise in Pančevo responsible for urban and spatial planning documents for the city.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Zavod za prostorno uređenje Međimurske županije",
+  "website": "https://zavod.hr",
+  "careers_url": null,
+  "evidence_url": "https://zavod.hr",
+  "hq": {
+   "city": "Čakovec",
+   "country": "HR"
+  },
+  "offices": [
+   {
+    "city": "Čakovec",
+    "country": "HR",
+    "lat": 46.38,
+    "lng": 16.43
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "hr"
+  ],
+  "summary": "County spatial planning institute preparing the Međimurje county spatial plan, municipal plan amendments and studies on business zones.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Zavod za prostorno uređenje Zadarske županije",
+  "website": "https://www.zpu-zadzup.hr",
+  "careers_url": null,
+  "evidence_url": "https://www.zpu-zadzup.hr/onama",
+  "hq": {
+   "city": "Zadar",
+   "country": "HR"
+  },
+  "offices": [
+   {
+    "city": "Zadar",
+    "country": "HR",
+    "lat": 44.12,
+    "lng": 15.23
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "hr"
+  ],
+  "summary": "County institute that prepares and monitors the Zadar County spatial plan and coordinates municipal spatial plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Zavod za prostorno uređenje Splitsko-dalmatinske županije",
+  "website": "https://zzpu-sdz.hr",
+  "careers_url": null,
+  "evidence_url": "https://zzpu-sdz.hr/o-nama",
+  "hq": {
+   "city": "Split",
+   "country": "HR"
+  },
+  "offices": [
+   {
+    "city": "Split",
+    "country": "HR",
+    "lat": 43.51,
+    "lng": 16.44
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "hr"
+  ],
+  "summary": "County institute preparing and monitoring regional spatial plans and state-of-space reports for Split-Dalmatia County.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Zavod za prostorno uređenje Sisačko-moslavačke županije",
+  "website": "https://www.zpusmz.hr",
+  "careers_url": null,
+  "evidence_url": "https://www.zpusmz.hr/opci-podaci/djelatnost/",
+  "hq": {
+   "city": "Sisak",
+   "country": "HR"
+  },
+  "offices": [
+   {
+    "city": "Sisak",
+    "country": "HR",
+    "lat": 45.47,
+    "lng": 16.37
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "hr"
+  ],
+  "summary": "County institute preparing the Sisak-Moslavina spatial plan, the Lonjsko Polje nature park plan and local plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Zavod za prostorno uređenje Karlovačke županije",
+  "website": "https://zavod-kazup.hr",
+  "careers_url": null,
+  "evidence_url": "https://zavod-kazup.hr",
+  "hq": {
+   "city": "Karlovac",
+   "country": "HR"
+  },
+  "offices": [
+   {
+    "city": "Karlovac",
+    "country": "HR",
+    "lat": 45.49,
+    "lng": 15.55
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "hr"
+  ],
+  "summary": "Public institute preparing and monitoring the Karlovac County spatial plan and supporting municipal spatial plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Zavod za prostorno uređenje Primorsko-goranske županije",
+  "website": "https://zavod.pgz.hr",
+  "careers_url": null,
+  "evidence_url": "https://zavod.pgz.hr",
+  "hq": {
+   "city": "Rijeka",
+   "country": "HR"
+  },
+  "offices": [
+   {
+    "city": "Rijeka",
+    "country": "HR",
+    "lat": 45.33,
+    "lng": 14.44
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "hr"
+  ],
+  "summary": "County planning institute in Rijeka that prepares the Primorje-Gorski Kotar spatial plan and guidance for urban development plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Zavod za prostorno uređenje Dubrovačko-neretvanske županije",
+  "website": "https://www.zzpudnz.hr",
+  "careers_url": null,
+  "evidence_url": "https://www.zzpudnz.hr",
+  "hq": {
+   "city": "Dubrovnik",
+   "country": "HR"
+  },
+  "offices": [
+   {
+    "city": "Dubrovnik",
+    "country": "HR",
+    "lat": 42.65,
+    "lng": 18.09
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "heritage"
+  ],
+  "size": null,
+  "languages": [
+   "hr"
+  ],
+  "summary": "County institute preparing regional spatial plans and the urban development plan for Dubrovnik's historic centre and Lokrum.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Zavod za planiranje razvoja Kantona Sarajevo",
+  "website": "https://zpr.ks.gov.ba",
+  "careers_url": null,
+  "evidence_url": "https://zpr.ks.gov.ba/zavod",
+  "hq": {
+   "city": "Sarajevo",
+   "country": "BA"
+  },
+  "offices": [
+   {
+    "city": "Sarajevo",
+    "country": "BA",
+    "lat": 43.86,
+    "lng": 18.41
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "bs",
+   "hr",
+   "sr"
+  ],
+  "summary": "Cantonal planning institute, founded in 1954, that drafts Sarajevo's urban plan, spatial plans and detailed planning documents.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "IPSA Institut",
+  "website": "https://www.ipsa-institut.com",
+  "careers_url": null,
+  "evidence_url": "https://www.ipsa-institut.com",
+  "hq": {
+   "city": "Sarajevo",
+   "country": "BA"
+  },
+  "offices": [
+   {
+    "city": "Sarajevo",
+    "country": "BA",
+    "lat": 43.86,
+    "lng": 18.41
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "bs",
+   "en"
+  ],
+  "summary": "Sarajevo engineering institute that also prepares spatial planning documents at all levels, including the Tuzla Canton spatial plan 2025-2045.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Dot Project",
+  "website": "https://dotproject.ro",
+  "careers_url": null,
+  "evidence_url": "https://dotproject.ro",
+  "hq": {
+   "city": "Bucharest",
+   "country": "RO"
+  },
+  "offices": [
+   {
+    "city": "Bucharest",
+    "country": "RO",
+    "lat": 44.43,
+    "lng": 26.1
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "masterplanning",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "ro"
+  ],
+  "summary": "Bucharest-area urbanism consultancy preparing general, zonal and detailed urban plans (PUG, PUZ, PUD) and master plans across Romania.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "BELETAGE",
+  "website": "https://beletage.ro",
+  "careers_url": null,
+  "evidence_url": "https://beletage.ro/urbanism",
+  "hq": {
+   "city": "Cluj-Napoca",
+   "country": "RO"
+  },
+  "offices": [
+   {
+    "city": "Cluj-Napoca",
+    "country": "RO",
+    "lat": 46.77,
+    "lng": 23.59
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "development_planning",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "ro"
+  ],
+  "summary": "Cluj-Napoca architecture office whose urbanist team prepares zonal and detailed urban plans approved by local councils.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "DRS-Architects",
+  "website": "https://drsa.ro",
+  "careers_url": null,
+  "evidence_url": "https://drsa.ro/en/services/urban-planning/",
+  "hq": {
+   "city": "Bucharest",
+   "country": "RO"
+  },
+  "offices": [
+   {
+    "city": "Bucharest",
+    "country": "RO",
+    "lat": 44.43,
+    "lng": 26.1
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "public_space",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "ro",
+   "en"
+  ],
+  "summary": "Bucharest practice doing masterplans for residential districts and urban design competitions, including Victoria Square Timișoara and an industrial site regeneration in Brașov.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "MT Design",
+  "website": "https://www.mt-design.bg",
+  "careers_url": null,
+  "evidence_url": "https://www.mt-design.bg/en/about.html",
+  "hq": {
+   "city": "Sofia",
+   "country": "BG"
+  },
+  "offices": [
+   {
+    "city": "Sofia",
+    "country": "BG",
+    "lat": 42.7,
+    "lng": 23.32
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "masterplanning",
+   "public_space",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "bg",
+   "en"
+  ],
+  "summary": "Sofia landscape and urban planning studio with masterplans for residential complexes and renovation of central Sofia zones.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "ADA AD",
+  "website": "https://adastudio.bg",
+  "careers_url": null,
+  "evidence_url": "https://adastudio.bg/en/",
+  "hq": {
+   "city": "Sofia",
+   "country": "BG"
+  },
+  "offices": [
+   {
+    "city": "Sofia",
+    "country": "BG",
+    "lat": 42.7,
+    "lng": 23.32
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "bg",
+   "en"
+  ],
+  "summary": "Sofia architecture studio offering master planning at urban and local scale and detailed development plans alongside buildings.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "VÁTI Városépítési Kft.",
+  "website": "http://vatikft.hu",
+  "careers_url": null,
+  "evidence_url": "http://vatikft.hu",
+  "hq": {
+   "city": "Budapest",
+   "country": "HU"
+  },
+  "offices": [
+   {
+    "city": "Budapest",
+    "country": "HU",
+    "lat": 47.5,
+    "lng": 19.04
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "hu"
+  ],
+  "summary": "Budapest planning firm, rooted in the 1950 state planning institute, that has produced more than 150 settlement plans and integrated urban development strategies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Kyivgenplan (Institute of the General Plan of Kyiv)",
+  "website": "https://kyivgenplan.grad.gov.ua",
+  "careers_url": null,
+  "evidence_url": "https://kyivgenplan.grad.gov.ua",
+  "hq": {
+   "city": "Kyiv",
+   "country": "UA"
+  },
+  "offices": [
+   {
+    "city": "Kyiv",
+    "country": "UA",
+    "lat": 50.45,
+    "lng": 30.52
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "masterplanning",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "uk"
+  ],
+  "summary": "Municipal institute of Kyiv City Council that prepares the Kyiv general plan, detailed area plans and city geodata.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Center for Geourbanistics and Planning (gplan)",
+  "website": "https://gplan.com.ua",
+  "careers_url": null,
+  "evidence_url": "https://gplan.com.ua",
+  "hq": {
+   "city": "Lviv",
+   "country": "UA"
+  },
+  "offices": [
+   {
+    "city": "Lviv",
+    "country": "UA",
+    "lat": 49.84,
+    "lng": 24.03
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "uk"
+  ],
+  "summary": "Lviv planning centre working on spatial planning, industrial parks and logistics hubs for Ukrainian communities.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Ro3kvit Urban Coalition for Ukraine",
+  "website": "https://ro3kvit.com",
+  "careers_url": null,
+  "evidence_url": "https://ro3kvit.com/about",
+  "hq": {
+   "city": "Kyiv",
+   "country": "UA"
+  },
+  "offices": [
+   {
+    "city": "Kyiv",
+    "country": "UA",
+    "lat": 50.45,
+    "lng": 30.52
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research",
+   "housing_neighbourhoods",
+   "climate_resilience",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "uk",
+   "en"
+  ],
+  "summary": "Network of Ukrainian and international urbanists developing recovery planning methods, urban resilience strategies and housing concepts for Ukrainian cities.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Agjencia Kombëtare e Planifikimit të Territorit (AKPT)",
+  "website": "https://planifikimi.gov.al",
+  "careers_url": null,
+  "evidence_url": "https://planifikimi.gov.al",
+  "hq": {
+   "city": "Tirana",
+   "country": "AL"
+  },
+  "offices": [
+   {
+    "city": "Tirana",
+    "country": "AL",
+    "lat": 41.33,
+    "lng": 19.82
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "masterplanning",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "sq"
+  ],
+  "summary": "Albania's national territorial planning agency, responsible for the national plan Albania 2030, Atelier Albania and masterplan competitions.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Chișinăuproiect",
+  "website": "https://www.chisinauproiect.md",
+  "careers_url": null,
+  "evidence_url": "https://www.chisinauproiect.md",
+  "hq": {
+   "city": "Chișinău",
+   "country": "MD"
+  },
+  "offices": [
+   {
+    "city": "Chișinău",
+    "country": "MD",
+    "lat": 47.01,
+    "lng": 28.86
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "heritage",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "ro"
+  ],
+  "summary": "Municipal design institute of Chișinău covering urbanism, including the zonal plan for the historic centre, plus buildings and engineering networks.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "CAU Centre for Architecture and Urbanism",
+  "website": "https://www.cau.co.me",
+  "careers_url": null,
+  "evidence_url": "https://www.cau.co.me",
+  "hq": {
+   "city": "Podgorica",
+   "country": "ME"
+  },
+  "offices": [
+   {
+    "city": "Podgorica",
+    "country": "ME",
+    "lat": 42.44,
+    "lng": 19.26
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "sr",
+   "en"
+  ],
+  "summary": "Podgorica centre for architecture and urbanism doing master planning, detailed urban plans and construction consultancy in Montenegro.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "RZUP Republički zavod za urbanizam i projektovanje",
+  "website": "https://rzup.me",
+  "careers_url": null,
+  "evidence_url": "https://rzup.me",
+  "hq": {
+   "city": "Podgorica",
+   "country": "ME"
+  },
+  "offices": [
+   {
+    "city": "Podgorica",
+    "country": "ME",
+    "lat": 42.44,
+    "lng": 19.26
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "sr"
+  ],
+  "summary": "Podgorica institute preparing state and local planning documents for Montenegro alongside architectural design and engineering.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "CMC Architects",
+  "website": "https://www.cmca.cz",
+  "careers_url": null,
+  "evidence_url": "https://www.cmca.cz/team",
+  "hq": {
+   "city": "Prague",
+   "country": "CZ"
+  },
+  "offices": [
+   {
+    "city": "Prague",
+    "country": "CZ",
+    "lat": 50.08,
+    "lng": 14.44
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "regeneration_waterfront",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "cs",
+   "en"
+  ],
+  "summary": "Prague studio of thirty-plus years whose core strengths include masterplans and city-centre brownfield regeneration such as the 16 ha AFI City.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "ArhitecTim",
+  "website": "https://arhitectim.ro",
+  "careers_url": null,
+  "evidence_url": "https://arhitectim.ro/urbanism/",
+  "hq": {
+   "city": "Timișoara",
+   "country": "RO"
+  },
+  "offices": [
+   {
+    "city": "Timișoara",
+    "country": "RO",
+    "lat": 45.75,
+    "lng": 21.23
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "development_planning",
+   "planning_policy"
+  ],
+  "size": "1-10",
+  "languages": [
+   "ro"
+  ],
+  "summary": "Timișoara architecture studio preparing zonal and detailed urban plans (PUZ, PUD) and PUZ revisions alongside building design.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Lechner Tudásközpont",
+  "website": "https://lechnerkozpont.hu",
+  "careers_url": null,
+  "evidence_url": "https://lechnerkozpont.hu/oldal/rolunk",
+  "hq": {
+   "city": "Budapest",
+   "country": "HU"
+  },
+  "offices": [
+   {
+    "city": "Budapest",
+    "country": "HU",
+    "lat": 47.5,
+    "lng": 19.04
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "participation"
+  ],
+  "size": "201-1000",
+  "languages": [
+   "hu"
+  ],
+  "summary": "Hungarian state knowledge centre for spatial and regional planning, smart city, participatory planning and the national planning information system.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "AŽ PROJEKT",
+  "website": "http://www.azprojekt.sk",
+  "careers_url": null,
+  "evidence_url": "http://www.azprojekt.sk",
+  "hq": {
+   "city": "Bratislava",
+   "country": "SK"
+  },
+  "offices": [
+   {
+    "city": "Bratislava",
+    "country": "SK",
+    "lat": 48.15,
+    "lng": 17.11
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "sk"
+  ],
+  "summary": "Bratislava atelier for architecture, urbanism and spatial planning that has prepared municipal land-use plans across Slovakia.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Urban Design s.r.o.",
+  "website": "http://www.urbandesign.sk",
+  "careers_url": null,
+  "evidence_url": "http://www.urbandesign.sk",
+  "hq": {
+   "city": "Poprad",
+   "country": "SK"
+  },
+  "offices": [
+   {
+    "city": "Poprad",
+    "country": "SK",
+    "lat": 49.06,
+    "lng": 20.3
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy",
+   "urban_design"
+  ],
+  "size": "1-10",
+  "languages": [
+   "sk"
+  ],
+  "summary": "Poprad architecture office producing land-use plans and urban studies for municipalities in northern Slovakia.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Ústav územního rozvoje (ÚÚR)",
+  "website": "https://www.uur.cz",
+  "careers_url": null,
+  "evidence_url": "https://www.uur.cz",
+  "hq": {
+   "city": "Brno",
+   "country": "CZ"
+  },
+  "offices": [
+   {
+    "city": "Brno",
+    "country": "CZ",
+    "lat": 49.2,
+    "lng": 16.61
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "cs"
+  ],
+  "summary": "Czech state institute for spatial development in Brno that prepares the national spatial development policy and planning methodologies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Agency for Spatial Planning of North Macedonia",
+  "website": "https://app.gov.mk",
+  "careers_url": null,
+  "evidence_url": "https://app.gov.mk",
+  "hq": {
+   "city": "Skopje",
+   "country": "MK"
+  },
+  "offices": [
+   {
+    "city": "Skopje",
+    "country": "MK",
+    "lat": 42.0,
+    "lng": 21.43
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "mk"
+  ],
+  "summary": "National agency in Skopje preparing the spatial plan of North Macedonia and urban plans for municipalities.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "EC Ma Ndryshe",
+  "website": "https://www.ecmandryshe.org",
+  "careers_url": null,
+  "evidence_url": "https://www.ecmandryshe.org",
+  "hq": {
+   "city": "Prizren",
+   "country": "XK"
+  },
+  "offices": [
+   {
+    "city": "Prizren",
+    "country": "XK",
+    "lat": 42.21,
+    "lng": 20.74
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "participation",
+   "heritage",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "sq",
+   "en"
+  ],
+  "summary": "Prizren civil-society organisation monitoring spatial planning, protecting the historic centre and mobilising communities in local planning decisions.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Varna Municipality Directorate of Architecture and Spatial Planning",
+  "website": "https://agup.varna.bg",
+  "careers_url": null,
+  "evidence_url": "https://agup.varna.bg",
+  "hq": {
+   "city": "Varna",
+   "country": "BG"
+  },
+  "offices": [
+   {
+    "city": "Varna",
+    "country": "BG",
+    "lat": 43.21,
+    "lng": 27.91
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "bg"
+  ],
+  "summary": "Municipal directorate administering Varna's master plan, detailed development plans and urban planning procedures.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Útvar koncepce a rozvoje města Plzně",
+  "website": "https://ukr.plzen.eu",
+  "careers_url": null,
+  "evidence_url": "https://ukr.plzen.eu",
+  "hq": {
+   "city": "Plzeň",
+   "country": "CZ"
+  },
+  "offices": [
+   {
+    "city": "Plzeň",
+    "country": "CZ",
+    "lat": 49.75,
+    "lng": 13.38
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "cs"
+  ],
+  "summary": "Plzeň city planning office producing the land-use plan, urban studies, development analyses and public-space concepts.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "A69 architekti",
+  "website": "https://www.a69.cz",
+  "careers_url": null,
+  "evidence_url": "https://www.a69.cz",
+  "hq": {
+   "city": "Prague",
+   "country": "CZ"
+  },
+  "offices": [
+   {
+    "city": "Prague",
+    "country": "CZ",
+    "lat": 50.08,
+    "lng": 14.44
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "regeneration_waterfront",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "cs"
+  ],
+  "summary": "Prague practice that co-won the international Florenc21 urban design competition and converts former industrial sites into housing.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Zavod za prostorno uređenje Osječko-baranjske županije",
+  "website": "https://prostorobz.hr",
+  "careers_url": null,
+  "evidence_url": "https://prostorobz.hr",
+  "hq": {
+   "city": "Osijek",
+   "country": "HR"
+  },
+  "offices": [
+   {
+    "city": "Osijek",
+    "country": "HR",
+    "lat": 45.55,
+    "lng": 18.69
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "hr"
+  ],
+  "summary": "County institute preparing the Osijek-Baranja spatial plan, the Kopački rit nature park plan and a planning geoportal.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "RRA LUR Regionalna razvojna agencija Ljubljanske urbane regije",
+  "website": "https://rralur.si",
+  "careers_url": null,
+  "evidence_url": "https://rralur.si",
+  "hq": {
+   "city": "Ljubljana",
+   "country": "SI"
+  },
+  "offices": [
+   {
+    "city": "Ljubljana",
+    "country": "SI",
+    "lat": 46.06,
+    "lng": 14.51
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "mobility",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "sl"
+  ],
+  "summary": "Regional development agency of 26 Ljubljana-region municipalities, currently preparing the Regional Spatial Plan of the Ljubljana Urban Region.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Zavod za prostorno uređenje Istarske županije",
+  "website": "https://www.zpuiz.hr",
+  "careers_url": null,
+  "evidence_url": "https://www.zpuiz.hr",
+  "hq": {
+   "city": "Pula",
+   "country": "HR"
+  },
+  "offices": [
+   {
+    "city": "Pula",
+    "country": "HR",
+    "lat": 44.87,
+    "lng": 13.85
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "hr",
+   "it"
+  ],
+  "summary": "Istrian county institute preparing regional spatial plans and running public participation projects in spatial planning.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Zavod za prostorno uređenje Zagrebačke županije",
+  "website": "https://www.zpuzz.hr",
+  "careers_url": null,
+  "evidence_url": "https://www.zpuzz.hr",
+  "hq": {
+   "city": "Zagreb",
+   "country": "HR"
+  },
+  "offices": [
+   {
+    "city": "Zagreb",
+    "country": "HR",
+    "lat": 45.81,
+    "lng": 15.98
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "landscape_urbanism",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "hr"
+  ],
+  "summary": "County institute preparing Zagreb County spatial plans, landscape studies and expert planning bases.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Zavod za prostorno uređenje Vukovarsko-srijemske županije",
+  "website": "https://www.zpuvsz.hr",
+  "careers_url": null,
+  "evidence_url": "https://www.zpuvsz.hr",
+  "hq": {
+   "city": "Vinkovci",
+   "country": "HR"
+  },
+  "offices": [
+   {
+    "city": "Vinkovci",
+    "country": "HR",
+    "lat": 45.29,
+    "lng": 18.8
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "hr"
+  ],
+  "summary": "Public institute in Vinkovci preparing and monitoring the Vukovar-Srijem County spatial plan.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Zavod za prostorno uređenje Bjelovarsko-bilogorske županije",
+  "website": "https://zpubbz.hr",
+  "careers_url": null,
+  "evidence_url": "https://zpubbz.hr",
+  "hq": {
+   "city": "Bjelovar",
+   "country": "HR"
+  },
+  "offices": [
+   {
+    "city": "Bjelovar",
+    "country": "HR",
+    "lat": 45.9,
+    "lng": 16.84
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "hr"
+  ],
+  "summary": "County planning institute coordinating spatial plans for Bjelovar-Bilogora County and its municipalities.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Zavod za prostorno uređenje Požeško-slavonske županije",
+  "website": "https://www.zpu-psz.hr",
+  "careers_url": null,
+  "evidence_url": "https://www.zpu-psz.hr",
+  "hq": {
+   "city": "Požega",
+   "country": "HR"
+  },
+  "offices": [
+   {
+    "city": "Požega",
+    "country": "HR",
+    "lat": 45.34,
+    "lng": 17.69
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "hr"
+  ],
+  "summary": "Public institute in Požega preparing the Požega-Slavonia County spatial plan and opinions on local plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Miejska Pracownia Urbanistyczna w Radomiu",
+  "website": "https://mpu.radom.pl",
+  "careers_url": null,
+  "evidence_url": "https://mpu.radom.pl",
+  "hq": {
+   "city": "Radom",
+   "country": "PL"
+  },
+  "offices": [
+   {
+    "city": "Radom",
+    "country": "PL",
+    "lat": 51.4,
+    "lng": 21.15
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "pl"
+  ],
+  "summary": "Municipal urban planning studio preparing Radom's planning study, local zoning plans and other planning documents.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Biuro Planowania Przestrzennego Miasta Gdyni",
+  "website": "https://www.bppmg.pl",
+  "careers_url": null,
+  "evidence_url": "https://www.bppmg.pl",
+  "hq": {
+   "city": "Gdynia",
+   "country": "PL"
+  },
+  "offices": [
+   {
+    "city": "Gdynia",
+    "country": "PL",
+    "lat": 54.52,
+    "lng": 18.53
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "pl"
+  ],
+  "summary": "Gdynia city planning office drafting the general plan, local plans and integrated investment plans, supported by spatial big-data analysis.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "JP Urbanizam Kragujevac",
+  "website": "https://www.urbanizam.rs",
+  "careers_url": null,
+  "evidence_url": "https://www.urbanizam.rs",
+  "hq": {
+   "city": "Kragujevac",
+   "country": "RS"
+  },
+  "offices": [
+   {
+    "city": "Kragujevac",
+    "country": "RS",
+    "lat": 44.01,
+    "lng": 20.91
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "sr"
+  ],
+  "summary": "Public enterprise preparing spatial and urban plans for the city of Kragujevac.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Kancelář architekta města Olomouce",
+  "website": "https://kam.olomouc.eu",
+  "careers_url": null,
+  "evidence_url": "https://kam.olomouc.eu",
+  "hq": {
+   "city": "Olomouc",
+   "country": "CZ"
+  },
+  "offices": [
+   {
+    "city": "Olomouc",
+    "country": "CZ",
+    "lat": 49.59,
+    "lng": 17.25
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "public_space",
+   "climate_resilience",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "cs"
+  ],
+  "summary": "Olomouc city architect's office planning streets, squares, parks, cycle routes and flood and heat adaptation, and managing the land-use plan.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Kancelář architekta města Zlína (KAMZ)",
+  "website": "https://kamzlin.cz",
+  "careers_url": null,
+  "evidence_url": "https://kamzlin.cz",
+  "hq": {
+   "city": "Zlín",
+   "country": "CZ"
+  },
+  "offices": [
+   {
+    "city": "Zlín",
+    "country": "CZ",
+    "lat": 49.23,
+    "lng": 17.67
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "cs"
+  ],
+  "summary": "Zlín city architect's office preparing urban concepts and studies and running urban design competitions such as Jižní Svahy housing estate.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Útvar hlavného architekta mesta Žilina",
+  "website": "https://uha.zilina.sk",
+  "careers_url": null,
+  "evidence_url": "https://uha.zilina.sk",
+  "hq": {
+   "city": "Žilina",
+   "country": "SK"
+  },
+  "offices": [
+   {
+    "city": "Žilina",
+    "country": "SK",
+    "lat": 49.22,
+    "lng": 18.74
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "sk"
+  ],
+  "summary": "Žilina chief architect's office preparing the city land-use plan, zonal plans, urban studies and design competitions.",
+  "open_roles": [],
+  "careers_checked": false
+ }
+]

@@ -1,0 +1,1217 @@
+[
+  {
+    "name": "Taller Capital",
+    "website": "https://tallercapital.mx",
+    "careers_url": null,
+    "evidence_url": "https://tallercapital.mx/",
+    "hq": {
+      "city": "Mexico City",
+      "country": "MX"
+    },
+    "offices": [
+      {
+        "city": "Mexico City",
+        "country": "MX",
+        "lat": 19.43,
+        "lng": -99.13
+      }
+    ],
+    "type": "architecture_urbanism",
+    "focus": [
+      "urban_design",
+      "public_space",
+      "landscape_urbanism"
+    ],
+    "size": "11-50",
+    "languages": [
+      "Spanish"
+    ],
+    "summary": "Mexico City practice for architecture and urban design, building civic plazas, parks and public spaces that repair fragmented city fabric.",
+    "open_roles": [],
+    "careers_checked": false
+  },
+  {
+    "name": "Grupo de Diseño Urbano (GDU)",
+    "website": "https://gdu.com.mx",
+    "careers_url": null,
+    "evidence_url": "https://gdu.com.mx/",
+    "hq": {
+      "city": "Mexico City",
+      "country": "MX"
+    },
+    "offices": [
+      {
+        "city": "Mexico City",
+        "country": "MX",
+        "lat": 19.43,
+        "lng": -99.13
+      }
+    ],
+    "type": "landscape_urbanism",
+    "focus": [
+      "landscape_urbanism",
+      "public_space",
+      "urban_design"
+    ],
+    "size": null,
+    "languages": [
+      "Spanish"
+    ],
+    "summary": "Mario Schjetnan's landscape and urban design office, known for parks, plazas, bridges, street furniture and ecological restoration projects.",
+    "open_roles": [],
+    "careers_checked": false
+  },
+  {
+    "name": "Sordo Madaleno",
+    "website": "https://sordomadaleno.com",
+    "careers_url": "https://sordomadaleno.com/practice/#careers",
+    "evidence_url": "https://sordomadaleno.com/projects/?type=index",
+    "hq": {
+      "city": "Mexico City",
+      "country": "MX"
+    },
+    "offices": [
+      {
+        "city": "Mexico City",
+        "country": "MX",
+        "lat": 19.43,
+        "lng": -99.13
+      },
+      {
+        "city": "London",
+        "country": "GB",
+        "lat": 51.51,
+        "lng": -0.13
+      }
+    ],
+    "type": "architecture_urbanism",
+    "focus": [
+      "masterplanning",
+      "new_districts",
+      "public_space"
+    ],
+    "size": null,
+    "languages": [
+      "Spanish",
+      "English"
+    ],
+    "summary": "Large architecture practice with a masterplanning portfolio of mixed-use districts, resort communities and plazas in Mexico and abroad.",
+    "open_roles": [],
+    "careers_checked": true
+  },
+  {
+    "name": "Céntrico",
+    "website": "https://centrico.mx",
+    "careers_url": null,
+    "evidence_url": "https://centrico.mx/?page_id=8",
+    "hq": {
+      "city": "Mexico City",
+      "country": "MX"
+    },
+    "offices": [
+      {
+        "city": "Mexico City",
+        "country": "MX",
+        "lat": 19.43,
+        "lng": -99.13
+      }
+    ],
+    "type": "planning_consultancy",
+    "focus": [
+      "mobility",
+      "urban_design",
+      "planning_policy",
+      "public_space"
+    ],
+    "size": "1-10",
+    "languages": [
+      "Spanish"
+    ],
+    "summary": "Specialist team planning, designing and evaluating sustainable urban mobility projects: complete streets, cycling infrastructure, mobility plans and street design manuals.",
+    "open_roles": [],
+    "careers_checked": false
+  },
+  {
+    "name": "dérive LAB",
+    "website": "https://derivelab.org",
+    "careers_url": null,
+    "evidence_url": "https://derivelab.org/",
+    "hq": {
+      "city": "Queretaro",
+      "country": "MX"
+    },
+    "offices": [
+      {
+        "city": "Queretaro",
+        "country": "MX",
+        "lat": 20.59,
+        "lng": -100.39
+      }
+    ],
+    "type": "nonprofit_public",
+    "focus": [
+      "public_space",
+      "urban_design",
+      "strategy_research",
+      "participation"
+    ],
+    "size": null,
+    "languages": [
+      "Spanish"
+    ],
+    "summary": "Multidisciplinary lab exploring public life and the built environment through urban design projects, shared-street guides and public space experiments.",
+    "open_roles": [],
+    "careers_checked": false
+  },
+  {
+    "name": "Jaime Lerner Arquitetos Associados",
+    "website": "https://www.jaimelerner.com",
+    "careers_url": null,
+    "evidence_url": "https://www.jaimelerner.com/portfolio-planejamento-urbano",
+    "hq": {
+      "city": "Curitiba",
+      "country": "BR"
+    },
+    "offices": [
+      {
+        "city": "Curitiba",
+        "country": "BR",
+        "lat": -25.43,
+        "lng": -49.27
+      }
+    ],
+    "type": "architecture_urbanism",
+    "focus": [
+      "planning_policy",
+      "masterplanning",
+      "mobility",
+      "urban_design"
+    ],
+    "size": null,
+    "languages": [
+      "Portuguese"
+    ],
+    "summary": "Curitiba architecture and urbanism firm working at regional, urban and building scale on city plans, mobility schemes and masterplans.",
+    "open_roles": [],
+    "careers_checked": false
+  },
+  {
+    "name": "Levisky Arquitetos | Estratégia Urbana",
+    "website": "https://leviskyarquitetos.com.br",
+    "careers_url": null,
+    "evidence_url": "https://leviskyarquitetos.com.br/",
+    "hq": {
+      "city": "Sao Paulo",
+      "country": "BR"
+    },
+    "offices": [
+      {
+        "city": "Sao Paulo",
+        "country": "BR",
+        "lat": -23.55,
+        "lng": -46.63
+      }
+    ],
+    "type": "architecture_urbanism",
+    "focus": [
+      "strategy_research",
+      "masterplanning",
+      "development_planning",
+      "regeneration_waterfront"
+    ],
+    "size": null,
+    "languages": [
+      "Portuguese"
+    ],
+    "summary": "São Paulo office that leads with urban strategy, producing urban development plans, masterplans and requalification projects alongside architecture.",
+    "open_roles": [],
+    "careers_checked": false
+  },
+  {
+    "name": "Cidade Ativa",
+    "website": "https://cidadeativa.org",
+    "careers_url": null,
+    "evidence_url": "https://cidadeativa.org/",
+    "hq": {
+      "city": "Sao Paulo",
+      "country": "BR"
+    },
+    "offices": [
+      {
+        "city": "Sao Paulo",
+        "country": "BR",
+        "lat": -23.55,
+        "lng": -46.63
+      }
+    ],
+    "type": "nonprofit_public",
+    "focus": [
+      "public_space",
+      "mobility",
+      "participation",
+      "strategy_research"
+    ],
+    "size": "1-10",
+    "languages": [
+      "Portuguese"
+    ],
+    "summary": "Nonprofit co-creating urban plans, guidelines, policies and street projects focused on walkability, active mobility and healthy communities.",
+    "open_roles": [],
+    "careers_checked": false
+  },
+  {
+    "name": "Boldarini Arquitetos Associados",
+    "website": "https://www.boldarini.com.br",
+    "careers_url": null,
+    "evidence_url": "https://www.boldarini.com.br/",
+    "hq": {
+      "city": "Sao Paulo",
+      "country": "BR"
+    },
+    "offices": [
+      {
+        "city": "Sao Paulo",
+        "country": "BR",
+        "lat": -23.55,
+        "lng": -46.63
+      }
+    ],
+    "type": "architecture_urbanism",
+    "focus": [
+      "housing_neighbourhoods",
+      "public_space",
+      "urban_design",
+      "regeneration_waterfront"
+    ],
+    "size": null,
+    "languages": [
+      "Portuguese"
+    ],
+    "summary": "Architecture and urbanism office known for favela and informal-settlement upgrading, social housing, squares and waterfront public spaces.",
+    "open_roles": [],
+    "careers_checked": false
+  },
+  {
+    "name": "URBEM – Instituto de Urbanismo e Estudos para a Metrópole",
+    "website": "https://www.urbem.org.br",
+    "careers_url": null,
+    "evidence_url": "https://www.urbem.org.br/",
+    "hq": {
+      "city": "Sao Paulo",
+      "country": "BR"
+    },
+    "offices": [
+      {
+        "city": "Sao Paulo",
+        "country": "BR",
+        "lat": -23.55,
+        "lng": -46.63
+      }
+    ],
+    "type": "nonprofit_public",
+    "focus": [
+      "strategy_research",
+      "masterplanning",
+      "regeneration_waterfront",
+      "development_planning"
+    ],
+    "size": null,
+    "languages": [
+      "Portuguese"
+    ],
+    "summary": "Institute that structures large-scale urban intervention projects and masterplans for São Paulo, combining design with economic and legal feasibility.",
+    "open_roles": [],
+    "careers_checked": false
+  },
+  {
+    "name": "OPUS",
+    "website": "https://www.opusestudio.com",
+    "careers_url": null,
+    "evidence_url": "https://www.opusestudio.com/",
+    "hq": {
+      "city": "Medellin",
+      "country": "CO"
+    },
+    "offices": [
+      {
+        "city": "Medellin",
+        "country": "CO",
+        "lat": 6.24,
+        "lng": -75.58
+      }
+    ],
+    "type": "landscape_urbanism",
+    "focus": [
+      "public_space",
+      "landscape_urbanism",
+      "urban_design",
+      "regeneration_waterfront"
+    ],
+    "size": null,
+    "languages": [
+      "Spanish"
+    ],
+    "summary": "Medellín studio for architecture, landscape and urban projects, including civic centres, public space and riverfront revitalisation.",
+    "open_roles": [],
+    "careers_checked": false
+  },
+  {
+    "name": "Despacio",
+    "website": "https://despacio.org",
+    "careers_url": "https://despacio.org/trabajemos/",
+    "evidence_url": "https://despacio.org/hacemos/",
+    "hq": {
+      "city": "Bogota",
+      "country": "CO"
+    },
+    "offices": [
+      {
+        "city": "Bogota",
+        "country": "CO",
+        "lat": 4.71,
+        "lng": -74.07
+      }
+    ],
+    "type": "nonprofit_public",
+    "focus": [
+      "mobility",
+      "strategy_research",
+      "public_space",
+      "participation"
+    ],
+    "size": null,
+    "languages": [
+      "Spanish"
+    ],
+    "summary": "Bogotá research centre working on sustainable and safe mobility, healthy cities, public space interventions and gender-aware urban studies.",
+    "open_roles": [],
+    "careers_checked": true
+  },
+  {
+    "name": "AEU",
+    "website": "https://www.aeu.com.co",
+    "careers_url": null,
+    "evidence_url": "https://www.aeu.com.co/",
+    "hq": {
+      "city": "Envigado",
+      "country": "CO"
+    },
+    "offices": [
+      {
+        "city": "Envigado",
+        "country": "CO",
+        "lat": 6.17,
+        "lng": -75.59
+      }
+    ],
+    "type": "architecture_urbanism",
+    "focus": [
+      "urban_design",
+      "development_planning"
+    ],
+    "size": null,
+    "languages": [
+      "Spanish"
+    ],
+    "summary": "Colombian architecture and urban design office with dedicated practice areas for urban design, urban operations and institutional buildings.",
+    "open_roles": [],
+    "careers_checked": false
+  },
+  {
+    "name": "URBE",
+    "website": "https://www.urbe.cl",
+    "careers_url": null,
+    "evidence_url": "https://www.urbe.cl/",
+    "hq": {
+      "city": "Santiago",
+      "country": "CL"
+    },
+    "offices": [
+      {
+        "city": "Santiago",
+        "country": "CL",
+        "lat": -33.45,
+        "lng": -70.67
+      }
+    ],
+    "type": "planning_consultancy",
+    "focus": [
+      "planning_policy",
+      "masterplanning",
+      "urban_design",
+      "participation",
+      "development_planning"
+    ],
+    "size": null,
+    "languages": [
+      "Spanish"
+    ],
+    "summary": "Santiago consultancy active since 1993 in territorial planning, masterplans, urban design, citizen participation and real-estate advisory.",
+    "open_roles": [],
+    "careers_checked": false
+  },
+  {
+    "name": "Atisba",
+    "website": "https://atisba.cl",
+    "careers_url": null,
+    "evidence_url": "https://atisba.cl/",
+    "hq": {
+      "city": "Santiago",
+      "country": "CL"
+    },
+    "offices": [
+      {
+        "city": "Santiago",
+        "country": "CL",
+        "lat": -33.45,
+        "lng": -70.67
+      }
+    ],
+    "type": "planning_consultancy",
+    "focus": [
+      "strategy_research",
+      "masterplanning",
+      "urban_design",
+      "public_space",
+      "heritage"
+    ],
+    "size": null,
+    "languages": [
+      "Spanish"
+    ],
+    "summary": "Urban studies and design consultancy producing urban development masterplans, public space projects, location studies and city monitoring reports.",
+    "open_roles": [],
+    "careers_checked": false
+  },
+  {
+    "name": "Ciudad Emergente",
+    "website": "https://ciudademergente.org",
+    "careers_url": null,
+    "evidence_url": "https://ciudademergente.org/",
+    "hq": {
+      "city": "Santiago",
+      "country": "CL"
+    },
+    "offices": [
+      {
+        "city": "Santiago",
+        "country": "CL",
+        "lat": -33.45,
+        "lng": -70.67
+      }
+    ],
+    "type": "nonprofit_public",
+    "focus": [
+      "public_space",
+      "participation",
+      "strategy_research",
+      "urban_design"
+    ],
+    "size": null,
+    "languages": [
+      "Spanish"
+    ],
+    "summary": "Citizen-urbanism lab using tactical interventions, participatory tools and incremental design to improve public spaces in Latin American cities.",
+    "open_roles": [],
+    "careers_checked": false
+  },
+  {
+    "name": "Urbanismo Vivo",
+    "website": "https://urbanismovivo.com.ar",
+    "careers_url": null,
+    "evidence_url": "https://urbanismovivo.com.ar/",
+    "hq": {
+      "city": "Buenos Aires",
+      "country": "AR"
+    },
+    "offices": [
+      {
+        "city": "Buenos Aires",
+        "country": "AR",
+        "lat": -34.6,
+        "lng": -58.38
+      }
+    ],
+    "type": "urbanism_studio",
+    "focus": [
+      "participation",
+      "public_space",
+      "strategy_research"
+    ],
+    "size": "1-10",
+    "languages": [
+      "Spanish"
+    ],
+    "summary": "Buenos Aires collective for collaborative urbanism: tactical interventions, participatory diagnostics, mapping, walks and community-led urban projects.",
+    "open_roles": [],
+    "careers_checked": false
+  },
+  {
+    "name": "Oficina Urbana",
+    "website": "https://oficinaurbana.com.ar",
+    "careers_url": null,
+    "evidence_url": "https://oficinaurbana.com.ar/",
+    "hq": {
+      "city": "Buenos Aires",
+      "country": "AR"
+    },
+    "offices": [
+      {
+        "city": "Buenos Aires",
+        "country": "AR",
+        "lat": -34.6,
+        "lng": -58.38
+      }
+    ],
+    "type": "urbanism_studio",
+    "focus": [
+      "masterplanning",
+      "urban_design",
+      "planning_policy"
+    ],
+    "size": "11-50",
+    "languages": [
+      "Spanish"
+    ],
+    "summary": "Converti and De Marco's office dedicated to city transformation: territorial plans, urban projects, masterplans and integrated landscape design.",
+    "open_roles": [],
+    "careers_checked": false
+  },
+  {
+    "name": "Ocupa Tu Calle",
+    "website": "https://ocupatucalle.com",
+    "careers_url": null,
+    "evidence_url": "https://ocupatucalle.com/",
+    "hq": {
+      "city": "Lima",
+      "country": "PE"
+    },
+    "offices": [
+      {
+        "city": "Lima",
+        "country": "PE",
+        "lat": -12.05,
+        "lng": -77.04
+      }
+    ],
+    "type": "nonprofit_public",
+    "focus": [
+      "public_space",
+      "participation",
+      "planning_policy",
+      "strategy_research"
+    ],
+    "size": null,
+    "languages": [
+      "Spanish"
+    ],
+    "summary": "Peruvian initiative delivering strategic urban interventions, participatory planning processes and advocacy to recover and activate public spaces.",
+    "open_roles": [],
+    "careers_checked": false
+  },
+  {
+    "name": "Fábrica de Paisaje",
+    "website": "https://www.fabricadepaisaje.com",
+    "careers_url": null,
+    "evidence_url": "https://www.fabricadepaisaje.com/servicios/",
+    "hq": {
+      "city": "Montevideo",
+      "country": "UY"
+    },
+    "offices": [
+      {
+        "city": "Montevideo",
+        "country": "UY",
+        "lat": -34.9,
+        "lng": -56.16
+      }
+    ],
+    "type": "landscape_urbanism",
+    "focus": [
+      "landscape_urbanism",
+      "planning_policy",
+      "development_planning"
+    ],
+    "size": null,
+    "languages": [
+      "Spanish"
+    ],
+    "summary": "Montevideo office whose territory practice covers urbanism, territorial planning and infrastructure management next to architecture and strategic consulting.",
+    "open_roles": [],
+    "careers_checked": false
+  },
+  {
+    "name": "Huasipichanga",
+    "website": "https://www.huasipichanga.com",
+    "careers_url": null,
+    "evidence_url": "https://www.huasipichanga.com/about-us-en",
+    "hq": {
+      "city": "Cuenca",
+      "country": "EC"
+    },
+    "offices": [
+      {
+        "city": "Cuenca",
+        "country": "EC",
+        "lat": -2.9,
+        "lng": -79.0
+      },
+      {
+        "city": "Utrecht",
+        "country": "NL",
+        "lat": 52.09,
+        "lng": 5.12
+      }
+    ],
+    "type": "urbanism_studio",
+    "focus": [
+      "participation",
+      "public_space",
+      "strategy_research"
+    ],
+    "size": null,
+    "languages": [
+      "Spanish",
+      "English"
+    ],
+    "summary": "Transdisciplinary urban consultancy using participatory placemaking to transform public spaces with communities, governments and organisations.",
+    "open_roles": [],
+    "careers_checked": false
+  },
+  {
+    "name": "GAPP Architects & Urban Designers",
+    "website": "https://gapp.net",
+    "careers_url": null,
+    "evidence_url": "https://gapp.net/",
+    "hq": {
+      "city": "Johannesburg",
+      "country": "ZA"
+    },
+    "offices": [
+      {
+        "city": "Johannesburg",
+        "country": "ZA",
+        "lat": -26.2,
+        "lng": 28.05
+      },
+      {
+        "city": "Cape Town",
+        "country": "ZA",
+        "lat": -33.92,
+        "lng": 18.42
+      }
+    ],
+    "type": "architecture_urbanism",
+    "focus": [
+      "urban_design",
+      "planning_policy",
+      "public_space",
+      "development_planning"
+    ],
+    "size": null,
+    "languages": [
+      "English"
+    ],
+    "summary": "South African architecture and urban design firm covering regional planning, development frameworks, precinct design and public environment upgrades.",
+    "open_roles": [],
+    "careers_checked": false
+  },
+  {
+    "name": "Jakupa Architects and Urban Designers",
+    "website": "https://www.jakupa.co.za",
+    "careers_url": null,
+    "evidence_url": "https://www.jakupa.co.za/",
+    "hq": {
+      "city": "Cape Town",
+      "country": "ZA"
+    },
+    "offices": [
+      {
+        "city": "Cape Town",
+        "country": "ZA",
+        "lat": -33.92,
+        "lng": 18.42
+      }
+    ],
+    "type": "architecture_urbanism",
+    "focus": [
+      "urban_design",
+      "public_space"
+    ],
+    "size": "11-50",
+    "languages": [
+      "English"
+    ],
+    "summary": "Cape Town practice designing buildings and urban design schemes that build a quality public realm across African city scales.",
+    "open_roles": [],
+    "careers_checked": false
+  },
+  {
+    "name": "NM & Associates Planners and Designers",
+    "website": "https://www.nmassociates.co.za",
+    "careers_url": null,
+    "evidence_url": "https://www.nmassociates.co.za/",
+    "hq": {
+      "city": "Cape Town",
+      "country": "ZA"
+    },
+    "offices": [
+      {
+        "city": "Cape Town",
+        "country": "ZA",
+        "lat": -33.92,
+        "lng": 18.42
+      }
+    ],
+    "type": "planning_consultancy",
+    "focus": [
+      "planning_policy",
+      "urban_design",
+      "development_planning"
+    ],
+    "size": null,
+    "languages": [
+      "English"
+    ],
+    "summary": "Integrated planning, urban design and architecture practice producing development frameworks, transport interchange precincts and pedestrian links.",
+    "open_roles": [],
+    "careers_checked": false
+  },
+  {
+    "name": "ARG Design",
+    "website": "https://www.argdesign.co.za",
+    "careers_url": null,
+    "evidence_url": "https://www.argdesign.co.za/",
+    "hq": {
+      "city": "Cape Town",
+      "country": "ZA"
+    },
+    "offices": [
+      {
+        "city": "Cape Town",
+        "country": "ZA",
+        "lat": -33.92,
+        "lng": 18.42
+      }
+    ],
+    "type": "architecture_urbanism",
+    "focus": [
+      "planning_policy",
+      "urban_design",
+      "development_planning"
+    ],
+    "size": null,
+    "languages": [
+      "English"
+    ],
+    "summary": "Architecture, city planning and urban design studio handling spatial development frameworks, precinct plans, rezonings and site development.",
+    "open_roles": [],
+    "careers_checked": false
+  },
+  {
+    "name": "dhk Architects",
+    "website": "https://www.dhk.co.za",
+    "careers_url": "https://dhk.zohorecruit.com/jobs/Careers",
+    "evidence_url": "https://www.dhk.co.za/",
+    "hq": {
+      "city": "Cape Town",
+      "country": "ZA"
+    },
+    "offices": [
+      {
+        "city": "Cape Town",
+        "country": "ZA",
+        "lat": -33.92,
+        "lng": 18.42
+      },
+      {
+        "city": "Johannesburg",
+        "country": "ZA",
+        "lat": -26.2,
+        "lng": 28.05
+      }
+    ],
+    "type": "architecture_urbanism",
+    "focus": [
+      "urban_design",
+      "public_space"
+    ],
+    "size": "51-200",
+    "languages": [
+      "English"
+    ],
+    "summary": "Large studio of architects, urban designers and interior designers delivering buildings, precincts and public spaces across Africa.",
+    "open_roles": [],
+    "careers_checked": false
+  },
+  {
+    "name": "Meyer & Associates Architects, Urban Designers",
+    "website": "https://www.meyerandassociates.co.za",
+    "careers_url": null,
+    "evidence_url": "https://www.meyerandassociates.co.za/",
+    "hq": {
+      "city": "Cape Town",
+      "country": "ZA"
+    },
+    "offices": [
+      {
+        "city": "Cape Town",
+        "country": "ZA",
+        "lat": -33.92,
+        "lng": 18.42
+      }
+    ],
+    "type": "architecture_urbanism",
+    "focus": [
+      "urban_design",
+      "housing_neighbourhoods"
+    ],
+    "size": null,
+    "languages": [
+      "English"
+    ],
+    "summary": "Cape Town architects and urban designers focused on quality urban environments that make South African cities more liveable.",
+    "open_roles": [],
+    "careers_checked": false
+  },
+  {
+    "name": "CLUSTER (Cairo Lab for Urban Studies, Training and Environmental Research)",
+    "website": "https://clustercairo.org",
+    "careers_url": null,
+    "evidence_url": "https://clustercairo.org/about-cluster/",
+    "hq": {
+      "city": "Giza",
+      "country": "EG"
+    },
+    "offices": [
+      {
+        "city": "Giza",
+        "country": "EG",
+        "lat": 30.01,
+        "lng": 31.21
+      }
+    ],
+    "type": "nonprofit_public",
+    "focus": [
+      "strategy_research",
+      "public_space",
+      "urban_design"
+    ],
+    "size": null,
+    "languages": [
+      "Arabic",
+      "English"
+    ],
+    "summary": "Platform for urban research, mapping and design implementation in downtown Cairo and informal areas, promoting accessible public space.",
+    "open_roles": [],
+    "careers_checked": false
+  },
+  {
+    "name": "Takween Integrated Community Development",
+    "website": "https://www.takween-eg.com",
+    "careers_url": "https://www.takween-eg.com/jobs",
+    "evidence_url": "https://www.takween-eg.com/",
+    "hq": {
+      "city": "Cairo",
+      "country": "EG"
+    },
+    "offices": [
+      {
+        "city": "Cairo",
+        "country": "EG",
+        "lat": 30.04,
+        "lng": 31.24
+      }
+    ],
+    "type": "planning_consultancy",
+    "focus": [
+      "participation",
+      "urban_design",
+      "public_space",
+      "strategy_research"
+    ],
+    "size": null,
+    "languages": [
+      "Arabic",
+      "English"
+    ],
+    "summary": "Cairo urban development company doing participatory action planning, urban design and upgrading of streets, squares and neighbourhoods.",
+    "open_roles": [],
+    "careers_checked": true
+  },
+  {
+    "name": "Sites International",
+    "website": "https://www.sitesint.com",
+    "careers_url": "https://www.sitesint.com/careers/",
+    "evidence_url": "https://www.sitesint.com/",
+    "hq": {
+      "city": "Giza",
+      "country": "EG"
+    },
+    "offices": [
+      {
+        "city": "Giza",
+        "country": "EG",
+        "lat": 30.01,
+        "lng": 31.21
+      }
+    ],
+    "type": "landscape_urbanism",
+    "focus": [
+      "landscape_urbanism",
+      "masterplanning",
+      "new_districts",
+      "public_space"
+    ],
+    "size": null,
+    "languages": [
+      "Arabic",
+      "English"
+    ],
+    "summary": "Landscape architecture firm also offering master planning and urban planning for parks, resorts, campuses and new residential communities.",
+    "open_roles": [],
+    "careers_checked": true
+  },
+  {
+    "name": "Cube Consultants",
+    "website": "https://cubeconsultants.org",
+    "careers_url": null,
+    "evidence_url": "https://cubeconsultants.org/",
+    "hq": {
+      "city": "Cairo",
+      "country": "EG"
+    },
+    "offices": [
+      {
+        "city": "Cairo",
+        "country": "EG",
+        "lat": 30.04,
+        "lng": 31.24
+      }
+    ],
+    "type": "architecture_urbanism",
+    "focus": [
+      "masterplanning",
+      "urban_design",
+      "strategy_research",
+      "new_districts"
+    ],
+    "size": "201-1000",
+    "languages": [
+      "Arabic",
+      "English"
+    ],
+    "summary": "Architecture and urban planning consultancy producing development masterplans, city and national visions and urban expansion schemes.",
+    "open_roles": [],
+    "careers_checked": false
+  },
+  {
+    "name": "ECG Engineering Consultants Group",
+    "website": "https://www.ecgsa.com",
+    "careers_url": "https://www.ecgsa.com/careers/",
+    "evidence_url": "https://www.ecgsa.com/",
+    "hq": {
+      "city": "Cairo",
+      "country": "EG"
+    },
+    "offices": [
+      {
+        "city": "Cairo",
+        "country": "EG",
+        "lat": 30.04,
+        "lng": 31.24
+      }
+    ],
+    "type": "multidisciplinary",
+    "focus": [
+      "masterplanning",
+      "urban_design",
+      "new_districts",
+      "development_planning"
+    ],
+    "size": null,
+    "languages": [
+      "Arabic",
+      "English"
+    ],
+    "summary": "Large Egyptian engineering consultancy with an urban planning and mixed-use development sector and in-house urban design teams.",
+    "open_roles": [
+      {
+        "title": "Principal Urban Designers – Internal Reviewer",
+        "city": "Smart Village (Giza)",
+        "url": "https://www.ecgsa.com/jobs/principal-urban-designers-internal-reviewer/"
+      },
+      {
+        "title": "Principal Urban Designer",
+        "city": "Smart Village (Giza)",
+        "url": "https://www.ecgsa.com/jobs/principal-urban-designer/"
+      },
+      {
+        "title": "Senior Urban Designer",
+        "city": "Smart Village (Giza)",
+        "url": "https://www.ecgsa.com/jobs/senior-urban-designer/"
+      },
+      {
+        "title": "Urban Designer",
+        "city": "Cairo (Nasr City) / Smart Village / Alexandria",
+        "url": "https://www.ecgsa.com/jobs/urban-designer/"
+      }
+    ],
+    "careers_checked": true
+  },
+  {
+    "name": "UN-Habitat (United Nations Human Settlements Programme)",
+    "website": "https://unhabitat.org",
+    "careers_url": "https://unhabitat.org/get-involved/careers",
+    "evidence_url": "https://unhabitat.org/about-us",
+    "hq": {
+      "city": "Nairobi",
+      "country": "KE"
+    },
+    "offices": [
+      {
+        "city": "Nairobi",
+        "country": "KE",
+        "lat": -1.29,
+        "lng": 36.82
+      }
+    ],
+    "type": "nonprofit_public",
+    "focus": [
+      "planning_policy",
+      "strategy_research",
+      "housing_neighbourhoods",
+      "climate_resilience"
+    ],
+    "size": null,
+    "languages": [
+      "English"
+    ],
+    "summary": "UN agency based in Nairobi supporting cities worldwide on sustainable urbanisation, urban and territorial planning, governance and housing.",
+    "open_roles": [],
+    "careers_checked": false
+  },
+  {
+    "name": "Triad Architects",
+    "website": "https://triad.co.ke",
+    "careers_url": "https://triad.co.ke/careers/",
+    "evidence_url": "https://triad.co.ke/what-we-do/urban-planning/",
+    "hq": {
+      "city": "Nairobi",
+      "country": "KE"
+    },
+    "offices": [
+      {
+        "city": "Nairobi",
+        "country": "KE",
+        "lat": -1.29,
+        "lng": 36.82
+      }
+    ],
+    "type": "architecture_urbanism",
+    "focus": [
+      "masterplanning",
+      "urban_design",
+      "regeneration_waterfront"
+    ],
+    "size": null,
+    "languages": [
+      "English"
+    ],
+    "summary": "Nairobi architecture firm with an urban planning service covering master plans, urban design, placemaking and CBD regeneration.",
+    "open_roles": [],
+    "careers_checked": true
+  },
+  {
+    "name": "Groupe 3 Architectes (G3A)",
+    "website": "https://www.groupe3architectes.com",
+    "careers_url": null,
+    "evidence_url": "https://www.groupe3architectes.com/a-propos-de-g3a/",
+    "hq": {
+      "city": "Rabat",
+      "country": "MA"
+    },
+    "offices": [
+      {
+        "city": "Rabat",
+        "country": "MA",
+        "lat": 34.02,
+        "lng": -6.84
+      }
+    ],
+    "type": "architecture_urbanism",
+    "focus": [
+      "urban_design",
+      "public_space"
+    ],
+    "size": "11-50",
+    "languages": [
+      "French"
+    ],
+    "summary": "Rabat practice of about forty staff combining architectural and urban projects, including public squares and tourism resort developments.",
+    "open_roles": [],
+    "careers_checked": false
+  },
+  {
+    "name": "urbaSEN",
+    "website": "https://urbasen.org",
+    "careers_url": null,
+    "evidence_url": "https://urbasen.org/",
+    "hq": {
+      "city": "Dakar",
+      "country": "SN"
+    },
+    "offices": [
+      {
+        "city": "Dakar",
+        "country": "SN",
+        "lat": 14.69,
+        "lng": -17.44
+      }
+    ],
+    "type": "nonprofit_public",
+    "focus": [
+      "participation",
+      "housing_neighbourhoods",
+      "planning_policy",
+      "climate_resilience"
+    ],
+    "size": null,
+    "languages": [
+      "French"
+    ],
+    "summary": "Senegalese NGO of urban professionals doing participatory planning, housing rehabilitation and flood management in precarious Dakar neighbourhoods.",
+    "open_roles": [],
+    "careers_checked": false
+  },
+  {
+    "name": "Design Genre",
+    "website": "https://designgenre.com",
+    "careers_url": "https://designgenre.com/about/careers/",
+    "evidence_url": "https://designgenre.com/",
+    "hq": {
+      "city": "Lagos",
+      "country": "NG"
+    },
+    "offices": [
+      {
+        "city": "Lagos",
+        "country": "NG",
+        "lat": 6.45,
+        "lng": 3.39
+      }
+    ],
+    "type": "architecture_urbanism",
+    "focus": [
+      "urban_design",
+      "masterplanning"
+    ],
+    "size": null,
+    "languages": [
+      "English"
+    ],
+    "summary": "Lagos consultants for architecture, planning, urban design and interiors, with urban design and master planning projects.",
+    "open_roles": [],
+    "careers_checked": true
+  }
+]

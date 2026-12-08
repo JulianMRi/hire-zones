@@ -1,0 +1,3248 @@
+[
+ {
+  "name": "OMA",
+  "website": "https://www.oma.com/",
+  "careers_url": "https://www.oma.com/jobs",
+  "evidence_url": "https://www.oma.com/office",
+  "hq": {
+   "city": "Rotterdam",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Rotterdam",
+    "country": "NL",
+    "lat": 51.92,
+    "lng": 4.48
+   },
+   {
+    "city": "New York",
+    "country": "US",
+    "lat": 40.71,
+    "lng": -74.01
+   },
+   {
+    "city": "Hong Kong",
+    "country": "HK",
+    "lat": 22.28,
+    "lng": 114.16
+   },
+   {
+    "city": "Brisbane",
+    "country": "AU",
+    "lat": -27.47,
+    "lng": 153.03
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "en",
+   "nl"
+  ],
+  "summary": "International partnership practising architecture, urbanism and cultural analysis, with masterplans for districts and cities in Europe, the Middle East and Asia.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "KuiperCompagnons",
+  "website": "https://www.kuipercompagnons.nl/",
+  "careers_url": "https://www.kuipercompagnons.nl/vacatures",
+  "evidence_url": "https://www.kuipercompagnons.nl/",
+  "hq": {
+   "city": "Rotterdam",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Rotterdam",
+    "country": "NL",
+    "lat": 51.92,
+    "lng": 4.48
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "planning_policy",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Rotterdam firm combining urban design, spatial planning, landscape and architecture for town centres, districts and regional visions.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "ZUS [Zones Urbaines Sensibles]",
+  "website": "https://zus.cc/",
+  "careers_url": "https://zus.cc/jobs/jobs",
+  "evidence_url": "https://zus.cc/works",
+  "hq": {
+   "city": "Rotterdam",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Rotterdam",
+    "country": "NL",
+    "lat": 51.92,
+    "lng": 4.48
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "public_space",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Rotterdam studio working on urban interventions, public space and city-making projects such as citizen-funded infrastructure.",
+  "open_roles": [],
+  "careers_checked": true
+ },
+ {
+  "name": "Kraaijvanger",
+  "website": "https://www.kraaijvanger.nl/",
+  "careers_url": null,
+  "evidence_url": "https://www.kraaijvanger.nl/en/projects/discipline/urban-design",
+  "hq": {
+   "city": "Rotterdam",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Rotterdam",
+    "country": "NL",
+    "lat": 51.92,
+    "lng": 4.48
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Rotterdam architecture office with an urban design discipline producing area plans and neighbourhood redevelopments across the Netherlands.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "LOLA Landscape Architects",
+  "website": "https://lola.land/",
+  "careers_url": "https://lola.land/team/#join",
+  "evidence_url": "https://lola.land/about/",
+  "hq": {
+   "city": "Rotterdam",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Rotterdam",
+    "country": "NL",
+    "lat": 51.92,
+    "lng": 4.48
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "masterplanning",
+   "public_space",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Rotterdam landscape office linking landscape architecture with urban design and masterplans for parks, forests and new districts.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Studio Marco Vermeulen",
+  "website": "https://www.marcovermeulen.nl/",
+  "careers_url": null,
+  "evidence_url": "https://www.marcovermeulen.nl/",
+  "hq": {
+   "city": "Rotterdam",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Rotterdam",
+    "country": "NL",
+    "lat": 51.92,
+    "lng": 4.48
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "strategy_research",
+   "landscape_urbanism",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Rotterdam design office for architecture, urbanism, landscape and design research on spatial transitions.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Rho Adviseurs",
+  "website": "https://www.rho.nl/",
+  "careers_url": "https://werkenbij.rho.nl/",
+  "evidence_url": "https://www.rho.nl/over-ons/",
+  "hq": {
+   "city": "Rotterdam",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Rotterdam",
+    "country": "NL",
+    "lat": 51.92,
+    "lng": 4.48
+   },
+   {
+    "city": "Groningen",
+    "country": "NL",
+    "lat": 53.22,
+    "lng": 6.57
+   },
+   {
+    "city": "Leeuwarden",
+    "country": "NL",
+    "lat": 53.2,
+    "lng": 5.8
+   },
+   {
+    "city": "Deventer",
+    "country": "NL",
+    "lat": 52.25,
+    "lng": 6.16
+   },
+   {
+    "city": "Eindhoven",
+    "country": "NL",
+    "lat": 51.44,
+    "lng": 5.48
+   },
+   {
+    "city": "Middelburg",
+    "country": "NL",
+    "lat": 51.5,
+    "lng": 3.61
+   },
+   {
+    "city": "Arnhem",
+    "country": "NL",
+    "lat": 51.98,
+    "lng": 5.91
+   },
+   {
+    "city": "Amsterdam",
+    "country": "NL",
+    "lat": 52.37,
+    "lng": 4.9
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning",
+   "urban_design",
+   "landscape_urbanism"
+  ],
+  "size": "51-200",
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "National spatial planning consultancy (180+ staff, incl. RBOI and SAB) for zoning plans, environmental visions, area development and urban design.",
+  "open_roles": [
+   {
+    "title": "Adviseur Ruimtelijke Ontwikkeling (Ruimtelijke Ordening) – Brainport Eindhoven",
+    "city": "Eindhoven",
+    "country": "NL",
+    "url": "https://werkenbij.rho.nl/"
+   },
+   {
+    "title": "Senior Adviseur Planvorming / Ruimtelijke Ordening - Leeuwarden",
+    "city": "Leeuwarden",
+    "country": "NL",
+    "url": "https://werkenbij.rho.nl/"
+   },
+   {
+    "title": "Ervaren Planoloog Gebiedsontwikkeling & Omgevingswet",
+    "city": "Amsterdam",
+    "country": "NL",
+    "url": "https://werkenbij.rho.nl/"
+   }
+  ],
+  "careers_checked": true
+ },
+ {
+  "name": "BGSV",
+  "website": "https://www.bgsv.nl/",
+  "careers_url": null,
+  "evidence_url": "https://www.bgsv.nl/bgsv-is-een-bureau-voor-stedenbouw",
+  "hq": {
+   "city": "Rotterdam",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Rotterdam",
+    "country": "NL",
+    "lat": 51.92,
+    "lng": 4.48
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "new_districts",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Rotterdam bureau for urban design and landscape, working on station zones, innovation districts and new neighbourhoods.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "De Nijl Architecten",
+  "website": "https://denijl.nl/",
+  "careers_url": null,
+  "evidence_url": "https://www.denijl.nl/project/stedenbouwkundige-structuurvisie-angelslo/",
+  "hq": {
+   "city": "Rotterdam",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Rotterdam",
+    "country": "NL",
+    "lat": 51.92,
+    "lng": 4.48
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "housing_neighbourhoods",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Rotterdam architects who also prepare urban structure visions and neighbourhood renewal plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Mei architects and planners",
+  "website": "https://mei-arch.eu/",
+  "careers_url": "https://mei-arch.eu/werken-bij-mei/",
+  "evidence_url": "https://mei-arch.eu/stedenbouw/",
+  "hq": {
+   "city": "Rotterdam",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Rotterdam",
+    "country": "NL",
+    "lat": 51.92,
+    "lng": 4.48
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Rotterdam office making area concepts, integrated masterplans and design codes, from inner-city densification to industrial transformation.",
+  "open_roles": [
+   {
+    "title": "Freelancer architectuur en/of stedenbouw",
+    "city": "Rotterdam",
+    "country": "NL",
+    "url": "https://mei-arch.eu/vacatures/vacature-freelancer/"
+   }
+  ],
+  "careers_checked": true
+ },
+ {
+  "name": "Studio Hartzema",
+  "website": "https://studiohartzema.com/",
+  "careers_url": null,
+  "evidence_url": "https://studiohartzema.com/projecten/?_project_filter=stedenbouw",
+  "hq": {
+   "city": "Rotterdam",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Rotterdam",
+    "country": "NL",
+    "lat": 51.92,
+    "lng": 4.48
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "housing_neighbourhoods",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Rotterdam architecture studio with an urban design portfolio of neighbourhood and area plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Wissing",
+  "website": "https://www.wissing.nl/",
+  "careers_url": "https://www.wissing.nl/vacatures/",
+  "evidence_url": "https://www.wissing.nl/expertise/",
+  "hq": {
+   "city": "Barendrecht",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Barendrecht",
+    "country": "NL",
+    "lat": 51.86,
+    "lng": 4.53
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "urban_design",
+   "planning_policy",
+   "public_space",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Urban design and planning bureau near Rotterdam covering stedenbouw, public space, planning law, design supervision and participation.",
+  "open_roles": [],
+  "careers_checked": true
+ },
+ {
+  "name": "diederendirrix",
+  "website": "https://www.diederendirrix.nl/",
+  "careers_url": "https://www.diederendirrix.nl/nl/programma/werken/",
+  "evidence_url": "https://www.diederendirrix.nl/nl/discipline/stedenbouw/",
+  "hq": {
+   "city": "Eindhoven",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Eindhoven",
+    "country": "NL",
+    "lat": 51.44,
+    "lng": 5.48
+   },
+   {
+    "city": "Rotterdam",
+    "country": "NL",
+    "lat": 51.92,
+    "lng": 4.48
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "housing_neighbourhoods",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Eindhoven and Rotterdam office for architecture and urbanism: masterplans, urban plans, design codes and supervision of station and housing areas.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "OD205",
+  "website": "https://www.od205.nl/",
+  "careers_url": "https://www.od205.nl/vacatures/",
+  "evidence_url": "https://www.od205.nl/",
+  "hq": {
+   "city": "Rotterdam",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Rotterdam",
+    "country": "NL",
+    "lat": 51.92,
+    "lng": 4.48
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "landscape_urbanism",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Design office (roots 1938) with a stedenbouw and landschap practice working on area development and neighbourhood plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "KAW",
+  "website": "https://www.kaw.nl/",
+  "careers_url": "https://www.kaw.nl/werken-bij-kaw/",
+  "evidence_url": "https://www.kaw.nl/expertises/stedenbouw/",
+  "hq": {
+   "city": "Groningen",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Groningen",
+    "country": "NL",
+    "lat": 53.22,
+    "lng": 6.57
+   },
+   {
+    "city": "Rotterdam",
+    "country": "NL",
+    "lat": 51.92,
+    "lng": 4.48
+   },
+   {
+    "city": "Eindhoven",
+    "country": "NL",
+    "lat": 51.44,
+    "lng": 5.48
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "housing_neighbourhoods",
+   "regeneration_waterfront",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Architects and advisers in Groningen, Rotterdam and Eindhoven making urban plans and neighbourhood renewal strategies from analysis to plan.",
+  "open_roles": [
+   {
+    "title": "Stedenbouwkundige | Projectleider",
+    "city": "Rotterdam",
+    "country": "NL",
+    "url": "https://www.kaw.nl/werken-bij-kaw/vacature-stedenbouwkundige-projectleider-rotterdam/"
+   },
+   {
+    "title": "Stagiair Stedenbouw",
+    "city": "Rotterdam",
+    "country": "NL",
+    "url": "https://www.kaw.nl/werken-bij-kaw/vacature-stagiair-stedenbouw-rotterdam/"
+   }
+  ],
+  "careers_checked": true
+ },
+ {
+  "name": "Witteveen+Bos",
+  "website": "https://www.witteveenbos.com/",
+  "careers_url": "https://www.witteveenbos.com/career",
+  "evidence_url": "https://www.witteveenbos.com/areas-of-expertise/spatial-planning",
+  "hq": {
+   "city": "Deventer",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Deventer",
+    "country": "NL",
+    "lat": 52.25,
+    "lng": 6.16
+   },
+   {
+    "city": "Amsterdam",
+    "country": "NL",
+    "lat": 52.37,
+    "lng": 4.9
+   },
+   {
+    "city": "Arnhem",
+    "country": "NL",
+    "lat": 51.98,
+    "lng": 5.91
+   },
+   {
+    "city": "Breda",
+    "country": "NL",
+    "lat": 51.59,
+    "lng": 4.78
+   },
+   {
+    "city": "Eindhoven",
+    "country": "NL",
+    "lat": 51.44,
+    "lng": 5.48
+   },
+   {
+    "city": "Groningen",
+    "country": "NL",
+    "lat": 53.22,
+    "lng": 6.57
+   },
+   {
+    "city": "The Hague",
+    "country": "NL",
+    "lat": 52.08,
+    "lng": 4.3
+   },
+   {
+    "city": "Heerenveen",
+    "country": "NL",
+    "lat": 52.96,
+    "lng": 5.92
+   },
+   {
+    "city": "Rotterdam",
+    "country": "NL",
+    "lat": 51.92,
+    "lng": 4.48
+   },
+   {
+    "city": "Utrecht",
+    "country": "NL",
+    "lat": 52.09,
+    "lng": 5.12
+   },
+   {
+    "city": "Wageningen",
+    "country": "NL",
+    "lat": 51.97,
+    "lng": 5.67
+   },
+   {
+    "city": "Antwerp",
+    "country": "BE",
+    "lat": 51.22,
+    "lng": 4.4
+   },
+   {
+    "city": "Brussels",
+    "country": "BE",
+    "lat": 50.85,
+    "lng": 4.35
+   },
+   {
+    "city": "Ghent",
+    "country": "BE",
+    "lat": 51.05,
+    "lng": 3.72
+   },
+   {
+    "city": "Jakarta",
+    "country": "ID",
+    "lat": -6.21,
+    "lng": 106.85
+   },
+   {
+    "city": "Almaty",
+    "country": "KZ",
+    "lat": 43.24,
+    "lng": 76.89
+   },
+   {
+    "city": "Aktau",
+    "country": "KZ",
+    "lat": 43.65,
+    "lng": 51.17
+   },
+   {
+    "city": "Atyrau",
+    "country": "KZ",
+    "lat": 47.11,
+    "lng": 51.92
+   },
+   {
+    "city": "Riga",
+    "country": "LV",
+    "lat": 56.95,
+    "lng": 24.11
+   },
+   {
+    "city": "Singapore",
+    "country": "SG",
+    "lat": 1.29,
+    "lng": 103.85
+   },
+   {
+    "city": "Panama City",
+    "country": "PA",
+    "lat": 8.98,
+    "lng": -79.52
+   },
+   {
+    "city": "Dubai",
+    "country": "AE",
+    "lat": 25.2,
+    "lng": 55.27
+   },
+   {
+    "city": "Sheffield",
+    "country": "GB",
+    "lat": 53.38,
+    "lng": -1.47
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "climate_resilience",
+   "landscape_urbanism",
+   "mobility"
+  ],
+  "size": "1000+",
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Engineering consultancy (1,700+ staff) with spatial planning and landscape, city and building teams working on delta, water and urban development.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Goudappel",
+  "website": "https://www.goudappel.nl/",
+  "careers_url": "https://www.werkenbijgoudappel.nl/",
+  "evidence_url": "https://www.goudappel.nl/expertises/strategie-en-ruimte",
+  "hq": {
+   "city": "Deventer",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Deventer",
+    "country": "NL",
+    "lat": 52.25,
+    "lng": 6.16
+   },
+   {
+    "city": "Amsterdam",
+    "country": "NL",
+    "lat": 52.37,
+    "lng": 4.9
+   },
+   {
+    "city": "The Hague",
+    "country": "NL",
+    "lat": 52.08,
+    "lng": 4.3
+   },
+   {
+    "city": "Eindhoven",
+    "country": "NL",
+    "lat": 51.44,
+    "lng": 5.48
+   },
+   {
+    "city": "Leeuwarden",
+    "country": "NL",
+    "lat": 53.2,
+    "lng": 5.8
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "mobility",
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Mobility consultancy advising on strategy and space, area and site development and transport-oriented urban planning.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Buro Lubbers",
+  "website": "https://burolubbers.nl/",
+  "careers_url": "https://burolubbers.nl/vacatures/",
+  "evidence_url": "https://burolubbers.nl/contact/",
+  "hq": {
+   "city": "Vught",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Vught",
+    "country": "NL",
+    "lat": 51.65,
+    "lng": 5.29
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "urban_design",
+   "landscape_urbanism",
+   "masterplanning",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Design office near 's-Hertogenbosch for architecture, landscape architecture and urban design tackling societal spatial challenges.",
+  "open_roles": [
+   {
+    "title": "Stedenbouwkundige / projectleider",
+    "city": "Vught",
+    "country": "NL",
+    "url": "https://burolubbers.nl/vacatures/"
+   }
+  ],
+  "careers_checked": true
+ },
+ {
+  "name": "BügelHajema",
+  "website": "https://www.bugelhajema.nl/",
+  "careers_url": "https://www.bugelhajema.nl/over-ons/vacatures",
+  "evidence_url": "https://www.bugelhajema.nl/expertises/onderzoek-en-specialismen/ruimtelijk-ontwerp",
+  "hq": {
+   "city": "Assen",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Assen",
+    "country": "NL",
+    "lat": 52.99,
+    "lng": 6.56
+   },
+   {
+    "city": "Amersfoort",
+    "country": "NL",
+    "lat": 52.16,
+    "lng": 5.39
+   },
+   {
+    "city": "Leeuwarden",
+    "country": "NL",
+    "lat": 53.2,
+    "lng": 5.8
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning",
+   "participation",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Northern Dutch spatial planning consultancy for environmental visions, area development, spatial design and the Environment Act.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "TAUW",
+  "website": "https://www.tauw.nl/",
+  "careers_url": "https://www.werkenbijtauw.nl",
+  "evidence_url": "https://www.tauw.nl/op-welk-gebied/duurzame-stedelijke-ontwikkeling/landschap-en-stedenbouw.html",
+  "hq": {
+   "city": "Deventer",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Deventer",
+    "country": "NL",
+    "lat": 52.25,
+    "lng": 6.16
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "landscape_urbanism",
+   "climate_resilience",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "European engineering consultancy with landscape architecture and urban design teams for sustainable urban development and spatial planning.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Barcode Architects",
+  "website": "https://www.barcodearchitects.com/",
+  "careers_url": null,
+  "evidence_url": "https://www.barcodearchitects.com/",
+  "hq": {
+   "city": "Rotterdam",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Rotterdam",
+    "country": "NL",
+    "lat": 51.92,
+    "lng": 4.48
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "regeneration_waterfront"
+  ],
+  "size": "51-200",
+  "languages": [
+   "en",
+   "nl"
+  ],
+  "summary": "Rotterdam office for architecture, urbanism and design (50+ staff) producing urban masterplans such as Rijnhaven alongside towers.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "BVR",
+  "website": "https://www.bvr.nl/",
+  "careers_url": null,
+  "evidence_url": "https://www.bvr.nl/",
+  "hq": {
+   "city": "Rotterdam",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Rotterdam",
+    "country": "NL",
+    "lat": 51.92,
+    "lng": 4.48
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "development_planning",
+   "urban_design",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Rotterdam bureau for spatial development advising on area development, structure visions and urban plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Sant en Co",
+  "website": "https://www.santenco.nl/",
+  "careers_url": null,
+  "evidence_url": "https://www.santenco.nl/",
+  "hq": {
+   "city": "The Hague",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "The Hague",
+    "country": "NL",
+    "lat": 52.08,
+    "lng": 4.3
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "public_space",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Hague landscape architecture bureau designing public space, parks and urban landscapes.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Morfis architectuur en stedenbouw",
+  "website": "https://www.morfis.nl/",
+  "careers_url": null,
+  "evidence_url": "https://www.morfis.nl/",
+  "hq": {
+   "city": "The Hague",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "The Hague",
+    "country": "NL",
+    "lat": 52.08,
+    "lng": 4.3
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "housing_neighbourhoods"
+  ],
+  "size": "1-10",
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Small Hague office for architecture and urban design treating each design as part of its social and landscape context.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "De Twee Snoeken",
+  "website": "https://www.detweesnoeken.nl/",
+  "careers_url": null,
+  "evidence_url": "https://www.detweesnoeken.nl/",
+  "hq": {
+   "city": "'s-Hertogenbosch",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "'s-Hertogenbosch",
+    "country": "NL",
+    "lat": 51.69,
+    "lng": 5.3
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "housing_neighbourhoods",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "'s-Hertogenbosch office (60+ years) working on urban design, architecture and interior assignments including transformation.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Forum Architecten & Planners",
+  "website": "https://forumarchitecten.nl/",
+  "careers_url": null,
+  "evidence_url": "https://forumarchitecten.nl/",
+  "hq": {
+   "city": "Tilburg",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Tilburg",
+    "country": "NL",
+    "lat": 51.56,
+    "lng": 5.09
+   },
+   {
+    "city": "Düsseldorf",
+    "country": "DE",
+    "lat": 51.23,
+    "lng": 6.78
+   },
+   {
+    "city": "Poznan",
+    "country": "PL",
+    "lat": 52.41,
+    "lng": 16.93
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "regeneration_waterfront",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "nl",
+   "de",
+   "pl",
+   "en"
+  ],
+  "summary": "Tilburg-based architects and planners with masterplan and transformation projects in the Netherlands, Germany and Poland.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Archistad",
+  "website": "https://www.archistad.nl/",
+  "careers_url": null,
+  "evidence_url": "https://www.archistad.nl/",
+  "hq": {
+   "city": "Tilburg",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Tilburg",
+    "country": "NL",
+    "lat": 51.56,
+    "lng": 5.09
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "strategy_research",
+   "regeneration_waterfront"
+  ],
+  "size": "1-10",
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Tilburg studio for architecture, urban design and design research, e.g. area perspectives and densification studies for Tilburg districts.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "H²A Architectuur en Stedenbouw",
+  "website": "https://www.hoogtetwee.nl/",
+  "careers_url": null,
+  "evidence_url": "https://www.hoogtetwee.nl/",
+  "hq": {
+   "city": "Arnhem",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Arnhem",
+    "country": "NL",
+    "lat": 51.98,
+    "lng": 5.91
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Arnhem office for architecture and urban design working on housing and neighbourhood projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Urbanacts",
+  "website": "https://www.urbanacts.nl/",
+  "careers_url": null,
+  "evidence_url": "https://www.urbanacts.nl/",
+  "hq": {
+   "city": "Arnhem",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Arnhem",
+    "country": "NL",
+    "lat": 51.98,
+    "lng": 5.91
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "housing_neighbourhoods"
+  ],
+  "size": "1-10",
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Arnhem architecture and urbanism studio with masterplans, including a competition-winning masterplan for the municipality of Arnhem.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "ECHO Urban Design",
+  "website": "https://echo-urbandesign.com/",
+  "careers_url": "https://echo-urbandesign.com/werken-bij",
+  "evidence_url": "https://echo-urbandesign.com/",
+  "hq": {
+   "city": "Rotterdam",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Rotterdam",
+    "country": "NL",
+    "lat": 51.92,
+    "lng": 4.48
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "development_planning",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Rotterdam urban design office producing masterplans, urban plans and landscape plans for area development.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "LAOS landscape urbanism",
+  "website": "https://wearelaos.nl/",
+  "careers_url": "https://wearelaos.nl/werken-bij-laos",
+  "evidence_url": "https://wearelaos.nl/",
+  "hq": {
+   "city": "Groningen",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Groningen",
+    "country": "NL",
+    "lat": 53.22,
+    "lng": 6.57
+   },
+   {
+    "city": "Utrecht",
+    "country": "NL",
+    "lat": 52.09,
+    "lng": 5.12
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "urban_design",
+   "climate_resilience",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Landscape urbanism bureau in Groningen (Haren) and Utrecht combining landscape architecture and urban design for towns and regions.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Oase Stedenbouw en Landschap",
+  "website": "https://oase-stedenbouwlandschap.nl/",
+  "careers_url": null,
+  "evidence_url": "https://oase-stedenbouwlandschap.nl/contact",
+  "hq": {
+   "city": "The Hague",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "The Hague",
+    "country": "NL",
+    "lat": 52.08,
+    "lng": 4.3
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "public_space",
+   "participation"
+  ],
+  "size": "1-10",
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Hague bureau for urban design, landscape and participation working on neighbourhood plans and public space.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "OOSTZEE ontwerp & omgeving",
+  "website": "https://www.oostzee.nl/",
+  "careers_url": null,
+  "evidence_url": "https://www.oostzee.nl/contact",
+  "hq": {
+   "city": "Arnhem",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Arnhem",
+    "country": "NL",
+    "lat": 51.98,
+    "lng": 5.91
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "urban_design",
+   "landscape_urbanism",
+   "planning_policy"
+  ],
+  "size": "1-10",
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Arnhem design bureau covering urban design, landscape, garden architecture and planning law.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Ziegler | Branderhorst",
+  "website": "https://www.zieglerbranderhorst.nl/",
+  "careers_url": null,
+  "evidence_url": "https://www.zieglerbranderhorst.nl/",
+  "hq": {
+   "city": "Rotterdam",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Rotterdam",
+    "country": "NL",
+    "lat": 51.92,
+    "lng": 4.48
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "public_space",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Rotterdam bureau for urban design and outdoor space, e.g. urban plans for new residential areas and square redesigns.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Buro Harro",
+  "website": "https://www.buroharro.nl/",
+  "careers_url": null,
+  "evidence_url": "https://www.buroharro.nl/",
+  "hq": {
+   "city": "Arnhem",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Arnhem",
+    "country": "NL",
+    "lat": 51.98,
+    "lng": 5.91
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "urban_design",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Arnhem bureau for landscape and urban design (landschap & stedenbouw) working on public space and area plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "NieuwBlauw",
+  "website": "http://www.nieuwblauw.nl/",
+  "careers_url": null,
+  "evidence_url": "http://www.nieuwblauw.nl/",
+  "hq": {
+   "city": "Zaltbommel",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Zaltbommel",
+    "country": "NL",
+    "lat": 51.81,
+    "lng": 5.25
+   },
+   {
+    "city": "Eindhoven",
+    "country": "NL",
+    "lat": 51.44,
+    "lng": 5.48
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "urban_design",
+   "public_space"
+  ],
+  "size": "1-10",
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Landscape and urban design bureau (Zaltbommel / Eindhoven) making urban plans, parks and public space designs.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "LOS ruimte maak je samen",
+  "website": "https://losruimte.nl/",
+  "careers_url": "https://losruimte.nl/contact",
+  "evidence_url": "https://losruimte.nl/",
+  "hq": {
+   "city": "Vught",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Vught",
+    "country": "NL",
+    "lat": 51.65,
+    "lng": 5.29
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Bureau near 's-Hertogenbosch with urban designers and planners working on environmental visions, landscape plans and participatory spatial plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Wolbert van Dijk landscape / urbanism",
+  "website": "https://wolbertvandijk.nl/",
+  "careers_url": null,
+  "evidence_url": "https://wolbertvandijk.nl/",
+  "hq": {
+   "city": "Rotterdam",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Rotterdam",
+    "country": "NL",
+    "lat": 51.92,
+    "lng": 4.48
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "urban_design",
+   "climate_resilience"
+  ],
+  "size": "1-10",
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Rotterdam landscape and urbanism practice working on spatial design and climate-adaptive urban landscapes.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "B4o Landschapsarchitectuur + Stedenbouw",
+  "website": "http://www.b4o.nl/",
+  "careers_url": null,
+  "evidence_url": "http://www.b4o.nl/contact",
+  "hq": {
+   "city": "De Bilt",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "De Bilt",
+    "country": "NL",
+    "lat": 52.11,
+    "lng": 5.18
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "urban_design",
+   "public_space"
+  ],
+  "size": "1-10",
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "De Bilt bureau for landscape architecture, urban design and recreation development, incl. landscape visions.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Bureau Maris",
+  "website": "http://www.bureau-maris.nl/",
+  "careers_url": "http://www.bureau-maris.nl/vacatures",
+  "evidence_url": "http://www.bureau-maris.nl/contact",
+  "hq": {
+   "city": "Zeewolde",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Zeewolde",
+    "country": "NL",
+    "lat": 52.33,
+    "lng": 5.54
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "urban_design",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Zeewolde bureau for landscape architecture, urban design and spatial strategy, shaping town and landscape.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Erwin Batterink Ontwerp",
+  "website": "https://erwinbatterink.nl/",
+  "careers_url": null,
+  "evidence_url": "https://erwinbatterink.nl/",
+  "hq": {
+   "city": "Dedemsvaart",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Dedemsvaart",
+    "country": "NL",
+    "lat": 52.6,
+    "lng": 6.46
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "urban_design",
+   "landscape_urbanism"
+  ],
+  "size": "1-10",
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Small Overijssel design bureau (Dedemsvaart) for urban design and landscape plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Defacto Urbanism",
+  "website": "https://defactourbanism.com/",
+  "careers_url": null,
+  "evidence_url": "https://defactourbanism.com/",
+  "hq": {
+   "city": "Rotterdam",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Rotterdam",
+    "country": "NL",
+    "lat": 51.92,
+    "lng": 4.48
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "landscape_urbanism",
+   "climate_resilience",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Rotterdam office for urban and landscape design, regional planning and research by design on climate adaptation, water and mobility.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Kokon Architectuur & Stedenbouw",
+  "website": "https://kokon.nl/",
+  "careers_url": null,
+  "evidence_url": "https://kokon.nl/",
+  "hq": {
+   "city": "Rotterdam",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Rotterdam",
+    "country": "NL",
+    "lat": 51.92,
+    "lng": 4.48
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "housing_neighbourhoods",
+   "heritage"
+  ],
+  "size": null,
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Rotterdam office (founded by Willem van Tijen, 50+ years) for urban design, architecture and heritage, notably new residential districts.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Tarra architectuur & stedenbouw",
+  "website": "https://tarra.nl/",
+  "careers_url": null,
+  "evidence_url": "https://tarra.nl/",
+  "hq": {
+   "city": "'s-Hertogenbosch",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "'s-Hertogenbosch",
+    "country": "NL",
+    "lat": 51.69,
+    "lng": 5.3
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "'s-Hertogenbosch office for architecture and urban design making structure visions, masterplans and area visions; ARC24 urban design award winner.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Van Wilsum van Loon",
+  "website": "https://vanwilsumvanloon.nl/",
+  "careers_url": "https://vanwilsumvanloon.nl/vacatures/",
+  "evidence_url": "https://vanwilsumvanloon.nl/",
+  "hq": {
+   "city": "The Hague",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "The Hague",
+    "country": "NL",
+    "lat": 52.08,
+    "lng": 4.3
+   },
+   {
+    "city": "Rotterdam",
+    "country": "NL",
+    "lat": 51.92,
+    "lng": 4.48
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "housing_neighbourhoods",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Architecture and urban design office in The Hague and Rotterdam producing urban plans for redevelopment sites and housing areas.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "IAA Architecten",
+  "website": "https://iaa-architecten.nl/",
+  "careers_url": null,
+  "evidence_url": "https://iaa-architecten.nl/",
+  "hq": {
+   "city": "Enschede",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Enschede",
+    "country": "NL",
+    "lat": 52.22,
+    "lng": 6.89
+   },
+   {
+    "city": "Amsterdam",
+    "country": "NL",
+    "lat": 52.37,
+    "lng": 4.9
+   },
+   {
+    "city": "Gronau",
+    "country": "DE",
+    "lat": 52.21,
+    "lng": 7.02
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "urban_design",
+   "landscape_urbanism",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "nl",
+   "de",
+   "en"
+  ],
+  "summary": "Interdisciplinary bureau for architecture, urban design, landscape and engineering with studios in Enschede, Amsterdam and Gronau.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "MADMA urbanism+landscape",
+  "website": "https://madma.nl/",
+  "careers_url": null,
+  "evidence_url": "https://madma.nl/",
+  "hq": {
+   "city": "Rotterdam",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Rotterdam",
+    "country": "NL",
+    "lat": 51.92,
+    "lng": 4.48
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "urban_design",
+   "landscape_urbanism",
+   "public_space"
+  ],
+  "size": "1-10",
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Rotterdam studio for urbanism and landscape designing plazas, campuses and public landscapes in the Netherlands and abroad.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Frank Aikema Stedenbouw",
+  "website": "https://frankaikema.nl/",
+  "careers_url": null,
+  "evidence_url": "https://frankaikema.nl/",
+  "hq": {
+   "city": "Assen",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Assen",
+    "country": "NL",
+    "lat": 52.99,
+    "lng": 6.56
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "development_planning",
+   "public_space",
+   "mobility"
+  ],
+  "size": "1-10",
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Assen urban designer offering urban design and area development, public space and mobility, and design leadership for municipalities.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Studio Sputnik",
+  "website": "https://www.studiosputnik.nl/",
+  "careers_url": null,
+  "evidence_url": "https://www.studiosputnik.nl/",
+  "hq": {
+   "city": "Rotterdam",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Rotterdam",
+    "country": "NL",
+    "lat": 51.92,
+    "lng": 4.48
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "housing_neighbourhoods",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Rotterdam architecture, urbanism and research office (with Paul de Vroom) working on urban plans and housing.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Symbiosis architecten",
+  "website": "https://www.kbng.nl/",
+  "careers_url": null,
+  "evidence_url": "https://www.kbng.nl/",
+  "hq": {
+   "city": "Rotterdam",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Rotterdam",
+    "country": "NL",
+    "lat": 51.92,
+    "lng": 4.48
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "development_planning",
+   "heritage"
+  ],
+  "size": null,
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Rotterdam architects (formerly KBnG) for architecture, urban design, area development and restoration.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "ANEVES Architectuur & Stedenbouw",
+  "website": "https://www.alexneves.com/",
+  "careers_url": null,
+  "evidence_url": "https://www.alexneves.com/",
+  "hq": {
+   "city": "Rotterdam",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Rotterdam",
+    "country": "NL",
+    "lat": 51.92,
+    "lng": 4.48
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "housing_neighbourhoods"
+  ],
+  "size": "1-10",
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Small Rotterdam practice for architecture and urbanism.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "mii + u",
+  "website": "https://www.miiandu.nl/",
+  "careers_url": null,
+  "evidence_url": "https://www.miiandu.nl/",
+  "hq": {
+   "city": "Rotterdam",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Rotterdam",
+    "country": "NL",
+    "lat": 51.92,
+    "lng": 4.48
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "housing_neighbourhoods"
+  ],
+  "size": "1-10",
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Rotterdam bureau for architecture, urban design and product design.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "PH Urbanism",
+  "website": "https://www.phurbanism.nl/",
+  "careers_url": null,
+  "evidence_url": "https://www.phurbanism.nl/",
+  "hq": {
+   "city": "Rotterdam",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Rotterdam",
+    "country": "NL",
+    "lat": 51.92,
+    "lng": 4.48
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "planning_policy"
+  ],
+  "size": "1-10",
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Rotterdam urbanism practice producing urban designs, masterplans and structure visions.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "matthijs de boer stedenbouw (mdbs)",
+  "website": "https://www.mdbs.nl/",
+  "careers_url": null,
+  "evidence_url": "https://www.mdbs.nl/",
+  "hq": {
+   "city": "Rotterdam",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Rotterdam",
+    "country": "NL",
+    "lat": 51.92,
+    "lng": 4.48
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "housing_neighbourhoods"
+  ],
+  "size": "1-10",
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Rotterdam one-person urban design practice for neighbourhood and area plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Bovengronds",
+  "website": "https://www.bovengronds.cc/",
+  "careers_url": null,
+  "evidence_url": "https://www.bovengronds.cc/",
+  "hq": {
+   "city": "Rotterdam",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Rotterdam",
+    "country": "NL",
+    "lat": 51.92,
+    "lng": 4.48
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "urban_design",
+   "public_space"
+  ],
+  "size": "1-10",
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Rotterdam bureau for landscape architecture and urban design.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Urban Empire",
+  "website": "https://www.urbanempire.nl/",
+  "careers_url": null,
+  "evidence_url": "https://www.urbanempire.nl/",
+  "hq": {
+   "city": "The Hague",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "The Hague",
+    "country": "NL",
+    "lat": 52.08,
+    "lng": 4.3
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "development_planning"
+  ],
+  "size": "1-10",
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Hague urban design advisory providing urban plans and advice for area development.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Bureau Imago",
+  "website": "https://www.bureau-imago.nl/",
+  "careers_url": null,
+  "evidence_url": "https://www.bureau-imago.nl/",
+  "hq": {
+   "city": "The Hague",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "The Hague",
+    "country": "NL",
+    "lat": 52.08,
+    "lng": 4.3
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "development_planning",
+   "planning_policy"
+  ],
+  "size": "1-10",
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Hague bureau for urban design and planning (Martin Goudriaan) on urban plans and area development.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "KAS architectuur & stedenbouw",
+  "website": "https://www.kasdelft.nl/",
+  "careers_url": null,
+  "evidence_url": "https://www.kasdelft.nl/",
+  "hq": {
+   "city": "Delft",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Delft",
+    "country": "NL",
+    "lat": 52.01,
+    "lng": 4.36
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Delft office for architecture and urban design.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Tom van Tuijn Stedenbouw",
+  "website": "https://www.tomvantuijn.com/",
+  "careers_url": null,
+  "evidence_url": "https://www.tomvantuijn.com/",
+  "hq": {
+   "city": "Eindhoven",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Eindhoven",
+    "country": "NL",
+    "lat": 51.44,
+    "lng": 5.48
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "landscape_urbanism",
+   "development_planning"
+  ],
+  "size": "1-10",
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Eindhoven practice for \"embedded urbanism\": urban design and landscape-led area development.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Karus architectuur & stedenbouw",
+  "website": "https://www.karus-architectuur.nl/",
+  "careers_url": null,
+  "evidence_url": "https://www.karus-architectuur.nl/",
+  "hq": {
+   "city": "Drachten",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Drachten",
+    "country": "NL",
+    "lat": 53.11,
+    "lng": 6.1
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Drachten (Friesland) office for architecture and urban design.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "André Gout Stedenbouw",
+  "website": "https://www.andregout.nl/",
+  "careers_url": null,
+  "evidence_url": "https://www.andregout.nl/",
+  "hq": {
+   "city": "Heerenveen",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Heerenveen",
+    "country": "NL",
+    "lat": 52.96,
+    "lng": 5.92
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "housing_neighbourhoods"
+  ],
+  "size": "1-10",
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Heerenveen urban design practice preparing urban plans for Frisian towns and villages.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Sandra van Assen Stedenbouw",
+  "website": "https://www.sandravanassenstedenbouw.nl/",
+  "careers_url": null,
+  "evidence_url": "https://www.sandravanassenstedenbouw.nl/",
+  "hq": {
+   "city": "Hieslum",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Hieslum",
+    "country": "NL",
+    "lat": 53.03,
+    "lng": 5.47
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "landscape_urbanism"
+  ],
+  "size": "1-10",
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Frisian one-person urban design practice working on village and town plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Arkus",
+  "website": "https://www.arkusontwerp.nl/",
+  "careers_url": null,
+  "evidence_url": "https://www.arkusontwerp.nl/",
+  "hq": {
+   "city": "Deventer",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Deventer",
+    "country": "NL",
+    "lat": 52.25,
+    "lng": 6.16
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "development_planning",
+   "landscape_urbanism"
+  ],
+  "size": "1-10",
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Deventer bureau for urban design, landscape architecture and area development.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Lab 4 Arch",
+  "website": "https://www.lab4arch.com/",
+  "careers_url": null,
+  "evidence_url": "https://www.lab4arch.com/",
+  "hq": {
+   "city": "Middelburg",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Middelburg",
+    "country": "NL",
+    "lat": 51.5,
+    "lng": 3.61
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "heritage"
+  ],
+  "size": null,
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Middelburg laboratory for architecture with urban design and masterplan work in Zeeland.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Cittanova",
+  "website": "https://www.cittanova.nl/",
+  "careers_url": null,
+  "evidence_url": "https://www.cittanova.nl/",
+  "hq": {
+   "city": "Lelystad",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Lelystad",
+    "country": "NL",
+    "lat": 52.52,
+    "lng": 5.47
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "development_planning",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Lelystad plan development bureau for area development and urban design.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "bureau de klare lijn",
+  "website": "https://www.bdkl.nl/",
+  "careers_url": null,
+  "evidence_url": "https://www.bdkl.nl/",
+  "hq": {
+   "city": "Alkmaar",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Alkmaar",
+    "country": "NL",
+    "lat": 52.63,
+    "lng": 4.75
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "urban_design",
+   "landscape_urbanism",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Alkmaar bureau for urban design, landscape architecture and golf course design.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Juurlink [+] Geluk",
+  "website": "https://www.jeng.nl/",
+  "careers_url": null,
+  "evidence_url": "https://www.jeng.nl/office",
+  "hq": {
+   "city": "Rotterdam",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Rotterdam",
+    "country": "NL",
+    "lat": 51.92,
+    "lng": 4.48
+   },
+   {
+    "city": "Amsterdam",
+    "country": "NL",
+    "lat": 52.37,
+    "lng": 4.9
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "urban_design",
+   "landscape_urbanism",
+   "masterplanning",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Bureau of urban planners and landscape architects in Rotterdam and Amsterdam combining landscape, urbanism and architecture in area plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Shift architecture urbanism",
+  "website": "https://www.shift-au.com/",
+  "careers_url": null,
+  "evidence_url": "https://www.shift-au.com/about/",
+  "hq": {
+   "city": "Rotterdam",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Rotterdam",
+    "country": "NL",
+    "lat": 51.92,
+    "lng": 4.48
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Rotterdam office for architecture and urbanism creating urban ensembles and masterplans, e.g. a competition-winning masterplan in Tirana.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Openfabric",
+  "website": "https://www.openfabric.eu/",
+  "careers_url": null,
+  "evidence_url": "https://www.openfabric.eu/about",
+  "hq": {
+   "city": "Rotterdam",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Rotterdam",
+    "country": "NL",
+    "lat": 51.92,
+    "lng": 4.48
+   },
+   {
+    "city": "Milan",
+    "country": "IT",
+    "lat": 45.46,
+    "lng": 9.19
+   },
+   {
+    "city": "Genoa",
+    "country": "IT",
+    "lat": 44.41,
+    "lng": 8.93
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "public_space",
+   "urban_design",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "en",
+   "it",
+   "nl"
+  ],
+  "summary": "Landscape architecture and urbanism practice in Rotterdam, Milan and Genoa designing open spaces and parks across scales worldwide.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "STAR strategies + architecture",
+  "website": "https://st-ar.nl/",
+  "careers_url": null,
+  "evidence_url": "https://st-ar.nl/about/",
+  "hq": {
+   "city": "Rotterdam",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Rotterdam",
+    "country": "NL",
+    "lat": 51.92,
+    "lng": 4.48
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "strategy_research",
+   "housing_neighbourhoods"
+  ],
+  "size": "1-10",
+  "languages": [
+   "en",
+   "nl",
+   "es"
+  ],
+  "summary": "Rotterdam office for architecture, urban design and research, publisher of MONU magazine on urbanism.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "CB5",
+  "website": "https://www.cb5.nl/",
+  "careers_url": "https://www.cb5.nl/vacatures",
+  "evidence_url": "https://www.cb5.nl/",
+  "hq": {
+   "city": "Oosterhout",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Oosterhout",
+    "country": "NL",
+    "lat": 51.64,
+    "lng": 4.86
+   },
+   {
+    "city": "Maastricht",
+    "country": "NL",
+    "lat": 50.85,
+    "lng": 5.69
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "landscape_urbanism",
+   "housing_neighbourhoods"
+  ],
+  "size": "11-50",
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Architecture, urban design and landscape office (about 50 staff, part of Antea Group) with studios in Oosterhout and Maastricht.",
+  "open_roles": [
+   {
+    "title": "Senior stedenbouwkundige",
+    "city": "Maastricht",
+    "country": "NL",
+    "url": "https://www.cb5.nl/vacatures/"
+   },
+   {
+    "title": "Stagiair(e) stedenbouw",
+    "city": "Oosterhout",
+    "country": "NL",
+    "url": "https://www.cb5.nl/vacatures/"
+   }
+  ],
+  "careers_checked": true
+ },
+ {
+  "name": "Caroline Bijvoet Architectuur",
+  "website": "https://bijvoetarchitectuur.nl/",
+  "careers_url": null,
+  "evidence_url": "https://bijvoetarchitectuur.nl/",
+  "hq": {
+   "city": "Rotterdam",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Rotterdam",
+    "country": "NL",
+    "lat": 51.92,
+    "lng": 4.48
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "regeneration_waterfront"
+  ],
+  "size": "1-10",
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Rotterdam practice for architecture and urban development (stadsontwikkeling).",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Pouderoyen Tonnaer",
+  "website": "https://www.pouderoyentonnaer.nl/",
+  "careers_url": "https://www.pouderoyen.nl/over-ons/werken-bij.html",
+  "evidence_url": "https://www.pouderoyen.nl/stedenbouw-en-landschap.html",
+  "hq": {
+   "city": "Nijmegen",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Nijmegen",
+    "country": "NL",
+    "lat": 51.84,
+    "lng": 5.86
+   },
+   {
+    "city": "Rosmalen",
+    "country": "NL",
+    "lat": 51.72,
+    "lng": 5.36
+   },
+   {
+    "city": "Ubachsberg",
+    "country": "NL",
+    "lat": 50.85,
+    "lng": 5.95
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "urban_design",
+   "landscape_urbanism",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Spatial planning and design consultancy (Nijmegen, Rosmalen, Ubachsberg) for urban design, landscape plans and environmental planning.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "DTNP",
+  "website": "https://www.dtnp.nl/",
+  "careers_url": null,
+  "evidence_url": "https://www.dtnp.nl/",
+  "hq": {
+   "city": "Nijmegen",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Nijmegen",
+    "country": "NL",
+    "lat": 51.84,
+    "lng": 5.86
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Nijmegen advisers for space and strategy preparing environmental visions and spatial-economic strategies for municipalities.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "HKB Stedenbouwkundigen",
+  "website": "https://hkbs.nl/",
+  "careers_url": null,
+  "evidence_url": "https://hkbs.nl/",
+  "hq": {
+   "city": "Groningen",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Groningen",
+    "country": "NL",
+    "lat": 53.22,
+    "lng": 6.57
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "housing_neighbourhoods",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Groningen urban design bureau making plans for towns in the northern Netherlands such as Appingedam, Delfzijl and Leeuwarden.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Urban Synergy",
+  "website": "https://urbansynergy.nl/",
+  "careers_url": "https://urbansynergy.nl/vacatures/",
+  "evidence_url": "https://urbansynergy.nl/",
+  "hq": {
+   "city": "Rotterdam",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Rotterdam",
+    "country": "NL",
+    "lat": 51.92,
+    "lng": 4.48
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "landscape_urbanism",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Rotterdam bureau for urban design and landscape working on liveable, sustainable neighbourhoods with impact tools.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Specht architecten",
+  "website": "http://www.spechtarchitecten.nl/",
+  "careers_url": null,
+  "evidence_url": "http://www.spechtarchitecten.nl/",
+  "hq": {
+   "city": "Groningen",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Groningen",
+    "country": "NL",
+    "lat": 53.22,
+    "lng": 6.57
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Groningen office for architecture and urban design.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Twan Jütte Stedenbouw Erfgoed Architectuur",
+  "website": "http://www.tjarchitect.com/",
+  "careers_url": null,
+  "evidence_url": "http://www.tjarchitect.com/",
+  "hq": {
+   "city": "Delft",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Delft",
+    "country": "NL",
+    "lat": 52.01,
+    "lng": 4.36
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "heritage",
+   "development_planning"
+  ],
+  "size": "1-10",
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Delft practice for urban design, heritage and architecture, producing urban plans and area development studies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Bureau Dhondt",
+  "website": "https://dhondt.nl/",
+  "careers_url": null,
+  "evidence_url": "https://dhondt.nl/",
+  "hq": {
+   "city": "Breda",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Breda",
+    "country": "NL",
+    "lat": 51.59,
+    "lng": 4.78
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Breda bureau for architecture, spatial planning (ruimtelijke ordening) and urban design advice.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Spacevalue",
+  "website": "https://spacevalue.nl/",
+  "careers_url": null,
+  "evidence_url": "https://spacevalue.nl/",
+  "hq": {
+   "city": "Breda",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Breda",
+    "country": "NL",
+    "lat": 51.59,
+    "lng": 4.78
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "development_planning"
+  ],
+  "size": "1-10",
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Breda bureau for urban design and spatial development.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Urban Jazz",
+  "website": "https://urbanjazz.nl/",
+  "careers_url": null,
+  "evidence_url": "https://urbanjazz.nl/",
+  "hq": {
+   "city": "Oisterwijk",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Oisterwijk",
+    "country": "NL",
+    "lat": 51.58,
+    "lng": 5.19
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Brabant urban design bureau producing masterplans, urban plans and landscape designs.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "miraf",
+  "website": "https://miraf.nl/",
+  "careers_url": null,
+  "evidence_url": "https://miraf.nl/",
+  "hq": {
+   "city": "The Hague",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "The Hague",
+    "country": "NL",
+    "lat": 52.08,
+    "lng": 4.3
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "development_planning",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Hague bureau for area development and urban design advice.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "AROM",
+  "website": "https://www.arom.nl/",
+  "careers_url": null,
+  "evidence_url": "https://www.arom.nl/",
+  "hq": {
+   "city": "Helmond",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Helmond",
+    "country": "NL",
+    "lat": 51.48,
+    "lng": 5.66
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Helmond consultancy for spatial planning and environment preparing zoning and environmental plans for Brabant municipalities.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Kubiek",
+  "website": "https://kubiek.nu/",
+  "careers_url": null,
+  "evidence_url": "https://kubiek.nu/",
+  "hq": {
+   "city": "Veenendaal",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Veenendaal",
+    "country": "NL",
+    "lat": 52.03,
+    "lng": 5.56
+   },
+   {
+    "city": "Zutphen",
+    "country": "NL",
+    "lat": 52.14,
+    "lng": 6.2
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Spatial advisory bureau (Veenendaal, Zutphen) for area development, urban design and landscape input to plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Buro Stedenbouw",
+  "website": "https://www.burostedenbouw.nl/",
+  "careers_url": null,
+  "evidence_url": "https://www.burostedenbouw.nl/",
+  "hq": {
+   "city": "Olst",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Olst",
+    "country": "NL",
+    "lat": 52.34,
+    "lng": 6.11
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "planning_policy"
+  ],
+  "size": "1-10",
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Overijssel bureau for urban design and spatial planning.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Rothuizen",
+  "website": "https://rothuizen-architecten.nl/",
+  "careers_url": null,
+  "evidence_url": "https://rothuizen-architecten.nl/",
+  "hq": {
+   "city": "Middelburg",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Middelburg",
+    "country": "NL",
+    "lat": 51.5,
+    "lng": 3.61
+   },
+   {
+    "city": "Breda",
+    "country": "NL",
+    "lat": 51.59,
+    "lng": 4.78
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "planning_policy",
+   "heritage"
+  ],
+  "size": null,
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Architects and urban designers in Middelburg and Breda with an urban design and spatial planning practice alongside heritage work.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Urbis bureau voor stadsontwerp",
+  "website": "https://urbis.nl/",
+  "careers_url": "https://urbis.nl/vacatures/",
+  "evidence_url": "https://urbis.nl/",
+  "hq": {
+   "city": "Rotterdam",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Rotterdam",
+    "country": "NL",
+    "lat": 51.92,
+    "lng": 4.48
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "landscape_urbanism",
+   "new_districts",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Rotterdam urban design bureau giving urban and landscape design advice and supervision, e.g. a climate-adaptive district of 700 homes.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Buro Waterfront",
+  "website": "https://burowaterfront.nl/",
+  "careers_url": null,
+  "evidence_url": "https://burowaterfront.nl/",
+  "hq": {
+   "city": "Rotterdam",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Rotterdam",
+    "country": "NL",
+    "lat": 51.92,
+    "lng": 4.48
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "climate_resilience",
+   "regeneration_waterfront",
+   "urban_design"
+  ],
+  "size": "1-10",
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Rotterdam bureau (van Veelen stedenbouw en advies) advising on climate-robust landscapes and cities and waterfront urban design.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "RuimteVormen",
+  "website": "https://ruimtevormen.nl/",
+  "careers_url": null,
+  "evidence_url": "https://ruimtevormen.nl/",
+  "hq": {
+   "city": "Tilburg",
+   "country": "NL"
+  },
+  "offices": [
+   {
+    "city": "Tilburg",
+    "country": "NL",
+    "lat": 51.56,
+    "lng": 5.09
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": "1-10",
+  "languages": [
+   "nl",
+   "en"
+  ],
+  "summary": "Tilburg advisory bureau for spatial planning, area development and sustainability.",
+  "open_roles": [],
+  "careers_checked": false
+ }
+]

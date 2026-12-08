@@ -1,0 +1,2380 @@
+[
+ {
+  "name": "5plus Architects",
+  "careers_url": "https://5plusarchitects.com/careers/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "5th Studio",
+  "careers_url": "https://www.5thstudio.co.uk/recruitment/",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Part 2 Urban Designer",
+    "city": "London",
+    "country": "GB",
+    "url": "https://www.5thstudio.co.uk/recruitment/",
+    "source": "firm site",
+    "posted": null
+   }
+  ],
+  "elsewhere": []
+ },
+ {
+  "name": "7N Architects",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "ADAM Architecture (ADAM Urbanism)",
+  "careers_url": "https://adamarchitecture.pinpointhq.com/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [
+   {
+    "name": "Pinpoint",
+    "url": "https://adamarchitecture.pinpointhq.com/"
+   }
+  ]
+ },
+ {
+  "name": "ADP Architecture",
+  "careers_url": "https://adp-architecture.com/life-at-adp/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "AEW Architects",
+  "careers_url": "https://www.aewarchitects.com/information/careers/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "AHR",
+  "careers_url": "https://www.ahr.co.uk/careers",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [
+   {
+    "name": "Cezanne HR (Occupop)",
+    "url": "https://recruitment.cezannehr.com/shared/job/speculative-application-5cd58"
+   }
+  ]
+ },
+ {
+  "name": "Áit Urbanism + Landscape",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Alan Baxter",
+  "careers_url": "https://alanbaxter.co.uk/join",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Associate Urban Designer",
+    "city": "London",
+    "country": "GB",
+    "url": "https://alanbaxter.co.uk/s/Associate-Urban-Designer.pdf",
+    "source": "firm site",
+    "posted": null
+   }
+  ],
+  "elsewhere": []
+ },
+ {
+  "name": "Alec French Architects",
+  "careers_url": "https://alecfrench.co.uk/jobs/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Alison Brooks Architects",
+  "careers_url": "https://alisonbrooksarchitects.com/careers/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Allen Pyke Associates",
+  "careers_url": "https://allenpyke.co.uk/jobsfeb22/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Allford Hall Monaghan Morris (AHMM)",
+  "careers_url": "https://www.ahmm.co.uk/practice/careers/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Allies and Morrison",
+  "careers_url": "https://www.alliesandmorrison.com/careers",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Landscape Architect",
+    "city": "London",
+    "country": "GB",
+    "url": "https://www.alliesandmorrison.com/careers",
+    "source": "firm site",
+    "posted": null
+   }
+  ],
+  "elsewhere": []
+ },
+ {
+  "name": "Anderson Bell + Christie (abc)",
+  "careers_url": "https://abc.archi/about-us/careers/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Andrew Martin Planning",
+  "careers_url": "https://www.am-plan.com/join-our-team/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "AR Urbanism",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Architecture 00",
+  "careers_url": "https://www.architecture00.net/jobs",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Arup",
+  "careers_url": "https://jobs.arup.com/jobs/search/",
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [
+   {
+    "name": "Arup jobs portal",
+    "url": "https://jobs.arup.com/jobs/search/"
+   }
+  ]
+ },
+ {
+  "name": "Asbri Planning",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Assael Architecture",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Astle Planning & Design",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Austin-Smith:Lord",
+  "careers_url": "https://www.austinsmithlord.com/careers/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "AWW",
+  "careers_url": "https://www.aww-uk.com/practice/who-we-are/culture-careers",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Baca Architects",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Barnes Walker",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "BCA Landscape",
+  "careers_url": "https://bcalandscape.co.uk/careers/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "BDP",
+  "careers_url": "https://www.bdp.com/careers/vacancies",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Ben Pentreath",
+  "careers_url": "https://benpentreath.com/careers/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Benoy",
+  "careers_url": "https://www.benoy.com/careers",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Bidwells",
+  "careers_url": "https://www.bidwells.co.uk/work-with-us/",
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "BKD Architects",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Bluestone Planning",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Boyer",
+  "careers_url": "https://www.boyerplanning.co.uk/life-at-boyer/current-vacancies",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Senior / Principal Planner",
+    "city": "Camberley",
+    "country": "GB",
+    "url": "https://lrgcareers.teamtailor.com/jobs/7755971-senior-principal-planner",
+    "source": "Teamtailor",
+    "posted": null
+   },
+   {
+    "title": "Graduate Town Planner – Camberley – Summer/Autumn 2027",
+    "city": "Camberley",
+    "country": "GB",
+    "url": "https://lrgcareers.teamtailor.com/jobs/8547467-graduate-town-planner-camberley-summer-autumn-2027",
+    "source": "Teamtailor",
+    "posted": "2026-10-14"
+   },
+   {
+    "title": "Graduate Town Planner – Cardiff/Bristol – Summer/Autumn 2027",
+    "city": "Cardiff",
+    "country": "GB",
+    "url": "https://lrgcareers.teamtailor.com/jobs/8547475-graduate-town-planner-cardiff-bristol-summer-autumn-2027",
+    "source": "Teamtailor",
+    "posted": "2026-10-14"
+   },
+   {
+    "title": "Graduate Town Planner- London- Summer/Autumn 2027",
+    "city": "London",
+    "country": "GB",
+    "url": "https://lrgcareers.teamtailor.com/jobs/8547492-graduate-town-planner-london-summer-autumn-2027",
+    "source": "Teamtailor",
+    "posted": "2026-10-14"
+   },
+   {
+    "title": "Graduate Town Planner- Colchester- Summer/Autumn 2027",
+    "city": "Colchester",
+    "country": "GB",
+    "url": "https://lrgcareers.teamtailor.com/jobs/8547510-graduate-town-planner-colchester-summer-autumn-2027",
+    "source": "Teamtailor",
+    "posted": "2026-10-14"
+   }
+  ],
+  "elsewhere": [
+   {
+    "name": "Teamtailor (LRG careers)",
+    "url": "https://lrgcareers.teamtailor.com/jobs?department=Boyer&split_view=true&query="
+   }
+  ]
+ },
+ {
+  "name": "BPTW",
+  "careers_url": "https://www.bptw.co.uk/practice/careers/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Brock McClure",
+  "careers_url": "https://www.brockmcclure.ie/employees-careers",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Assistant Planner",
+    "city": "Dublin",
+    "country": "IE",
+    "url": "https://www.brockmcclure.ie/employees-careers",
+    "source": "firm site",
+    "posted": null
+   },
+   {
+    "title": "Executive Planner",
+    "city": "Dublin",
+    "country": "IE",
+    "url": "https://www.brockmcclure.ie/employees-careers",
+    "source": "firm site",
+    "posted": null
+   }
+  ],
+  "elsewhere": []
+ },
+ {
+  "name": "Brown&Co",
+  "careers_url": "https://www.brown-co.com/vacancies",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Town Planner",
+    "city": "Cambridge",
+    "country": "GB",
+    "url": "https://www.brown-co.com/vacancies",
+    "source": "firm site",
+    "posted": null
+   }
+  ],
+  "elsewhere": []
+ },
+ {
+  "name": "Buttress",
+  "careers_url": "https://buttress.net/index.php/join-us",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "C+W O'Brien Architects",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Carter Jonas",
+  "careers_url": "https://www.carterjonas.co.uk/property-jobs",
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Centro Planning Consultancy",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Cerda Planning",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Chapman Taylor",
+  "careers_url": "https://www.chapmantaylor.com/careers",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Civic",
+  "careers_url": "https://www.team-civic.com/life-at-civic/careers",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [
+   {
+    "name": "Workable",
+    "url": "https://apply.workable.com/j/5619A21F3F"
+   }
+  ]
+ },
+ {
+  "name": "Clague Architects",
+  "careers_url": "https://www.clague.co.uk/careers/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Clifton Emery Design",
+  "careers_url": "https://www.cliftonemerydesign.co.uk/news/job-vacancies-nov-26/",
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Clyde Shanks",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Coakley O'Neill Town Planning",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "CODE Development Planners",
+  "careers_url": "https://codedp.co.uk/join-the-team/",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Associate Planner",
+    "city": "Newmarket",
+    "country": "GB",
+    "url": "https://codedp.co.uk/join-the-team/",
+    "source": "firm site",
+    "posted": null
+   },
+   {
+    "title": "Senior Planner",
+    "city": "Newmarket",
+    "country": "GB",
+    "url": "https://codedp.co.uk/join-the-team/",
+    "source": "firm site",
+    "posted": null
+   }
+  ],
+  "elsewhere": []
+ },
+ {
+  "name": "Collado Collins",
+  "careers_url": "https://www.colladocollins.com/careers/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Collective Architecture",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Conroy Crowe Kelly",
+  "careers_url": "https://cck.ie/careers/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Corstorphine & Wright",
+  "careers_url": "https://www.corstorphine-wright.com/careers/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Cowen+Partners",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Create Streets",
+  "careers_url": "https://www.createstreets.com/jobs-clp/",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Urban Designer | Street Designer",
+    "city": "London",
+    "country": "GB",
+    "url": "https://www.createstreets.com/wp-content/uploads/2026/10/Job-description-street-designer-091026-1.pdf",
+    "source": "firm site",
+    "posted": "2026-10-09"
+   }
+  ],
+  "elsewhere": []
+ },
+ {
+  "name": "CSA Environmental",
+  "careers_url": "https://csaenvironmental.co.uk/vacancies/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "CSR (Cunnane Stratton Reynolds)",
+  "careers_url": "https://www.csrlandplan.ie/careers",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Town Planning Professional – CSR (Dublin & Cork)",
+    "city": "Dublin",
+    "country": "IE",
+    "url": "https://www.csrlandplan.ie/careers",
+    "source": "firm site",
+    "posted": "2026-05-26"
+   },
+   {
+    "title": "Senior Planner Position – CSR (Dublin)",
+    "city": "Dublin",
+    "country": "IE",
+    "url": "https://www.csrlandplan.ie/careers",
+    "source": "firm site",
+    "posted": "2026-05-11"
+   },
+   {
+    "title": "Senior Planner Position – CSR (Cork)",
+    "city": "Cork",
+    "country": "IE",
+    "url": "https://www.csrlandplan.ie/careers",
+    "source": "firm site",
+    "posted": "2026-02-25"
+   }
+  ],
+  "elsewhere": []
+ },
+ {
+  "name": "David Lock Associates",
+  "careers_url": "https://www.davidlock.com/join-our-team",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Declan Brassil & Company",
+  "careers_url": "https://dbcl.ie/careers/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Define",
+  "careers_url": "https://www.wearedefine.com/vacancies/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Design Commission for Wales",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Design South East",
+  "careers_url": "https://designsoutheast.org/about-us/work-with-us/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "DHA Planning",
+  "careers_url": "https://www.dhaplanning.co.uk/careers",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Senior Planner - DCO Team",
+    "city": "London",
+    "country": "GB",
+    "url": "https://www.dhaplanning.co.uk/vacancy/senioeplannerdcoteam",
+    "source": "firm site",
+    "posted": "2026-08-28"
+   },
+   {
+    "title": "Associate Town Planner",
+    "city": "Maidstone",
+    "country": "GB",
+    "url": "https://www.dhaplanning.co.uk/vacancy/associatetownplanner",
+    "source": "firm site",
+    "posted": "2026-08-28"
+   },
+   {
+    "title": "Senior Town Planner",
+    "city": "Maidstone",
+    "country": "GB",
+    "url": "https://www.dhaplanning.co.uk/vacancy/seniortownplanner",
+    "source": "firm site",
+    "posted": "2026-08-28"
+   }
+  ],
+  "elsewhere": []
+ },
+ {
+  "name": "DK-CM",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "DPP Planning",
+  "careers_url": "https://dppukltd.com/live_vacancies/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "DWNY (Downey)",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "e*SCAPE Urbanists",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "East",
+  "careers_url": "https://www.east.uk.com/office-and-news/recruitment",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "ECE Planning",
+  "careers_url": "https://ece.group/ece-planning/careers/",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Associate Planner",
+    "city": "Worthing",
+    "country": "GB",
+    "url": "https://ece.group/ece-planning/careers/associate-planner/",
+    "source": "firm site",
+    "posted": null
+   },
+   {
+    "title": "Planner",
+    "city": "Worthing",
+    "country": "GB",
+    "url": "https://ece.group/ece-planning/careers/planner/",
+    "source": "firm site",
+    "posted": null
+   },
+   {
+    "title": "Senior Planner",
+    "city": "Worthing",
+    "country": "GB",
+    "url": "https://ece.group/ece-planning/careers/senior-planner/",
+    "source": "firm site",
+    "posted": null
+   }
+  ],
+  "elsewhere": []
+ },
+ {
+  "name": "Edgars",
+  "careers_url": "https://www.edgarslimited.co.uk/careers/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "edge Urban Design",
+  "careers_url": "https://edgeud.co.uk/edge-careers/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "EDP (The Environmental Dimension Partnership)",
+  "careers_url": "https://www.edp-uk.co.uk/careers",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "ELG Planning",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "EMA Architecture + Design",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "EPR Architects",
+  "careers_url": "https://www.epr.co.uk/people/careers",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "erz",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "fabrik",
+  "careers_url": "https://fabrikuk.com/careers/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Falconer Chester Hall",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Farrells",
+  "careers_url": "https://farrells.com/vacancies",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [
+   {
+    "name": "Webflow careers pages",
+    "url": "https://farrells.webflow.io/careers/architect-london"
+   }
+  ]
+ },
+ {
+  "name": "FaulknerBrowns",
+  "careers_url": "https://faulknerbrowns.com/practice",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Feria Urbanism",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Firstplan",
+  "careers_url": "https://www.firstplan.co.uk/careers/",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Specialist Retail Planner",
+    "city": "London",
+    "country": "GB",
+    "url": "https://www.firstplan.co.uk/careers/",
+    "source": "firm site",
+    "posted": null
+   }
+  ],
+  "elsewhere": []
+ },
+ {
+  "name": "FPCR Environment and Design",
+  "careers_url": "https://www.fpcr.co.uk/careers/vacancies/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Geddes Consulting",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Gillespies",
+  "careers_url": "https://gillespies.bamboohr.com/careers",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Graduate / Assistant Landscape Architect - Freelancer",
+    "city": "Oxford",
+    "country": "GB",
+    "url": "https://gillespies.bamboohr.com/careers/112",
+    "source": "BambooHR",
+    "posted": "2026-02-27"
+   },
+   {
+    "title": "Senior / Principal Landscape Architect – Freelancer",
+    "city": "Oxford",
+    "country": "GB",
+    "url": "https://gillespies.bamboohr.com/careers/114",
+    "source": "BambooHR",
+    "posted": "2026-06-19"
+   },
+   {
+    "title": "Senior Landscape Architect",
+    "city": "Oxford",
+    "country": "GB",
+    "url": "https://gillespies.bamboohr.com/careers/127",
+    "source": "BambooHR",
+    "posted": "2026-12-02"
+   },
+   {
+    "title": "Senior Landscape Architect",
+    "city": "London",
+    "country": "GB",
+    "url": "https://gillespies.bamboohr.com/careers/128",
+    "source": "BambooHR",
+    "posted": "2026-12-02"
+   }
+  ],
+  "elsewhere": [
+   {
+    "name": "BambooHR",
+    "url": "https://gillespies.bamboohr.com/careers"
+   }
+  ]
+ },
+ {
+  "name": "GM Design Associates",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Gort Scott",
+  "careers_url": "https://gortscott.com/careers",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Gravis Planning",
+  "careers_url": "https://www.gravisplanning.com/careers",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Senior Planning Consultant",
+    "city": "Dublin",
+    "country": "IE",
+    "url": "https://www.gravisplanning.com/careers/senior-planning-consultant-dublin",
+    "source": "firm site",
+    "posted": null
+   }
+  ],
+  "elsewhere": []
+ },
+ {
+  "name": "Grimshaw",
+  "careers_url": "https://careers.jobscore.com/careers/grimshawarchitects",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [
+   {
+    "name": "JobScore",
+    "url": "https://careers.jobscore.com/careers/grimshawarchitects"
+   }
+  ]
+ },
+ {
+  "name": "Gustafson Porter + Bowman",
+  "careers_url": "https://www.gp-b.com/join-us",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Halliday Fraser Munro",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Haptic Architects",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Harper Perry",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "HarrisonStevens",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "HAT Projects",
+  "careers_url": "https://www.hatprojects.com/recruitment/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Haworth Tompkins",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Henry J Lyons",
+  "careers_url": "https://hjl.bamboohr.com/careers",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [
+   {
+    "name": "BambooHR",
+    "url": "https://hjl.bamboohr.com/careers"
+   }
+  ]
+ },
+ {
+  "name": "hgh Consulting",
+  "careers_url": "https://www.hghconsulting.com/careers",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "HLM Architects",
+  "careers_url": "https://hlmarchitects.com/careers/",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Graduate Landscape Architect",
+    "city": "Cardiff",
+    "country": "GB",
+    "url": "https://hlmarchitects.com/careers/graduate-landscape-architect/",
+    "source": "firm site",
+    "posted": null
+   },
+   {
+    "title": "Senior Chartered Landscape Architect",
+    "city": "Dublin",
+    "country": "IE",
+    "url": "https://hlmarchitects.com/careers/senior-chartered-landscape-architect/",
+    "source": "firm site",
+    "posted": null
+   },
+   {
+    "title": "Senior Chartered Landscape Architect",
+    "city": "Belfast",
+    "country": "GB",
+    "url": "https://hlmarchitects.com/careers/senior-chartered-landscape-architect/",
+    "source": "firm site",
+    "posted": null
+   }
+  ],
+  "elsewhere": []
+ },
+ {
+  "name": "Holder Mathias Architects",
+  "careers_url": "https://holdermathias.com/contact/careers/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Hopkins Architects",
+  "careers_url": "https://www.hopkins.co.uk/practice/careers/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [
+   {
+    "name": "Recruitee",
+    "url": "https://hopkinsarchitects.recruitee.com/"
+   }
+  ]
+ },
+ {
+  "name": "Howells",
+  "careers_url": "https://www.howells.uk/join-us",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "HTA Design",
+  "careers_url": "https://www.hta.co.uk/join-us",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Hughes Planning & Development Consultants",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "HW Planning",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Hyas Associates",
+  "careers_url": "https://www.hyas.co.uk/careers",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Iceni Projects",
+  "careers_url": "https://www.iceniprojects.com/recruitment/",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Landscape – Consultant and Senior Consultant",
+    "city": "London",
+    "country": "GB",
+    "url": "https://www.iceniprojects.com/wp-content/uploads/2026/08/LANDSCAPE-ROLES.pdf",
+    "source": "firm site",
+    "posted": null
+   }
+  ],
+  "elsewhere": []
+ },
+ {
+  "name": "ID Planning",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "IDP",
+  "careers_url": "https://www.weareidp.com/careers",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Masterplanners/Urban Designers (all levels)",
+    "city": "Coventry",
+    "country": "GB",
+    "url": "https://www.weareidp.com/careers/masterplanners-urban-designers-all-levels",
+    "source": "firm site",
+    "posted": null
+   },
+   {
+    "title": "Urban Design Technician",
+    "city": "Coventry",
+    "country": "GB",
+    "url": "https://www.weareidp.com/careers/urban-design-technician",
+    "source": "firm site",
+    "posted": null
+   },
+   {
+    "title": "Project Landscape Architect",
+    "city": "Coventry",
+    "country": "GB",
+    "url": "https://www.weareidp.com/careers/project-landscape-architect",
+    "source": "firm site",
+    "posted": null
+   },
+   {
+    "title": "Senior Landscape Architect",
+    "city": "Coventry",
+    "country": "GB",
+    "url": "https://www.weareidp.com/careers/chartered-senior-landscape-architect",
+    "source": "firm site",
+    "posted": null
+   }
+  ],
+  "elsewhere": []
+ },
+ {
+  "name": "IDPartnership",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Ingleton Wood",
+  "careers_url": "https://ingletonwood.bamboohr.com/careers",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [
+   {
+    "name": "BambooHR",
+    "url": "https://ingletonwood.bamboohr.com/careers"
+   }
+  ]
+ },
+ {
+  "name": "Jan Kattein Architects",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "jmarchitects",
+  "careers_url": "https://jmarchitects.net/culture-careers",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "John McAslan + Partners",
+  "careers_url": "https://www.mcaslan.co.uk/Careers-Vacancies",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "John Spain Associates",
+  "careers_url": "https://jsaplanning.ie/careers/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Johnson Mowat",
+  "careers_url": "https://www.johnsonmowat.co.uk/Careers",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Planning Consultant",
+    "city": "Leeds",
+    "country": "GB",
+    "url": "https://www.johnsonmowat.co.uk/Careers",
+    "source": "firm site",
+    "posted": null
+   },
+   {
+    "title": "Senior Planning Consultant",
+    "city": "Leeds",
+    "country": "GB",
+    "url": "https://www.johnsonmowat.co.uk/Careers",
+    "source": "firm site",
+    "posted": null
+   },
+   {
+    "title": "Principal Planning Consultant",
+    "city": "Leeds",
+    "country": "GB",
+    "url": "https://www.johnsonmowat.co.uk/Careers",
+    "source": "firm site",
+    "posted": null
+   }
+  ],
+  "elsewhere": []
+ },
+ {
+  "name": "JPPC",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "JTP",
+  "careers_url": "https://www.jtp.co.uk/careers/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Karakusevic Carson Architects",
+  "careers_url": "https://www.karakusevic-carson.com/practice/careers",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Keppie Design",
+  "careers_url": "https://www.keppiedesign.co.uk/careers/vacancies",
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Kevin Murray Associates",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "KLW Planning",
+  "careers_url": "https://www.klw.co.uk/careers",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Associate / Senior Associate Planner",
+    "city": "Tunbridge Wells",
+    "country": "GB",
+    "url": "https://www.klw.co.uk/careers",
+    "source": "firm site",
+    "posted": null
+   }
+  ],
+  "elsewhere": []
+ },
+ {
+  "name": "Lanpro",
+  "careers_url": "https://www.lanpro.co.uk/about-us/careers/",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Senior Planner",
+    "city": "Birmingham",
+    "country": "GB",
+    "url": "https://www.lanpro.co.uk/about-us/careers/",
+    "source": "firm site",
+    "posted": "2026-11-12"
+   },
+   {
+    "title": "Principal Planner",
+    "city": "Cardiff",
+    "country": "GB",
+    "url": "https://www.lanpro.co.uk/about-us/careers/",
+    "source": "firm site",
+    "posted": "2026-11-12"
+   }
+  ],
+  "elsewhere": []
+ },
+ {
+  "name": "Lathams",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Lavigne Lonsdale",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Layer.studio",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "LDA Design",
+  "careers_url": "https://www.lda-design.co.uk/join-us/opportunities/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Lee Evans Partnership",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Levitt Bernstein",
+  "careers_url": "https://www.levittbernstein.co.uk/join-our-team/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "LHC Design",
+  "careers_url": "https://lhc.net/careers/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Lichfields",
+  "careers_url": "https://lichfields.pinpointhq.com/",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Planner / Senior Planner - Birmingham (2026)",
+    "city": "Birmingham",
+    "country": "GB",
+    "url": "https://lichfields.pinpointhq.com/en/postings/8ff7c5fe-f134-4532-a268-4e18a73d4e27",
+    "source": "Pinpoint",
+    "posted": null
+   },
+   {
+    "title": "Senior Planner - Leeds",
+    "city": "Leeds",
+    "country": "GB",
+    "url": "https://lichfields.pinpointhq.com/en/postings/4b62db28-d550-40f2-8883-57411cb17049",
+    "source": "Pinpoint",
+    "posted": null
+   }
+  ],
+  "elsewhere": [
+   {
+    "name": "Pinpoint",
+    "url": "https://lichfields.pinpointhq.com/"
+   }
+  ]
+ },
+ {
+  "name": "Lifschutz Davidson Sandilands",
+  "careers_url": "https://lds-uk.com/careers/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Liz Lake Associates",
+  "careers_url": "https://lizlake.com/work-with-us/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Loci",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "LUC",
+  "careers_url": "https://www.naturalhr.net/hr/recruitment/jobs/a2f8c29f2022012f657780c3f06c4b34",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Associate Director, Development Planning",
+    "city": "Bristol",
+    "country": "GB",
+    "url": "https://www.naturalhr.net/hr/recruitment/job/a2f8c29f2022012f657780c3f06c4b34/55631",
+    "source": "NaturalHR",
+    "posted": null
+   }
+  ],
+  "elsewhere": [
+   {
+    "name": "NaturalHR",
+    "url": "https://www.naturalhr.net/hr/recruitment/jobs/a2f8c29f2022012f657780c3f06c4b34"
+   }
+  ]
+ },
+ {
+  "name": "MacCabe Durney Barnes",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Maccreanor Lavington",
+  "careers_url": "https://maccreanorlavington.pinpointhq.com/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [
+   {
+    "name": "Pinpoint",
+    "url": "https://maccreanorlavington.pinpointhq.com/"
+   }
+  ]
+ },
+ {
+  "name": "Macfarlane + Associates",
+  "careers_url": "https://macfarlaneassocs.com/careers/",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Senior Landscape Architect (Planning)",
+    "city": "London",
+    "country": "GB",
+    "url": "https://macfarlaneassocs.com/careers/",
+    "source": "firm site",
+    "posted": null
+   },
+   {
+    "title": "Senior Landscape Architect (Technical)",
+    "city": "London",
+    "country": "GB",
+    "url": "https://macfarlaneassocs.com/careers/",
+    "source": "firm site",
+    "posted": null
+   }
+  ],
+  "elsewhere": []
+ },
+ {
+  "name": "Mæ",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Make Architects",
+  "careers_url": "https://www.makearchitects.com/meet-make/careers/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Marko & Placemakers",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Marrons",
+  "careers_url": "https://marrons.co.uk/careers/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "McCutcheon Halley",
+  "careers_url": "https://mhplanning.ie/current-vacancies/current-vacancies/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "MCG Planning (McGill Planning)",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "MCORM (McCrossan O'Rourke Manning)",
+  "careers_url": "https://mcorm.com/careers/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Metropolitan Workshop",
+  "careers_url": "https://metwork.co.uk/vacancies/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Mikhail Riches",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Mitchell + Associates",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "MKO",
+  "careers_url": "https://mkoireland.ie/careers/current-vacancies/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [
+   {
+    "name": "Personio",
+    "url": "https://mko.jobs.personio.com/"
+   }
+  ]
+ },
+ {
+  "name": "MOLA Architecture",
+  "careers_url": "https://www.mola.ie/careers/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Momentum Transport Consultancy",
+  "careers_url": "https://www.momentum-transport.com/careers/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Morris+Company",
+  "careers_url": "https://www.morrisand.company/recruitment",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "MPSL Planning & Design",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "muf architecture/art",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Nash Partnership",
+  "careers_url": "https://www.nashpartnership.com/who-we-are/join-us/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "NEW Masterplanning",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "New Practice",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Nexus Planning",
+  "careers_url": "https://www.nexusplanning.co.uk/join-us",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Nick Wright Planning",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "nineteen47",
+  "careers_url": "https://www.nineteen47.co.uk/vacancies",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Graduate Planner",
+    "city": "Sheffield",
+    "country": "GB",
+    "url": "https://www.nineteen47.co.uk/vacancies/graduate-planner/",
+    "source": "firm site",
+    "posted": null
+   }
+  ],
+  "elsewhere": []
+ },
+ {
+  "name": "NJL Consulting",
+  "careers_url": "https://www.njlconsulting.co.uk/who-we-are/recruitment",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Planners, senior planners and associates",
+    "city": "Manchester",
+    "country": "GB",
+    "url": "https://www.njlconsulting.co.uk/who-we-are/recruitment",
+    "source": "firm site",
+    "posted": null
+   }
+  ],
+  "elsewhere": []
+ },
+ {
+  "name": "Node",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "O'Mahony Pike Architects",
+  "careers_url": "https://omahonypike.ie/careers/",
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Origin3",
+  "careers_url": "https://www.origin3.co.uk/careers/",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Senior Planner",
+    "city": "Bristol",
+    "country": "GB",
+    "url": "https://www.origin3.co.uk/careers/senior-planner/",
+    "source": "firm site",
+    "posted": "2026-01-26"
+   }
+  ],
+  "elsewhere": []
+ },
+ {
+  "name": "Outerspace",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Patel Taylor",
+  "careers_url": "https://www.pateltaylor.co.uk/join-us/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Pegasus Group",
+  "careers_url": "https://pegasusgroupcareers.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-4/candidate/jobboard/vacancy/3/adv/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [
+   {
+    "name": "Oleeo (tal.net)",
+    "url": "https://pegasusgroupcareers.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-4/candidate/jobboard/vacancy/3/adv/"
+   }
+  ]
+ },
+ {
+  "name": "Periscope",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Peter Barber Architects",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Pilbrow & Partners",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "PJA",
+  "careers_url": "https://pja.co.uk/about/join-us/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Place By Design",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Place Services",
+  "careers_url": "https://www.placeservices.co.uk/who-we-are/careers/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Planning & Design Group (P&DG)",
+  "careers_url": "https://www.panddg.co.uk/careers/",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Associate Urban Designer",
+    "city": "Nottingham",
+    "country": "GB",
+    "url": "https://www.panddg.co.uk/careers/",
+    "source": "firm site",
+    "posted": null
+   },
+   {
+    "title": "Senior Planner",
+    "city": "Nottingham",
+    "country": "GB",
+    "url": "https://www.panddg.co.uk/careers/",
+    "source": "firm site",
+    "posted": null
+   },
+   {
+    "title": "Planner",
+    "city": "Nottingham",
+    "country": "GB",
+    "url": "https://www.panddg.co.uk/careers/",
+    "source": "firm site",
+    "posted": null
+   }
+  ],
+  "elsewhere": []
+ },
+ {
+  "name": "Planning Potential",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "PLP Architecture",
+  "careers_url": "https://www.plparchitecture.com/careers",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Plus Architecture",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Pollard Thomas Edwards",
+  "careers_url": "https://pollardthomasedwards.co.uk/who-we-are/working-at-pte-1/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Powell Dobson Architects",
+  "careers_url": "https://www.powelldobson.com/careers/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Prior + Partners",
+  "careers_url": "https://www.priorandpartners.com/careers/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Proctor & Matthews Architects",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Project Centre",
+  "careers_url": "https://careers.marstonholdings.co.uk/",
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [
+   {
+    "name": "Marston Holdings careers",
+    "url": "https://careers.marstonholdings.co.uk/"
+   }
+  ]
+ },
+ {
+  "name": "Publica",
+  "careers_url": "https://www.publica.co.uk/contact",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Pugh Design Consultancy",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Quod",
+  "careers_url": "https://quod.com/careers/",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Planner",
+    "city": "London",
+    "country": "GB",
+    "url": "https://quod.peoplehr.net/Pages/JobBoard/Opening.aspx?v=3c2a3b1f-344d-460f-896d-efef24a17625",
+    "source": "PeopleHR",
+    "posted": null
+   }
+  ],
+  "elsewhere": [
+   {
+    "name": "PeopleHR",
+    "url": "https://quod.peoplehr.net/Pages/JobBoard/Opening.aspx?v=3c2a3b1f-344d-460f-896d-efef24a17625"
+   }
+  ]
+ },
+ {
+  "name": "Randall Thorp",
+  "careers_url": "https://www.randallthorp.co.uk/careers",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "rankinfraser landscape architecture",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "RCKa",
+  "careers_url": "https://rcka.co.uk/culture-and-careers/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Reddy Architecture + Urbanism",
+  "careers_url": "https://reddyarchitecture.com/careers/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "rg+p",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "rhp (rh partnership architects)",
+  "careers_url": "https://rhpartnership.co.uk/careers",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Roberts Limbrick",
+  "careers_url": "https://www.robertslimbrick.com/careers",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Rolfe Judd",
+  "careers_url": "https://www.rolfe-judd.co.uk/careers/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Rummey Design",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "RW Nowlan & Associates",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Ryder Architecture",
+  "careers_url": "https://www.ryderarchitecture.com/careers/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Savills Urban Design Studio",
+  "careers_url": "https://www.savills.co.uk/contact-us/careers.aspx",
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Scott Brownrigg",
+  "careers_url": "https://scottbrownrigg.current-vacancies.com/Careers/Vacancies-1965",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [
+   {
+    "name": "Networx (current-vacancies.com)",
+    "url": "https://scottbrownrigg.current-vacancies.com/Careers/Vacancies-1965"
+   }
+  ]
+ },
+ {
+  "name": "Scott Tallon Walker Architects",
+  "careers_url": "https://www.stwarchitects.com/insights/were-hiring!-opportunities-to-join-stw-architects/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Scott Worsfold Architecture",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Sheppard Robson",
+  "careers_url": "https://www.sheppardrobson.com/about/careers",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "SimpsonHaugh",
+  "careers_url": "https://www.simpsonhaugh.com/careers",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "SLR Consulting (Place team, formerly OPEN Optimised Environments)",
+  "careers_url": "https://slrconsulting.wd103.myworkdayjobs.com/SLRCareers",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Associate Planning / EIA Consultant",
+    "city": "Dublin",
+    "country": "IE",
+    "url": "https://slrconsulting.wd103.myworkdayjobs.com/SLRCareers/job/Dublin-Ireland/Associate-Planning---EIA-Consultant_JR102606",
+    "source": "Workday",
+    "posted": "2026-11-09"
+   }
+  ],
+  "elsewhere": [
+   {
+    "name": "Workday",
+    "url": "https://slrconsulting.wd103.myworkdayjobs.com/SLRCareers"
+   }
+  ]
+ },
+ {
+  "name": "Smith Scott Mullan Associates",
+  "careers_url": "https://www.smith-scott-mullan.co.uk/join-our-team-2/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [
+   {
+    "name": "RIAS Jobs",
+    "url": "https://www.rias.org.uk/for-architects/jobs/2026/august/architect-edinburgh-jobpractice"
+   }
+  ]
+ },
+ {
+  "name": "Space Syntax",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Spawforths",
+  "careers_url": "https://spawforths.co.uk/careers-in-planning-architecture-masterplanning/",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Planner / Senior Planner / Principal Planner",
+    "city": "Wakefield",
+    "country": "GB",
+    "url": "https://spawforths.co.uk/careers-in-planning-architecture-masterplanning/",
+    "source": "firm site",
+    "posted": null
+   }
+  ],
+  "elsewhere": []
+ },
+ {
+  "name": "Squire & Partners",
+  "careers_url": "https://squireandpartners.com/about/careers/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Stallan-Brand",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "STEN Architecture",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Stephen Little & Associates",
+  "careers_url": "https://www.sla-pdc.com/careers",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Stockwool",
+  "careers_url": "https://www.stockwool.co.uk/about-us/careers/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Stride Treglown",
+  "careers_url": "https://stridetreglown.com/careers/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Studio Egret West",
+  "careers_url": "https://studioegretwest.com/join-our-team",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Senior Level Project Lead: Masterplanning, Urban Design & Project Management (Associate / Senior Associate / Associate Director)",
+    "city": "London",
+    "country": "GB",
+    "url": "https://studioegretwest.com/vacancy/senior-level-project-lead-masterplanning-urban-design-project-management-associate-senior-associate-associate-director",
+    "source": "firm site",
+    "posted": null
+   }
+  ],
+  "elsewhere": []
+ },
+ {
+  "name": "TDRC (Thomas Design Regeneration & Consultation)",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "TEP (The Environment Partnership)",
+  "careers_url": "https://www.tep.uk.com/careers",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Tetlow King Planning",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "TGP Landscape Architects",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "The Greenfield Design Partnership",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "The Paul Hogarth Company",
+  "careers_url": "https://paulhogarth.com/careers/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "The Townscape Consultancy",
+  "careers_url": "https://www.thetownscapeconsultancy.com/careers/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "The Urbanists",
+  "careers_url": "https://theurbanists.net/about-us/recruitment",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Threesixty Architecture",
+  "careers_url": "https://www.360architecture.com/about-us/join-us/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Thrive Architects",
+  "careers_url": "https://www.thrivearchitects.co.uk/careers/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Tibbalds Planning and Urban Design",
+  "careers_url": "https://www.tibbalds.co.uk/about/join-our-team",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Town Planner (2-4 years’ experience)",
+    "city": "London",
+    "country": "GB",
+    "url": "https://www.tibbalds.co.uk/about/join-our-team",
+    "source": "firm site",
+    "posted": null
+   }
+  ],
+  "elsewhere": []
+ },
+ {
+  "name": "Tom Phillips + Associates",
+  "careers_url": "https://tpa.ie/career/",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Senior Planner",
+    "city": "Dublin",
+    "country": "IE",
+    "url": "https://tpa.ie/career/",
+    "source": "firm site",
+    "posted": null
+   },
+   {
+    "title": "Senior Planner",
+    "city": "Cork",
+    "country": "IE",
+    "url": "https://tpa.ie/career/",
+    "source": "firm site",
+    "posted": null
+   },
+   {
+    "title": "Executive Planner",
+    "city": "Dublin",
+    "country": "IE",
+    "url": "https://tpa.ie/career/",
+    "source": "firm site",
+    "posted": null
+   },
+   {
+    "title": "Executive Planner",
+    "city": "Cork",
+    "country": "IE",
+    "url": "https://tpa.ie/career/",
+    "source": "firm site",
+    "posted": null
+   },
+   {
+    "title": "Planner",
+    "city": "Dublin",
+    "country": "IE",
+    "url": "https://tpa.ie/career/",
+    "source": "firm site",
+    "posted": null
+   },
+   {
+    "title": "Planner",
+    "city": "Cork",
+    "country": "IE",
+    "url": "https://tpa.ie/career/",
+    "source": "firm site",
+    "posted": null
+   },
+   {
+    "title": "Graduate Planner",
+    "city": "Dublin",
+    "country": "IE",
+    "url": "https://tpa.ie/career/",
+    "source": "firm site",
+    "posted": null
+   },
+   {
+    "title": "Graduate Planner",
+    "city": "Cork",
+    "country": "IE",
+    "url": "https://tpa.ie/career/",
+    "source": "firm site",
+    "posted": null
+   }
+  ],
+  "elsewhere": []
+ },
+ {
+  "name": "Townshend Landscape Architects",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Turkington Martin",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Turley",
+  "careers_url": "https://turley.co.uk/careers",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Urban Animation",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Urban Design Box",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Urban Flow",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Urban Green",
+  "careers_url": "https://weareurbangreen.co.uk/work-with-us/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Urban Imprint",
+  "careers_url": "https://www.urbanimprint.co.uk/careers",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Urban Initiatives Studio",
+  "careers_url": "https://www.urbaninitiatives.co.uk/careers/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Urban Movement",
+  "careers_url": "https://www.urbanmovement.co.uk/jobs.html",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Vincent + Gorbing",
+  "careers_url": "https://www.vincent-gorbing.co.uk/careers/",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Senior Planner / Associate Planner",
+    "city": "Stevenage",
+    "country": "GB",
+    "url": "https://www.vincent-gorbing.co.uk/careers/",
+    "source": "firm site",
+    "posted": null
+   },
+   {
+    "title": "Assistant Planner / Planner",
+    "city": "Stevenage",
+    "country": "GB",
+    "url": "https://www.vincent-gorbing.co.uk/careers/",
+    "source": "firm site",
+    "posted": null
+   }
+  ],
+  "elsewhere": []
+ },
+ {
+  "name": "We Made That",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Wei Yang & Partners",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Wilson Architecture",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "Woods Hardwick",
+  "careers_url": "https://woodshardwick.com/about/careers/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ },
+ {
+  "name": "WWA (West Waddy Archadia)",
+  "careers_url": "https://wwa-studios.com/careers/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": []
+ }
+]

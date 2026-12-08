@@ -1,0 +1,42 @@
+[
+ {
+  "name": "Arup",
+  "offices": [
+   {
+    "city": "Nairobi",
+    "country": "KE",
+    "lat": -1.29,
+    "lng": 36.82
+   },
+   {
+    "city": "Lagos",
+    "country": "NG",
+    "lat": 6.52,
+    "lng": 3.38
+   },
+   {
+    "city": "Harare",
+    "country": "ZW",
+    "lat": -17.83,
+    "lng": 31.05
+   },
+   {
+    "city": "Moka",
+    "country": "MU",
+    "lat": -20.22,
+    "lng": 57.5
+   }
+  ]
+ },
+ {
+  "name": "Kounkuey Design Initiative (KDI)",
+  "offices": [
+   {
+    "city": "Nairobi",
+    "country": "KE",
+    "lat": -1.29,
+    "lng": 36.82
+   }
+  ]
+ }
+]

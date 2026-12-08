@@ -1,0 +1,72 @@
+[
+ {
+  "name": "Gensler",
+  "offices": [
+   {
+    "city": "Las Vegas",
+    "country": "US",
+    "lat": 36.17,
+    "lng": -115.14
+   },
+   {
+    "city": "Newport Beach",
+    "country": "US",
+    "lat": 33.62,
+    "lng": -117.93
+   }
+  ]
+ },
+ {
+  "name": "Kimley-Horn",
+  "offices": [
+   {
+    "city": "Phoenix",
+    "country": "US",
+    "lat": 33.45,
+    "lng": -112.07
+   },
+   {
+    "city": "Mesa",
+    "country": "US",
+    "lat": 33.42,
+    "lng": -111.83
+   },
+   {
+    "city": "Scottsdale",
+    "country": "US",
+    "lat": 33.49,
+    "lng": -111.93
+   },
+   {
+    "city": "Albuquerque",
+    "country": "US",
+    "lat": 35.08,
+    "lng": -106.65
+   },
+   {
+    "city": "Boise",
+    "country": "US",
+    "lat": 43.62,
+    "lng": -116.21
+   },
+   {
+    "city": "Orange",
+    "country": "US",
+    "lat": 33.79,
+    "lng": -117.85
+   },
+   {
+    "city": "Riverside",
+    "country": "US",
+    "lat": 33.95,
+    "lng": -117.4
+   },
+   {
+    "city": "Temecula",
+    "country": "US",
+    "lat": 33.49,
+    "lng": -117.15
+   }
+  ]
+ }
+]

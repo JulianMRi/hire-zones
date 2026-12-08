@@ -1,0 +1,1943 @@
+[
+ {
+  "name": "SSH",
+  "website": "https://www.sshic.com",
+  "careers_url": "https://www.sshic.com/careers/",
+  "evidence_url": "https://www.sshic.com/contact/",
+  "hq": {
+   "city": "Kuwait City",
+   "country": "KW"
+  },
+  "offices": [
+   {
+    "city": "Kuwait City",
+    "country": "KW",
+    "lat": 29.38,
+    "lng": 47.99
+   },
+   {
+    "city": "Manama",
+    "country": "BH",
+    "lat": 26.23,
+    "lng": 50.59
+   },
+   {
+    "city": "Riyadh",
+    "country": "SA",
+    "lat": 24.71,
+    "lng": 46.68
+   },
+   {
+    "city": "Dubai",
+    "country": "AE",
+    "lat": 25.2,
+    "lng": 55.27
+   },
+   {
+    "city": "Muscat",
+    "country": "OM",
+    "lat": 23.59,
+    "lng": 58.41
+   },
+   {
+    "city": "Cairo",
+    "country": "EG",
+    "lat": 30.04,
+    "lng": 31.24
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "new_districts",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "en",
+   "ar"
+  ],
+  "summary": "Gulf design and engineering consultancy whose master planning and urban design practice shapes districts and new communities across the GCC.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Broadway Malyan",
+  "website": "https://www.broadwaymalyan.com",
+  "careers_url": null,
+  "evidence_url": "https://www.broadwaymalyan.com/contact",
+  "hq": {
+   "city": "London",
+   "country": "GB"
+  },
+  "offices": [
+   {
+    "city": "London",
+    "country": "GB",
+    "lat": 51.51,
+    "lng": -0.13
+   },
+   {
+    "city": "Birmingham",
+    "country": "GB",
+    "lat": 52.49,
+    "lng": -1.89
+   },
+   {
+    "city": "Dubai",
+    "country": "AE",
+    "lat": 25.2,
+    "lng": 55.27
+   },
+   {
+    "city": "Abu Dhabi",
+    "country": "AE",
+    "lat": 24.45,
+    "lng": 54.38
+   },
+   {
+    "city": "Lisbon",
+    "country": "PT",
+    "lat": 38.72,
+    "lng": -9.14
+   },
+   {
+    "city": "Madrid",
+    "country": "ES",
+    "lat": 40.42,
+    "lng": -3.7
+   },
+   {
+    "city": "Mumbai",
+    "country": "IN",
+    "lat": 19.08,
+    "lng": 72.88
+   },
+   {
+    "city": "Sao Paulo",
+    "country": "BR",
+    "lat": -23.55,
+    "lng": -46.63
+   },
+   {
+    "city": "Shanghai",
+    "country": "CN",
+    "lat": 31.23,
+    "lng": 121.47
+   },
+   {
+    "city": "Singapore",
+    "country": "SG",
+    "lat": 1.35,
+    "lng": 103.82
+   },
+   {
+    "city": "Warsaw",
+    "country": "PL",
+    "lat": 52.23,
+    "lng": 21.01
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "regeneration_waterfront",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Global architecture and urbanism practice producing masterplans, regeneration schemes and placemaking strategies from studios including Dubai and Abu Dhabi.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "RMJM",
+  "website": "https://www.rmjm.com",
+  "careers_url": null,
+  "evidence_url": "https://www.rmjm.com",
+  "hq": {
+   "city": "Edinburgh",
+   "country": "GB"
+  },
+  "offices": [
+   {
+    "city": "Edinburgh",
+    "country": "GB",
+    "lat": 55.95,
+    "lng": -3.19
+   },
+   {
+    "city": "Dubai",
+    "country": "AE",
+    "lat": 25.2,
+    "lng": 55.27
+   },
+   {
+    "city": "Abu Dhabi",
+    "country": "AE",
+    "lat": 24.45,
+    "lng": 54.38
+   },
+   {
+    "city": "Riyadh",
+    "country": "SA",
+    "lat": 24.71,
+    "lng": 46.68
+   },
+   {
+    "city": "Cape Town",
+    "country": "ZA",
+    "lat": -33.92,
+    "lng": 18.42
+   },
+   {
+    "city": "Nairobi",
+    "country": "KE",
+    "lat": -1.29,
+    "lng": 36.82
+   },
+   {
+    "city": "Mombasa",
+    "country": "KE",
+    "lat": -4.04,
+    "lng": 39.67
+   },
+   {
+    "city": "Kampala",
+    "country": "UG",
+    "lat": 0.35,
+    "lng": 32.58
+   },
+   {
+    "city": "Dar es Salaam",
+    "country": "TZ",
+    "lat": -6.79,
+    "lng": 39.21
+   },
+   {
+    "city": "Gaborone",
+    "country": "BW",
+    "lat": -24.65,
+    "lng": 25.91
+   },
+   {
+    "city": "Shenzhen",
+    "country": "CN",
+    "lat": 22.54,
+    "lng": 114.06
+   },
+   {
+    "city": "Hong Kong",
+    "country": "HK",
+    "lat": 22.32,
+    "lng": 114.17
+   },
+   {
+    "city": "Karachi",
+    "country": "PK",
+    "lat": 24.86,
+    "lng": 67.01
+   },
+   {
+    "city": "Belgrade",
+    "country": "RS",
+    "lat": 44.79,
+    "lng": 20.45
+   },
+   {
+    "city": "Prague",
+    "country": "CZ",
+    "lat": 50.08,
+    "lng": 14.44
+   },
+   {
+    "city": "Mantua",
+    "country": "IT",
+    "lat": 45.16,
+    "lng": 10.79
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "International architecture practice whose portfolio includes district masterplans such as Quay District, with major Gulf studios in Dubai and Riyadh.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Cracknell",
+  "website": "https://www.cracknell.com",
+  "careers_url": "https://www.cracknell.com/careers/",
+  "evidence_url": "https://www.cracknell.com",
+  "hq": {
+   "city": "London",
+   "country": "GB"
+  },
+  "offices": [
+   {
+    "city": "London",
+    "country": "GB",
+    "lat": 51.51,
+    "lng": -0.13
+   },
+   {
+    "city": "Dubai",
+    "country": "AE",
+    "lat": 25.2,
+    "lng": 55.27
+   },
+   {
+    "city": "Abu Dhabi",
+    "country": "AE",
+    "lat": 24.45,
+    "lng": 54.38
+   },
+   {
+    "city": "Riyadh",
+    "country": "SA",
+    "lat": 24.71,
+    "lng": 46.68
+   },
+   {
+    "city": "Lugano",
+    "country": "CH",
+    "lat": 46.0,
+    "lng": 8.95
+   },
+   {
+    "city": "Shenzhen",
+    "country": "CN",
+    "lat": 22.54,
+    "lng": 114.06
+   },
+   {
+    "city": "Manila",
+    "country": "PH",
+    "lat": 14.6,
+    "lng": 120.98
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "urban_design",
+   "masterplanning",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Landscape architecture, urban design and masterplanning practice delivering large Gulf public realm and community masterplans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "LACASA Architects & Engineering Consultants",
+  "website": "https://www.lacasa.ae",
+  "careers_url": null,
+  "evidence_url": "https://www.lacasa.ae",
+  "hq": {
+   "city": "Dubai",
+   "country": "AE"
+  },
+  "offices": [
+   {
+    "city": "Dubai",
+    "country": "AE",
+    "lat": 25.2,
+    "lng": 55.27
+   },
+   {
+    "city": "Doha",
+    "country": "QA",
+    "lat": 25.29,
+    "lng": 51.53
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "new_districts",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "en",
+   "ar"
+  ],
+  "summary": "Dubai architecture and engineering consultancy with a master plan portfolio of mixed-use and residential communities in the UAE and Qatar.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Pioneer Engineering Consultancy",
+  "website": "https://pioneereng.ae",
+  "careers_url": null,
+  "evidence_url": "https://pioneereng.ae",
+  "hq": {
+   "city": "Abu Dhabi",
+   "country": "AE"
+  },
+  "offices": [
+   {
+    "city": "Abu Dhabi",
+    "country": "AE",
+    "lat": 24.45,
+    "lng": 54.38
+   },
+   {
+    "city": "Al Ain",
+    "country": "AE",
+    "lat": 24.21,
+    "lng": 55.74
+   },
+   {
+    "city": "Riyadh",
+    "country": "SA",
+    "lat": 24.71,
+    "lng": 46.68
+   },
+   {
+    "city": "Jeddah",
+    "country": "SA",
+    "lat": 21.49,
+    "lng": 39.19
+   },
+   {
+    "city": "Dammam",
+    "country": "SA",
+    "lat": 26.43,
+    "lng": 50.1
+   },
+   {
+    "city": "London",
+    "country": "GB",
+    "lat": 51.51,
+    "lng": -0.13
+   },
+   {
+    "city": "New Cairo",
+    "country": "EG",
+    "lat": 30.03,
+    "lng": 31.47
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "masterplanning",
+   "development_planning",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "en",
+   "ar"
+  ],
+  "summary": "Abu Dhabi architecture and engineering consultancy with a dedicated master planning service line for communities across the UAE and Saudi Arabia.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "John R Harris & Partners",
+  "website": "https://www.johnrharris.com",
+  "careers_url": null,
+  "evidence_url": "https://www.johnrharris.com",
+  "hq": {
+   "city": "Dubai",
+   "country": "AE"
+  },
+  "offices": [
+   {
+    "city": "Dubai",
+    "country": "AE",
+    "lat": 25.2,
+    "lng": 55.27
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "heritage"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Dubai practice that drew the city's first master plan in the 1960s and continues urban masterplanning alongside architecture.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Laceco",
+  "website": "https://laceco.me",
+  "careers_url": null,
+  "evidence_url": "https://laceco.me",
+  "hq": {
+   "city": "Beirut",
+   "country": "LB"
+  },
+  "offices": [
+   {
+    "city": "Beirut",
+    "country": "LB",
+    "lat": 33.89,
+    "lng": 35.5
+   },
+   {
+    "city": "Muscat",
+    "country": "OM",
+    "lat": 23.59,
+    "lng": 58.41
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "strategy_research",
+   "development_planning"
+  ],
+  "size": "201-1000",
+  "languages": [
+   "en",
+   "ar",
+   "fr"
+  ],
+  "summary": "Beirut-founded architects, engineers and planners offering urban planning and design, spatial strategies and feasibility studies across the Levant and Gulf.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Kika Braz Architects & Urban Planners",
+  "website": "https://www.kikabraz.co.il",
+  "careers_url": null,
+  "evidence_url": "https://www.kikabraz.co.il",
+  "hq": {
+   "city": "Tel Aviv",
+   "country": "IL"
+  },
+  "offices": [
+   {
+    "city": "Tel Aviv",
+    "country": "IL",
+    "lat": 32.09,
+    "lng": 34.78
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "housing_neighbourhoods",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "he",
+   "en"
+  ],
+  "summary": "Tel Aviv architecture and urban planning office, founded 1989, working on urban design and town plans alongside sustainable buildings.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Ran Blander Architects",
+  "website": "https://www.blander.co.il",
+  "careers_url": null,
+  "evidence_url": "https://www.blander.co.il",
+  "hq": {
+   "city": "Tel Aviv",
+   "country": "IL"
+  },
+  "offices": [
+   {
+    "city": "Tel Aviv",
+    "country": "IL",
+    "lat": 32.09,
+    "lng": 34.78
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "regeneration_waterfront",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "he",
+   "en"
+  ],
+  "summary": "Israeli architecture and town planning studio producing master plans and urban renewal schemes alongside residential towers.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "SAUDCONSULT",
+  "website": "https://www.saudconsult.com",
+  "careers_url": null,
+  "evidence_url": "https://www.saudconsult.com",
+  "hq": {
+   "city": "Riyadh",
+   "country": "SA"
+  },
+  "offices": [
+   {
+    "city": "Riyadh",
+    "country": "SA",
+    "lat": 24.71,
+    "lng": 46.68
+   },
+   {
+    "city": "Jeddah",
+    "country": "SA",
+    "lat": 21.49,
+    "lng": 39.19
+   },
+   {
+    "city": "Dammam",
+    "country": "SA",
+    "lat": 26.43,
+    "lng": 50.1
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "masterplanning",
+   "development_planning",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "ar",
+   "en"
+  ],
+  "summary": "Saudi engineering consultancy whose planning work covers master planning and feasibility studies for new cities and districts such as Misk City.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Alnaim Architects, Engineers & Urban Planners",
+  "website": "https://www.alnaim.com.sa",
+  "careers_url": null,
+  "evidence_url": "https://www.alnaim.com.sa",
+  "hq": {
+   "city": "Riyadh",
+   "country": "SA"
+  },
+  "offices": [
+   {
+    "city": "Riyadh",
+    "country": "SA",
+    "lat": 24.71,
+    "lng": 46.68
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "masterplanning",
+   "housing_neighbourhoods",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "ar"
+  ],
+  "summary": "Riyadh consultancy founded 1982 with an urban planning and housing practice that has laid out residential districts in Riyadh and Jeddah.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Knafo Klimor Architects",
+  "website": "https://www.kkarc.com",
+  "careers_url": null,
+  "evidence_url": "https://www.kkarc.com",
+  "hq": {
+   "city": "Tel Aviv",
+   "country": "IL"
+  },
+  "offices": [
+   {
+    "city": "Tel Aviv",
+    "country": "IL",
+    "lat": 32.09,
+    "lng": 34.78
+   },
+   {
+    "city": "Haifa",
+    "country": "IL",
+    "lat": 32.79,
+    "lng": 34.99
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "planning_policy",
+   "public_space",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "he",
+   "en"
+  ],
+  "summary": "Israeli practice of architects and urbanists with dedicated urban planning, urban realm and planning studies portfolios.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "HQ Architects",
+  "website": "https://www.hqa.co.il",
+  "careers_url": null,
+  "evidence_url": "https://www.hqa.co.il",
+  "hq": {
+   "city": "Tel Aviv",
+   "country": "IL"
+  },
+  "offices": [
+   {
+    "city": "Tel Aviv",
+    "country": "IL",
+    "lat": 32.09,
+    "lng": 34.78
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "public_space",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "he",
+   "en"
+  ],
+  "summary": "Tel Aviv architecture office whose portfolio includes urban planning projects and large-scale urban spaces alongside cultural buildings.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Kimmel Eshkolot Architects",
+  "website": "https://www.kimmel.co.il",
+  "careers_url": null,
+  "evidence_url": "https://www.kimmel.co.il/studio",
+  "hq": {
+   "city": "Tel Aviv",
+   "country": "IL"
+  },
+  "offices": [
+   {
+    "city": "Tel Aviv",
+    "country": "IL",
+    "lat": 32.09,
+    "lng": 34.78
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "heritage",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "he",
+   "en"
+  ],
+  "summary": "Israeli architecture studio working on urban design and conservation projects alongside cultural and civic buildings.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "TURATH: Architecture & Urban Design Consultants",
+  "website": "https://www.turath.jo",
+  "careers_url": null,
+  "evidence_url": "https://www.turath.jo",
+  "hq": {
+   "city": "Amman",
+   "country": "JO"
+  },
+  "offices": [
+   {
+    "city": "Amman",
+    "country": "JO",
+    "lat": 31.95,
+    "lng": 35.93
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "heritage",
+   "masterplanning",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "ar",
+   "en"
+  ],
+  "summary": "Amman consultancy producing urban design, tourism-area master plans and heritage-led planning studies across Jordan and the region.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Dar Al Omran",
+  "website": "https://www.daralomran.com",
+  "careers_url": null,
+  "evidence_url": "https://www.daralomran.com",
+  "hq": {
+   "city": "Amman",
+   "country": "JO"
+  },
+  "offices": [
+   {
+    "city": "Amman",
+    "country": "JO",
+    "lat": 31.95,
+    "lng": 35.93
+   },
+   {
+    "city": "Dubai",
+    "country": "AE",
+    "lat": 25.2,
+    "lng": 55.27
+   },
+   {
+    "city": "Riyadh",
+    "country": "SA",
+    "lat": 24.71,
+    "lng": 46.68
+   },
+   {
+    "city": "Baghdad",
+    "country": "IQ",
+    "lat": 33.31,
+    "lng": 44.37
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "new_districts",
+   "heritage"
+  ],
+  "size": null,
+  "languages": [
+   "ar",
+   "en"
+  ],
+  "summary": "Amman architecture and engineering consultancy with a planning and urban design service, master planning industrial and economic cities in Saudi Arabia.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Wael Al-Masri Planners & Architects",
+  "website": "https://www.waelalmasri.com",
+  "careers_url": null,
+  "evidence_url": "https://www.waelalmasri.com",
+  "hq": {
+   "city": "Amman",
+   "country": "JO"
+  },
+  "offices": [
+   {
+    "city": "Amman",
+    "country": "JO",
+    "lat": 31.95,
+    "lng": 35.93
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "ar",
+   "en"
+  ],
+  "summary": "Amman firm founded 2009 offering master planning and urban design alongside architecture for clients across Jordan and the Gulf.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Sharestan Architects and Urban Designers",
+  "website": "https://www.sharestan.com",
+  "careers_url": null,
+  "evidence_url": "https://www.sharestan.com",
+  "hq": {
+   "city": "Tehran",
+   "country": "IR"
+  },
+  "offices": [
+   {
+    "city": "Tehran",
+    "country": "IR",
+    "lat": 35.69,
+    "lng": 51.39
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "fa"
+  ],
+  "summary": "Tehran consulting architects and urban designers preparing urban design and planning studies for large sites in Iran.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Rafik El-Khoury & Partners",
+  "website": "https://www.rafikelkhoury.com",
+  "careers_url": null,
+  "evidence_url": "https://www.rafikelkhoury.com",
+  "hq": {
+   "city": "Beirut",
+   "country": "LB"
+  },
+  "offices": [
+   {
+    "city": "Beirut",
+    "country": "LB",
+    "lat": 33.89,
+    "lng": 35.5
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "development_planning",
+   "mobility",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "ar",
+   "en",
+   "fr"
+  ],
+  "summary": "Beirut engineering consultancy with an urban planning and infrastructure projects portfolio across Lebanon and the Middle East.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Public Works Studio",
+  "website": "https://publicworksstudio.com",
+  "careers_url": null,
+  "evidence_url": "https://publicworksstudio.com/en",
+  "hq": {
+   "city": "Beirut",
+   "country": "LB"
+  },
+  "offices": [
+   {
+    "city": "Beirut",
+    "country": "LB",
+    "lat": 33.89,
+    "lng": 35.5
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "housing_neighbourhoods",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "ar",
+   "en"
+  ],
+  "summary": "Beirut research and design collective working on planning justice, housing rights, land policy and urban mapping.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Riwaq",
+  "website": "https://www.riwaq.org",
+  "careers_url": null,
+  "evidence_url": "https://www.riwaq.org",
+  "hq": {
+   "city": "Ramallah",
+   "country": "PS"
+  },
+  "offices": [
+   {
+    "city": "Ramallah",
+    "country": "PS",
+    "lat": 31.9,
+    "lng": 35.2
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "heritage",
+   "regeneration_waterfront",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "ar",
+   "en"
+  ],
+  "summary": "Ramallah organisation rehabilitating historic centres and villages across Palestine through conservation planning and community projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Engicon",
+  "website": "https://www.engicon.com",
+  "careers_url": null,
+  "evidence_url": "https://www.engicon.com",
+  "hq": {
+   "city": "Amman",
+   "country": "JO"
+  },
+  "offices": [
+   {
+    "city": "Amman",
+    "country": "JO",
+    "lat": 31.95,
+    "lng": 35.93
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "development_planning",
+   "masterplanning",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "ar",
+   "en"
+  ],
+  "summary": "Amman engineering consultancy with an architecture and planning division working on city and district projects in Jordan, Saudi Arabia, Iraq and Oman.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Yazgan Design Architecture",
+  "website": "https://www.yazgandesign.com",
+  "careers_url": null,
+  "evidence_url": "https://www.yazgandesign.com",
+  "hq": {
+   "city": "Ankara",
+   "country": "TR"
+  },
+  "offices": [
+   {
+    "city": "Ankara",
+    "country": "TR",
+    "lat": 39.93,
+    "lng": 32.86
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "tr",
+   "en"
+  ],
+  "summary": "Ankara architecture office with a dedicated urban design portfolio of campuses, eco-parks and district projects in Turkey.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Teğet Mimarlık",
+  "website": "https://www.teget.com",
+  "careers_url": null,
+  "evidence_url": "https://www.teget.com",
+  "hq": {
+   "city": "Istanbul",
+   "country": "TR"
+  },
+  "offices": [
+   {
+    "city": "Istanbul",
+    "country": "TR",
+    "lat": 41.01,
+    "lng": 28.98
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "tr",
+   "en"
+  ],
+  "summary": "Istanbul architecture practice with a master planning and urban planning project category alongside institutional and mixed-use buildings.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "EAA – Emre Arolat Architecture",
+  "website": "https://www.emrearolat.com",
+  "careers_url": null,
+  "evidence_url": "https://www.emrearolat.com/projects",
+  "hq": {
+   "city": "Istanbul",
+   "country": "TR"
+  },
+  "offices": [
+   {
+    "city": "Istanbul",
+    "country": "TR",
+    "lat": 41.01,
+    "lng": 28.98
+   },
+   {
+    "city": "Florence",
+    "country": "IT",
+    "lat": 43.77,
+    "lng": 11.26
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "tr",
+   "en"
+  ],
+  "summary": "Istanbul architecture studio whose project index includes masterplans for mixed-use districts and campuses in Turkey and abroad.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "CM Mimarlık",
+  "website": "https://www.cmmimarlik.com",
+  "careers_url": null,
+  "evidence_url": "https://www.cmmimarlik.com",
+  "hq": {
+   "city": "Istanbul",
+   "country": "TR"
+  },
+  "offices": [
+   {
+    "city": "Istanbul",
+    "country": "TR",
+    "lat": 41.01,
+    "lng": 28.98
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "public_space",
+   "regeneration_waterfront",
+   "heritage"
+  ],
+  "size": null,
+  "languages": [
+   "tr"
+  ],
+  "summary": "Istanbul practice working on public open and urban spaces, conservation areas and urban regeneration and development projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Loci",
+  "website": "https://www.loci.ae",
+  "careers_url": null,
+  "evidence_url": "https://www.loci.ae",
+  "hq": {
+   "city": "Dubai",
+   "country": "AE"
+  },
+  "offices": [
+   {
+    "city": "Dubai",
+    "country": "AE",
+    "lat": 25.2,
+    "lng": 55.27
+   },
+   {
+    "city": "London",
+    "country": "GB",
+    "lat": 51.51,
+    "lng": -0.13
+   },
+   {
+    "city": "Amman",
+    "country": "JO",
+    "lat": 31.95,
+    "lng": 35.93
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "masterplanning",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "en",
+   "ar"
+  ],
+  "summary": "Dubai landscape and place design studio with a masterplan portfolio of islands, communities and public realm across the Gulf.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Gulf Consult",
+  "website": "https://www.gckuwait.com",
+  "careers_url": null,
+  "evidence_url": "https://www.gckuwait.com/services",
+  "hq": {
+   "city": "Kuwait City",
+   "country": "KW"
+  },
+  "offices": [
+   {
+    "city": "Kuwait City",
+    "country": "KW",
+    "lat": 29.38,
+    "lng": 47.99
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "masterplanning",
+   "planning_policy",
+   "regeneration_waterfront",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "ar",
+   "en"
+  ],
+  "summary": "Kuwaiti architects, engineers and planners with 25+ years of master and urban planning, including national plan reviews and city-centre strategies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Espace Engineering Consultants",
+  "website": "https://www.espace.om",
+  "careers_url": null,
+  "evidence_url": "https://www.espace.om",
+  "hq": {
+   "city": "Muscat",
+   "country": "OM"
+  },
+  "offices": [
+   {
+    "city": "Muscat",
+    "country": "OM",
+    "lat": 23.59,
+    "lng": 58.41
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "urban_design",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "ar",
+   "en"
+  ],
+  "summary": "Muscat engineering consultancy offering architecture and urban design for mixed-use and housing developments in Oman.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Chyutin Architects",
+  "website": "https://www.chyutin.com",
+  "careers_url": null,
+  "evidence_url": "https://www.chyutin.com",
+  "hq": {
+   "city": "Tel Aviv",
+   "country": "IL"
+  },
+  "offices": [
+   {
+    "city": "Tel Aviv",
+    "country": "IL",
+    "lat": 32.09,
+    "lng": 34.78
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "housing_neighbourhoods",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "he",
+   "en"
+  ],
+  "summary": "Israeli architecture practice with an extensive urban projects portfolio of neighbourhood plans and urban design alongside housing and education buildings.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Beirut Urban Lab",
+  "website": "https://www.beiruturbanlab.com",
+  "careers_url": null,
+  "evidence_url": "https://www.beiruturbanlab.com",
+  "hq": {
+   "city": "Beirut",
+   "country": "LB"
+  },
+  "offices": [
+   {
+    "city": "Beirut",
+    "country": "LB",
+    "lat": 33.89,
+    "lng": 35.5
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research",
+   "housing_neighbourhoods",
+   "planning_policy",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "en",
+   "ar"
+  ],
+  "summary": "Research lab at the American University of Beirut running an urban observatory and post-blast recovery, housing and planning research.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Pardaraz Consulting Engineers",
+  "website": "https://www.pardaraz.com",
+  "careers_url": null,
+  "evidence_url": "https://www.pardaraz.com",
+  "hq": {
+   "city": "Tehran",
+   "country": "IR"
+  },
+  "offices": [
+   {
+    "city": "Tehran",
+    "country": "IR",
+    "lat": 35.69,
+    "lng": 51.39
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "regeneration_waterfront",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "fa"
+  ],
+  "summary": "Iranian consulting engineers preparing comprehensive and detailed city plans, regeneration-led urban design and transport studies for Iranian cities.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Mahab Ghodss Consulting Engineers",
+  "website": "https://www.mahabghodss.com",
+  "careers_url": null,
+  "evidence_url": "https://www.mahabghodss.com",
+  "hq": {
+   "city": "Tehran",
+   "country": "IR"
+  },
+  "offices": [
+   {
+    "city": "Tehran",
+    "country": "IR",
+    "lat": 35.69,
+    "lng": 51.39
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "development_planning",
+   "mobility",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "fa",
+   "en"
+  ],
+  "summary": "Large Tehran engineering consultancy whose transport and urban planning division prepares city and infrastructure planning studies across Iran.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "UDS Architects",
+  "website": "https://udsarchitects.com",
+  "careers_url": null,
+  "evidence_url": "https://udsarchitects.com",
+  "hq": {
+   "city": "Limassol",
+   "country": "CY"
+  },
+  "offices": [
+   {
+    "city": "Limassol",
+    "country": "CY",
+    "lat": 34.68,
+    "lng": 33.04
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "el",
+   "en"
+  ],
+  "summary": "Limassol architecture firm founded 1996 whose large-scale work covers master planning, urban design and landscape, including Nicosia city-centre projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Zuhair Fayez Partnership (ZFP)",
+  "website": "https://www.zfp.com",
+  "careers_url": "https://www.zfp.com/careers",
+  "evidence_url": "https://www.zfp.com/services",
+  "hq": {
+   "city": "Riyadh",
+   "country": "SA"
+  },
+  "offices": [
+   {
+    "city": "Riyadh",
+    "country": "SA",
+    "lat": 24.71,
+    "lng": 46.68
+   },
+   {
+    "city": "Jeddah",
+    "country": "SA",
+    "lat": 21.49,
+    "lng": 39.19
+   },
+   {
+    "city": "Cairo",
+    "country": "EG",
+    "lat": 30.04,
+    "lng": 31.24
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "masterplanning",
+   "planning_policy",
+   "landscape_urbanism",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "ar",
+   "en"
+  ],
+  "summary": "Saudi design and engineering firm of 50+ years offering urban planning, master planning, regional development and land use and zoning.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Royal Commission for Riyadh City (RCRC)",
+  "website": "https://www.rcrc.gov.sa",
+  "careers_url": null,
+  "evidence_url": "https://www.rcrc.gov.sa/en",
+  "hq": {
+   "city": "Riyadh",
+   "country": "SA"
+  },
+  "offices": [
+   {
+    "city": "Riyadh",
+    "country": "SA",
+    "lat": 24.71,
+    "lng": 46.68
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "mobility",
+   "public_space",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "ar",
+   "en"
+  ],
+  "summary": "Riyadh's metropolitan planning authority, setting the urban code, land subdivision rules and city-scale programmes such as public transport and Green Riyadh.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Tarh-o-Amayesh Consultant Architects & Town Planners",
+  "website": "https://www.tarhoamayesh.com",
+  "careers_url": null,
+  "evidence_url": "https://www.tarhoamayesh.com",
+  "hq": {
+   "city": "Tehran",
+   "country": "IR"
+  },
+  "offices": [
+   {
+    "city": "Tehran",
+    "country": "IR",
+    "lat": 35.69,
+    "lng": 51.39
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "fa"
+  ],
+  "summary": "Long-established Iranian consultancy of architects and town planners preparing urban design and city planning studies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Sharmand Consulting Engineers",
+  "website": "https://www.sharmand.ir",
+  "careers_url": null,
+  "evidence_url": "https://www.sharmand.ir",
+  "hq": {
+   "city": "Tehran",
+   "country": "IR"
+  },
+  "offices": [
+   {
+    "city": "Tehran",
+    "country": "IR",
+    "lat": 35.69,
+    "lng": 51.39
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "urban_design",
+   "planning_policy",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "fa"
+  ],
+  "summary": "Iranian architecture and urban planning consultancy with decades of urban design projects for street corridors and city entrances in Tehran, Isfahan and Qazvin.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Qatar Consulting Engineering Services (EHAF)",
+  "website": "https://www.ehafqatar.com",
+  "careers_url": "https://www.ehafqatar.com/careers",
+  "evidence_url": "https://www.ehafqatar.com/about",
+  "hq": {
+   "city": "Doha",
+   "country": "QA"
+  },
+  "offices": [
+   {
+    "city": "Doha",
+    "country": "QA",
+    "lat": 25.29,
+    "lng": 51.53
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "development_planning"
+  ],
+  "size": "201-1000",
+  "languages": [
+   "en",
+   "ar"
+  ],
+  "summary": "Doha multidisciplinary consultancy of engineers, architects, landscape architects and urban planners providing planning and design services in Qatar.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Dara Architects & Engineering Consultants",
+  "website": "https://www.daraarchitects.com",
+  "careers_url": null,
+  "evidence_url": "https://www.daraarchitects.com",
+  "hq": {
+   "city": "Lusail",
+   "country": "QA"
+  },
+  "offices": [
+   {
+    "city": "Lusail",
+    "country": "QA",
+    "lat": 25.42,
+    "lng": 51.49
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "en",
+   "ar"
+  ],
+  "summary": "Qatari grade-A architecture and engineering consultancy with a master planning and large-scale development portfolio.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Godwin Austen Johnson (GAJ)",
+  "website": "https://www.godwinaustenjohnson.com",
+  "careers_url": null,
+  "evidence_url": "https://www.godwinaustenjohnson.com/projects",
+  "hq": {
+   "city": "Dubai",
+   "country": "AE"
+  },
+  "offices": [
+   {
+    "city": "Dubai",
+    "country": "AE",
+    "lat": 25.2,
+    "lng": 55.27
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "new_districts",
+   "heritage"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Dubai architecture practice with a masterplanning sector covering city and resort masterplans in the UAE, Saudi Arabia and Oman.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Bitar Consultants",
+  "website": "https://www.bitarconsultants.com",
+  "careers_url": null,
+  "evidence_url": "https://www.bitarconsultants.com",
+  "hq": {
+   "city": "Amman",
+   "country": "JO"
+  },
+  "offices": [
+   {
+    "city": "Amman",
+    "country": "JO",
+    "lat": 31.95,
+    "lng": 35.93
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "regeneration_waterfront",
+   "heritage",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "ar",
+   "en"
+  ],
+  "summary": "Amman architects and engineers whose work includes heritage conservation and urban regeneration projects such as the Al Salt regeneration.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Consolidated Consultants Group (CCG)",
+  "website": "https://group-cc.com",
+  "careers_url": "https://group-cc.com/work-with-us/",
+  "evidence_url": "https://group-cc.com/urban-design/",
+  "hq": {
+   "city": "Amman",
+   "country": "JO"
+  },
+  "offices": [
+   {
+    "city": "Amman",
+    "country": "JO",
+    "lat": 31.95,
+    "lng": 35.93
+   },
+   {
+    "city": "Riyadh",
+    "country": "SA",
+    "lat": 24.71,
+    "lng": 46.68
+   },
+   {
+    "city": "Abu Dhabi",
+    "country": "AE",
+    "lat": 24.45,
+    "lng": 54.38
+   },
+   {
+    "city": "Dubai",
+    "country": "AE",
+    "lat": 25.2,
+    "lng": 55.27
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "development_planning",
+   "mobility"
+  ],
+  "size": "201-1000",
+  "languages": [
+   "ar",
+   "en"
+  ],
+  "summary": "Amman-founded engineering group with 350+ staff offering regional and urban planning, urban design and masterplanning across Jordan and the Gulf.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Bimkom – Planners for Planning Rights",
+  "website": "https://bimkom.org",
+  "careers_url": null,
+  "evidence_url": "https://bimkom.org",
+  "hq": {
+   "city": "Jerusalem",
+   "country": "IL"
+  },
+  "offices": [
+   {
+    "city": "Jerusalem",
+    "country": "IL",
+    "lat": 31.77,
+    "lng": 35.21
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "participation",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "he",
+   "ar",
+   "en"
+  ],
+  "summary": "Israeli non-profit of planners and architects advocating planning rights and preparing alternative plans with marginalised communities.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Urban Planning and Development Authority (UPDA)",
+  "website": "https://www.upda.gov.bh",
+  "careers_url": null,
+  "evidence_url": "https://www.upda.gov.bh",
+  "hq": {
+   "city": "Manama",
+   "country": "BH"
+  },
+  "offices": [
+   {
+    "city": "Manama",
+    "country": "BH",
+    "lat": 26.23,
+    "lng": 50.59
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "development_planning",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "ar",
+   "en"
+  ],
+  "summary": "Bahrain's national authority for urban planning and development, preparing land-use plans and reviewing traffic and development studies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Jerusalem Institute for Policy Research",
+  "website": "https://jerusaleminstitute.org.il",
+  "careers_url": null,
+  "evidence_url": "https://jerusaleminstitute.org.il/en/",
+  "hq": {
+   "city": "Jerusalem",
+   "country": "IL"
+  },
+  "offices": [
+   {
+    "city": "Jerusalem",
+    "country": "IL",
+    "lat": 31.77,
+    "lng": 35.21
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research",
+   "planning_policy",
+   "heritage"
+  ],
+  "size": null,
+  "languages": [
+   "he",
+   "en"
+  ],
+  "summary": "Jerusalem think tank with a research and planning unit studying urban development, neighbourhoods and shared spaces in the city.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "İzmir Planlama Ajansı (İZPA)",
+  "website": "https://izmirplanlama.org",
+  "careers_url": null,
+  "evidence_url": "https://izmirplanlama.org",
+  "hq": {
+   "city": "Izmir",
+   "country": "TR"
+  },
+  "offices": [
+   {
+    "city": "Izmir",
+    "country": "TR",
+    "lat": 38.42,
+    "lng": 27.14
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "participation",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "tr"
+  ],
+  "summary": "İzmir metropolitan planning agency working on spatial planning and design, policy strategy, analysis and participatory co-production for the city.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Safdie Architects",
+  "website": "https://www.safdiearchitects.com",
+  "careers_url": null,
+  "evidence_url": "https://www.safdiearchitects.com/projects",
+  "hq": {
+   "city": "Boston",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Boston",
+    "country": "US",
+    "lat": 42.36,
+    "lng": -71.06
+   },
+   {
+    "city": "Jerusalem",
+    "country": "IL",
+    "lat": 31.77,
+    "lng": 35.21
+   },
+   {
+    "city": "Shanghai",
+    "country": "CN",
+    "lat": 31.23,
+    "lng": 121.47
+   },
+   {
+    "city": "Singapore",
+    "country": "SG",
+    "lat": 1.35,
+    "lng": 103.82
+   },
+   {
+    "city": "Toronto",
+    "country": "CA",
+    "lat": 43.65,
+    "lng": -79.38
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "en",
+   "he"
+  ],
+  "summary": "Boston-headquartered architecture firm with an urban design project type and a satellite office in Jerusalem.",
+  "open_roles": [],
+  "careers_checked": false
+ }
+]

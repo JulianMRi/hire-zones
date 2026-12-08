@@ -1,0 +1,2191 @@
+[
+ {
+  "name": "3J Consulting",
+  "careers_url": "https://www.3jconsulting.com/careers/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": true,
+  "internships": null,
+  "open_applications_contact": "https://www.3jconsulting.com/career/potential-3j-team-member/"
+ },
+ {
+  "name": "AC Martin",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "AHBL",
+  "careers_url": "https://ahbl.applytojob.com/apply",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [
+   {
+    "name": "JazzHR",
+    "url": "https://ahbl.applytojob.com/apply"
+   }
+  ],
+  "open_applications": null,
+  "internships": true
+ },
+ {
+  "name": "Albert A. Webb Associates",
+  "careers_url": "https://webbassociates.applicantpro.com/jobs/",
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Alta Planning + Design",
+  "careers_url": "https://altago.com/careers/",
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Ankrom Moisan",
+  "careers_url": "https://secure7.saashr.com/ta/6204327.careers?CareersSearch",
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": true
+ },
+ {
+  "name": "AO (Architects Orange)",
+  "careers_url": "https://aoarchitects.bamboohr.com/careers",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Planner",
+    "city": "Orange",
+    "country": "US",
+    "url": "https://aoarchitects.bamboohr.com/careers/61",
+    "source": "BambooHR",
+    "posted": null
+   }
+  ],
+  "elsewhere": [
+   {
+    "name": "BambooHR",
+    "url": "https://aoarchitects.bamboohr.com/careers"
+   }
+  ],
+  "open_applications": true,
+  "internships": null,
+  "open_applications_contact": "https://aoarchitects.bamboohr.com/careers/49"
+ },
+ {
+  "name": "Architectural Resources Group",
+  "careers_url": "https://www.argcreate.com/about/careers/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": true,
+  "internships": true,
+  "open_applications_contact": "careers@ARGcreate.com"
+ },
+ {
+  "name": "Ascent",
+  "careers_url": "https://ascent.inc/careers/open-positions/",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Environmental Planner",
+    "city": "San Diego, Sacramento, Oakland",
+    "country": "US",
+    "url": "https://ascent.inc/careers/open-positions/",
+    "source": "firm site",
+    "posted": null
+   },
+   {
+    "title": "Director, Environmental Planning",
+    "city": "Los Angeles, the Inland Empire, or San Diego",
+    "country": "US",
+    "url": "https://recruiting.paylocity.com/recruiting/jobs/Details/3650359/Ascent-Environmental-Inc/Director-Environmental-Planning",
+    "source": "Paylocity",
+    "posted": "2026-11-13"
+   }
+  ],
+  "elsewhere": [
+   {
+    "name": "Paylocity",
+    "url": "https://recruiting.paylocity.com/recruiting/jobs/All/d82c0fe6-f22c-4973-be17-9560e8888981/Ascent-Environmental-Inc"
+   }
+  ],
+  "open_applications": null,
+  "internships": true
+ },
+ {
+  "name": "Atlas Lab",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Babcock Design",
+  "careers_url": "https://www.babcockdesign.com/careers",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Barrio Planners Incorporated (BPI)",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "BCRA",
+  "careers_url": "https://www.bcradesign.com/careers/",
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Berger Partnership",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "BERK Consulting",
+  "careers_url": "https://berk.bamboohr.com/careers",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [
+   {
+    "name": "BambooHR",
+    "url": "https://berk.bamboohr.com/careers"
+   }
+  ],
+  "open_applications": true,
+  "internships": true,
+  "open_applications_contact": "https://berk.bamboohr.com/careers/23"
+ },
+ {
+  "name": "Broadview Planning",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Brooks Scarpa Huber Architects",
+  "careers_url": "https://bsharchitects.com/employment-opportunities",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "C2 Collaborative",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Carrier Johnson + Culture",
+  "careers_url": "https://carrier-johnson-culture.careers-page.com/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [
+   {
+    "name": "Manatal careers page",
+    "url": "https://carrier-johnson-culture.careers-page.com/"
+   }
+  ],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Cascadia Partners",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "City Fabrick",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Cityworks Design",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Civic Thread",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "CivicWell",
+  "careers_url": "https://civicwell.org/careers/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Civitas",
+  "careers_url": "https://civitasinc.com/careers/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": true,
+  "internships": null,
+  "open_applications_contact": "jobs@civitasinc.com"
+ },
+ {
+  "name": "Clarion Associates",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Colwell Shelor",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Community Design + Architecture",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Community Planning Collaborative",
+  "careers_url": "https://www.planningcollaborative.com/about",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": false,
+  "internships": null
+ },
+ {
+  "name": "COMPASS (Community Planning Association of Southwest Idaho)",
+  "careers_url": "https://compassidaho.org/jobs-and-contracts/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Consensus Planning",
+  "careers_url": "https://consensusplanning.com/job-opportunities/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": true,
+  "internships": null
+ },
+ {
+  "name": "Crandall Arambula",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Cushing Terrell",
+  "careers_url": "https://cushingterrell.com/joinus/job-listings/",
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": true
+ },
+ {
+  "name": "CVL Consultants (Coe & Van Loo)",
+  "careers_url": "https://cvlci.com/careers/",
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Dahlin Group",
+  "careers_url": "https://dahlingrouparchitectureplanning.applytojob.com/apply",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [
+   {
+    "name": "JazzHR",
+    "url": "https://dahlingrouparchitectureplanning.applytojob.com/apply"
+   }
+  ],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Danielian Associates",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "De Novo Planning Group",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Design Workshop",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Dig Studio",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "DTJ Design",
+  "careers_url": "https://dtjdesign.com/careers/",
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Dyett & Bhatia",
+  "careers_url": "https://www.dyettandbhatia.com/join-our-team",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "URBAN PLANNER (INTERMEDIATE)",
+    "city": "Oakland",
+    "country": "US",
+    "url": "https://www.dyettandbhatia.com/join-our-team",
+    "source": "firm site",
+    "posted": null
+   }
+  ],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "ELS Architecture and Urban Design",
+  "careers_url": "https://elsarch.com/careers/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": true,
+  "internships": null,
+  "open_applications_contact": "hr@elsarch.com"
+ },
+ {
+  "name": "EMC Planning Group",
+  "careers_url": "https://emcplanning.com/careers/",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Principal Planner",
+    "city": "Monterey",
+    "country": "US",
+    "url": "https://emcplanning.com/careers/",
+    "source": "firm site",
+    "posted": null
+   }
+  ],
+  "elsewhere": [],
+  "open_applications": true,
+  "internships": null,
+  "open_applications_contact": "robinson@emcplanning.com"
+ },
+ {
+  "name": "Envision Utah",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Estolano Advisors",
+  "careers_url": "https://estolano-advisors.careerplug.com/jobs",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [
+   {
+    "name": "CareerPlug",
+    "url": "https://estolano-advisors.careerplug.com/jobs"
+   }
+  ],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Fehr & Peers",
+  "careers_url": "https://jobs.lever.co/fehrandpeers",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Entry-level Transportation Engineer/Planner",
+    "city": "Tacoma",
+    "country": "US",
+    "url": "https://jobs.lever.co/fehrandpeers/1b7f95a5-a277-4537-9db3-0dddbdd3c7b7",
+    "source": "Lever",
+    "posted": "2026-10-30"
+   },
+   {
+    "title": "Entry-level Transportation Engineer/Planner",
+    "city": "Washington",
+    "country": "US",
+    "url": "https://jobs.lever.co/fehrandpeers/283dc026-3eaa-4b9a-a791-3a41d20c4dc9",
+    "source": "Lever",
+    "posted": "2026-10-29"
+   },
+   {
+    "title": "Entry-level Transportation Engineer/Planner",
+    "city": "Riverside",
+    "country": "US",
+    "url": "https://jobs.lever.co/fehrandpeers/4ca91de4-b7a8-45a1-8925-051a3d04d695",
+    "source": "Lever",
+    "posted": "2026-10-29"
+   },
+   {
+    "title": "Entry-level Transportation Engineer/Planner",
+    "city": "Orange County",
+    "country": "US",
+    "url": "https://jobs.lever.co/fehrandpeers/4e3a12ee-9846-4145-8cf4-9c777222dee5",
+    "source": "Lever",
+    "posted": "2026-10-29"
+   },
+   {
+    "title": "Entry-level Transportation Engineer/Planner",
+    "city": "Sacramento",
+    "country": "US",
+    "url": "https://jobs.lever.co/fehrandpeers/53aca26b-82a2-4eef-adef-57d95bccda94",
+    "source": "Lever",
+    "posted": "2026-10-30"
+   },
+   {
+    "title": "Entry-level Transportation Engineer/Planner",
+    "city": "San Francisco",
+    "country": "US",
+    "url": "https://jobs.lever.co/fehrandpeers/5de0ca9f-2358-4c2e-893e-424b64b1fdb8",
+    "source": "Lever",
+    "posted": "2026-10-29"
+   },
+   {
+    "title": "Entry-level Transportation Engineer/Planner",
+    "city": "Los Angeles",
+    "country": "US",
+    "url": "https://jobs.lever.co/fehrandpeers/5e64c7a0-ab64-476e-9cc5-106195496e35",
+    "source": "Lever",
+    "posted": "2026-10-29"
+   },
+   {
+    "title": "Entry-level Transportation Engineer/Planner",
+    "city": "Denver",
+    "country": "US",
+    "url": "https://jobs.lever.co/fehrandpeers/a1785794-bbb0-4ea8-9fcd-f4958cf20c4f",
+    "source": "Lever",
+    "posted": "2026-10-29"
+   },
+   {
+    "title": "Entry-level Transportation Engineer/Planner",
+    "city": "Seattle",
+    "country": "US",
+    "url": "https://jobs.lever.co/fehrandpeers/e8b4a2be-effb-4f81-989b-681b61b3d50a",
+    "source": "Lever",
+    "posted": "2026-10-29"
+   },
+   {
+    "title": "Experienced Transportation Engineer or Planner",
+    "city": "Washington",
+    "country": "US",
+    "url": "https://jobs.lever.co/fehrandpeers/c341779c-bd15-47e4-9224-1ed32a4edc32",
+    "source": "Lever",
+    "posted": "2026-11-11"
+   },
+   {
+    "title": "Transportation Engineer or Planner (2-4 Years)",
+    "city": "Walnut Creek",
+    "country": "US",
+    "url": "https://jobs.lever.co/fehrandpeers/3faa6b54-c268-4c95-a600-d63c2c7927d9",
+    "source": "Lever",
+    "posted": "2026-10-26"
+   },
+   {
+    "title": "Transportation Engineer or Planner (2-4 Years)",
+    "city": "Sacramento",
+    "country": "US",
+    "url": "https://jobs.lever.co/fehrandpeers/a2a8ecd1-6481-4d26-a0ca-dda80204a9b7",
+    "source": "Lever",
+    "posted": "2026-10-26"
+   },
+   {
+    "title": "Transportation Engineer or Planner (5+ Years)",
+    "city": "Sacramento",
+    "country": "US",
+    "url": "https://jobs.lever.co/fehrandpeers/450ed39c-b57f-42f6-bf48-b45672ce7c9a",
+    "source": "Lever",
+    "posted": "2026-10-26"
+   },
+   {
+    "title": "Transportation Engineer or Planner (Bay Area) (5+ Years)",
+    "city": "San Francisco",
+    "country": "US",
+    "url": "https://jobs.lever.co/fehrandpeers/3d94195a-6b9c-4d6a-81ac-2af8561f368c",
+    "source": "Lever",
+    "posted": "2026-10-26"
+   }
+  ],
+  "elsewhere": [
+   {
+    "name": "Lever",
+    "url": "https://jobs.lever.co/fehrandpeers"
+   }
+  ],
+  "open_applications": null,
+  "internships": true
+ },
+ {
+  "name": "Ferraro Choi and Associates",
+  "careers_url": "https://www.ferrarochoi.com/careers",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "FFKR Architects",
+  "careers_url": "https://www.ffkr.com/careers/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Field Paoli",
+  "careers_url": "https://www.fieldpaoli.com/people/opportunities",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": true,
+  "internships": null,
+  "open_applications_contact": "resumes@fieldpaoli.com"
+ },
+ {
+  "name": "First Forty Feet",
+  "careers_url": "https://www.firstfortyfeet.com/careers",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "URBAN & ARCHITECTURAL DESIGNER",
+    "city": "Portland",
+    "country": "US",
+    "url": "https://www.firstfortyfeet.com/careers",
+    "source": "firm site",
+    "posted": null
+   }
+  ],
+  "elsewhere": [],
+  "open_applications": true,
+  "internships": null,
+  "open_applications_contact": "mail@firstfortyfeet.com"
+ },
+ {
+  "name": "Fletcher Studio",
+  "careers_url": "https://www.fletcher.studio/careers",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Framework",
+  "careers_url": "https://www.weareframework.com/careers",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": true,
+  "internships": null,
+  "open_applications_contact": "hello@weareframework.com"
+ },
+ {
+  "name": "G70",
+  "careers_url": "https://www.comeet.co/jobs/g70/F2.00B",
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Gates Studio (Gates + Associates)",
+  "careers_url": "https://www.gates-studio.com/contact",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": true,
+  "internships": null,
+  "open_applications_contact": "marketing@gates-studio.com"
+ },
+ {
+  "name": "Gensler",
+  "careers_url": "https://gensler.avature.net/careersmarketplace/SearchJobs",
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": true
+ },
+ {
+  "name": "GGLO",
+  "careers_url": "https://www.gglo.com/about/",
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Groundwork Studio",
+  "careers_url": "https://groundworkstudionm.com/jobs/",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Landscape Architect",
+    "city": "Albuquerque",
+    "country": "US",
+    "url": "https://groundworkstudionm.com/jobs/",
+    "source": "firm site",
+    "posted": null
+   }
+  ],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Gruen Associates",
+  "careers_url": "https://www.gruenassociates.com/careers/",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Mid-Level (5 - 8 Years) Landscape Architect/Designer",
+    "city": "Los Angeles",
+    "country": "US",
+    "url": "https://www.gruenassociates.com/careers/",
+    "source": "firm site",
+    "posted": null
+   }
+  ],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Gwynne Pugh Urban Studio",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Harrington Planning + Design",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Heller Manus Architects",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "HHF Planners",
+  "careers_url": "https://www.hhf.com/careers",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Facilities and Land Use Senior Planner",
+    "city": "Honolulu",
+    "country": "US",
+    "url": "https://www.hhf.com/s/Facilities-and-Land-Use-Senior-Planner-rev-25Sep26.pdf",
+    "source": "firm site",
+    "posted": null
+   },
+   {
+    "title": "Facilities and Land Use Planner",
+    "city": "Honolulu",
+    "country": "US",
+    "url": "https://www.hhf.com/s/Facilities-and-Land-Use-Planner-rev-25Sep26.pdf",
+    "source": "firm site",
+    "posted": null
+   },
+   {
+    "title": "Environmental and Land Use Planner",
+    "city": "Honolulu",
+    "country": "US",
+    "url": "https://www.hhf.com/s/Environmental-and-Land-Use-Planner-rev25Sep26.pdf",
+    "source": "firm site",
+    "posted": null
+   }
+  ],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Hood Design Studio",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Jensen Belts Associates",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "John Kaliski Architects (JKA)",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Johnson Fain",
+  "careers_url": "https://www.johnsonfain.com/about-us/careers/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": true,
+  "internships": null,
+  "open_applications_contact": "hr@johnsonfain.com"
+ },
+ {
+  "name": "JW Zunino Landscape Architecture",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Kephart",
+  "careers_url": "https://kephart.com/about/jobs/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Kittelson & Associates",
+  "careers_url": "https://www.kittelson.com/careers/",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Transportation Engineer/Planner",
+    "city": "Dallas",
+    "country": "US",
+    "url": "https://www.kittelson.com/careers/transportation-engineer-planner-dallas/",
+    "source": "firm site",
+    "posted": null
+   },
+   {
+    "title": "Transportation Engineering and Planning Intern (Summer 2027)",
+    "city": null,
+    "country": "US",
+    "url": "https://www.kittelson.com/careers/transportation-engineering-and-planning-intern-summer-2027/",
+    "source": "firm site",
+    "posted": null
+   }
+  ],
+  "elsewhere": [],
+  "open_applications": true,
+  "internships": true,
+  "open_applications_contact": "https://www.kittelson.com/express-interest/"
+ },
+ {
+  "name": "Kounkuey Design Initiative (KDI)",
+  "careers_url": "https://www.kounkuey.org/jobs",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "landscape technical director",
+    "city": "Los Angeles",
+    "country": "US",
+    "url": "https://www.kounkuey.org/jobs/landscape_technical_director",
+    "source": "firm site",
+    "posted": null
+   }
+  ],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "KTGY",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "KTUA",
+  "careers_url": "https://www.ktua.com/career/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": true,
+  "internships": null,
+  "open_applications_contact": "info@ktua.com"
+ },
+ {
+  "name": "LAI Design Group",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Lamphier-Gregory",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Lightfoot Planning Group",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Lisa Wise Consulting",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Livable Cities Studio",
+  "careers_url": "https://livablecitiesstudio.com/career/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": true,
+  "internships": null
+ },
+ {
+  "name": "LMN Architects",
+  "careers_url": "https://lmnarchitects.com/careers",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Logan Simpson",
+  "careers_url": "https://logansimpson.com/careers/",
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "M-Group",
+  "careers_url": "https://mgroup.bamboohr.com/careers",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [
+   {
+    "name": "BambooHR",
+    "url": "https://mgroup.bamboohr.com/careers"
+   }
+  ],
+  "open_applications": true,
+  "internships": null,
+  "open_applications_contact": "https://mgroup.bamboohr.com/careers/4"
+ },
+ {
+  "name": "MAKERS architecture and urban design",
+  "careers_url": "https://makersarch.bamboohr.com/careers",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": true
+ },
+ {
+  "name": "Matrix Design Group",
+  "careers_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0af3a5a9-3dfa-47a8-8eb4-44d93b492646&lang=en_US",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [
+   {
+    "name": "ADP Workforce Now",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0af3a5a9-3dfa-47a8-8eb4-44d93b492646&lang=en_US"
+   }
+  ],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Mayer/Reed",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Merrill Morris Partners",
+  "careers_url": "https://merrill-morris.com/careers",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": true,
+  "internships": null,
+  "open_applications_contact": "info@merrill-morris.com"
+ },
+ {
+  "name": "MHTN Architects",
+  "careers_url": "https://www.mhtn.com/newsite/our-practice/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Mid-Region Council of Governments",
+  "careers_url": "https://www.mrcog-nm.gov/Jobs.aspx",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Technical Transportation Planner – Mid-Senior Level for the MRMPO",
+    "city": "Albuquerque",
+    "country": "US",
+    "url": "https://www.mrcog-nm.gov/Jobs.aspx?UniqueId=98&From=All&CommunityJobs=False&JobID=Technical-Transportation-Planner-MidSeni-205",
+    "source": "firm site",
+    "posted": "2026-09-15",
+    "valid_through": "2027-08-16"
+   }
+  ],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "MIG",
+  "careers_url": "https://www.migcom.com/careers",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Director of Park and Recreation Planning (Senior-level/Leadership)",
+    "city": "Berkeley",
+    "country": "US",
+    "url": "https://www.migcom.com/job_listing/director-park-and-recreation-planning-senior-level-leadership",
+    "source": "firm site",
+    "posted": null
+   },
+   {
+    "title": "Director or Principal of Urban Planning and Design",
+    "city": "Berkeley",
+    "country": "US",
+    "url": "https://www.migcom.com/job_listing/director-or-principal-urban-planning-design",
+    "source": "firm site",
+    "posted": null
+   },
+   {
+    "title": "Urban Planner (Mid-level)",
+    "city": "Berkeley or Sacramento",
+    "country": "US",
+    "url": "https://www.migcom.com/job_listing/urban-planner-mid-level",
+    "source": "firm site",
+    "posted": null
+   },
+   {
+    "title": "Urban Planner and Designer",
+    "city": "San Antonio",
+    "country": "US",
+    "url": "https://www.migcom.com/job_listing/urban-planner-and-designer-2",
+    "source": "firm site",
+    "posted": null
+   },
+   {
+    "title": "Project Manager – Planning Policy and Design",
+    "city": "San Diego",
+    "country": "US",
+    "url": "https://www.migcom.com/job_listing/project-manager-planning-policy-and-design-san-diego",
+    "source": "firm site",
+    "posted": null
+   },
+   {
+    "title": "Associate and Senior Planner Positions (Part-Time)",
+    "city": "Southern California",
+    "country": "US",
+    "url": "https://www.migcom.com/job_listing/associate-and-senior-planner-positions-part-time",
+    "source": "firm site",
+    "posted": null
+   }
+  ],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Mintier Harnish",
+  "careers_url": "https://mintierharnish.com/join-our-team/",
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Mithun",
+  "careers_url": "https://mithun.com/people/careers/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": true
+ },
+ {
+  "name": "Mogavero Architects",
+  "careers_url": "https://mogaveroarchitects.com/team/careers/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Moore Ruble Yudell",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Moule & Polyzoides",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Munekiyo Hiraga",
+  "careers_url": "https://mhplanning.net/careers/",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Full-Time Planner",
+    "city": "Wailuku",
+    "country": "US",
+    "url": "https://mhplanning.net/careers/",
+    "source": "firm site",
+    "posted": null
+   }
+  ],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "MW Steele Group",
+  "careers_url": "https://www.mwsteele.com/careers",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": true
+ },
+ {
+  "name": "Nelson\\Nygaard",
+  "careers_url": "https://recruiting2.ultipro.com/PER1007PWILL/JobBoard/b9e0921b-1230-465f-9436-edd64e872518/",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Senior Associate Planner",
+    "city": "Vancouver",
+    "country": "CA",
+    "url": "https://recruiting2.ultipro.com/PER1007PWILL/JobBoard/b9e0921b-1230-465f-9436-edd64e872518/OpportunityDetail?opportunityId=e6aafc22-db57-4fef-8eb0-3f519bcdda86",
+    "source": "UKG",
+    "posted": "2026-11-05"
+   },
+   {
+    "title": "Principal Transportation Planner (Market and Office Leader)",
+    "city": "Vancouver",
+    "country": "CA",
+    "url": "https://recruiting2.ultipro.com/PER1007PWILL/JobBoard/b9e0921b-1230-465f-9436-edd64e872518/OpportunityDetail?opportunityId=e7155135-323f-4d4d-82c6-154c9a149aba",
+    "source": "UKG",
+    "posted": "2026-11-05"
+   }
+  ],
+  "elsewhere": [
+   {
+    "name": "UKG (UltiPro)",
+    "url": "https://recruiting2.ultipro.com/PER1007PWILL/JobBoard/b9e0921b-1230-465f-9436-edd64e872518/"
+   }
+  ],
+  "open_applications": null,
+  "internships": true
+ },
+ {
+  "name": "Norris Design",
+  "careers_url": "https://www.norris-design.com/join-our-team/",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Senior Planner – Phoenix",
+    "city": "Phoenix",
+    "country": "US",
+    "url": "https://www.norris-design.com/join-our-team/",
+    "source": "firm site",
+    "posted": null
+   }
+  ],
+  "elsewhere": [],
+  "open_applications": true,
+  "internships": true,
+  "open_applications_contact": "jobinfo@norris-design.com"
+ },
+ {
+  "name": "Opticos Design",
+  "careers_url": "https://opticosdesign.com/careers/",
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Otak",
+  "careers_url": "https://www.otak.com/careers/open-positions/",
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": true
+ },
+ {
+  "name": "OZ Architecture",
+  "careers_url": "https://ozarch.com/studio/careers",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": true,
+  "internships": null,
+  "open_applications_contact": "ozarchhr@ozarch.com"
+ },
+ {
+  "name": "PBR Hawaii & Associates",
+  "careers_url": "https://pbrhawaii.com/careers/",
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Pima Association of Governments",
+  "careers_url": "https://pagregion.com/careers/",
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "PLACE",
+  "careers_url": "https://place.la/opportunities/",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Urban Designers/Architects",
+    "city": null,
+    "country": "US",
+    "url": "https://place.la/opportunities/",
+    "source": "firm site",
+    "posted": null
+   }
+  ],
+  "elsewhere": [],
+  "open_applications": true,
+  "internships": null,
+  "open_applications_contact": "careers@place.la"
+ },
+ {
+  "name": "PlaceWorks",
+  "careers_url": "https://placeworks.com/careers/",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Entry-level Planner",
+    "city": "Sacramento",
+    "country": "US",
+    "url": "https://placeworks.com/careers/entry-level-planner/",
+    "source": "firm site",
+    "posted": null
+   },
+   {
+    "title": "Mid-level Climate Action Planner",
+    "city": "Berkeley, Los Angeles, San Luis Obispo, or Orange County",
+    "country": "US",
+    "url": "https://placeworks.com/careers/mid-level-climate-action-planner/",
+    "source": "firm site",
+    "posted": null
+   },
+   {
+    "title": "Mid- to Senior-level Interpretive Planner/Designer",
+    "city": "Bay Area, Sacramento",
+    "country": "US",
+    "url": "https://placeworks.com/careers/mid-to-senior-level-interpretive-planner-designer/",
+    "source": "firm site",
+    "posted": null
+   },
+   {
+    "title": "Mid- to Senior-level Planner",
+    "city": "Los Angeles, Orange County",
+    "country": "US",
+    "url": "https://placeworks.com/careers/mid-to-senior-level-planner/",
+    "source": "firm site",
+    "posted": null
+   },
+   {
+    "title": "Principal-level Urban Planner/Designer",
+    "city": "Orange County",
+    "country": "US",
+    "url": "https://placeworks.com/careers/principal-level-urban-planner-designer/",
+    "source": "firm site",
+    "posted": null
+   }
+  ],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Plan to Place",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Planning Solutions, Inc.",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Poster Mirto McDonald",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Progressive Urban Management Associates (P.U.M.A.)",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Psomas",
+  "careers_url": "https://psomas.applicantpro.com/jobs/",
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Raimi + Associates",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Retail Design Collaborative (RDC)",
+  "careers_url": "https://careers.rdcollaborative.com/jobs",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Designer, Placemaking",
+    "city": "Long Beach",
+    "country": "US",
+    "url": "https://careers.rdcollaborative.com/jobs/733661-designer-placemaking",
+    "source": "Teamtailor",
+    "posted": "2026-11-06"
+   }
+  ],
+  "elsewhere": [
+   {
+    "name": "Teamtailor",
+    "url": "https://careers.rdcollaborative.com/jobs"
+   }
+  ],
+  "open_applications": null,
+  "internships": true
+ },
+ {
+  "name": "RHAA",
+  "careers_url": "https://rhaa.com/careers",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Rick Engineering (RICK)",
+  "careers_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5388ae22-6327-499a-a62d-abed736e9939&lang=en_US",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Principal Planner",
+    "city": null,
+    "country": "US",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5388ae22-6327-499a-a62d-abed736e9939&jobId=651796&lang=en_US",
+    "source": "ADP Workforce Now",
+    "posted": "2026-10-15"
+   }
+  ],
+  "elsewhere": [
+   {
+    "name": "ADP Workforce Now",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5388ae22-6327-499a-a62d-abed736e9939&lang=en_US"
+   }
+  ],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Ricker Cunningham",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Rincon Consultants",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Rowell Brokaw",
+  "careers_url": "https://rowellbrokaw.com/careers",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "RRM Design Group",
+  "careers_url": "https://www.rrmdesign.com/careers/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": true,
+  "internships": true
+ },
+ {
+  "name": "Russell + Mills Studios",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Salazar Architect",
+  "careers_url": "https://www.salazarch.com/careers",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": true,
+  "internships": null
+ },
+ {
+  "name": "SANDAG (San Diego Association of Governments)",
+  "careers_url": "https://www.governmentjobs.com/careers/sandag",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [
+   {
+    "name": "GovernmentJobs (NEOGOV)",
+    "url": "https://www.governmentjobs.com/careers/sandag"
+   }
+  ],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Schemata Workshop",
+  "careers_url": "https://www.schemataworkshop.com/careers",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "SCJ Alliance",
+  "careers_url": "https://scjalliance.bamboohr.com/careers",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [
+   {
+    "name": "BambooHR",
+    "url": "https://scjalliance.bamboohr.com/careers"
+   }
+  ],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "SEPPS Land Use Consulting",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "SERA Architects",
+  "careers_url": "https://recruiting.paylocity.com/recruiting/jobs/All/67432a07-1f38-40d7-b564-2a4fffe00c2d/SERA-Architects-Inc",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Urban Design Job Captain",
+    "city": "San Francisco",
+    "country": "US",
+    "url": "https://recruiting.paylocity.com/recruiting/jobs/Details/4680826/SERA-Architects-Inc/Urban-Design-Job-Captain",
+    "source": "Paylocity",
+    "posted": "2026-11-19"
+   },
+   {
+    "title": "Urban Design Job Captain",
+    "city": "Portland",
+    "country": "US",
+    "url": "https://recruiting.paylocity.com/recruiting/jobs/Details/4680815/SERA-Architects-Inc/Urban-Design-Job-Captain",
+    "source": "Paylocity",
+    "posted": "2026-11-19"
+   }
+  ],
+  "elsewhere": [
+   {
+    "name": "Paylocity",
+    "url": "https://recruiting.paylocity.com/recruiting/jobs/All/67432a07-1f38-40d7-b564-2a4fffe00c2d/SERA-Architects-Inc"
+   }
+  ],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "SITELAB urban studio",
+  "careers_url": "https://www.sitelaburbanstudio.com/career",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": true,
+  "internships": null,
+  "open_applications_contact": "jobs@sitelaburbanstudio.com"
+ },
+ {
+  "name": "Sites Southwest",
+  "careers_url": "https://www.sites-sw.com/career",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": true,
+  "internships": null,
+  "open_applications_contact": "https://www.sites-sw.com/careers/dream-role"
+ },
+ {
+  "name": "Sonoran Land Resources",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "SPUR",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "SSFM International",
+  "careers_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c741f13-7aa3-4861-88b6-6fd7cbd45567&lang=en_US",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [
+   {
+    "name": "ADP Workforce Now",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c741f13-7aa3-4861-88b6-6fd7cbd45567&lang=en_US"
+   }
+  ],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Stack Rock Group",
+  "careers_url": "https://www.stackrockgroup.com/careers",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Studio Completiva",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Studio One Eleven",
+  "careers_url": "https://careers.studio-111.com/jobs",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [
+   {
+    "name": "Teamtailor",
+    "url": "https://careers.studio-111.com/jobs"
+   }
+  ],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Studio-MLA",
+  "careers_url": "https://studio-mla.com/employment/",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Senior Project Designer, Los Angeles",
+    "city": "Los Angeles",
+    "country": "US",
+    "url": "https://studio-mla.com/positions/senior-project-designer-la/",
+    "source": "firm site",
+    "posted": null
+   }
+  ],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Surfacedesign",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "SWA Group",
+  "careers_url": "https://swa-group.breezy.hr/",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Entry-Level Landscape Designer (1-3 years)",
+    "city": "Sausalito",
+    "country": "US",
+    "url": "https://swa-group.breezy.hr/p/6da9365001fb-entry-level-landscape-designer-1-3-years",
+    "source": "Breezy HR",
+    "posted": "2026-06-15"
+   },
+   {
+    "title": "Entry-level Landscape Designer (0-3 years)-US Offices",
+    "city": null,
+    "country": "US",
+    "url": "https://swa-group.breezy.hr/p/1c01b9079911-entry-level-landscape-designer-0-3-years-us-offices",
+    "source": "Breezy HR",
+    "posted": "2023-01-03"
+   },
+   {
+    "title": "Entry-level Landscape Designer (1-2 years of experience)",
+    "city": "San Francisco",
+    "country": "US",
+    "url": "https://swa-group.breezy.hr/p/d33352a30e9d-entry-level-landscape-designer-1-2-years-of-experience",
+    "source": "Breezy HR",
+    "posted": "2025-08-13"
+   },
+   {
+    "title": "Intern Landscape Designer-US Offices",
+    "city": null,
+    "country": "US",
+    "url": "https://swa-group.breezy.hr/p/b0a5c9016375-intern-landscape-designer-us-offices",
+    "source": "Breezy HR",
+    "posted": "2023-01-03"
+   },
+   {
+    "title": "Landscape Architect",
+    "city": "Sausalito",
+    "country": "US",
+    "url": "https://swa-group.breezy.hr/p/28d03cf88e8a-landscape-architect",
+    "source": "Breezy HR",
+    "posted": "2026-11-05"
+   },
+   {
+    "title": "Mid-Level Landscape Architect",
+    "city": "New York",
+    "country": "US",
+    "url": "https://swa-group.breezy.hr/p/d0b7adbb935e-mid-level-landscape-architect",
+    "source": "Breezy HR",
+    "posted": "2026-03-27"
+   },
+   {
+    "title": "Mid-Level Landscape Designer/Architect",
+    "city": "Los Angeles",
+    "country": "US",
+    "url": "https://swa-group.breezy.hr/p/25d5bddcad27-mid-level-landscape-designer-architect",
+    "source": "Breezy HR",
+    "posted": "2025-10-13"
+   },
+   {
+    "title": "Mid-Level Landscape Designer/Planner",
+    "city": "Los Angeles",
+    "country": "US",
+    "url": "https://swa-group.breezy.hr/p/c6a5409009f4-mid-level-landscape-designer-planner",
+    "source": "Breezy HR",
+    "posted": "2025-10-13"
+   },
+   {
+    "title": "Senior-Level Landscape Architect",
+    "city": "New York",
+    "country": "US",
+    "url": "https://swa-group.breezy.hr/p/e4ea65d24f32-senior-level-landscape-architect",
+    "source": "Breezy HR",
+    "posted": "2026-03-27"
+   }
+  ],
+  "elsewhere": [
+   {
+    "name": "Breezy HR",
+    "url": "https://swa-group.breezy.hr/"
+   }
+  ],
+  "open_applications": null,
+  "internships": true
+ },
+ {
+  "name": "Swaback",
+  "careers_url": "https://swaback.com/about-us/careers/",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Landscape Architect",
+    "city": "Scottsdale",
+    "country": "US",
+    "url": "https://swaback.com/about-us/careers/",
+    "source": "firm site",
+    "posted": null
+   }
+  ],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Swaim Associates",
+  "careers_url": "https://swaimaia.com/join-our-team/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": true,
+  "internships": null
+ },
+ {
+  "name": "T&B Planning",
+  "careers_url": "https://recruiting.paylocity.com/recruiting/jobs/All/bcd023d0-b190-4a42-aef6-1b5c6ac28d09/TB-Planning-Inc",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [
+   {
+    "name": "Paylocity",
+    "url": "https://recruiting.paylocity.com/recruiting/jobs/All/bcd023d0-b190-4a42-aef6-1b5c6ac28d09/TB-Planning-Inc"
+   }
+  ],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Ten Eyck Landscape Architects",
+  "careers_url": "https://www.teneyckla.com/contact/careers",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "The Arroyo Group",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "The Planning Center",
+  "careers_url": "https://azplanningcenter.com/careers/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": true,
+  "internships": null,
+  "open_applications_contact": "https://azplanningcenter.com/careers/"
+ },
+ {
+  "name": "The Urban Collaborative",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Tierra West Advisors",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Townscape, Inc.",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Trestle Strategy Group",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Tryba Architects",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "University of Hawaii Community Design Center (UHCDC)",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "UPFRONT Planning & Entitlements",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Urban Field Studio",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Urban Planning Concepts",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Urban Planning Partners",
+  "careers_url": "https://uppartners.bamboohr.com/careers",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Senior Planner",
+    "city": "Oakland",
+    "country": "US",
+    "url": "https://uppartners.bamboohr.com/careers/38",
+    "source": "BambooHR",
+    "posted": null
+   },
+   {
+    "title": "Associate Planner",
+    "city": "Oakland",
+    "country": "US",
+    "url": "https://uppartners.bamboohr.com/careers/39",
+    "source": "BambooHR",
+    "posted": null
+   }
+  ],
+  "elsewhere": [
+   {
+    "name": "BambooHR",
+    "url": "https://uppartners.bamboohr.com/careers"
+   }
+  ],
+  "open_applications": true,
+  "internships": null,
+  "open_applications_contact": "https://www.up-partners.com/join"
+ },
+ {
+  "name": "Urbsworks",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Valerian",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Van Meter Williams Pollack",
+  "careers_url": "https://www.vmwp.com/careers/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Vitruvian Planning",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "VODA Landscape + Planning",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "VTN Nevada",
+  "careers_url": "https://www.vtnnv.com/careers",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Walker Macy",
+  "careers_url": "https://www.walkermacy.com/firm/careers/",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Portland Landscape Architect (4-8 Years)",
+    "city": "Portland",
+    "country": "US",
+    "url": "https://www.walkermacy.com/job-openings/landscape-architect-4-8-years/",
+    "source": "firm site",
+    "posted": null
+   },
+   {
+    "title": "Seattle Landscape Architect (4-8 Years)",
+    "city": "Seattle",
+    "country": "US",
+    "url": "https://www.walkermacy.com/job-openings/seattle-landscape-architect-4-8-years/",
+    "source": "firm site",
+    "posted": null
+   },
+   {
+    "title": "Portland Landscape Architect (8-12 Years)",
+    "city": "Portland",
+    "country": "US",
+    "url": "https://www.walkermacy.com/job-openings/portland-landscape-architect-8-12-years/",
+    "source": "firm site",
+    "posted": null
+   },
+   {
+    "title": "Landscape Architectural Designer",
+    "city": null,
+    "country": "US",
+    "url": "https://www.walkermacy.com/job-openings/landscape-architectural-designer/",
+    "source": "firm site",
+    "posted": null
+   }
+  ],
+  "elsewhere": [],
+  "open_applications": true,
+  "internships": null,
+  "open_applications_contact": "careers@walkermacy.com"
+ },
+ {
+  "name": "Wasatch Front Regional Council",
+  "careers_url": "https://wfrc.utah.gov/about/careers/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": true,
+  "internships": true
+ },
+ {
+  "name": "WCIT Architecture",
+  "careers_url": null,
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "Weinstein A+U",
+  "careers_url": "https://www.weinsteinau.com/opportunities",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": true,
+  "internships": null,
+  "open_applications_contact": "jobs@weinsteinau.com"
+ },
+ {
+  "name": "Wenk Associates",
+  "careers_url": "https://www.wenkla.com/contact/careers/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": true
+ },
+ {
+  "name": "Wilson Okamoto Corporation",
+  "careers_url": "https://www.wilsonokamoto.com/careers/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": true,
+  "internships": null
+ },
+ {
+  "name": "Winterbrook Planning",
+  "careers_url": "https://winterbrookplanning.com/career-opportunities/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": true,
+  "internships": null,
+  "open_applications_contact": "careers@winterbrookplanning.com"
+ },
+ {
+  "name": "Wood Rodgers",
+  "careers_url": "https://www.woodrodgers.com/careers",
+  "careers_checked": false,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": null
+ },
+ {
+  "name": "WRNS Studio",
+  "careers_url": "https://wrnsstudio.com/careers/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": true
+ },
+ {
+  "name": "ZGF",
+  "careers_url": "https://www.zgf.com/careers/",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Senior Landscape Architect | Project Manager",
+    "city": "Portland",
+    "country": "US",
+    "url": "https://www.zgf.com/careers/Itb0y3iKHH-senior-landscape-architect-project-manager",
+    "source": "firm site",
+    "posted": null
+   }
+  ],
+  "elsewhere": [],
+  "open_applications": null,
+  "internships": true
+ }
+]

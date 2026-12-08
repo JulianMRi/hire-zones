@@ -1,0 +1,5737 @@
+[
+ {
+  "name": "Studio Paola Viganò",
+  "website": "https://studiopaolavigano.eu",
+  "careers_url": null,
+  "evidence_url": "https://studiopaolavigano.eu/",
+  "hq": {
+   "city": "Milan",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Milan",
+    "country": "IT",
+    "lat": 45.46,
+    "lng": 9.19
+   },
+   {
+    "city": "Brussels",
+    "country": "BE",
+    "lat": 50.85,
+    "lng": 4.35
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "public_space",
+   "landscape_urbanism",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "Italian",
+   "English",
+   "French"
+  ],
+  "summary": "Architecture, urbanism and landscape studio known for territorial visions, masterplans and public space projects across Europe.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "MIC-HUB",
+  "website": "https://www.mic-hub.com",
+  "careers_url": null,
+  "evidence_url": "https://www.mic-hub.com/project/type/mobility-planning/",
+  "hq": {
+   "city": "Milan",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Milan",
+    "country": "IT",
+    "lat": 45.46,
+    "lng": 9.19
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "mobility",
+   "masterplanning",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "Italian",
+   "English"
+  ],
+  "summary": "Mobility planning consultancy supporting city plans, urban masterplans and public space projects with transport strategy.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "KCity",
+  "website": "https://www.kcity.it",
+  "careers_url": "https://www.kcity.it/lavora-con-noi/",
+  "evidence_url": "https://www.kcity.it/chi-siamo/",
+  "hq": {
+   "city": "Milan",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Milan",
+    "country": "IT",
+    "lat": 45.46,
+    "lng": 9.19
+   },
+   {
+    "city": "Parma",
+    "country": "IT",
+    "lat": 44.8,
+    "lng": 10.33
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "regeneration_waterfront",
+   "strategy_research",
+   "participation",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Italian",
+   "English"
+  ],
+  "summary": "Multidisciplinary studio for strategic design of socially driven urban regeneration, advising public and private clients.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "CZA Cino Zucchi Architetti",
+  "website": "https://www.zucchiarchitetti.com",
+  "careers_url": null,
+  "evidence_url": "https://www.zucchiarchitetti.com/projects/category/urban-design/",
+  "hq": {
+   "city": "Milan",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Milan",
+    "country": "IT",
+    "lat": 45.46,
+    "lng": 9.19
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "housing_neighbourhoods",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "Italian",
+   "English"
+  ],
+  "summary": "Milan practice working across architecture, landscape and urban design, with masterplans for former industrial areas.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Progetto CMR",
+  "website": "https://www.progettocmr.com",
+  "careers_url": null,
+  "evidence_url": "https://www.progettocmr.com/profilo/",
+  "hq": {
+   "city": "Milan",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Milan",
+    "country": "IT",
+    "lat": 45.46,
+    "lng": 9.19
+   },
+   {
+    "city": "Rome",
+    "country": "IT",
+    "lat": 41.9,
+    "lng": 12.5
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "masterplanning",
+   "regeneration_waterfront",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "Italian",
+   "English"
+  ],
+  "summary": "Integrated design company whose services include masterplanning and urban regeneration alongside architecture and engineering.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Centro Studi PIM",
+  "website": "https://www.pim.mi.it",
+  "careers_url": "https://www.pim.mi.it/lavora-con-noi/",
+  "evidence_url": "https://www.pim.mi.it/chi-siamo/",
+  "hq": {
+   "city": "Milan",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Milan",
+    "country": "IT",
+    "lat": 45.46,
+    "lng": 9.19
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "Italian"
+  ],
+  "summary": "Association of municipalities providing territorial and urban planning studies for the Milan metropolitan area.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Caputo Partnership International",
+  "website": "https://www.caputopartnership.it",
+  "careers_url": null,
+  "evidence_url": "https://www.caputopartnership.it/profile/",
+  "hq": {
+   "city": "Milan",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Milan",
+    "country": "IT",
+    "lat": 45.46,
+    "lng": 9.19
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "Italian",
+   "English"
+  ],
+  "summary": "Milan firm for architecture, landscape and urban design, with town planning and masterplans for large transformation areas.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Laboratorio Permanente",
+  "website": "https://www.laboratoriopermanente.com",
+  "careers_url": null,
+  "evidence_url": "https://www.laboratoriopermanente.com/about/",
+  "hq": {
+   "city": "Milan",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Milan",
+    "country": "IT",
+    "lat": 45.46,
+    "lng": 9.19
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "strategy_research",
+   "climate_resilience",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "Italian",
+   "English"
+  ],
+  "summary": "Milan studio working from architecture to urban design, with research on urbanism and climate-led strategic developments.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "OBR Open Building Research",
+  "website": "https://www.obr.eu",
+  "careers_url": "https://www.obr.eu/careers/",
+  "evidence_url": "https://www.obr.eu/project-categories/masterplan/",
+  "hq": {
+   "city": "Milan",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Milan",
+    "country": "IT",
+    "lat": 45.46,
+    "lng": 9.19
+   },
+   {
+    "city": "Genoa",
+    "country": "IT",
+    "lat": 44.41,
+    "lng": 8.93
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "regeneration_waterfront",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "Italian",
+   "English"
+  ],
+  "summary": "Design collective with masterplan and waterfront projects next to its building work.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Barreca & La Varra",
+  "website": "https://barrecaelavarra.it",
+  "careers_url": "https://barrecaelavarra.it/lavora-con-noi/",
+  "evidence_url": "https://barrecaelavarra.it/studio-barreca-lavarra/",
+  "hq": {
+   "city": "Milan",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Milan",
+    "country": "IT",
+    "lat": 45.46,
+    "lng": 9.19
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "housing_neighbourhoods",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "Italian",
+   "English"
+  ],
+  "summary": "Milan studio for architecture and urbanism, with masterplans, social housing districts and regeneration of former industrial sites.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "ACPV Architects Antonio Citterio Patricia Viel",
+  "website": "https://acpvarchitects.com",
+  "careers_url": "https://acpvarchitects.com/join-acpv/",
+  "evidence_url": "https://acpvarchitects.com/studio/",
+  "hq": {
+   "city": "Milan",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Milan",
+    "country": "IT",
+    "lat": 45.46,
+    "lng": 9.19
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "new_districts"
+  ],
+  "size": "201-1000",
+  "languages": [
+   "Italian",
+   "English"
+  ],
+  "summary": "Large Milan practice whose work runs from urban planning and masterplans to mixed-use developments and campuses.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Park Associati",
+  "website": "https://parkassociati.com",
+  "careers_url": "https://parkassociati.com/career",
+  "evidence_url": "https://parkassociati.com/",
+  "hq": {
+   "city": "Milan",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Milan",
+    "country": "IT",
+    "lat": 45.46,
+    "lng": 9.19
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "regeneration_waterfront",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "Italian",
+   "English"
+  ],
+  "summary": "Milan practice active in architecture and urban planning, including masterplans and urban regeneration schemes.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Mario Cucinella Architects",
+  "website": "https://www.mcarchitects.it",
+  "careers_url": "https://www.mcarchitects.it/il-mondo-mca/lavoraconnoi",
+  "evidence_url": "https://www.mcarchitects.it/team",
+  "hq": {
+   "city": "Bologna",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Bologna",
+    "country": "IT",
+    "lat": 44.49,
+    "lng": 11.34
+   },
+   {
+    "city": "Milan",
+    "country": "IT",
+    "lat": 45.46,
+    "lng": 9.19
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "climate_resilience",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "Italian",
+   "English"
+  ],
+  "summary": "Sustainability-led practice with masterplans, urban regeneration and public space projects besides buildings.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Labics",
+  "website": "https://www.labics.it",
+  "careers_url": null,
+  "evidence_url": "https://www.labics.it/",
+  "hq": {
+   "city": "Rome",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Rome",
+    "country": "IT",
+    "lat": 41.9,
+    "lng": 12.5
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "Italian",
+   "English"
+  ],
+  "summary": "Rome architectural and urban planning practice with campus masterplans and public space projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "T SPOON",
+  "website": "https://www.tspoon.org",
+  "careers_url": null,
+  "evidence_url": "https://www.tspoon.org/it/attivita/",
+  "hq": {
+   "city": "Rome",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Rome",
+    "country": "IT",
+    "lat": 41.9,
+    "lng": 12.5
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "public_space",
+   "regeneration_waterfront",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "Italian",
+   "English"
+  ],
+  "summary": "Rome studio for environment and architecture, doing urban design, public space and urban regeneration projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "MATE Engineering",
+  "website": "https://mateng.it",
+  "careers_url": "https://mateng.it/office/lavora-con-noi/",
+  "evidence_url": "https://mateng.it/",
+  "hq": {
+   "city": "Bologna",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Bologna",
+    "country": "IT",
+    "lat": 44.49,
+    "lng": 11.34
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "masterplanning",
+   "landscape_urbanism",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "Italian"
+  ],
+  "summary": "Cooperative for architecture, engineering and urban and territorial planning, drafting municipal plans across Italy.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Politecnica",
+  "website": "https://www.politecnica.it",
+  "careers_url": "https://www.politecnica.it/lavora-con-noi/",
+  "evidence_url": "https://www.politecnica.it/servizi/pianificazione-e-progettazione/",
+  "hq": {
+   "city": "Modena",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Modena",
+    "country": "IT",
+    "lat": 44.65,
+    "lng": 10.93
+   },
+   {
+    "city": "Milan",
+    "country": "IT",
+    "lat": 45.46,
+    "lng": 9.19
+   },
+   {
+    "city": "Rome",
+    "country": "IT",
+    "lat": 41.9,
+    "lng": 12.5
+   },
+   {
+    "city": "Florence",
+    "country": "IT",
+    "lat": 43.77,
+    "lng": 11.26
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "regeneration_waterfront",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "Italian",
+   "English"
+  ],
+  "summary": "Integrated design cooperative offering planning services including urban planning and urban regeneration.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "CAIRE Consorzio",
+  "website": "https://www.caire.it",
+  "careers_url": null,
+  "evidence_url": "https://www.caire.it/about/",
+  "hq": {
+   "city": "Reggio Emilia",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Reggio Emilia",
+    "country": "IT",
+    "lat": 44.7,
+    "lng": 10.63
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "regeneration_waterfront",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "Italian",
+   "English"
+  ],
+  "summary": "Design collective working on regional planning, urban planning, urban design and urban regeneration.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "TAMassociati",
+  "website": "https://www.tamassociati.org",
+  "careers_url": null,
+  "evidence_url": "https://www.tamassociati.org/about/",
+  "hq": {
+   "city": "Venice",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Venice",
+    "country": "IT",
+    "lat": 45.44,
+    "lng": 12.32
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "housing_neighbourhoods",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "Italian",
+   "English"
+  ],
+  "summary": "Venice practice offering consultancy from masterplan design to buildings, including urban planning for communities abroad.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Proteco Engineering",
+  "website": "https://www.protecoeng.com",
+  "careers_url": null,
+  "evidence_url": "https://www.protecoeng.com/",
+  "hq": {
+   "city": "San Donà di Piave",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "San Donà di Piave",
+    "country": "IT",
+    "lat": 45.63,
+    "lng": 12.57
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "landscape_urbanism",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "Italian"
+  ],
+  "summary": "Design and consulting company working on architecture, territorial planning, urban plans and landscape in the Veneto.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Archea Associati",
+  "website": "https://www.archea.it",
+  "careers_url": "https://www.archea.it/careers/",
+  "evidence_url": "https://www.archea.it/chi-siamo/",
+  "hq": {
+   "city": "Florence",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Florence",
+    "country": "IT",
+    "lat": 43.77,
+    "lng": 11.26
+   },
+   {
+    "city": "Milan",
+    "country": "IT",
+    "lat": 45.46,
+    "lng": 9.19
+   },
+   {
+    "city": "Rome",
+    "country": "IT",
+    "lat": 41.9,
+    "lng": 12.5
+   },
+   {
+    "city": "Genoa",
+    "country": "IT",
+    "lat": 44.41,
+    "lng": 8.93
+   },
+   {
+    "city": "Tirana",
+    "country": "AL",
+    "lat": 41.33,
+    "lng": 19.82
+   },
+   {
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.35
+   },
+   {
+    "city": "Dubai",
+    "country": "AE",
+    "lat": 25.2,
+    "lng": 55.27
+   },
+   {
+    "city": "Shanghai",
+    "country": "CN",
+    "lat": 31.23,
+    "lng": 121.47
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "Italian",
+   "English"
+  ],
+  "summary": "Florence-based architecture firm with masterplans for city centres and new districts, notably in Tirana.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "TRT Trasporti e Territorio",
+  "website": "https://www.trt.it",
+  "careers_url": null,
+  "evidence_url": "https://www.trt.it/servizi/pianificazione/",
+  "hq": {
+   "city": "Milan",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Milan",
+    "country": "IT",
+    "lat": 45.46,
+    "lng": 9.19
+   },
+   {
+    "city": "Brussels",
+    "country": "BE",
+    "lat": 50.85,
+    "lng": 4.35
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "mobility",
+   "planning_policy",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "Italian",
+   "English"
+  ],
+  "summary": "Consultancy for transport and territorial planning, producing mobility plans and input to urban masterplans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Latitude Platform for Urban Research and Design",
+  "website": "https://www.latitude-platform.eu",
+  "careers_url": null,
+  "evidence_url": "https://www.latitude-platform.eu/",
+  "hq": {
+   "city": "Venice",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Venice",
+    "country": "IT",
+    "lat": 45.44,
+    "lng": 12.32
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "strategy_research",
+   "urban_design",
+   "climate_resilience",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "Italian",
+   "English"
+  ],
+  "summary": "Platform for urban research and design working on urbanism, territorial strategies and water-related landscapes.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Stradivarie Architetti Associati",
+  "website": "https://www.stradivarie.it",
+  "careers_url": "https://www.stradivarie.it/lavora-con-noi",
+  "evidence_url": "https://www.stradivarie.it/progetti/pianificazione-della-mobilit-e-del-territorio",
+  "hq": {
+   "city": "Trieste",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Trieste",
+    "country": "IT",
+    "lat": 45.65,
+    "lng": 13.78
+   },
+   {
+    "city": "Bologna",
+    "country": "IT",
+    "lat": 44.49,
+    "lng": 11.34
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "mobility",
+   "planning_policy",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "Italian"
+  ],
+  "summary": "Studio for infrastructure and landscape design plus mobility and territorial planning.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Avventura Urbana",
+  "website": "https://www.avventuraurbana.it",
+  "careers_url": null,
+  "evidence_url": "https://www.avventuraurbana.it/pianificazione-strategica/",
+  "hq": {
+   "city": "Turin",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Turin",
+    "country": "IT",
+    "lat": 45.07,
+    "lng": 7.69
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "participation",
+   "planning_policy",
+   "regeneration_waterfront",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "Italian"
+  ],
+  "summary": "Consultancy running participation and public debate processes for strategic and territorial planning and urban regeneration.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Orizzontale",
+  "website": "https://www.orizzontale.org",
+  "careers_url": null,
+  "evidence_url": "https://www.orizzontale.org/chi-siamo/",
+  "hq": {
+   "city": "Rome",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Rome",
+    "country": "IT",
+    "lat": 41.9,
+    "lng": 12.5
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "public_space",
+   "participation",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "Italian",
+   "English"
+  ],
+  "summary": "Rome collective designing and building public space interventions and participatory urban regeneration projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "MADE associati",
+  "website": "https://www.madeassociati.it",
+  "careers_url": null,
+  "evidence_url": "https://www.madeassociati.it/about-made/",
+  "hq": {
+   "city": "Treviso",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Treviso",
+    "country": "IT",
+    "lat": 45.67,
+    "lng": 12.24
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "masterplanning",
+   "public_space",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "Italian",
+   "English"
+  ],
+  "summary": "Treviso office for architecture and landscape with masterplans, public spaces and territorial strategies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "AOUMM",
+  "website": "https://www.aoumm.com",
+  "careers_url": null,
+  "evidence_url": "https://www.aoumm.com/about",
+  "hq": {
+   "city": "Milan",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Milan",
+    "country": "IT",
+    "lat": 45.46,
+    "lng": 9.19
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "landscape_urbanism",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "Italian",
+   "English"
+  ],
+  "summary": "Milan office working across architecture, urbanism and landscape.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Scandurra Studio",
+  "website": "https://www.scandurrastudio.com",
+  "careers_url": "https://www.scandurrastudio.com/careers/",
+  "evidence_url": "https://www.scandurrastudio.com/about/",
+  "hq": {
+   "city": "Milan",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Milan",
+    "country": "IT",
+    "lat": 45.46,
+    "lng": 9.19
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "Italian",
+   "English"
+  ],
+  "summary": "Milan studio specialised in architecture, urban planning and product design.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "AG&P greenscape",
+  "website": "https://agep.it",
+  "careers_url": null,
+  "evidence_url": "https://agep.it/studio/",
+  "hq": {
+   "city": "Milan",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Milan",
+    "country": "IT",
+    "lat": 45.46,
+    "lng": 9.19
+   },
+   {
+    "city": "Turin",
+    "country": "IT",
+    "lat": 45.07,
+    "lng": 7.69
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "masterplanning",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "Italian",
+   "English"
+  ],
+  "summary": "Landscape practice working on master planning, urban landscape and gardens in Italy and abroad.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Urban Lab Torino",
+  "website": "https://urbanlabtorino.it",
+  "careers_url": null,
+  "evidence_url": "https://urbanlabtorino.it/",
+  "hq": {
+   "city": "Turin",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Turin",
+    "country": "IT",
+    "lat": 45.07,
+    "lng": 7.69
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research",
+   "participation",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "Italian"
+  ],
+  "summary": "Association documenting and debating the urban transformation and strategic planning of Turin and its metropolitan area.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Arenas Basabe Palacios",
+  "website": "https://arenasbasabepalacios.com",
+  "careers_url": null,
+  "evidence_url": "https://arenasbasabepalacios.com/",
+  "hq": {
+   "city": "Madrid",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Madrid",
+    "country": "ES",
+    "lat": 40.42,
+    "lng": -3.7
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "housing_neighbourhoods",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish",
+   "English"
+  ],
+  "summary": "Madrid architecture and urbanism studio known for Europan-winning neighbourhood plans and urban strategies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Arriola & Fiol",
+  "website": "https://arriolafiol.com",
+  "careers_url": null,
+  "evidence_url": "https://arriolafiol.com/practice/",
+  "hq": {
+   "city": "Barcelona",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Barcelona",
+    "country": "ES",
+    "lat": 41.39,
+    "lng": 2.17
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "public_space",
+   "landscape_urbanism",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish",
+   "Catalan",
+   "English"
+  ],
+  "summary": "Barcelona practice for architecture, urban design, city planning and landscape, with award-listed public spaces.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Ravetllat Arquitectura",
+  "website": "https://ravetllatarquitectura.com",
+  "careers_url": null,
+  "evidence_url": "https://ravetllatarquitectura.com/About",
+  "hq": {
+   "city": "Barcelona",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Barcelona",
+    "country": "ES",
+    "lat": 41.39,
+    "lng": 2.17
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "public_space",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "Catalan",
+   "Spanish"
+  ],
+  "summary": "Barcelona architecture and urbanism studio founded in 1985, working on housing, public space and urban projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Leku Studio",
+  "website": "https://lekustudio.com",
+  "careers_url": null,
+  "evidence_url": "https://lekustudio.com/",
+  "hq": {
+   "city": "Barcelona",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Barcelona",
+    "country": "ES",
+    "lat": 41.39,
+    "lng": 2.17
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "public_space",
+   "planning_policy",
+   "landscape_urbanism",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish",
+   "Catalan",
+   "English"
+  ],
+  "summary": "Office for architecture, urbanism and landscape producing multi-scale plans, superblock streets and public space projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "BAU-B Arquitectura i Urbanisme",
+  "website": "https://bau-barcelona.com",
+  "careers_url": null,
+  "evidence_url": "https://bau-barcelona.com/studio/",
+  "hq": {
+   "city": "Barcelona",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Barcelona",
+    "country": "ES",
+    "lat": 41.39,
+    "lng": 2.17
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "public_space",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "Catalan",
+   "Spanish",
+   "English"
+  ],
+  "summary": "Joan Busquets' design office for urban planning, urban design and architecture, with masterplans across Europe and beyond.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "OUA Group",
+  "website": "https://www.ouagroup.com",
+  "careers_url": null,
+  "evidence_url": "https://www.ouagroup.com/es/equip-oua/",
+  "hq": {
+   "city": "Barcelona",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Barcelona",
+    "country": "ES",
+    "lat": 41.39,
+    "lng": 2.17
+   },
+   {
+    "city": "Madrid",
+    "country": "ES",
+    "lat": 40.42,
+    "lng": -3.7
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "development_planning",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish",
+   "Catalan"
+  ],
+  "summary": "Office for urbanism, architecture, interiors and engineering with a dedicated urban planning partner team.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Territoris XLM",
+  "website": "https://territorisxlm.com",
+  "careers_url": null,
+  "evidence_url": "https://territorisxlm.com/equip/",
+  "hq": {
+   "city": "Barcelona",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Barcelona",
+    "country": "ES",
+    "lat": 41.39,
+    "lng": 2.17
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "regeneration_waterfront",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "Catalan",
+   "Spanish"
+  ],
+  "summary": "Platform of professionals drafting urban plans at all scales, strategic plans and urban policy studies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Equal Saree",
+  "website": "https://equalsaree.org",
+  "careers_url": null,
+  "evidence_url": "https://equalsaree.org/manifest-urbanisme-arquitectura-feminista/",
+  "hq": {
+   "city": "Barcelona",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Barcelona",
+    "country": "ES",
+    "lat": 41.39,
+    "lng": 2.17
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "public_space",
+   "participation",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "Catalan",
+   "Spanish",
+   "English"
+  ],
+  "summary": "Studio practising feminist architecture and urbanism, with participatory public space and schoolyard projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Col·lectiu Punt 6",
+  "website": "https://www.punt6.org",
+  "careers_url": null,
+  "evidence_url": "https://www.punt6.org/scopes/planificacio-urbana-i-territori/",
+  "hq": {
+   "city": "Barcelona",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Barcelona",
+    "country": "ES",
+    "lat": 41.39,
+    "lng": 2.17
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "participation",
+   "planning_policy",
+   "public_space",
+   "strategy_research",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "Catalan",
+   "Spanish",
+   "English"
+  ],
+  "summary": "Cooperative for feminist urbanism working on urban planning, mobility, housing and public space audits.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Miralles Tagliabue EMBT",
+  "website": "https://www.mirallestagliabue.com",
+  "careers_url": null,
+  "evidence_url": "https://www.mirallestagliabue.com/studio/",
+  "hq": {
+   "city": "Barcelona",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Barcelona",
+    "country": "ES",
+    "lat": 41.39,
+    "lng": 2.17
+   },
+   {
+    "city": "Shanghai",
+    "country": "CN",
+    "lat": 31.23,
+    "lng": 121.47
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "public_space",
+   "urban_design",
+   "masterplanning",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish",
+   "Catalan",
+   "English"
+  ],
+  "summary": "Architecture, landscape and planning studio with public spaces and masterplans in Europe and China.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Vivas Arquitectos",
+  "website": "https://vivasarquitectos.com",
+  "careers_url": null,
+  "evidence_url": "https://vivasarquitectos.com/",
+  "hq": {
+   "city": "Barcelona",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Barcelona",
+    "country": "ES",
+    "lat": 41.39,
+    "lng": 2.17
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "planning_policy",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish",
+   "Catalan"
+  ],
+  "summary": "Barcelona studio working at several scales, from housing to urbanism and urban ordering plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Rueda y Vega Asociados",
+  "website": "https://ruedavega.com",
+  "careers_url": null,
+  "evidence_url": "https://ruedavega.com/team/",
+  "hq": {
+   "city": "Madrid",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Madrid",
+    "country": "ES",
+    "lat": 40.42,
+    "lng": -3.7
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish"
+  ],
+  "summary": "Madrid office specialised in urbanism, environment and territory, drafting municipal plans across Spain.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Estudio Lamela",
+  "website": "https://www.lamela.com",
+  "careers_url": null,
+  "evidence_url": "https://www.lamela.com/estudio/quienes-somos/",
+  "hq": {
+   "city": "Madrid",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Madrid",
+    "country": "ES",
+    "lat": 40.42,
+    "lng": -3.7
+   },
+   {
+    "city": "Warsaw",
+    "country": "PL",
+    "lat": 52.23,
+    "lng": 21.01
+   },
+   {
+    "city": "Rotterdam",
+    "country": "NL",
+    "lat": 51.92,
+    "lng": 4.48
+   },
+   {
+    "city": "Miami",
+    "country": "US",
+    "lat": 25.76,
+    "lng": -80.19
+   },
+   {
+    "city": "Los Angeles",
+    "country": "US",
+    "lat": 34.05,
+    "lng": -118.24
+   },
+   {
+    "city": "Mexico City",
+    "country": "MX",
+    "lat": 19.43,
+    "lng": -99.13
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "development_planning",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish",
+   "English"
+  ],
+  "summary": "Large Spanish architecture office that also works in urban planning.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Burgos & Garrido Arquitectos",
+  "website": "https://www.burgos-garrido.com",
+  "careers_url": null,
+  "evidence_url": "https://www.burgos-garrido.com/nosotros",
+  "hq": {
+   "city": "Madrid",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Madrid",
+    "country": "ES",
+    "lat": 40.42,
+    "lng": -3.7
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "public_space",
+   "urban_design",
+   "masterplanning",
+   "regeneration_waterfront",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish",
+   "English"
+  ],
+  "summary": "Architecture, landscape and urbanism studio behind large riverfront public spaces and masterplans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Pezestudio",
+  "website": "https://pezestudio.org",
+  "careers_url": null,
+  "evidence_url": "https://pezestudio.org/sobre-nosotras/",
+  "hq": {
+   "city": "Madrid",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Madrid",
+    "country": "ES",
+    "lat": 40.42,
+    "lng": -3.7
+   },
+   {
+    "city": "Bilbao",
+    "country": "ES",
+    "lat": 43.26,
+    "lng": -2.93
+   },
+   {
+    "city": "Lima",
+    "country": "PE",
+    "lat": -12.05,
+    "lng": -77.04
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "participation",
+   "public_space",
+   "urban_design",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish",
+   "English"
+  ],
+  "summary": "Studio for ecological, participatory and inclusive architecture and urbanism, from tactical interventions to neighbourhood regeneration.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Territorio y Ciudad",
+  "website": "https://territorioyciudad.com",
+  "careers_url": null,
+  "evidence_url": "https://territorioyciudad.com/",
+  "hq": {
+   "city": "Jerez de la Frontera",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Jerez de la Frontera",
+    "country": "ES",
+    "lat": 36.69,
+    "lng": -6.14
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish"
+  ],
+  "summary": "Specialists in territorial and urban planning and integrated land management for municipalities.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "buró4",
+  "website": "https://www.buro4.es",
+  "careers_url": null,
+  "evidence_url": "https://www.buro4.es/proyectos/urbanismo/",
+  "hq": {
+   "city": "Seville",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Seville",
+    "country": "ES",
+    "lat": 37.39,
+    "lng": -5.98
+   },
+   {
+    "city": "Málaga",
+    "country": "ES",
+    "lat": 36.72,
+    "lng": -4.42
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish"
+  ],
+  "summary": "Andalusian firm for urbanism, architecture and environment, with urban planning and urbanisation projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Grupo Aranea",
+  "website": "https://www.grupoaranea.net",
+  "careers_url": null,
+  "evidence_url": "https://www.grupoaranea.net/",
+  "hq": {
+   "city": "Alicante",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Alicante",
+    "country": "ES",
+    "lat": 38.35,
+    "lng": -0.48
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "public_space",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish"
+  ],
+  "summary": "Alicante studio designing from the landscape: architecture, urbanism and Mediterranean public spaces.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Fent Estudi",
+  "website": "https://fentestudi.com",
+  "careers_url": null,
+  "evidence_url": "https://fentestudi.com/",
+  "hq": {
+   "city": "Valencia",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Valencia",
+    "country": "ES",
+    "lat": 39.47,
+    "lng": -0.38
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "participation",
+   "public_space",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "Catalan",
+   "Spanish"
+  ],
+  "summary": "Valencia cooperative combining architecture and urbanism with participatory and social innovation practice.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "El Fabricante de Espheras",
+  "website": "https://elfabricantedeespheras.com",
+  "careers_url": null,
+  "evidence_url": "https://elfabricantedeespheras.com/nuestroequipo/",
+  "hq": {
+   "city": "Valencia",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Valencia",
+    "country": "ES",
+    "lat": 39.47,
+    "lng": -0.38
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "regeneration_waterfront",
+   "heritage",
+   "public_space",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish",
+   "Catalan"
+  ],
+  "summary": "Valencia team for heritage recovery and urban regeneration, including integrated urban strategies and public squares.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "KREAN",
+  "website": "https://www.krean.com",
+  "careers_url": "https://www.krean.com/es/trabaja-krean",
+  "evidence_url": "https://www.krean.com/es/actividad/ciudad-y-territorio",
+  "hq": {
+   "city": "Mondragón",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Mondragón",
+    "country": "ES",
+    "lat": 43.06,
+    "lng": -2.49
+   },
+   {
+    "city": "Bilbao",
+    "country": "ES",
+    "lat": 43.26,
+    "lng": -2.93
+   },
+   {
+    "city": "Madrid",
+    "country": "ES",
+    "lat": 40.42,
+    "lng": -3.7
+   },
+   {
+    "city": "San Sebastián",
+    "country": "ES",
+    "lat": 43.32,
+    "lng": -1.98
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "masterplanning",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish",
+   "Basque",
+   "English"
+  ],
+  "summary": "Engineering and architecture group with a city and territory unit covering urbanism, urban design and masterplans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Urbanbat",
+  "website": "https://urbanbat.org",
+  "careers_url": null,
+  "evidence_url": "https://urbanbat.org/estudio/",
+  "hq": {
+   "city": "Bilbao",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Bilbao",
+    "country": "ES",
+    "lat": 43.26,
+    "lng": -2.93
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "participation",
+   "strategy_research",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish",
+   "Basque"
+  ],
+  "summary": "Social cooperative for collaborative urbanism, urban research and participatory architecture.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "AUIA Arquitectos Urbanistas Ingenieros Asociados",
+  "website": "https://www.auia.es",
+  "careers_url": null,
+  "evidence_url": "https://www.auia.es/arquitectos-urbanistas/",
+  "hq": {
+   "city": "Madrid",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Madrid",
+    "country": "ES",
+    "lat": 40.42,
+    "lng": -3.7
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy",
+   "development_planning",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish"
+  ],
+  "summary": "Architecture, urbanism and engineering studio active since 1969, drafting planning instruments and urban projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "aldayjover arquitectura y paisaje",
+  "website": "https://www.aldayjover.com",
+  "careers_url": null,
+  "evidence_url": "https://www.aldayjover.com/en/component/study/",
+  "hq": {
+   "city": "Barcelona",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Barcelona",
+    "country": "ES",
+    "lat": 41.39,
+    "lng": 2.17
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "public_space",
+   "climate_resilience",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish",
+   "Catalan",
+   "English"
+  ],
+  "summary": "Architecture and landscape office with urban planning strategies, river parks and flood-resilient public spaces.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Cíclica",
+  "website": "https://ciclica.eu",
+  "careers_url": null,
+  "evidence_url": "https://ciclica.eu/",
+  "hq": {
+   "city": "Barcelona",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Barcelona",
+    "country": "ES",
+    "lat": 41.39,
+    "lng": 2.17
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "strategy_research",
+   "climate_resilience",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "Catalan",
+   "Spanish"
+  ],
+  "summary": "Cooperative of architects and researchers working on territorial strategies, public space and ecological transition.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Zuloark",
+  "website": "https://zuloark.com",
+  "careers_url": null,
+  "evidence_url": "https://zuloark.com/en/",
+  "hq": {
+   "city": "Madrid",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Madrid",
+    "country": "ES",
+    "lat": 40.42,
+    "lng": -3.7
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "participation",
+   "public_space",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish",
+   "English"
+  ],
+  "summary": "Distributed open office for architecture, urbanism and culture founded in Madrid in 2001.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "estudio SIC",
+  "website": "https://estudiosic.es",
+  "careers_url": null,
+  "evidence_url": "https://estudiosic.es/",
+  "hq": {
+   "city": "Madrid",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Madrid",
+    "country": "ES",
+    "lat": 40.42,
+    "lng": -3.7
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "public_space",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish",
+   "English"
+  ],
+  "summary": "Madrid studio working at the intersection of architecture and urban design at all scales.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Cotidiana",
+  "website": "https://cotidiana.coop",
+  "careers_url": null,
+  "evidence_url": "https://cotidiana.coop/equipo/",
+  "hq": {
+   "city": "Seville",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Seville",
+    "country": "ES",
+    "lat": 37.39,
+    "lng": -5.98
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "participation",
+   "regeneration_waterfront",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish"
+  ],
+  "summary": "Cooperative for gender-aware urbanism, urban regeneration and public space.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Celobert",
+  "website": "https://celobert.coop",
+  "careers_url": null,
+  "evidence_url": "https://celobert.coop/serveis/",
+  "hq": {
+   "city": "Barcelona",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Barcelona",
+    "country": "ES",
+    "lat": 41.39,
+    "lng": 2.17
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "housing_neighbourhoods",
+   "planning_policy",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "Catalan",
+   "Spanish"
+  ],
+  "summary": "Cooperative for architecture, engineering and urbanism focused on ecological transition and the right to housing.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Promontório",
+  "website": "https://promontorio.net",
+  "careers_url": "https://promontorio.net/contacts/jobs/",
+  "evidence_url": "https://promontorio.net/practice/about/",
+  "hq": {
+   "city": "Lisbon",
+   "country": "PT"
+  },
+  "offices": [
+   {
+    "city": "Lisbon",
+    "country": "PT",
+    "lat": 38.72,
+    "lng": -9.14
+   },
+   {
+    "city": "Jeddah",
+    "country": "SA",
+    "lat": 21.49,
+    "lng": 39.19
+   },
+   {
+    "city": "Kuwait City",
+    "country": "KW",
+    "lat": 29.38,
+    "lng": 47.99
+   },
+   {
+    "city": "Doha",
+    "country": "QA",
+    "lat": 25.29,
+    "lng": 51.53
+   },
+   {
+    "city": "London",
+    "country": "GB",
+    "lat": 51.51,
+    "lng": -0.13
+   },
+   {
+    "city": "Luxembourg",
+    "country": "LU",
+    "lat": 49.61,
+    "lng": 6.13
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "new_districts",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "Portuguese",
+   "English"
+  ],
+  "summary": "Lisbon practice delivering architecture, urbanism and landscape projects, including large masterplans in Portugal and the Gulf.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "CEDRU",
+  "website": "https://cedru.com",
+  "careers_url": null,
+  "evidence_url": "https://cedru.com/quem-somos/equipa/",
+  "hq": {
+   "city": "Lisbon",
+   "country": "PT"
+  },
+  "offices": [
+   {
+    "city": "Lisbon",
+    "country": "PT",
+    "lat": 38.72,
+    "lng": -9.14
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "climate_resilience",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Portuguese",
+   "English"
+  ],
+  "summary": "Consultancy for regional and urban development studies, spatial planning, strategic planning and climate adaptation plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Quaternaire Portugal",
+  "website": "https://www.quaternaire.pt",
+  "careers_url": "https://www.quaternaire.pt/en/careers",
+  "evidence_url": "https://www.quaternaire.pt/",
+  "hq": {
+   "city": "Porto",
+   "country": "PT"
+  },
+  "offices": [
+   {
+    "city": "Porto",
+    "country": "PT",
+    "lat": 41.15,
+    "lng": -8.61
+   },
+   {
+    "city": "Lisbon",
+    "country": "PT",
+    "lat": 38.72,
+    "lng": -9.14
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Portuguese",
+   "English"
+  ],
+  "summary": "Development consultancy covering strategic planning, spatial planning and urban projects and policies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "TIS",
+  "website": "https://www.tis.pt",
+  "careers_url": "https://www.tis.pt/recrutamento/",
+  "evidence_url": "https://www.tis.pt/equipa/",
+  "hq": {
+   "city": "Lisbon",
+   "country": "PT"
+  },
+  "offices": [
+   {
+    "city": "Lisbon",
+    "country": "PT",
+    "lat": 38.72,
+    "lng": -9.14
+   },
+   {
+    "city": "Porto",
+    "country": "PT",
+    "lat": 41.15,
+    "lng": -8.61
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "mobility",
+   "planning_policy",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "Portuguese",
+   "English"
+  ],
+  "summary": "Transport and mobility consultants with urban planning expertise, producing mobility plans for Portuguese cities.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Biodesign",
+  "website": "https://www.biodesign.pt",
+  "careers_url": null,
+  "evidence_url": "https://www.biodesign.pt/equipa",
+  "hq": {
+   "city": "Lisbon",
+   "country": "PT"
+  },
+  "offices": [
+   {
+    "city": "Lisbon",
+    "country": "PT",
+    "lat": 38.72,
+    "lng": -9.14
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "landscape_urbanism",
+   "planning_policy",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "Portuguese"
+  ],
+  "summary": "Environment and landscape consultancy working on spatial planning instruments and landscape plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Focus Group",
+  "website": "https://focusgroup.eu",
+  "careers_url": "https://focusgroup.eu/recrutamento/",
+  "evidence_url": "https://focusgroup.eu/quem-somos/equipa/",
+  "hq": {
+   "city": "Lisbon",
+   "country": "PT"
+  },
+  "offices": [
+   {
+    "city": "Lisbon",
+    "country": "PT",
+    "lat": 38.72,
+    "lng": -9.14
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "urban_design",
+   "landscape_urbanism",
+   "mobility",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "Portuguese",
+   "English"
+  ],
+  "summary": "Lisbon design and consulting firm with services in architecture, landscape architecture, urbanism and soft mobility.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "CPU Urbanistas e Arquitectos",
+  "website": "https://www.cpu.pt",
+  "careers_url": null,
+  "evidence_url": "https://www.cpu.pt/pt/",
+  "hq": {
+   "city": "Lisbon",
+   "country": "PT"
+  },
+  "offices": [
+   {
+    "city": "Lisbon",
+    "country": "PT",
+    "lat": 38.72,
+    "lng": -9.14
+   },
+   {
+    "city": "Porto",
+    "country": "PT",
+    "lat": 41.15,
+    "lng": -8.61
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "development_planning",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "Portuguese",
+   "English"
+  ],
+  "summary": "Consulting group for architecture, urban planning, property valuation and project management.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "ateliermob",
+  "website": "https://www.ateliermob.com",
+  "careers_url": null,
+  "evidence_url": "https://www.ateliermob.com/sobre/",
+  "hq": {
+   "city": "Lisbon",
+   "country": "PT"
+  },
+  "offices": [
+   {
+    "city": "Lisbon",
+    "country": "PT",
+    "lat": 38.72,
+    "lng": -9.14
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "participation",
+   "urban_design",
+   "housing_neighbourhoods",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "Portuguese",
+   "English"
+  ],
+  "summary": "Multidisciplinary platform for architecture, city and territory, working with communities on urbanism and housing.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Terraforma",
+  "website": "https://www.terraforma.pt",
+  "careers_url": null,
+  "evidence_url": "https://terraforma.pt/category/planeamento-municipal-e-urbanismo/",
+  "hq": {
+   "city": "Lisbon",
+   "country": "PT"
+  },
+  "offices": [
+   {
+    "city": "Lisbon",
+    "country": "PT",
+    "lat": 38.72,
+    "lng": -9.14
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "Portuguese"
+  ],
+  "summary": "Company for urbanism, municipal planning and spatial planning instruments in Portugal.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Território XXI",
+  "website": "https://territorioxxi.pt",
+  "careers_url": null,
+  "evidence_url": "https://territorioxxi.pt/equipa/",
+  "hq": {
+   "city": "Porto",
+   "country": "PT"
+  },
+  "offices": [
+   {
+    "city": "Porto",
+    "country": "PT",
+    "lat": 41.15,
+    "lng": -8.61
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "landscape_urbanism",
+   "heritage"
+  ],
+  "size": null,
+  "languages": [
+   "Portuguese"
+  ],
+  "summary": "Consultancy for spatial planning, nature conservation, landscape and heritage plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "GeoAtributo",
+  "website": "https://geoatributo.com",
+  "careers_url": null,
+  "evidence_url": "https://geoatributo.com/servicos/",
+  "hq": {
+   "city": "Braga",
+   "country": "PT"
+  },
+  "offices": [
+   {
+    "city": "Braga",
+    "country": "PT",
+    "lat": 41.55,
+    "lng": -8.42
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "landscape_urbanism",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "Portuguese"
+  ],
+  "summary": "Braga consultancy for spatial planning, urbanism, landscape management and risk mapping for municipalities.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "OODA",
+  "website": "https://www.ooda.eu",
+  "careers_url": null,
+  "evidence_url": "https://www.ooda.eu/",
+  "hq": {
+   "city": "Porto",
+   "country": "PT"
+  },
+  "offices": [
+   {
+    "city": "Porto",
+    "country": "PT",
+    "lat": 41.15,
+    "lng": -8.61
+   },
+   {
+    "city": "Lisbon",
+    "country": "PT",
+    "lat": 38.72,
+    "lng": -9.14
+   },
+   {
+    "city": "Tirana",
+    "country": "AL",
+    "lat": 41.33,
+    "lng": 19.82
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "Portuguese",
+   "English"
+  ],
+  "summary": "Porto architecture office designing mixed-use projects and masterplans in Portugal and Albania.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "doxiadis+",
+  "website": "https://doxiadisplus.com",
+  "careers_url": null,
+  "evidence_url": "https://doxiadisplus.com/practice/",
+  "hq": {
+   "city": "Athens",
+   "country": "GR"
+  },
+  "offices": [
+   {
+    "city": "Athens",
+    "country": "GR",
+    "lat": 37.98,
+    "lng": 23.73
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "masterplanning",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "Greek",
+   "English"
+  ],
+  "summary": "Athens practice for landscape architecture and architecture, with master-planning of resorts and environmental policy work.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Samaras & Associates",
+  "website": "https://www.samaras-co.gr",
+  "careers_url": null,
+  "evidence_url": "https://www.samaras-co.gr/",
+  "hq": {
+   "city": "Thessaloniki",
+   "country": "GR"
+  },
+  "offices": [
+   {
+    "city": "Thessaloniki",
+    "country": "GR",
+    "lat": 40.64,
+    "lng": 22.94
+   },
+   {
+    "city": "Athens",
+    "country": "GR",
+    "lat": 37.98,
+    "lng": 23.73
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "mobility",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Greek",
+   "English"
+  ],
+  "summary": "Consulting engineers covering urban planning, spatial planning and transport studies in Greece.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Potiropoulos+Partners",
+  "website": "https://www.potiropoulos.gr",
+  "careers_url": null,
+  "evidence_url": "https://www.potiropoulos.gr/about/",
+  "hq": {
+   "city": "Athens",
+   "country": "GR"
+  },
+  "offices": [
+   {
+    "city": "Athens",
+    "country": "GR",
+    "lat": 37.98,
+    "lng": 23.73
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "Greek",
+   "English"
+  ],
+  "summary": "Athens practice offering architecture, interior design and masterplanning services.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Commonspace",
+  "website": "https://www.commonspace.gr",
+  "careers_url": null,
+  "evidence_url": "https://www.commonspace.gr/about",
+  "hq": {
+   "city": "Athens",
+   "country": "GR"
+  },
+  "offices": [
+   {
+    "city": "Athens",
+    "country": "GR",
+    "lat": 37.98,
+    "lng": 23.73
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "participation",
+   "urban_design",
+   "strategy_research",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "Greek",
+   "English"
+  ],
+  "summary": "Cooperative interdisciplinary team for participatory planning, spatial strategies and urban and environmental design.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "ROIKOS Consulting Engineers",
+  "website": "https://www.roikos.gr",
+  "careers_url": "https://www.roikos.gr/people/career-opportunities/",
+  "evidence_url": "https://www.roikos.gr/activities/business-areas/planning/",
+  "hq": {
+   "city": "Athens",
+   "country": "GR"
+  },
+  "offices": [
+   {
+    "city": "Athens",
+    "country": "GR",
+    "lat": 37.98,
+    "lng": 23.73
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "masterplanning",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Greek",
+   "English"
+  ],
+  "summary": "Consulting engineers with a spatial and urban planning unit producing local plans and master plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Geochoros",
+  "website": "https://www.geochoros.gr",
+  "careers_url": null,
+  "evidence_url": "https://www.geochoros.gr/",
+  "hq": {
+   "city": "Thessaloniki",
+   "country": "GR"
+  },
+  "offices": [
+   {
+    "city": "Thessaloniki",
+    "country": "GR",
+    "lat": 40.64,
+    "lng": 22.94
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Greek"
+  ],
+  "summary": "Thessaloniki consultancy for spatial planning, urban planning studies and surveying.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Place Identity Clusters",
+  "website": "https://placeidentity.gr",
+  "careers_url": null,
+  "evidence_url": "https://placeidentity.gr/imaginethecity/",
+  "hq": {
+   "city": "Athens",
+   "country": "GR"
+  },
+  "offices": [
+   {
+    "city": "Athens",
+    "country": "GR",
+    "lat": 37.98,
+    "lng": 23.73
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "participation",
+   "regeneration_waterfront",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "Greek",
+   "English"
+  ],
+  "summary": "Athens non-profit running participatory urban regeneration programmes such as Imagine the City.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "BudCud",
+  "website": "https://budcud.org",
+  "careers_url": null,
+  "evidence_url": "https://budcud.org/",
+  "hq": {
+   "city": "Kraków",
+   "country": "PL"
+  },
+  "offices": [
+   {
+    "city": "Kraków",
+    "country": "PL",
+    "lat": 50.06,
+    "lng": 19.94
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "public_space",
+   "strategy_research",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "Polish",
+   "English"
+  ],
+  "summary": "Kraków practice working on architecture, public space, strategies and urbanism.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Biuro Rozwoju Gdańska",
+  "website": "https://www.brg.gda.pl",
+  "careers_url": "https://www.brg.gda.pl/praca-w-brg-i-wyniki-naborow",
+  "evidence_url": "https://www.brg.gda.pl/",
+  "hq": {
+   "city": "Gdańsk",
+   "country": "PL"
+  },
+  "offices": [
+   {
+    "city": "Gdańsk",
+    "country": "PL",
+    "lat": 54.35,
+    "lng": 18.65
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "Polish"
+  ],
+  "summary": "Gdańsk's municipal development office preparing local spatial plans and urban studies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Miejska Pracownia Urbanistyczna w Poznaniu",
+  "website": "https://www.mpu.pl",
+  "careers_url": null,
+  "evidence_url": "https://www.mpu.pl/",
+  "hq": {
+   "city": "Poznań",
+   "country": "PL"
+  },
+  "offices": [
+   {
+    "city": "Poznań",
+    "country": "PL",
+    "lat": 52.41,
+    "lng": 16.93
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Polish"
+  ],
+  "summary": "Poznań's municipal urban planning studio drafting the city's spatial development plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Miejska Pracownia Urbanistyczna w Łodzi",
+  "website": "https://mpu.lodz.pl",
+  "careers_url": "https://mpu.lodz.pl/komunikaty/praca/",
+  "evidence_url": "https://mpu.lodz.pl/o-nas/",
+  "hq": {
+   "city": "Łódź",
+   "country": "PL"
+  },
+  "offices": [
+   {
+    "city": "Łódź",
+    "country": "PL",
+    "lat": 51.76,
+    "lng": 19.46
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "development_planning",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "Polish"
+  ],
+  "summary": "Łódź's municipal urban planning studio responsible for the city's spatial study and local plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "WWAA",
+  "website": "https://wwaa.pl",
+  "careers_url": null,
+  "evidence_url": "https://wwaa.pl/home-page-eng/",
+  "hq": {
+   "city": "Warsaw",
+   "country": "PL"
+  },
+  "offices": [
+   {
+    "city": "Warsaw",
+    "country": "PL",
+    "lat": 52.23,
+    "lng": 21.01
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "Polish",
+   "English"
+  ],
+  "summary": "Warsaw practice in architecture, urbanism and design with masterplan and public space work.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Instytut Rozwoju Terytorialnego",
+  "website": "https://www.irt.wroc.pl",
+  "careers_url": null,
+  "evidence_url": "https://www.irt.wroc.pl/",
+  "hq": {
+   "city": "Wrocław",
+   "country": "PL"
+  },
+  "offices": [
+   {
+    "city": "Wrocław",
+    "country": "PL",
+    "lat": 51.11,
+    "lng": 17.03
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "Polish"
+  ],
+  "summary": "Regional institute preparing the spatial development plan and territorial studies for Lower Silesia.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Pomorskie Biuro Planowania Regionalnego",
+  "website": "https://pbpr.pomorskie.pl",
+  "careers_url": null,
+  "evidence_url": "https://pbpr.pomorskie.pl/biuro/",
+  "hq": {
+   "city": "Gdańsk",
+   "country": "PL"
+  },
+  "offices": [
+   {
+    "city": "Gdańsk",
+    "country": "PL",
+    "lat": 54.35,
+    "lng": 18.65
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "Polish"
+  ],
+  "summary": "Regional planning office preparing the spatial development plan of Pomerania and metropolitan studies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Jakub Cigler Architekti",
+  "website": "https://jakubcigler.archi",
+  "careers_url": "http://jakubcigler.archi/en/careers/",
+  "evidence_url": "https://jakubcigler.archi/en/",
+  "hq": {
+   "city": "Prague",
+   "country": "CZ"
+  },
+  "offices": [
+   {
+    "city": "Prague",
+    "country": "CZ",
+    "lat": 50.08,
+    "lng": 14.44
+   },
+   {
+    "city": "Brno",
+    "country": "CZ",
+    "lat": 49.2,
+    "lng": 16.61
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "public_space",
+   "masterplanning",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "Czech",
+   "English"
+  ],
+  "summary": "Prague office for architecture, urbanism and public space, including the redesign of Wenceslas Square.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "CHYBIK + KRISTOF",
+  "website": "https://www.chybik-kristof.com",
+  "careers_url": null,
+  "evidence_url": "https://www.chybik-kristof.com/",
+  "hq": {
+   "city": "Brno",
+   "country": "CZ"
+  },
+  "offices": [
+   {
+    "city": "Brno",
+    "country": "CZ",
+    "lat": 49.2,
+    "lng": 16.61
+   },
+   {
+    "city": "Prague",
+    "country": "CZ",
+    "lat": 50.08,
+    "lng": 14.44
+   },
+   {
+    "city": "Bratislava",
+    "country": "SK",
+    "lat": 48.15,
+    "lng": 17.11
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "public_space",
+   "housing_neighbourhoods"
+  ],
+  "size": "51-200",
+  "languages": [
+   "Czech",
+   "English",
+   "Slovak"
+  ],
+  "summary": "Architecture and urban design practice with studios in Brno, Prague and Bratislava.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Kancelář architekta města Brna (KAM)",
+  "website": "https://kambrno.cz",
+  "careers_url": "https://kambrno.cz/kariera/",
+  "evidence_url": "https://kambrno.cz/uzemni-planovani/",
+  "hq": {
+   "city": "Brno",
+   "country": "CZ"
+  },
+  "offices": [
+   {
+    "city": "Brno",
+    "country": "CZ",
+    "lat": 49.2,
+    "lng": 16.61
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "public_space",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "Czech"
+  ],
+  "summary": "Brno's city architect office working on the land-use plan, urban studies, competitions and public space.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Pelčák a partner architekti",
+  "website": "https://www.pelcak.cz",
+  "careers_url": "https://www.pelcak.cz/jobs/",
+  "evidence_url": "https://www.pelcak.cz/kategorie/urbanismus-verejne-prostory/",
+  "hq": {
+   "city": "Brno",
+   "country": "CZ"
+  },
+  "offices": [
+   {
+    "city": "Brno",
+    "country": "CZ",
+    "lat": 49.2,
+    "lng": 16.61
+   },
+   {
+    "city": "Prague",
+    "country": "CZ",
+    "lat": 50.08,
+    "lng": 14.44
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "public_space",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "Czech"
+  ],
+  "summary": "Brno architects with a portfolio category for urbanism and public spaces.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Urbanistické středisko Brno",
+  "website": "https://www.usbrno.cz",
+  "careers_url": null,
+  "evidence_url": "https://www.usbrno.cz/",
+  "hq": {
+   "city": "Brno",
+   "country": "CZ"
+  },
+  "offices": [
+   {
+    "city": "Brno",
+    "country": "CZ",
+    "lat": 49.2,
+    "lng": 16.61
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Czech"
+  ],
+  "summary": "Brno company for urbanism and spatial planning, drafting municipal land-use plans and regulatory plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "M2AU",
+  "website": "https://m2au.cz",
+  "careers_url": null,
+  "evidence_url": "https://m2au.cz/",
+  "hq": {
+   "city": "Brno",
+   "country": "CZ"
+  },
+  "offices": [
+   {
+    "city": "Brno",
+    "country": "CZ",
+    "lat": 49.2,
+    "lng": 16.61
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "Czech"
+  ],
+  "summary": "Brno studio for architecture and urbanism producing architectural and territorial studies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "ONplan lab",
+  "website": "https://www.onplanlab.com",
+  "careers_url": null,
+  "evidence_url": "https://www.onplanlab.com/",
+  "hq": {
+   "city": "Prague",
+   "country": "CZ"
+  },
+  "offices": [
+   {
+    "city": "Prague",
+    "country": "CZ",
+    "lat": 50.08,
+    "lng": 14.44
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "strategy_research",
+   "participation",
+   "development_planning",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "Czech",
+   "English"
+  ],
+  "summary": "Prague consultancy for urban planning processes, organising urban design competitions and development strategies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "4ct",
+  "website": "https://4ct.eu",
+  "careers_url": null,
+  "evidence_url": "https://4ct.eu/onas",
+  "hq": {
+   "city": "Prague",
+   "country": "CZ"
+  },
+  "offices": [
+   {
+    "city": "Prague",
+    "country": "CZ",
+    "lat": 50.08,
+    "lng": 14.44
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "development_planning",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "Czech",
+   "English"
+  ],
+  "summary": "Prague platform for urban development, land-use plans, urban studies and competition organisation.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "MAPPA Ostrava",
+  "website": "https://www.mappaostrava.cz",
+  "careers_url": "https://www.mappaostrava.cz/kariera/",
+  "evidence_url": "https://www.mappaostrava.cz/rozcestnik/urbanismus/",
+  "hq": {
+   "city": "Ostrava",
+   "country": "CZ"
+  },
+  "offices": [
+   {
+    "city": "Ostrava",
+    "country": "CZ",
+    "lat": 49.83,
+    "lng": 18.28
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "urban_design",
+   "public_space",
+   "planning_policy",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "Czech"
+  ],
+  "summary": "Ostrava's municipal studio for spatial planning and architecture, covering urbanism, public spaces and city data.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "re:architekti",
+  "website": "https://rearchitekti.cz",
+  "careers_url": null,
+  "evidence_url": "https://rearchitekti.cz/studio/",
+  "hq": {
+   "city": "Prague",
+   "country": "CZ"
+  },
+  "offices": [
+   {
+    "city": "Prague",
+    "country": "CZ",
+    "lat": 50.08,
+    "lng": 14.44
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "Czech",
+   "English"
+  ],
+  "summary": "Prague studio working across the full range of architectural and urban design practice, including regulatory plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Aulík Fišer Zalabák architekti",
+  "website": "https://www.afarch.cz",
+  "careers_url": null,
+  "evidence_url": "https://www.afarch.cz/o-nas/",
+  "hq": {
+   "city": "Prague",
+   "country": "CZ"
+  },
+  "offices": [
+   {
+    "city": "Prague",
+    "country": "CZ",
+    "lat": 50.08,
+    "lng": 14.44
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "Czech"
+  ],
+  "summary": "Prague office long engaged in urbanism and office buildings, designing urban structures for large development areas.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "CONSEQUENCE FORMA",
+  "website": "https://consequence.cz",
+  "careers_url": null,
+  "evidence_url": "https://consequence.cz/",
+  "hq": {
+   "city": "Brno",
+   "country": "CZ"
+  },
+  "offices": [
+   {
+    "city": "Brno",
+    "country": "CZ",
+    "lat": 49.2,
+    "lng": 16.61
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "public_space",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "Czech",
+   "English"
+  ],
+  "summary": "Brno practice for architecture and urbanism designing parks, squares, housing and city projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "ARCHUM architekti",
+  "website": "https://www.archum.cz",
+  "careers_url": null,
+  "evidence_url": "https://www.archum.cz/",
+  "hq": {
+   "city": "Prague",
+   "country": "CZ"
+  },
+  "offices": [
+   {
+    "city": "Prague",
+    "country": "CZ",
+    "lat": 50.08,
+    "lng": 14.44
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "public_space",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "Czech"
+  ],
+  "summary": "Prague architects with many urbanism and public space projects for city districts.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "LOXIA",
+  "website": "https://www.loxia.cz",
+  "careers_url": "https://www.loxia.cz/kariera",
+  "evidence_url": "https://www.loxia.cz/sluzby",
+  "hq": {
+   "city": "Prague",
+   "country": "CZ"
+  },
+  "offices": [
+   {
+    "city": "Prague",
+    "country": "CZ",
+    "lat": 50.08,
+    "lng": 14.44
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "Czech",
+   "English"
+  ],
+  "summary": "Architecture and engineering office offering urbanism as a service alongside residential and commercial design.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Compass architekti",
+  "website": "https://www.compass.sk",
+  "careers_url": null,
+  "evidence_url": "https://www.compass.sk/",
+  "hq": {
+   "city": "Bratislava",
+   "country": "SK"
+  },
+  "offices": [
+   {
+    "city": "Bratislava",
+    "country": "SK",
+    "lat": 48.15,
+    "lng": 17.11
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "Slovak",
+   "English"
+  ],
+  "summary": "Bratislava studio with architecture and urbanism divisions, designing masterplans for new city districts.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Sadovsky & Architects",
+  "website": "https://www.sadovskyarchitects.sk",
+  "careers_url": null,
+  "evidence_url": "https://www.sadovskyarchitects.sk/work/mlynskenivymasterplan",
+  "hq": {
+   "city": "Bratislava",
+   "country": "SK"
+  },
+  "offices": [
+   {
+    "city": "Bratislava",
+    "country": "SK",
+    "lat": 48.15,
+    "lng": 17.11
+   },
+   {
+    "city": "Košice",
+    "country": "SK",
+    "lat": 48.72,
+    "lng": 21.26
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "Slovak",
+   "English"
+  ],
+  "summary": "Bratislava architects with urban work such as the Mlynské Nivy masterplan and public space interventions.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Architekti Šebo Lichý",
+  "website": "https://sebolichy.sk",
+  "careers_url": "https://sebolichy.sk/kariera/",
+  "evidence_url": "https://sebolichy.sk/",
+  "hq": {
+   "city": "Bratislava",
+   "country": "SK"
+  },
+  "offices": [
+   {
+    "city": "Bratislava",
+    "country": "SK",
+    "lat": 48.15,
+    "lng": 17.11
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "public_space",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "Slovak"
+  ],
+  "summary": "Bratislava office for architecture, urbanism and public spaces, designing housing and urban schemes.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "gutgut",
+  "website": "https://www.gutgut.sk",
+  "careers_url": null,
+  "evidence_url": "https://www.gutgut.sk/filter/urbanism",
+  "hq": {
+   "city": "Bratislava",
+   "country": "SK"
+  },
+  "offices": [
+   {
+    "city": "Bratislava",
+    "country": "SK",
+    "lat": 48.15,
+    "lng": 17.11
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "housing_neighbourhoods",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "Slovak",
+   "English"
+  ],
+  "summary": "Bratislava studio with a body of urbanism projects and competitions for mixed-use districts.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Marko & Placemakers",
+  "website": "https://www.markoandplacemakers.com",
+  "careers_url": null,
+  "evidence_url": "https://www.markoandplacemakers.com/about",
+  "hq": {
+   "city": "London",
+   "country": "GB"
+  },
+  "offices": [
+   {
+    "city": "London",
+    "country": "GB",
+    "lat": 51.51,
+    "lng": -0.13
+   },
+   {
+    "city": "Bratislava",
+    "country": "SK",
+    "lat": 48.15,
+    "lng": 17.11
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "public_space",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Slovak"
+  ],
+  "summary": "Placemaking and green urbanism consultancy doing masterplans, urban design and public space in the UK and Slovakia.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Superatelier",
+  "website": "https://superatelier.sk",
+  "careers_url": null,
+  "evidence_url": "https://superatelier.sk/superstudio",
+  "hq": {
+   "city": "Bratislava",
+   "country": "SK"
+  },
+  "offices": [
+   {
+    "city": "Bratislava",
+    "country": "SK",
+    "lat": 48.15,
+    "lng": 17.11
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "housing_neighbourhoods",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "Slovak",
+   "English"
+  ],
+  "summary": "Bratislava studio working from urban masterplans and residential districts to public spaces.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Atrium Architekti",
+  "website": "https://www.atriumstudio.sk",
+  "careers_url": null,
+  "evidence_url": "https://www.atriumstudio.sk/en/about-us",
+  "hq": {
+   "city": "Košice",
+   "country": "SK"
+  },
+  "offices": [
+   {
+    "city": "Košice",
+    "country": "SK",
+    "lat": 48.72,
+    "lng": 21.26
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "planning_policy",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "Slovak",
+   "English"
+  ],
+  "summary": "Košice studio integrating architecture, urbanism and design, with urban planning and public space projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Útvar hlavného architekta mesta Košice",
+  "website": "https://uhakosice.sk",
+  "careers_url": null,
+  "evidence_url": "https://uhakosice.sk/",
+  "hq": {
+   "city": "Košice",
+   "country": "SK"
+  },
+  "offices": [
+   {
+    "city": "Košice",
+    "country": "SK",
+    "lat": 48.72,
+    "lng": 21.26
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "Slovak"
+  ],
+  "summary": "Košice's chief architect office responsible for the city land-use plan, urbanism and infrastructure concepts.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Pantograph",
+  "website": "https://www.pantograph.sk",
+  "careers_url": null,
+  "evidence_url": "https://www.pantograph.sk/",
+  "hq": {
+   "city": "Bratislava",
+   "country": "SK"
+  },
+  "offices": [
+   {
+    "city": "Bratislava",
+    "country": "SK",
+    "lat": 48.15,
+    "lng": 17.11
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "Slovak"
+  ],
+  "summary": "Bratislava collective working in architecture and urbanism.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Urbanitas",
+  "website": "https://www.urbanitas.hu",
+  "careers_url": null,
+  "evidence_url": "https://www.urbanitas.hu/rolunk",
+  "hq": {
+   "city": "Budapest",
+   "country": "HU"
+  },
+  "offices": [
+   {
+    "city": "Budapest",
+    "country": "HU",
+    "lat": 47.5,
+    "lng": 19.04
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Hungarian"
+  ],
+  "summary": "Budapest design and consulting firm doing settlement planning and regulatory plans since 1990.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Völgyzugoly Műhely",
+  "website": "https://www.volgyzugolymuhely.hu",
+  "careers_url": null,
+  "evidence_url": "https://www.volgyzugolymuhely.hu/",
+  "hq": {
+   "city": "Budapest",
+   "country": "HU"
+  },
+  "offices": [
+   {
+    "city": "Budapest",
+    "country": "HU",
+    "lat": 47.5,
+    "lng": 19.04
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "participation",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Hungarian"
+  ],
+  "summary": "Budapest workshop for settlement planning, development plans and community planning.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Urban-Lis Stúdió",
+  "website": "https://www.urbanlis.hu",
+  "careers_url": null,
+  "evidence_url": "https://www.urbanlis.hu/",
+  "hq": {
+   "city": "Budapest",
+   "country": "HU"
+  },
+  "offices": [
+   {
+    "city": "Budapest",
+    "country": "HU",
+    "lat": 47.5,
+    "lng": 19.04
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Hungarian"
+  ],
+  "summary": "Budapest studio drafting settlement regulatory plans and urban development concepts for municipalities.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "PESTTERV",
+  "website": "https://pestterv.hu",
+  "careers_url": null,
+  "evidence_url": "https://pestterv.hu/",
+  "hq": {
+   "city": "Budapest",
+   "country": "HU"
+  },
+  "offices": [
+   {
+    "city": "Budapest",
+    "country": "HU",
+    "lat": 47.5,
+    "lng": 19.04
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Hungarian"
+  ],
+  "summary": "Planning firm producing regional plans, settlement development concepts and integrated urban strategies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "TSPC Group",
+  "website": "https://tspcgroup.com",
+  "careers_url": "https://tspcgroup.com/career/",
+  "evidence_url": "https://tspcgroup.com/",
+  "hq": {
+   "city": "Budapest",
+   "country": "HU"
+  },
+  "offices": [
+   {
+    "city": "Budapest",
+    "country": "HU",
+    "lat": 47.5,
+    "lng": 19.04
+   },
+   {
+    "city": "Győr",
+    "country": "HU",
+    "lat": 47.69,
+    "lng": 17.63
+   },
+   {
+    "city": "Zagreb",
+    "country": "HR",
+    "lat": 45.81,
+    "lng": 15.98
+   },
+   {
+    "city": "Munich",
+    "country": "DE",
+    "lat": 48.14,
+    "lng": 11.58
+   },
+   {
+    "city": "Hong Kong",
+    "country": "HK",
+    "lat": 22.32,
+    "lng": 114.17
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "urban_design",
+   "planning_policy",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "Hungarian",
+   "English"
+  ],
+  "summary": "Design and engineering group whose services include urban design and city planning.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Városkutatás Kft. (Metropolitan Research Institute)",
+  "website": "https://mri.hu",
+  "careers_url": null,
+  "evidence_url": "https://mri.hu/bemutatkozas/rolunk/",
+  "hq": {
+   "city": "Budapest",
+   "country": "HU"
+  },
+  "offices": [
+   {
+    "city": "Budapest",
+    "country": "HU",
+    "lat": 47.5,
+    "lng": 19.04
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "strategy_research",
+   "housing_neighbourhoods",
+   "planning_policy",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "Hungarian",
+   "English"
+  ],
+  "summary": "Budapest research and policy institute on urban development, housing and urban regeneration.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "KÉK Kortárs Építészeti Központ",
+  "website": "https://www.kek.org.hu",
+  "careers_url": "https://www.kek.org.hu/karrier",
+  "evidence_url": "https://www.kek.org.hu/",
+  "hq": {
+   "city": "Budapest",
+   "country": "HU"
+  },
+  "offices": [
+   {
+    "city": "Budapest",
+    "country": "HU",
+    "lat": 47.5,
+    "lng": 19.04
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "participation",
+   "strategy_research",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "Hungarian",
+   "English"
+  ],
+  "summary": "Independent centre fostering public dialogue and projects on architecture, urbanism and the built environment.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Synergetics",
+  "website": "https://www.synergetics.ro",
+  "careers_url": null,
+  "evidence_url": "https://www.synergetics.ro/",
+  "hq": {
+   "city": "Bucharest",
+   "country": "RO"
+  },
+  "offices": [
+   {
+    "city": "Bucharest",
+    "country": "RO",
+    "lat": 44.43,
+    "lng": 26.1
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Romanian"
+  ],
+  "summary": "Bucharest company for urbanism, territorial consulting and digital planning tools.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "URBASOFIA",
+  "website": "https://urbasofia.eu",
+  "careers_url": null,
+  "evidence_url": "https://urbasofia.eu/",
+  "hq": {
+   "city": "Bucharest",
+   "country": "RO"
+  },
+  "offices": [
+   {
+    "city": "Bucharest",
+    "country": "RO",
+    "lat": 44.43,
+    "lng": 26.1
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "strategy_research",
+   "planning_policy",
+   "urban_design",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "Romanian",
+   "English"
+  ],
+  "summary": "Company for urban research, strategic planning and design working with cities and European projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "DICO și ȚIGĂNAȘ",
+  "website": "https://dicositiganas.ro",
+  "careers_url": null,
+  "evidence_url": "https://dicositiganas.ro/program/master-planning/",
+  "hq": {
+   "city": "Cluj-Napoca",
+   "country": "RO"
+  },
+  "offices": [
+   {
+    "city": "Cluj-Napoca",
+    "country": "RO",
+    "lat": 46.77,
+    "lng": 23.6
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "masterplanning",
+   "housing_neighbourhoods",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "Romanian",
+   "English"
+  ],
+  "summary": "Cluj design office for architecture and engineering with a master planning portfolio.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "URBAN-INCERC",
+  "website": "https://incd.ro",
+  "careers_url": null,
+  "evidence_url": "https://incd.ro/",
+  "hq": {
+   "city": "Bucharest",
+   "country": "RO"
+  },
+  "offices": [
+   {
+    "city": "Bucharest",
+    "country": "RO",
+    "lat": 44.43,
+    "lng": 26.1
+   },
+   {
+    "city": "Cluj-Napoca",
+    "country": "RO",
+    "lat": 46.77,
+    "lng": 23.6
+   },
+   {
+    "city": "Timișoara",
+    "country": "RO",
+    "lat": 45.75,
+    "lng": 21.23
+   },
+   {
+    "city": "Iași",
+    "country": "RO",
+    "lat": 47.16,
+    "lng": 27.59
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "Romanian"
+  ],
+  "summary": "National research institute for construction, urbanism and sustainable territorial development.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Vitamin Architects",
+  "website": "https://vitamina.ro",
+  "careers_url": null,
+  "evidence_url": "https://vitamina.ro/en/office/mission/",
+  "hq": {
+   "city": "Timișoara",
+   "country": "RO"
+  },
+  "offices": [
+   {
+    "city": "Timișoara",
+    "country": "RO",
+    "lat": 45.75,
+    "lng": 21.23
+   },
+   {
+    "city": "Brașov",
+    "country": "RO",
+    "lat": 45.66,
+    "lng": 25.61
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "planning_policy",
+   "participation",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "Romanian",
+   "English"
+  ],
+  "summary": "Timișoara office offering architecture, urban design and planning, and moderated participatory design.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "ADN Birou de Arhitectură",
+  "website": "https://adnba.ro",
+  "careers_url": null,
+  "evidence_url": "https://adnba.ro/",
+  "hq": {
+   "city": "Bucharest",
+   "country": "RO"
+  },
+  "offices": [
+   {
+    "city": "Bucharest",
+    "country": "RO",
+    "lat": 44.43,
+    "lng": 26.1
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "housing_neighbourhoods",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "Romanian",
+   "English"
+  ],
+  "summary": "Bucharest architects whose housing work extends to masterplans for large residential sites.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Subcontrol",
+  "website": "https://subcontrol.ro",
+  "careers_url": null,
+  "evidence_url": "https://subcontrol.ro/en/4020-2/",
+  "hq": {
+   "city": "Timișoara",
+   "country": "RO"
+  },
+  "offices": [
+   {
+    "city": "Timișoara",
+    "country": "RO",
+    "lat": 45.75,
+    "lng": 21.23
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Romanian",
+   "English"
+  ],
+  "summary": "Timișoara office specialised in general planning, architecture and urban planning.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "agorapolis",
+  "website": "https://agorapolis.ro",
+  "careers_url": null,
+  "evidence_url": "https://agorapolis.ro/",
+  "hq": {
+   "city": "Bucharest",
+   "country": "RO"
+  },
+  "offices": [
+   {
+    "city": "Bucharest",
+    "country": "RO",
+    "lat": 44.43,
+    "lng": 26.1
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "planning_policy",
+   "climate_resilience",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "Romanian",
+   "English"
+  ],
+  "summary": "Bucharest studio for resilient urban design and urban planning, including zonal plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Sofiaplan",
+  "website": "https://sofiaplan.bg",
+  "careers_url": null,
+  "evidence_url": "https://sofiaplan.bg/",
+  "hq": {
+   "city": "Sofia",
+   "country": "BG"
+  },
+  "offices": [
+   {
+    "city": "Sofia",
+    "country": "BG",
+    "lat": 42.7,
+    "lng": 23.32
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "Bulgarian"
+  ],
+  "summary": "Municipal enterprise responsible for the spatial and strategic planning of Sofia Municipality.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "National Centre for Regional Development (NCRD)",
+  "website": "https://ncrdhp.bg",
+  "careers_url": null,
+  "evidence_url": "https://ncrdhp.bg/",
+  "hq": {
+   "city": "Sofia",
+   "country": "BG"
+  },
+  "offices": [
+   {
+    "city": "Sofia",
+    "country": "BG",
+    "lat": 42.7,
+    "lng": 23.32
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "Bulgarian"
+  ],
+  "summary": "State consulting and design centre for territorial development under Bulgaria's regional development ministry.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Urbanistica",
+  "website": "https://www.urbanistica.hr",
+  "careers_url": null,
+  "evidence_url": "https://www.urbanistica.hr/",
+  "hq": {
+   "city": "Zagreb",
+   "country": "HR"
+  },
+  "offices": [
+   {
+    "city": "Zagreb",
+    "country": "HR",
+    "lat": 45.81,
+    "lng": 15.98
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Croatian"
+  ],
+  "summary": "Zagreb company of spatial planning specialists preparing spatial and urban development plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "APE",
+  "website": "https://ape.hr",
+  "careers_url": null,
+  "evidence_url": "https://ape.hr/usluge/",
+  "hq": {
+   "city": "Zagreb",
+   "country": "HR"
+  },
+  "offices": [
+   {
+    "city": "Zagreb",
+    "country": "HR",
+    "lat": 45.81,
+    "lng": 15.98
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Croatian"
+  ],
+  "summary": "Zagreb firm for architectural design plus spatial and urban planning.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Urbing",
+  "website": "https://www.urbing.hr",
+  "careers_url": null,
+  "evidence_url": "https://grknezic.wixsite.com/urbing/meet-the-team",
+  "hq": {
+   "city": "Zagreb",
+   "country": "HR"
+  },
+  "offices": [
+   {
+    "city": "Zagreb",
+    "country": "HR",
+    "lat": 45.81,
+    "lng": 15.98
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Croatian"
+  ],
+  "summary": "Zagreb office employing specialists in architecture and urbanism, landscape and transport for spatial plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "STUDIO UP",
+  "website": "https://www.studioup.hr",
+  "careers_url": null,
+  "evidence_url": "https://www.studioup.hr/",
+  "hq": {
+   "city": "Zagreb",
+   "country": "HR"
+  },
+  "offices": [
+   {
+    "city": "Zagreb",
+    "country": "HR",
+    "lat": 45.81,
+    "lng": 15.98
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "Croatian",
+   "English"
+  ],
+  "summary": "Zagreb studio concerned with contemporary architecture and urbanism.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Zavod za prostorno uređenje Grada Zagreba",
+  "website": "https://www.zzpugz.hr",
+  "careers_url": null,
+  "evidence_url": "https://www.zzpugz.hr/",
+  "hq": {
+   "city": "Zagreb",
+   "country": "HR"
+  },
+  "offices": [
+   {
+    "city": "Zagreb",
+    "country": "HR",
+    "lat": 45.81,
+    "lng": 15.98
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "participation",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "Croatian"
+  ],
+  "summary": "City of Zagreb's institute for spatial planning, preparing spatial and urban plans and public consultations.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Geoprojekt",
+  "website": "https://www.geoprojekt.hr",
+  "careers_url": null,
+  "evidence_url": "https://www.geoprojekt.hr/hr/prostorno-planiranje",
+  "hq": {
+   "city": "Split",
+   "country": "HR"
+  },
+  "offices": [
+   {
+    "city": "Split",
+    "country": "HR",
+    "lat": 43.51,
+    "lng": 16.44
+   },
+   {
+    "city": "Zagreb",
+    "country": "HR",
+    "lat": 45.81,
+    "lng": 15.98
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "mobility",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Croatian"
+  ],
+  "summary": "Split engineering company with a spatial planning unit preparing urban development plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "SANGRAD + AVP arhitekti",
+  "website": "https://sangrad-avp.com",
+  "careers_url": null,
+  "evidence_url": "https://sangrad-avp.com/projekti/?filter=urbano",
+  "hq": {
+   "city": "Zagreb",
+   "country": "HR"
+  },
+  "offices": [
+   {
+    "city": "Zagreb",
+    "country": "HR",
+    "lat": 45.81,
+    "lng": 15.98
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "Croatian",
+   "English"
+  ],
+  "summary": "Zagreb architects with a dedicated urbanism project category.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Urban Planning Institute of the Republic of Slovenia (UIRS)",
+  "website": "https://www.uirs.si",
+  "careers_url": null,
+  "evidence_url": "https://www.uirs.si/en-us/About-us/Mission",
+  "hq": {
+   "city": "Ljubljana",
+   "country": "SI"
+  },
+  "offices": [
+   {
+    "city": "Ljubljana",
+    "country": "SI",
+    "lat": 46.05,
+    "lng": 14.51
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research",
+   "planning_policy",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "Slovenian",
+   "English"
+  ],
+  "summary": "Slovenia's main research institute for urban planning and spatial planning.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Locus",
+  "website": "https://locus.si",
+  "careers_url": null,
+  "evidence_url": "https://locus.si/",
+  "hq": {
+   "city": "Domžale",
+   "country": "SI"
+  },
+  "offices": [
+   {
+    "city": "Domžale",
+    "country": "SI",
+    "lat": 46.14,
+    "lng": 14.59
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Slovenian"
+  ],
+  "summary": "Planning firm preparing municipal spatial plans and development planning for Slovenian municipalities.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Urbania",
+  "website": "https://www.urbania.si",
+  "careers_url": null,
+  "evidence_url": "https://www.urbania.si/",
+  "hq": {
+   "city": "Ljubljana",
+   "country": "SI"
+  },
+  "offices": [
+   {
+    "city": "Ljubljana",
+    "country": "SI",
+    "lat": 46.05,
+    "lng": 14.51
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Slovenian"
+  ],
+  "summary": "Ljubljana company providing spatial planning solutions.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "ZUM urbanizem, planiranje, projektiranje",
+  "website": "https://zum-mb.si",
+  "careers_url": null,
+  "evidence_url": "https://zum-mb.si/storitve/",
+  "hq": {
+   "city": "Maribor",
+   "country": "SI"
+  },
+  "offices": [
+   {
+    "city": "Maribor",
+    "country": "SI",
+    "lat": 46.55,
+    "lng": 15.65
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Slovenian"
+  ],
+  "summary": "Maribor specialists in urbanism, spatial planning and design.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "IPoP - Inštitut za politike prostora",
+  "website": "https://www.ipop.si",
+  "careers_url": null,
+  "evidence_url": "https://www.ipop.si/o-nas/",
+  "hq": {
+   "city": "Ljubljana",
+   "country": "SI"
+  },
+  "offices": [
+   {
+    "city": "Ljubljana",
+    "country": "SI",
+    "lat": 46.05,
+    "lng": 14.51
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research",
+   "participation",
+   "mobility",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "Slovenian",
+   "English"
+  ],
+  "summary": "Non-profit consulting and research institute supporting communities in sustainable spatial and urban development.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "SADAR+VUGA",
+  "website": "https://www.sadarvuga.com",
+  "careers_url": null,
+  "evidence_url": "https://www.sadarvuga.com/about",
+  "hq": {
+   "city": "Ljubljana",
+   "country": "SI"
+  },
+  "offices": [
+   {
+    "city": "Ljubljana",
+    "country": "SI",
+    "lat": 46.05,
+    "lng": 14.51
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "Slovenian",
+   "English"
+  ],
+  "summary": "Ljubljana office for architectural design and urban planning.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "URBI",
+  "website": "https://www.urbi.si",
+  "careers_url": null,
+  "evidence_url": "https://www.urbi.si/",
+  "hq": {
+   "city": "Ljubljana",
+   "country": "SI"
+  },
+  "offices": [
+   {
+    "city": "Ljubljana",
+    "country": "SI",
+    "lat": 46.05,
+    "lng": 14.51
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "Slovenian"
+  ],
+  "summary": "Ljubljana firm for urbanism, bridges, architecture and landscape architecture, preparing spatial plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Jereb in Budja arhitekti",
+  "website": "https://jerebinbudja.si",
+  "careers_url": null,
+  "evidence_url": "https://jerebinbudja.si/",
+  "hq": {
+   "city": "Ljubljana",
+   "country": "SI"
+  },
+  "offices": [
+   {
+    "city": "Ljubljana",
+    "country": "SI",
+    "lat": 46.05,
+    "lng": 14.51
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "Slovenian"
+  ],
+  "summary": "Ljubljana architects working in architecture, urbanism and design.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Savaprojekt",
+  "website": "https://savaprojekt.si",
+  "careers_url": null,
+  "evidence_url": "https://savaprojekt.si/storitve/prostorsko-nacrtovanje/",
+  "hq": {
+   "city": "Krško",
+   "country": "SI"
+  },
+  "offices": [
+   {
+    "city": "Krško",
+    "country": "SI",
+    "lat": 45.96,
+    "lng": 15.49
+   },
+   {
+    "city": "Ljubljana",
+    "country": "SI",
+    "lat": 46.05,
+    "lng": 14.51
+   },
+   {
+    "city": "Maribor",
+    "country": "SI",
+    "lat": 46.55,
+    "lng": 15.65
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Slovenian"
+  ],
+  "summary": "Engineering and design company with a spatial planning service for municipal and detailed plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Urbanistički zavod Beograda",
+  "website": "https://www.urbel.com",
+  "careers_url": null,
+  "evidence_url": "https://www.urbel.com/srp/zavod/usluge/",
+  "hq": {
+   "city": "Belgrade",
+   "country": "RS"
+  },
+  "offices": [
+   {
+    "city": "Belgrade",
+    "country": "RS",
+    "lat": 44.79,
+    "lng": 20.45
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Serbian"
+  ],
+  "summary": "Belgrade's urban planning institute preparing the city's general and detailed regulation plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "CEP - Centar za planiranje urbanog razvoja",
+  "website": "https://cep.rs",
+  "careers_url": null,
+  "evidence_url": "https://cep.rs/",
+  "hq": {
+   "city": "Belgrade",
+   "country": "RS"
+  },
+  "offices": [
+   {
+    "city": "Belgrade",
+    "country": "RS",
+    "lat": 44.79,
+    "lng": 20.45
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Serbian"
+  ],
+  "summary": "Belgrade planning company for spatial planning, urbanism and urban design projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "JUGINUS",
+  "website": "https://www.juginus.rs",
+  "careers_url": null,
+  "evidence_url": "https://www.juginus.rs/",
+  "hq": {
+   "city": "Belgrade",
+   "country": "RS"
+  },
+  "offices": [
+   {
+    "city": "Belgrade",
+    "country": "RS",
+    "lat": 44.79,
+    "lng": 20.45
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "Serbian"
+  ],
+  "summary": "Belgrade institute for studies, spatial and urban planning and urban, architectural and landscape design.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Institute of Architecture and Urban & Spatial Planning of Serbia (IAUS)",
+  "website": "https://iaus.ac.rs",
+  "careers_url": null,
+  "evidence_url": "https://iaus.ac.rs/arhitektura-i-urbanizam/",
+  "hq": {
+   "city": "Belgrade",
+   "country": "RS"
+  },
+  "offices": [
+   {
+    "city": "Belgrade",
+    "country": "RS",
+    "lat": 44.79,
+    "lng": 20.45
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "Serbian",
+   "English"
+  ],
+  "summary": "National research institute for architecture, urbanism and spatial planning, also preparing plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "JP Urbanizam Novi Sad",
+  "website": "https://www.nsurbanizam.rs",
+  "careers_url": null,
+  "evidence_url": "https://www.nsurbanizam.rs/",
+  "hq": {
+   "city": "Novi Sad",
+   "country": "RS"
+  },
+  "offices": [
+   {
+    "city": "Novi Sad",
+    "country": "RS",
+    "lat": 45.25,
+    "lng": 19.85
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Serbian"
+  ],
+  "summary": "Novi Sad's public urban planning enterprise preparing the city's urban plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "JP Zavod za urbanizam Vojvodine",
+  "website": "https://www.zavurbvo.rs",
+  "careers_url": null,
+  "evidence_url": "https://www.zavurbvo.rs/cir/header/usluge",
+  "hq": {
+   "city": "Novi Sad",
+   "country": "RS"
+  },
+  "offices": [
+   {
+    "city": "Novi Sad",
+    "country": "RS",
+    "lat": 45.25,
+    "lng": 19.85
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "Serbian"
+  ],
+  "summary": "Public institute for urban and spatial planning of the province of Vojvodina.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Ministarstvo prostora",
+  "website": "https://ministarstvoprostora.org",
+  "careers_url": null,
+  "evidence_url": "https://ministarstvoprostora.org/urbanisticko-planiranje/",
+  "hq": {
+   "city": "Belgrade",
+   "country": "RS"
+  },
+  "offices": [
+   {
+    "city": "Belgrade",
+    "country": "RS",
+    "lat": 44.79,
+    "lng": 20.45
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "participation",
+   "planning_policy",
+   "housing_neighbourhoods",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "Serbian",
+   "English"
+  ],
+  "summary": "Belgrade collective working on urban planning advocacy, participation, housing and urban commons.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Co-PLAN Institute for Habitat Development",
+  "website": "https://www.co-plan.org",
+  "careers_url": "https://www.co-plan.org/en/karriera/",
+  "evidence_url": "https://www.co-plan.org/en/rreth-co-plan/",
+  "hq": {
+   "city": "Tirana",
+   "country": "AL"
+  },
+  "offices": [
+   {
+    "city": "Tirana",
+    "country": "AL",
+    "lat": 41.33,
+    "lng": 19.82
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "climate_resilience",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "Albanian",
+   "English"
+  ],
+  "summary": "Tirana non-profit with expertise in territorial governance, spatial planning and climate resilience.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "DB Architects",
+  "website": "https://www.dbarchitects.com.tr",
+  "careers_url": null,
+  "evidence_url": "https://www.dbarchitects.com.tr/tr/taksim-kentsel-tasarim-yarismasi/",
+  "hq": {
+   "city": "Istanbul",
+   "country": "TR"
+  },
+  "offices": [
+   {
+    "city": "Istanbul",
+    "country": "TR",
+    "lat": 41.01,
+    "lng": 28.98
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "Turkish",
+   "English"
+  ],
+  "summary": "Istanbul architects with urban design competition projects such as Taksim Square.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "GAD Architecture",
+  "website": "https://www.gadarchitecture.com",
+  "careers_url": "https://www.gadarchitecture.com/careers",
+  "evidence_url": "https://www.gadarchitecture.com/about",
+  "hq": {
+   "city": "New York",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "New York",
+    "country": "US",
+    "lat": 40.71,
+    "lng": -74.01
+   },
+   {
+    "city": "Istanbul",
+    "country": "TR",
+    "lat": 41.01,
+    "lng": 28.98
+   },
+   {
+    "city": "Lisbon",
+    "country": "PT",
+    "lat": 38.72,
+    "lng": -9.14
+   },
+   {
+    "city": "Athens",
+    "country": "GR",
+    "lat": 37.98,
+    "lng": 23.73
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Turkish"
+  ],
+  "summary": "Practice with work ranging from residences to large urban master plans in Turkey and worldwide.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Avcı Architects",
+  "website": "https://avciarchitects.com",
+  "careers_url": "https://avciarchitects.com/career/",
+  "evidence_url": "https://avciarchitects.com/service/urban-design/",
+  "hq": {
+   "city": "Istanbul",
+   "country": "TR"
+  },
+  "offices": [
+   {
+    "city": "Istanbul",
+    "country": "TR",
+    "lat": 41.01,
+    "lng": 28.98
+   },
+   {
+    "city": "London",
+    "country": "GB",
+    "lat": 51.51,
+    "lng": -0.13
+   },
+   {
+    "city": "Ljubljana",
+    "country": "SI",
+    "lat": 46.05,
+    "lng": 14.51
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "Turkish",
+   "English"
+  ],
+  "summary": "Istanbul practice with an urban design service covering master plans and public space.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Egeplan Planlama",
+  "website": "https://www.egeplan.com.tr",
+  "careers_url": null,
+  "evidence_url": "https://www.egeplan.com.tr/",
+  "hq": {
+   "city": "Ankara",
+   "country": "TR"
+  },
+  "offices": [
+   {
+    "city": "Ankara",
+    "country": "TR",
+    "lat": 39.93,
+    "lng": 32.86
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Turkish"
+  ],
+  "summary": "Ankara planning firm founded in 1992, producing land-use plans and urban design guides for municipalities.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "UTTA Planlama",
+  "website": "https://www.utta.com.tr",
+  "careers_url": null,
+  "evidence_url": "https://www.utta.com.tr/",
+  "hq": {
+   "city": "Ankara",
+   "country": "TR"
+  },
+  "offices": [
+   {
+    "city": "Ankara",
+    "country": "TR",
+    "lat": 39.93,
+    "lng": 32.86
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Turkish"
+  ],
+  "summary": "Ankara planning and consulting office with roots in a city planning bureau founded in 1963.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "İstanbul Planlama Ajansı (İPA)",
+  "website": "https://ipa.istanbul",
+  "careers_url": null,
+  "evidence_url": "https://ipa.istanbul/",
+  "hq": {
+   "city": "Istanbul",
+   "country": "TR"
+  },
+  "offices": [
+   {
+    "city": "Istanbul",
+    "country": "TR",
+    "lat": 41.01,
+    "lng": 28.98
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research",
+   "planning_policy",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "Turkish",
+   "English"
+  ],
+  "summary": "Istanbul's planning agency producing research and vision plans for the city's future.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "DS Landscape & Architecture",
+  "website": "https://www.ds-la.studio",
+  "careers_url": "https://www.ds-la.studio/career/",
+  "evidence_url": "https://www.ds-la.studio/about/",
+  "hq": {
+   "city": "Istanbul",
+   "country": "TR"
+  },
+  "offices": [
+   {
+    "city": "Istanbul",
+    "country": "TR",
+    "lat": 41.01,
+    "lng": 28.98
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "urban_design",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "Turkish",
+   "English"
+  ],
+  "summary": "Istanbul studio of landscape designers, architects and urban planners working from residential to urban scale.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Mekanda Adalet Derneği",
+  "website": "https://mekandaadalet.org",
+  "careers_url": null,
+  "evidence_url": "https://mekandaadalet.org/kentsel-politikalar/",
+  "hq": {
+   "city": "Istanbul",
+   "country": "TR"
+  },
+  "offices": [
+   {
+    "city": "Istanbul",
+    "country": "TR",
+    "lat": 41.01,
+    "lng": 28.98
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research",
+   "participation",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "Turkish",
+   "English"
+  ],
+  "summary": "Istanbul association researching urban policies and spatial justice.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "WRI Türkiye Sürdürülebilir Şehirler",
+  "website": "https://wrisehirler.org",
+  "careers_url": "https://wrisehirler.org/icerik/kariyer",
+  "evidence_url": "https://wrisehirler.org/",
+  "hq": {
+   "city": "Istanbul",
+   "country": "TR"
+  },
+  "offices": [
+   {
+    "city": "Istanbul",
+    "country": "TR",
+    "lat": 41.01,
+    "lng": 28.98
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "mobility",
+   "climate_resilience",
+   "urban_design",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "Turkish",
+   "English"
+  ],
+  "summary": "Non-profit working with Turkish cities on sustainable urban mobility, climate resilience and urban design.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Özer/Ürger Architects",
+  "website": "https://www.ozerurger.com",
+  "careers_url": null,
+  "evidence_url": "https://ozerurger.com/about-us/",
+  "hq": {
+   "city": "Istanbul",
+   "country": "TR"
+  },
+  "offices": [
+   {
+    "city": "Istanbul",
+    "country": "TR",
+    "lat": 41.01,
+    "lng": 28.98
+   },
+   {
+    "city": "Ankara",
+    "country": "TR",
+    "lat": 39.93,
+    "lng": 32.86
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "Turkish",
+   "English"
+  ],
+  "summary": "Research-driven studio working across architecture and urban design, with masterplan competition wins.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "OPENACT Architecture",
+  "website": "https://www.openact.eu",
+  "careers_url": null,
+  "evidence_url": "https://www.openact.eu/ABOUT",
+  "hq": {
+   "city": "Madrid",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Madrid",
+    "country": "ES",
+    "lat": 40.42,
+    "lng": -3.7
+   },
+   {
+    "city": "Istanbul",
+    "country": "TR",
+    "lat": 41.01,
+    "lng": 28.98
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "urban_design",
+   "landscape_urbanism",
+   "public_space",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "Spanish",
+   "Turkish",
+   "English"
+  ],
+  "summary": "Architecture, urbanism and landscape office based in Madrid and Istanbul, known for competition-winning urban design.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Sekiz Artı Mimarlık",
+  "website": "https://8arti.com",
+  "careers_url": null,
+  "evidence_url": "https://8arti.com/about-us/",
+  "hq": {
+   "city": "Istanbul",
+   "country": "TR"
+  },
+  "offices": [
+   {
+    "city": "Istanbul",
+    "country": "TR",
+    "lat": 41.01,
+    "lng": 28.98
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "public_space",
+   "mobility",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "Turkish",
+   "English"
+  ],
+  "summary": "Istanbul practice for urban design, master planning, public space and landscape projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "SANALarc",
+  "website": "https://sanalarc.com",
+  "careers_url": null,
+  "evidence_url": "https://sanalarc.com/",
+  "hq": {
+   "city": "Istanbul",
+   "country": "TR"
+  },
+  "offices": [
+   {
+    "city": "Istanbul",
+    "country": "TR",
+    "lat": 41.01,
+    "lng": 28.98
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "Turkish",
+   "English"
+  ],
+  "summary": "Architecture, research and city design studio in Istanbul.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Urban Curators",
+  "website": "https://www.urbancurators.com.ua",
+  "careers_url": null,
+  "evidence_url": "https://www.urbancurators.com.ua/PRO-NAS-about-us",
+  "hq": {
+   "city": "Kyiv",
+   "country": "UA"
+  },
+  "offices": [
+   {
+    "city": "Kyiv",
+    "country": "UA",
+    "lat": 50.45,
+    "lng": 30.52
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "participation",
+   "public_space",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "Ukrainian",
+   "English"
+  ],
+  "summary": "Kyiv agency for urbanism and urban design, running participatory projects in cities across Ukraine.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "CANactions",
+  "website": "https://canactions.com",
+  "careers_url": "https://canactions.com/vacancy/",
+  "evidence_url": "https://canactions.com/",
+  "hq": {
+   "city": "Kyiv",
+   "country": "UA"
+  },
+  "offices": [
+   {
+    "city": "Kyiv",
+    "country": "UA",
+    "lat": 50.45,
+    "lng": 30.52
+   },
+   {
+    "city": "Amsterdam",
+    "country": "NL",
+    "lat": 52.37,
+    "lng": 4.9
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research",
+   "urban_design",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "Ukrainian",
+   "English"
+  ],
+  "summary": "Educational platform in architecture and urbanism with advisory work on urban design and spatial planning.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "City Institute Lviv",
+  "website": "https://www.city-institute.org",
+  "careers_url": null,
+  "evidence_url": "https://www.city-institute.org/en/projects/urban-workshop",
+  "hq": {
+   "city": "Lviv",
+   "country": "UA"
+  },
+  "offices": [
+   {
+    "city": "Lviv",
+    "country": "UA",
+    "lat": 49.84,
+    "lng": 24.03
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research",
+   "participation",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "Ukrainian",
+   "English"
+  ],
+  "summary": "Lviv municipal think tank working on city strategy and collaborative transformation of public spaces.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Drozdov & Partners",
+  "website": "https://drozdov-partners.com",
+  "careers_url": "https://drozdov-partners.com/office/vacancies/",
+  "evidence_url": "https://drozdov-partners.com/category/projects/urbanism/",
+  "hq": {
+   "city": "Kharkiv",
+   "country": "UA"
+  },
+  "offices": [
+   {
+    "city": "Kharkiv",
+    "country": "UA",
+    "lat": 49.99,
+    "lng": 36.23
+   },
+   {
+    "city": "Lviv",
+    "country": "UA",
+    "lat": 49.84,
+    "lng": 24.03
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "Ukrainian",
+   "English"
+  ],
+  "summary": "Kharkiv-founded architecture bureau with an urbanism project portfolio.",
+  "open_roles": [],
+  "careers_checked": false
+ }
+]

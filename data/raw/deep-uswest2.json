@@ -1,0 +1,3418 @@
+[
+ {
+  "name": "Design Workshop",
+  "website": "https://www.designworkshop.com",
+  "careers_url": null,
+  "evidence_url": "https://www.designworkshop.com/work?services=urban-design",
+  "hq": {
+   "city": "Denver",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Denver",
+    "country": "US",
+    "lat": 39.74,
+    "lng": -104.99
+   },
+   {
+    "city": "Basalt",
+    "country": "US",
+    "lat": 39.37,
+    "lng": -107.03
+   },
+   {
+    "city": "Austin",
+    "country": "US",
+    "lat": 30.27,
+    "lng": -97.74
+   },
+   {
+    "city": "Houston",
+    "country": "US",
+    "lat": 29.76,
+    "lng": -95.37
+   },
+   {
+    "city": "Stateline",
+    "country": "US",
+    "lat": 38.96,
+    "lng": -119.94
+   },
+   {
+    "city": "Los Angeles",
+    "country": "US",
+    "lat": 34.05,
+    "lng": -118.24
+   },
+   {
+    "city": "Raleigh",
+    "country": "US",
+    "lat": 35.78,
+    "lng": -78.64
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "landscape_urbanism",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Landscape architecture, planning and urban design studio shaping downtowns, regional parks and resort communities across the US.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "KTGY",
+  "website": "https://ktgy.com",
+  "careers_url": null,
+  "evidence_url": "https://ktgy.com/all-work/urban-design/",
+  "hq": {
+   "city": "Irvine",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Irvine",
+    "country": "US",
+    "lat": 33.68,
+    "lng": -117.83
+   },
+   {
+    "city": "Chicago",
+    "country": "US",
+    "lat": 41.88,
+    "lng": -87.63
+   },
+   {
+    "city": "Dallas",
+    "country": "US",
+    "lat": 32.78,
+    "lng": -96.8
+   },
+   {
+    "city": "Denver",
+    "country": "US",
+    "lat": 39.74,
+    "lng": -104.99
+   },
+   {
+    "city": "Los Angeles",
+    "country": "US",
+    "lat": 34.05,
+    "lng": -118.24
+   },
+   {
+    "city": "Oakland",
+    "country": "US",
+    "lat": 37.8,
+    "lng": -122.27
+   },
+   {
+    "city": "Washington, DC",
+    "country": "US",
+    "lat": 38.91,
+    "lng": -77.04
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Residential-focused architecture firm with an urban design and master planning practice for mixed-use districts and new communities.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Rick Engineering (RICK)",
+  "website": "https://www.rickengineering.com",
+  "careers_url": null,
+  "evidence_url": "https://www.rickengineering.com",
+  "hq": {
+   "city": "San Diego",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "San Diego",
+    "country": "US",
+    "lat": 32.72,
+    "lng": -117.16
+   },
+   {
+    "city": "Irvine",
+    "country": "US",
+    "lat": 33.68,
+    "lng": -117.83
+   },
+   {
+    "city": "Riverside",
+    "country": "US",
+    "lat": 33.95,
+    "lng": -117.4
+   },
+   {
+    "city": "San Luis Obispo",
+    "country": "US",
+    "lat": 35.28,
+    "lng": -120.66
+   },
+   {
+    "city": "Sacramento",
+    "country": "US",
+    "lat": 38.58,
+    "lng": -121.49
+   },
+   {
+    "city": "Las Vegas",
+    "country": "US",
+    "lat": 36.17,
+    "lng": -115.14
+   },
+   {
+    "city": "Phoenix",
+    "country": "US",
+    "lat": 33.45,
+    "lng": -112.07
+   },
+   {
+    "city": "Tucson",
+    "country": "US",
+    "lat": 32.22,
+    "lng": -110.97
+   },
+   {
+    "city": "Denver",
+    "country": "US",
+    "lat": 39.74,
+    "lng": -104.99
+   },
+   {
+    "city": "Santa Clarita",
+    "country": "US",
+    "lat": 34.39,
+    "lng": -118.54
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "masterplanning",
+   "planning_policy",
+   "new_districts",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Western US planning, engineering and design firm preparing community plans, master plans and streetscapes alongside civil engineering.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Gruen Associates",
+  "website": "https://gruenassociates.com",
+  "careers_url": null,
+  "evidence_url": "https://gruenassociates.com",
+  "hq": {
+   "city": "Los Angeles",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Los Angeles",
+    "country": "US",
+    "lat": 34.05,
+    "lng": -118.24
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Los Angeles architecture, planning and urban design practice known for downtown, transit corridor and campus master plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Studio One Eleven",
+  "website": "https://www.studio-111.com",
+  "careers_url": null,
+  "evidence_url": "https://www.studio-111.com",
+  "hq": {
+   "city": "Long Beach",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Long Beach",
+    "country": "US",
+    "lat": 33.77,
+    "lng": -118.19
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "regeneration_waterfront",
+   "public_space",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Long Beach practice combining architecture, landscape and urban design for downtown revitalization, adaptive reuse and corridor plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Moule & Polyzoides",
+  "website": "https://www.mparchitects.com",
+  "careers_url": null,
+  "evidence_url": "https://www.mparchitects.com",
+  "hq": {
+   "city": "Pasadena",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Pasadena",
+    "country": "US",
+    "lat": 34.15,
+    "lng": -118.14
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "planning_policy",
+   "masterplanning",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Pasadena architects and urbanists writing specific plans, form-based codes and walkable town and district master plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Swaback",
+  "website": "https://www.swabackpartners.com",
+  "careers_url": null,
+  "evidence_url": "https://www.swabackpartners.com",
+  "hq": {
+   "city": "Scottsdale",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Scottsdale",
+    "country": "US",
+    "lat": 33.49,
+    "lng": -111.93
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Arizona architecture and planning firm producing community master plans, urban design and downtown visions in the Southwest.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "The Planning Center",
+  "website": "https://www.azplanningcenter.com",
+  "careers_url": null,
+  "evidence_url": "https://www.azplanningcenter.com",
+  "hq": {
+   "city": "Tucson",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Tucson",
+    "country": "US",
+    "lat": 32.22,
+    "lng": -110.97
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Tucson planning consultancy preparing general plans, rezonings and master planned communities for Arizona public and private clients.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Poster Mirto McDonald",
+  "website": "https://www.pmm.design",
+  "careers_url": null,
+  "evidence_url": "https://www.pmm.design/planning",
+  "hq": {
+   "city": "Tucson",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Tucson",
+    "country": "US",
+    "lat": 32.22,
+    "lng": -110.97
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "heritage",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Tucson architecture, planning and preservation studio producing park, ranch and district master plans in southern Arizona.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "VODA Landscape + Planning",
+  "website": "https://www.vodaplan.com",
+  "careers_url": null,
+  "evidence_url": "https://www.vodaplan.com",
+  "hq": {
+   "city": "Salt Lake City",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Salt Lake City",
+    "country": "US",
+    "lat": 40.76,
+    "lng": -111.89
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "public_space",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Salt Lake City landscape and planning studio delivering downtown plans, urban design and community master plans across Utah.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Consensus Planning",
+  "website": "https://www.consensusplanning.com",
+  "careers_url": null,
+  "evidence_url": "https://www.consensusplanning.com",
+  "hq": {
+   "city": "Albuquerque",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Albuquerque",
+    "country": "US",
+    "lat": 35.08,
+    "lng": -106.65
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "masterplanning",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Albuquerque firm offering planning, urban design and landscape architecture, including downtown and corridor plans in New Mexico.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "HHF Planners",
+  "website": "https://www.hhf.com",
+  "careers_url": null,
+  "evidence_url": "https://www.hhf.com",
+  "hq": {
+   "city": "Honolulu",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Honolulu",
+    "country": "US",
+    "lat": 21.31,
+    "lng": -157.86
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "masterplanning",
+   "planning_policy",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Honolulu planning and design firm preparing master plans and land use plans across Hawaii and the Pacific.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "G70",
+  "website": "https://www.g70.design",
+  "careers_url": null,
+  "evidence_url": "https://g70.design/planning-environment",
+  "hq": {
+   "city": "Honolulu",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Honolulu",
+    "country": "US",
+    "lat": 21.31,
+    "lng": -157.86
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "masterplanning",
+   "planning_policy",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Honolulu architecture, planning and engineering firm with a planning and environment group for master plans and community strategies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "PBR Hawaii & Associates",
+  "website": "https://pbrhawaii.com",
+  "careers_url": null,
+  "evidence_url": "https://pbrhawaii.com/services/land-planning/",
+  "hq": {
+   "city": "Honolulu",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Honolulu",
+    "country": "US",
+    "lat": 21.31,
+    "lng": -157.86
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "masterplanning",
+   "development_planning",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Hawaii land planning and landscape architecture firm serving major landowners and government agencies with community master plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Estolano Advisors",
+  "website": "https://www.estolanoadvisors.com",
+  "careers_url": null,
+  "evidence_url": "https://www.estolanoadvisors.com",
+  "hq": {
+   "city": "Los Angeles",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Los Angeles",
+    "country": "US",
+    "lat": 34.05,
+    "lng": -118.24
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "participation",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Latina-owned Los Angeles urban planning and public policy firm working on equitable development, housing and climate strategies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "City Fabrick",
+  "website": "https://www.cityfabrick.org",
+  "careers_url": null,
+  "evidence_url": "https://www.cityfabrick.org",
+  "hq": {
+   "city": "Long Beach",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Long Beach",
+    "country": "US",
+    "lat": 33.77,
+    "lng": -118.19
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "urban_design",
+   "participation",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Nonprofit design studio in Long Beach using urban design and planning to advance health and equity in underserved neighborhoods.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "The Arroyo Group",
+  "website": "https://www.arroyogroup.com",
+  "careers_url": null,
+  "evidence_url": "https://www.arroyogroup.com",
+  "hq": {
+   "city": "Pasadena",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Pasadena",
+    "country": "US",
+    "lat": 34.15,
+    "lng": -118.14
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "planning_policy",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Pasadena urban design and planning firm known for specific plans, streetscapes and downtown placemaking in California cities.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Lightfoot Planning Group",
+  "website": "https://www.lightfootpg.com",
+  "careers_url": null,
+  "evidence_url": "https://www.lightfootpg.com",
+  "hq": {
+   "city": "Carlsbad",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Carlsbad",
+    "country": "US",
+    "lat": 33.16,
+    "lng": -117.35
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "development_planning",
+   "urban_design",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "North San Diego County planning and landscape firm handling entitlements, site planning and streetscape design.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Carrier Johnson + Culture",
+  "website": "https://www.carrierjohnson.com",
+  "careers_url": null,
+  "evidence_url": "https://www.carrierjohnson.com",
+  "hq": {
+   "city": "San Diego",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "San Diego",
+    "country": "US",
+    "lat": 32.72,
+    "lng": -117.16
+   },
+   {
+    "city": "Los Angeles",
+    "country": "US",
+    "lat": 34.05,
+    "lng": -118.24
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "San Diego architecture practice with award-winning urban design and master planning work for downtown and waterfront districts.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Matrix Design Group",
+  "website": "https://www.matrixdesigngroup.com",
+  "careers_url": null,
+  "evidence_url": "https://www.matrixdesigngroup.com",
+  "hq": {
+   "city": "Denver",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Denver",
+    "country": "US",
+    "lat": 39.74,
+    "lng": -104.99
+   },
+   {
+    "city": "Colorado Springs",
+    "country": "US",
+    "lat": 38.83,
+    "lng": -104.82
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "masterplanning",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Colorado engineering, planning and environmental consultancy preparing comprehensive plans, master plans and district studies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Livable Cities Studio",
+  "website": "https://www.livablecitiesstudio.com",
+  "careers_url": null,
+  "evidence_url": "https://www.livablecitiesstudio.com",
+  "hq": {
+   "city": "Denver",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Denver",
+    "country": "US",
+    "lat": 39.74,
+    "lng": -104.99
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "planning_policy",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Denver studio dedicated to urban design and planning that creates walkable, people-centered cities.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "OZ Architecture",
+  "website": "https://www.ozarch.com",
+  "careers_url": null,
+  "evidence_url": "https://www.ozarch.com",
+  "hq": {
+   "city": "Denver",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Denver",
+    "country": "US",
+    "lat": 39.74,
+    "lng": -104.99
+   },
+   {
+    "city": "Boulder",
+    "country": "US",
+    "lat": 40.01,
+    "lng": -105.27
+   },
+   {
+    "city": "Colorado Springs",
+    "country": "US",
+    "lat": 38.83,
+    "lng": -104.82
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Colorado architecture firm with an urban planning practice for mixed-use districts and community master plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Progressive Urban Management Associates (P.U.M.A.)",
+  "website": "https://www.pumaworldhq.com",
+  "careers_url": null,
+  "evidence_url": "https://www.pumaworldhq.com",
+  "hq": {
+   "city": "Denver",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Denver",
+    "country": "US",
+    "lat": 39.74,
+    "lng": -104.99
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "strategy_research",
+   "regeneration_waterfront",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Denver consultancy delivering downtown plans, business improvement district strategies and market-based revitalization planning.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Munekiyo Hiraga",
+  "website": "https://www.munekiyohiraga.com",
+  "careers_url": null,
+  "evidence_url": "https://www.munekiyohiraga.com",
+  "hq": {
+   "city": "Wailuku",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Wailuku",
+    "country": "US",
+    "lat": 20.89,
+    "lng": -156.5
+   },
+   {
+    "city": "Honolulu",
+    "country": "US",
+    "lat": 21.31,
+    "lng": -157.86
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Maui-based planning consultancy preparing land use entitlements, community plans and environmental reviews across Hawaii.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "SSFM International",
+  "website": "https://www.ssfm.com",
+  "careers_url": null,
+  "evidence_url": "https://www.ssfm.com",
+  "hq": {
+   "city": "Honolulu",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Honolulu",
+    "country": "US",
+    "lat": 21.31,
+    "lng": -157.86
+   },
+   {
+    "city": "Guam",
+    "country": "GU",
+    "lat": 13.44,
+    "lng": 144.79
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "mobility",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Honolulu engineering and planning firm working on community, transportation and resilience planning in Hawaii and the Pacific.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Townscape, Inc.",
+  "website": "https://www.townscapeinc.com",
+  "careers_url": null,
+  "evidence_url": "https://www.townscapeinc.com",
+  "hq": {
+   "city": "Honolulu",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Honolulu",
+    "country": "US",
+    "lat": 21.31,
+    "lng": -157.86
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "participation",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Honolulu community planning firm preparing community plans and downtown strategies with strong public engagement.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Babcock Design",
+  "website": "https://www.babcockdesign.com",
+  "careers_url": null,
+  "evidence_url": "https://www.babcockdesign.com",
+  "hq": {
+   "city": "Salt Lake City",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Salt Lake City",
+    "country": "US",
+    "lat": 40.76,
+    "lng": -111.89
+   },
+   {
+    "city": "Boise",
+    "country": "US",
+    "lat": 43.62,
+    "lng": -116.21
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Salt Lake City and Boise architecture firm offering master planning for downtown, mixed-use and community projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Jensen Belts Associates",
+  "website": "https://www.jensenbelts.com",
+  "careers_url": null,
+  "evidence_url": "https://www.jensenbelts.com",
+  "hq": {
+   "city": "Boise",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Boise",
+    "country": "US",
+    "lat": 43.62,
+    "lng": -116.21
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "urban_design",
+   "public_space",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Boise site planning, landscape architecture and urban design office working on streetscapes, parks and campus plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "COMPASS (Community Planning Association of Southwest Idaho)",
+  "website": "https://www.compassidaho.org",
+  "careers_url": null,
+  "evidence_url": "https://www.compassidaho.org",
+  "hq": {
+   "city": "Meridian",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Meridian",
+    "country": "US",
+    "lat": 43.61,
+    "lng": -116.39
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "mobility",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Metropolitan planning organization for the Boise region preparing long-range transportation and growth plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Wasatch Front Regional Council",
+  "website": "https://www.wfrc.org",
+  "careers_url": null,
+  "evidence_url": "https://www.wfrc.org",
+  "hq": {
+   "city": "Salt Lake City",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Salt Lake City",
+    "country": "US",
+    "lat": 40.76,
+    "lng": -111.89
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "mobility",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Regional council planning transportation, land use and growth for the Salt Lake and Ogden urbanized areas.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "MHTN Architects",
+  "website": "https://www.mhtn.com",
+  "careers_url": null,
+  "evidence_url": "https://www.mhtn.com",
+  "hq": {
+   "city": "Salt Lake City",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Salt Lake City",
+    "country": "US",
+    "lat": 40.76,
+    "lng": -111.89
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Salt Lake City architecture firm with master planning work for downtowns, campuses and civic districts.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Psomas",
+  "website": "https://www.psomas.com",
+  "careers_url": null,
+  "evidence_url": "https://psomas.com/service/planning/",
+  "hq": {
+   "city": "Los Angeles",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Los Angeles",
+    "country": "US",
+    "lat": 34.05,
+    "lng": -118.24
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "California engineering and planning firm with a planning and urban design group for specific plans, corridors and master plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "FFKR Architects",
+  "website": "https://www.ffkr.com",
+  "careers_url": null,
+  "evidence_url": "https://www.ffkr.com",
+  "hq": {
+   "city": "Salt Lake City",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Salt Lake City",
+    "country": "US",
+    "lat": 40.76,
+    "lng": -111.89
+   },
+   {
+    "city": "Tempe",
+    "country": "US",
+    "lat": 33.43,
+    "lng": -111.94
+   },
+   {
+    "city": "Boise",
+    "country": "US",
+    "lat": 43.62,
+    "lng": -116.21
+   },
+   {
+    "city": "St. George",
+    "country": "US",
+    "lat": 37.1,
+    "lng": -113.58
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Intermountain West architecture firm offering planning and master plans for districts, campuses and mixed-use developments.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Gwynne Pugh Urban Studio",
+  "website": "https://www.gwynnepugh.com",
+  "careers_url": null,
+  "evidence_url": "https://gwynnepugh.com/urban-design-planning/",
+  "hq": {
+   "city": "Los Angeles",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Los Angeles",
+    "country": "US",
+    "lat": 34.05,
+    "lng": -118.24
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "planning_policy",
+   "public_space"
+  ],
+  "size": "1-10",
+  "languages": [
+   "English"
+  ],
+  "summary": "Small Marina del Rey practice combining architecture with urban design and planning studies for Southern California cities.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Retail Design Collaborative (RDC)",
+  "website": "https://rdcollaborative.com",
+  "careers_url": null,
+  "evidence_url": "https://rdcollaborative.com",
+  "hq": {
+   "city": "Long Beach",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Long Beach",
+    "country": "US",
+    "lat": 33.77,
+    "lng": -118.19
+   },
+   {
+    "city": "Los Angeles",
+    "country": "US",
+    "lat": 34.05,
+    "lng": -118.24
+   },
+   {
+    "city": "San Diego",
+    "country": "US",
+    "lat": 32.72,
+    "lng": -117.16
+   },
+   {
+    "city": "Phoenix",
+    "country": "US",
+    "lat": 33.45,
+    "lng": -112.07
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "regeneration_waterfront"
+  ],
+  "size": "51-200",
+  "languages": [
+   "English"
+  ],
+  "summary": "Long Beach architecture firm planning mixed-use districts, town centers and placemaking master plans across the US.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Tierra West Advisors",
+  "website": "https://www.tierrawestadvisors.com",
+  "careers_url": null,
+  "evidence_url": "https://www.tierrawestadvisors.com",
+  "hq": {
+   "city": "Los Angeles",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Los Angeles",
+    "country": "US",
+    "lat": 34.05,
+    "lng": -118.24
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "development_planning",
+   "strategy_research",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Los Angeles real estate and redevelopment consultancy offering master planning, zoning analysis and feasibility work for cities.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Brooks Scarpa Huber Architects",
+  "website": "https://bsharchitects.com",
+  "careers_url": null,
+  "evidence_url": "https://bsharchitects.com/projects",
+  "hq": {
+   "city": "Los Angeles",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Los Angeles",
+    "country": "US",
+    "lat": 34.05,
+    "lng": -118.24
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "housing_neighbourhoods",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Los Angeles practice working across architecture, landscape and urban design, including corridor and district urban plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Kephart",
+  "website": "https://www.kephart.com",
+  "careers_url": null,
+  "evidence_url": "https://www.kephart.com",
+  "hq": {
+   "city": "Denver",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Denver",
+    "country": "US",
+    "lat": 39.74,
+    "lng": -104.99
+   },
+   {
+    "city": "Phoenix",
+    "country": "US",
+    "lat": 33.45,
+    "lng": -112.07
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "housing_neighbourhoods",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Denver architects and land planners designing residential communities and neighborhood master plans across the country.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "LAI Design Group",
+  "website": "https://www.laidesigngroup.com",
+  "careers_url": null,
+  "evidence_url": "https://www.laidesigngroup.com/land-planning/",
+  "hq": {
+   "city": "Englewood",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Englewood",
+    "country": "US",
+    "lat": 39.65,
+    "lng": -104.99
+   },
+   {
+    "city": "Salt Lake City",
+    "country": "US",
+    "lat": 40.76,
+    "lng": -111.89
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "masterplanning",
+   "development_planning",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Colorado design firm offering land planning, entitlements, landscape architecture and architecture for mixed-use and residential communities.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Wenk Associates",
+  "website": "https://www.wenkla.com",
+  "careers_url": null,
+  "evidence_url": "https://www.wenkla.com/about",
+  "hq": {
+   "city": "Denver",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Denver",
+    "country": "US",
+    "lat": 39.74,
+    "lng": -104.99
+   },
+   {
+    "city": "Salt Lake City",
+    "country": "US",
+    "lat": 40.76,
+    "lng": -111.89
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "public_space",
+   "climate_resilience",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Denver landscape architecture and planning studio known for river corridor restoration and green loop urban planning.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Russell + Mills Studios",
+  "website": "https://www.russellmillsstudios.com",
+  "careers_url": null,
+  "evidence_url": "https://www.russellmillsstudios.com",
+  "hq": {
+   "city": "Fort Collins",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Fort Collins",
+    "country": "US",
+    "lat": 40.59,
+    "lng": -105.08
+   },
+   {
+    "city": "Denver",
+    "country": "US",
+    "lat": 39.74,
+    "lng": -104.99
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "urban_design",
+   "planning_policy",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Colorado landscape architecture, urban design and planning studio working on downtowns, parks and corridors.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Tryba Architects",
+  "website": "https://www.trybaarchitects.com",
+  "careers_url": null,
+  "evidence_url": "https://www.trybaarchitects.com/expertise/urban-design",
+  "hq": {
+   "city": "Denver",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Denver",
+    "country": "US",
+    "lat": 39.74,
+    "lng": -104.99
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "regeneration_waterfront",
+   "heritage"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Denver interdisciplinary architecture firm with an urban design practice for riverfront districts and neighborhood transformation.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Norris Design",
+  "website": "https://www.norris-design.com",
+  "careers_url": "https://www.norris-design.com/join-our-team/",
+  "evidence_url": "https://www.norris-design.com/placemaking/planning/",
+  "hq": {
+   "city": "Denver",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Denver",
+    "country": "US",
+    "lat": 39.74,
+    "lng": -104.99
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "masterplanning",
+   "development_planning",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Denver planning, landscape architecture and branding firm preparing master plans and entitlements for communities and mixed-use districts.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Clarion Associates",
+  "website": "https://www.clarionassociates.com",
+  "careers_url": null,
+  "evidence_url": "https://www.clarionassociates.com",
+  "hq": {
+   "city": "Denver",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Denver",
+    "country": "US",
+    "lat": 39.74,
+    "lng": -104.99
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "climate_resilience",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Denver land use consultancy writing comprehensive plans, zoning codes and resiliency plans for US communities.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Cityworks Design",
+  "website": "https://www.cityworksdesign.com",
+  "careers_url": null,
+  "evidence_url": "https://www.cityworksdesign.com/about",
+  "hq": {
+   "city": "Los Angeles",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Los Angeles",
+    "country": "US",
+    "lat": 34.05,
+    "lng": -118.24
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "mobility",
+   "public_space",
+   "participation"
+  ],
+  "size": "1-10",
+  "languages": [
+   "English"
+  ],
+  "summary": "Los Angeles urban design, planning and architecture studio focused on public realm, station areas and first/last mile plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "C2 Collaborative",
+  "website": "https://www.c2collaborative.com",
+  "careers_url": null,
+  "evidence_url": "https://www.c2collaborative.com",
+  "hq": {
+   "city": "Glendale",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Glendale",
+    "country": "US",
+    "lat": 34.14,
+    "lng": -118.26
+   },
+   {
+    "city": "Palm Springs",
+    "country": "US",
+    "lat": 33.83,
+    "lng": -116.55
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Southern California landscape architecture firm providing urban design and master planning for communities, parks and mixed-use projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "KTUA",
+  "website": "https://www.ktua.com",
+  "careers_url": null,
+  "evidence_url": "https://www.ktua.com/about",
+  "hq": {
+   "city": "San Diego",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "San Diego",
+    "country": "US",
+    "lat": 32.72,
+    "lng": -117.16
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "planning_policy",
+   "mobility",
+   "masterplanning",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "San Diego planning and landscape architecture firm preparing specific plans, active transportation plans and park master plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "MW Steele Group",
+  "website": "https://www.mwsteele.com",
+  "careers_url": null,
+  "evidence_url": "https://www.mwsteele.com/planning-and-urban-design-projects",
+  "hq": {
+   "city": "San Diego",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "San Diego",
+    "country": "US",
+    "lat": 32.72,
+    "lng": -117.16
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "planning_policy",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "San Diego architecture and urban planning firm with certified planners and urban designers working on community and district plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "SANDAG (San Diego Association of Governments)",
+  "website": "https://www.sandag.org",
+  "careers_url": null,
+  "evidence_url": "https://www.sandag.org",
+  "hq": {
+   "city": "San Diego",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "San Diego",
+    "country": "US",
+    "lat": 32.72,
+    "lng": -117.16
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "mobility",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Regional planning agency for San Diego County preparing the regional plan, transit and land use strategies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "T&B Planning",
+  "website": "https://www.tbplanning.com",
+  "careers_url": null,
+  "evidence_url": "https://www.tbplanning.com",
+  "hq": {
+   "city": "Tustin",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Tustin",
+    "country": "US",
+    "lat": 33.75,
+    "lng": -117.83
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "development_planning",
+   "masterplanning",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Southern California consultancy providing community planning, specific plans and entitlement services for land development.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "UPFRONT Planning & Entitlements",
+  "website": "https://www.upfrontplanning.com",
+  "careers_url": null,
+  "evidence_url": "https://www.upfrontplanning.com/landplanning",
+  "hq": {
+   "city": "Phoenix",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Phoenix",
+    "country": "US",
+    "lat": 33.45,
+    "lng": -112.07
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "development_planning",
+   "masterplanning"
+  ],
+  "size": "1-10",
+  "languages": [
+   "English"
+  ],
+  "summary": "Woman-owned land planning and entitlement firm in metro Phoenix serving developers and communities throughout Arizona.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Sonoran Land Resources",
+  "website": "https://www.sonoranlandresources.com",
+  "careers_url": null,
+  "evidence_url": "https://www.sonoranlandresources.com/environmental-land-planning-services",
+  "hq": {
+   "city": "Tucson",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Tucson",
+    "country": "US",
+    "lat": 32.22,
+    "lng": -110.97
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "development_planning",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Tucson consultancy offering environmental and land planning services, rezonings and site analysis in southern Arizona.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "CVL Consultants (Coe & Van Loo)",
+  "website": "https://www.cvlci.com",
+  "careers_url": null,
+  "evidence_url": "https://cvlci.com/services/land-planning/",
+  "hq": {
+   "city": "Phoenix",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Phoenix",
+    "country": "US",
+    "lat": 33.45,
+    "lng": -112.07
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "masterplanning",
+   "new_districts",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Phoenix civil engineering and land planning firm designing master planned neighborhoods and communities across Arizona.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Trestle Strategy Group",
+  "website": "https://www.trestlestrategy.com",
+  "careers_url": null,
+  "evidence_url": "https://www.trestlestrategy.com",
+  "hq": {
+   "city": "Boulder",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Boulder",
+    "country": "US",
+    "lat": 40.01,
+    "lng": -105.27
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "development_planning",
+   "strategy_research",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Boulder real estate strategy and land planning firm guiding Colorado development, annexation and community planning projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Ricker Cunningham",
+  "website": "https://www.rickercunningham.com",
+  "careers_url": null,
+  "evidence_url": "https://www.rickercunningham.com",
+  "hq": {
+   "city": "Littleton",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Littleton",
+    "country": "US",
+    "lat": 39.61,
+    "lng": -105.02
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "strategy_research",
+   "regeneration_waterfront",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Colorado real estate economics and planning firm pairing market analysis with downtown, corridor and district plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Dig Studio",
+  "website": "https://www.digstudio.com",
+  "careers_url": null,
+  "evidence_url": "https://www.digstudio.com",
+  "hq": {
+   "city": "Denver",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Denver",
+    "country": "US",
+    "lat": 39.74,
+    "lng": -104.99
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "urban_design",
+   "public_space",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Landscape architecture and urban design studio creating civic spaces, streetscapes and district plans in the Mountain West and Southwest.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Studio Completiva",
+  "website": "https://www.studiocompletiva.com",
+  "careers_url": null,
+  "evidence_url": "https://www.studiocompletiva.com",
+  "hq": {
+   "city": "Denver",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Denver",
+    "country": "US",
+    "lat": 39.74,
+    "lng": -104.99
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "housing_neighbourhoods",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Denver design-first architecture and planning firm developing community master plans and mixed-use neighborhoods.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Planning Solutions, Inc.",
+  "website": "https://www.psi-hi.com",
+  "careers_url": null,
+  "evidence_url": "https://www.psi-hi.com",
+  "hq": {
+   "city": "Honolulu",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Honolulu",
+    "country": "US",
+    "lat": 21.31,
+    "lng": -157.86
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Honolulu planning consultancy handling land use planning, environmental review and community engagement in Hawaii.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "WCIT Architecture",
+  "website": "https://www.wcitarchitecture.com",
+  "careers_url": null,
+  "evidence_url": "https://www.wcitarchitecture.com",
+  "hq": {
+   "city": "Honolulu",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Honolulu",
+    "country": "US",
+    "lat": 21.31,
+    "lng": -157.86
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "heritage"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Honolulu architecture and planning firm producing master plans for resorts, campuses and communities across Hawaii.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "DTJ Design",
+  "website": "https://www.dtjdesign.com",
+  "careers_url": null,
+  "evidence_url": "https://www.dtjdesign.com",
+  "hq": {
+   "city": "Boulder",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Boulder",
+    "country": "US",
+    "lat": 40.01,
+    "lng": -105.27
+   },
+   {
+    "city": "Denver",
+    "country": "US",
+    "lat": 39.74,
+    "lng": -104.99
+   },
+   {
+    "city": "Austin",
+    "country": "US",
+    "lat": 30.27,
+    "lng": -97.74
+   },
+   {
+    "city": "Atlanta",
+    "country": "US",
+    "lat": 33.75,
+    "lng": -84.39
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "housing_neighbourhoods",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Boulder-founded architecture, planning and landscape firm designing master planned communities and mixed-use neighborhoods.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Valerian",
+  "website": "https://www.valerianllc.com",
+  "careers_url": null,
+  "evidence_url": "https://www.valerianllc.com",
+  "hq": {
+   "city": "Denver",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Denver",
+    "country": "US",
+    "lat": 39.74,
+    "lng": -104.99
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space",
+   "landscape_urbanism",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Denver landscape architecture and planning firm working on downtown streetscapes, parks and district planning.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Pima Association of Governments",
+  "website": "https://www.pagregion.com",
+  "careers_url": null,
+  "evidence_url": "https://www.pagregion.com",
+  "hq": {
+   "city": "Tucson",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Tucson",
+    "country": "US",
+    "lat": 32.22,
+    "lng": -110.97
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "mobility",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Regional planning organization for the Tucson region covering transportation, land use and environmental planning.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Mid-Region Council of Governments",
+  "website": "https://www.mrcog-nm.gov",
+  "careers_url": null,
+  "evidence_url": "https://www.mrcog-nm.gov",
+  "hq": {
+   "city": "Albuquerque",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Albuquerque",
+    "country": "US",
+    "lat": 35.08,
+    "lng": -106.65
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "mobility",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Regional council for central New Mexico preparing metropolitan transportation and land use plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Sites Southwest",
+  "website": "https://www.sites-sw.com",
+  "careers_url": null,
+  "evidence_url": "https://www.sites-sw.com",
+  "hq": {
+   "city": "Albuquerque",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Albuquerque",
+    "country": "US",
+    "lat": 35.08,
+    "lng": -106.65
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "masterplanning",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Albuquerque landscape architecture and planning firm writing comprehensive plans, corridor master plans and streetscapes across New Mexico.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Kounkuey Design Initiative (KDI)",
+  "website": "https://www.kounkuey.org",
+  "careers_url": null,
+  "evidence_url": "https://www.kounkuey.org",
+  "hq": {
+   "city": "Los Angeles",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Los Angeles",
+    "country": "US",
+    "lat": 34.05,
+    "lng": -118.24
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "public_space",
+   "participation",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Nonprofit team of landscape architects and urban planners co-designing productive public spaces with under-resourced communities.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Groundwork Studio",
+  "website": "https://www.groundworkstudionm.com",
+  "careers_url": null,
+  "evidence_url": "https://www.groundworkstudionm.com",
+  "hq": {
+   "city": "Albuquerque",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Albuquerque",
+    "country": "US",
+    "lat": 35.08,
+    "lng": -106.65
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Albuquerque studio for landscape architecture, urban design and community planning backed by a full-service architecture firm.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Wilson Okamoto Corporation",
+  "website": "https://www.wilsonokamoto.com",
+  "careers_url": null,
+  "evidence_url": "https://www.wilsonokamoto.com/services",
+  "hq": {
+   "city": "Honolulu",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Honolulu",
+    "country": "US",
+    "lat": 21.31,
+    "lng": -157.86
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "masterplanning",
+   "planning_policy",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Honolulu planning and engineering firm preparing master plans, land use studies and traffic planning across Hawaii.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Barrio Planners Incorporated (BPI)",
+  "website": "https://www.barrioplanners.com",
+  "careers_url": null,
+  "evidence_url": "https://www.barrioplanners.com",
+  "hq": {
+   "city": "Los Angeles",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Los Angeles",
+    "country": "US",
+    "lat": 34.05,
+    "lng": -118.24
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "participation",
+   "urban_design",
+   "regeneration_waterfront",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Long-established Los Angeles practice uniting architecture, landscape, planning and urban design through community-based revitalization work.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "John Kaliski Architects (JKA)",
+  "website": "https://www.johnkaliski.com",
+  "careers_url": null,
+  "evidence_url": "https://www.johnkaliski.com",
+  "hq": {
+   "city": "Los Angeles",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Los Angeles",
+    "country": "US",
+    "lat": 34.05,
+    "lng": -118.24
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "planning_policy",
+   "housing_neighbourhoods"
+  ],
+  "size": "1-10",
+  "languages": [
+   "English"
+  ],
+  "summary": "Los Angeles architecture and urban design office producing community plans, design guidelines and corridor studies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Studio-MLA",
+  "website": "https://www.studio-mla.com",
+  "careers_url": null,
+  "evidence_url": "https://www.studio-mla.com/about",
+  "hq": {
+   "city": "Los Angeles",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Los Angeles",
+    "country": "US",
+    "lat": 34.05,
+    "lng": -118.24
+   },
+   {
+    "city": "San Francisco",
+    "country": "US",
+    "lat": 37.77,
+    "lng": -122.42
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "public_space",
+   "regeneration_waterfront",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Los Angeles landscape architecture firm leading planning and design of parks, river corridors and downtown placemaking projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "AC Martin",
+  "website": "https://www.acmartin.com",
+  "careers_url": null,
+  "evidence_url": "https://www.acmartin.com/all-portfolios/all/16/planning",
+  "hq": {
+   "city": "Los Angeles",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Los Angeles",
+    "country": "US",
+    "lat": 34.05,
+    "lng": -118.24
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Historic Los Angeles architecture firm with a planning portfolio of downtown, campus and district master plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Vitruvian Planning",
+  "website": "https://www.vitruvianplanning.com",
+  "careers_url": null,
+  "evidence_url": "https://www.vitruvianplanning.com",
+  "hq": {
+   "city": "Boise",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Boise",
+    "country": "US",
+    "lat": 43.62,
+    "lng": -116.21
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "mobility",
+   "participation"
+  ],
+  "size": "1-10",
+  "languages": [
+   "English"
+  ],
+  "summary": "Boise planning firm linking public health and urban planning through comprehensive plans, health impact assessments and active transportation plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Stack Rock Group",
+  "website": "https://www.stackrockgroup.com",
+  "careers_url": null,
+  "evidence_url": "https://www.stackrockgroup.com",
+  "hq": {
+   "city": "Boise",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Boise",
+    "country": "US",
+    "lat": 43.62,
+    "lng": -116.21
+   },
+   {
+    "city": "Salt Lake City",
+    "country": "US",
+    "lat": 40.76,
+    "lng": -111.89
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "masterplanning",
+   "landscape_urbanism",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Boise landscape architecture and master planning studio working across the Mountain West.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Cushing Terrell",
+  "website": "https://cushingterrell.com",
+  "careers_url": null,
+  "evidence_url": "https://cushingterrell.com/offices/boise/",
+  "hq": {
+   "city": "Billings",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Billings",
+    "country": "US",
+    "lat": 45.78,
+    "lng": -108.5
+   },
+   {
+    "city": "Bozeman",
+    "country": "US",
+    "lat": 45.68,
+    "lng": -111.04
+   },
+   {
+    "city": "Great Falls",
+    "country": "US",
+    "lat": 47.5,
+    "lng": -111.3
+   },
+   {
+    "city": "Helena",
+    "country": "US",
+    "lat": 46.59,
+    "lng": -112.04
+   },
+   {
+    "city": "Kalispell",
+    "country": "US",
+    "lat": 48.2,
+    "lng": -114.31
+   },
+   {
+    "city": "Missoula",
+    "country": "US",
+    "lat": 46.87,
+    "lng": -113.99
+   },
+   {
+    "city": "Whitefish",
+    "country": "US",
+    "lat": 48.41,
+    "lng": -114.34
+   },
+   {
+    "city": "Denver",
+    "country": "US",
+    "lat": 39.74,
+    "lng": -104.99
+   },
+   {
+    "city": "Boise",
+    "country": "US",
+    "lat": 43.62,
+    "lng": -116.21
+   },
+   {
+    "city": "New Orleans",
+    "country": "US",
+    "lat": 29.95,
+    "lng": -90.07
+   },
+   {
+    "city": "Minneapolis",
+    "country": "US",
+    "lat": 44.98,
+    "lng": -93.27
+   },
+   {
+    "city": "Bend",
+    "country": "US",
+    "lat": 44.06,
+    "lng": -121.31
+   },
+   {
+    "city": "Portland",
+    "country": "US",
+    "lat": 45.52,
+    "lng": -122.68
+   },
+   {
+    "city": "Austin",
+    "country": "US",
+    "lat": 30.27,
+    "lng": -97.74
+   },
+   {
+    "city": "Seattle",
+    "country": "US",
+    "lat": 47.61,
+    "lng": -122.33
+   },
+   {
+    "city": "Spokane",
+    "country": "US",
+    "lat": 47.66,
+    "lng": -117.43
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "planning_policy"
+  ],
+  "size": "201-1000",
+  "languages": [
+   "English"
+  ],
+  "summary": "Mountain West architecture and engineering firm with a planning and urban design practice for downtowns and community plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Rincon Consultants",
+  "website": "https://www.rinconconsultants.com",
+  "careers_url": null,
+  "evidence_url": "https://www.rinconconsultants.com/community-planning/",
+  "hq": {
+   "city": "Ventura",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Ventura",
+    "country": "US",
+    "lat": 34.27,
+    "lng": -119.23
+   },
+   {
+    "city": "Santa Barbara",
+    "country": "US",
+    "lat": 34.42,
+    "lng": -119.7
+   },
+   {
+    "city": "Los Angeles",
+    "country": "US",
+    "lat": 34.05,
+    "lng": -118.24
+   },
+   {
+    "city": "San Diego",
+    "country": "US",
+    "lat": 32.72,
+    "lng": -117.16
+   },
+   {
+    "city": "Carlsbad",
+    "country": "US",
+    "lat": 33.16,
+    "lng": -117.35
+   },
+   {
+    "city": "Palm Springs",
+    "country": "US",
+    "lat": 33.83,
+    "lng": -116.55
+   },
+   {
+    "city": "San Luis Obispo",
+    "country": "US",
+    "lat": 35.28,
+    "lng": -120.66
+   },
+   {
+    "city": "Monterey",
+    "country": "US",
+    "lat": 36.6,
+    "lng": -121.89
+   },
+   {
+    "city": "Fresno",
+    "country": "US",
+    "lat": 36.74,
+    "lng": -119.79
+   },
+   {
+    "city": "Sacramento",
+    "country": "US",
+    "lat": 38.58,
+    "lng": -121.49
+   },
+   {
+    "city": "Oakland",
+    "country": "US",
+    "lat": 37.8,
+    "lng": -122.27
+   },
+   {
+    "city": "Bishop",
+    "country": "US",
+    "lat": 37.36,
+    "lng": -118.4
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "climate_resilience",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "California environmental and planning firm with a community planning group for general plans, housing elements and resilience planning.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Urban Planning Concepts",
+  "website": "https://urbanplanningconcepts.com",
+  "careers_url": null,
+  "evidence_url": "https://urbanplanningconcepts.com",
+  "hq": {
+   "city": "Santa Maria",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Santa Maria",
+    "country": "US",
+    "lat": 34.95,
+    "lng": -120.44
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "development_planning",
+   "planning_policy"
+  ],
+  "size": "1-10",
+  "languages": [
+   "English"
+  ],
+  "summary": "Santa Maria land use planning consultancy serving Santa Barbara and San Luis Obispo counties with urban and rural planning.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "SEPPS Land Use Consulting",
+  "website": "https://www.sepps.com",
+  "careers_url": null,
+  "evidence_url": "https://www.sepps.com/services",
+  "hq": {
+   "city": "Santa Barbara",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Santa Barbara",
+    "country": "US",
+    "lat": 34.42,
+    "lng": -119.7
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "development_planning",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Santa Barbara land use planning and permitting consultancy guiding projects through local entitlement processes.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Colwell Shelor",
+  "website": "https://www.colwellshelor.com",
+  "careers_url": null,
+  "evidence_url": "https://www.colwellshelor.com",
+  "hq": {
+   "city": "Phoenix",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Phoenix",
+    "country": "US",
+    "lat": 33.45,
+    "lng": -112.07
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "urban_design",
+   "public_space",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Phoenix landscape architecture and urban design practice creating civic spaces, streetscapes and desert-adapted public realm projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Ten Eyck Landscape Architects",
+  "website": "https://www.teneyckla.com",
+  "careers_url": null,
+  "evidence_url": "https://www.teneyckla.com/projects/master-planning",
+  "hq": {
+   "city": "Phoenix",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Phoenix",
+    "country": "US",
+    "lat": 33.45,
+    "lng": -112.07
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "masterplanning",
+   "public_space",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Phoenix landscape architecture firm with master planning and award-winning urban plaza work in the Southwest.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Harrington Planning + Design",
+  "website": "https://www.harringtonplanningdesign.com",
+  "careers_url": null,
+  "evidence_url": "https://www.harringtonplanningdesign.com",
+  "hq": {
+   "city": "Mesa",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Mesa",
+    "country": "US",
+    "lat": 33.42,
+    "lng": -111.83
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "development_planning",
+   "masterplanning",
+   "public_space"
+  ],
+  "size": "1-10",
+  "languages": [
+   "English"
+  ],
+  "summary": "Mesa landscape architecture and land planning firm delivering context-sensitive public and private projects in metro Phoenix.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Swaim Associates",
+  "website": "https://www.swaimaia.com",
+  "careers_url": null,
+  "evidence_url": "https://www.swaimaia.com",
+  "hq": {
+   "city": "Tucson",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Tucson",
+    "country": "US",
+    "lat": 32.22,
+    "lng": -110.97
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "heritage"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Tucson architecture firm with master planning for campuses, civic facilities and districts in southern Arizona.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Danielian Associates",
+  "website": "https://danielian.com",
+  "careers_url": null,
+  "evidence_url": "https://danielian.com",
+  "hq": {
+   "city": "Irvine",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Irvine",
+    "country": "US",
+    "lat": 33.68,
+    "lng": -117.83
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "new_districts",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Orange County architecture and land planning firm designing master planned communities, new towns and mixed-use neighborhoods.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "AO (Architects Orange)",
+  "website": "https://www.aoarchitects.com",
+  "careers_url": null,
+  "evidence_url": "https://www.aoarchitects.com/services/planning/",
+  "hq": {
+   "city": "Orange",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Orange",
+    "country": "US",
+    "lat": 33.79,
+    "lng": -117.85
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Orange County architecture firm with a planning practice for downtown districts, mixed-use centers and residential communities.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Albert A. Webb Associates",
+  "website": "https://webbassociates.com",
+  "careers_url": null,
+  "evidence_url": "https://webbassociates.com/services/land-development-planning-entitlement/",
+  "hq": {
+   "city": "Riverside",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Riverside",
+    "country": "US",
+    "lat": 33.95,
+    "lng": -117.4
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "development_planning",
+   "masterplanning",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Inland Empire civil engineering and planning firm providing land development planning, entitlements and specific plans since 1945.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "JW Zunino Landscape Architecture",
+  "website": "https://www.jwzunino.com",
+  "careers_url": null,
+  "evidence_url": "https://www.jwzunino.com",
+  "hq": {
+   "city": "Las Vegas",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Las Vegas",
+    "country": "US",
+    "lat": 36.17,
+    "lng": -115.14
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "masterplanning",
+   "public_space",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Las Vegas landscape architecture and planning firm designing master planned communities, parks and streetscapes in Southern Nevada.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "VTN Nevada",
+  "website": "https://www.vtnnv.com",
+  "careers_url": null,
+  "evidence_url": "https://www.vtnnv.com",
+  "hq": {
+   "city": "Las Vegas",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Las Vegas",
+    "country": "US",
+    "lat": 36.17,
+    "lng": -115.14
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "development_planning",
+   "masterplanning",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Las Vegas civil engineering, planning and surveying firm supporting master-planned developments across the Southwest.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "SmithGroup",
+  "website": "https://www.smithgroup.com",
+  "careers_url": "https://www.smithgroup.com/careers",
+  "evidence_url": "https://smithgroup.com/zh-hans/node/11181",
+  "hq": {
+   "city": "Detroit",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Detroit",
+    "country": "US",
+    "lat": 42.33,
+    "lng": -83.05
+   },
+   {
+    "city": "Ann Arbor",
+    "country": "US",
+    "lat": 42.28,
+    "lng": -83.74
+   },
+   {
+    "city": "Atlanta",
+    "country": "US",
+    "lat": 33.75,
+    "lng": -84.39
+   },
+   {
+    "city": "Boston",
+    "country": "US",
+    "lat": 42.36,
+    "lng": -71.06
+   },
+   {
+    "city": "Charlotte",
+    "country": "US",
+    "lat": 35.23,
+    "lng": -80.84
+   },
+   {
+    "city": "Chicago",
+    "country": "US",
+    "lat": 41.88,
+    "lng": -87.63
+   },
+   {
+    "city": "Cleveland",
+    "country": "US",
+    "lat": 41.5,
+    "lng": -81.69
+   },
+   {
+    "city": "Dallas",
+    "country": "US",
+    "lat": 32.78,
+    "lng": -96.8
+   },
+   {
+    "city": "Denver",
+    "country": "US",
+    "lat": 39.74,
+    "lng": -104.99
+   },
+   {
+    "city": "Houston",
+    "country": "US",
+    "lat": 29.76,
+    "lng": -95.37
+   },
+   {
+    "city": "Los Angeles",
+    "country": "US",
+    "lat": 34.05,
+    "lng": -118.24
+   },
+   {
+    "city": "Madison",
+    "country": "US",
+    "lat": 43.07,
+    "lng": -89.4
+   },
+   {
+    "city": "Milwaukee",
+    "country": "US",
+    "lat": 43.04,
+    "lng": -87.91
+   },
+   {
+    "city": "Philadelphia",
+    "country": "US",
+    "lat": 39.95,
+    "lng": -75.17
+   },
+   {
+    "city": "Phoenix",
+    "country": "US",
+    "lat": 33.45,
+    "lng": -112.07
+   },
+   {
+    "city": "Pittsburgh",
+    "country": "US",
+    "lat": 40.44,
+    "lng": -80.0
+   },
+   {
+    "city": "Portland",
+    "country": "US",
+    "lat": 45.52,
+    "lng": -122.68
+   },
+   {
+    "city": "Sacramento",
+    "country": "US",
+    "lat": 38.58,
+    "lng": -121.49
+   },
+   {
+    "city": "San Diego",
+    "country": "US",
+    "lat": 32.72,
+    "lng": -117.16
+   },
+   {
+    "city": "San Francisco",
+    "country": "US",
+    "lat": 37.77,
+    "lng": -122.42
+   },
+   {
+    "city": "Washington, DC",
+    "country": "US",
+    "lat": 38.91,
+    "lng": -77.04
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "planning_policy",
+   "mobility"
+  ],
+  "size": "1000+",
+  "languages": [
+   "English"
+  ],
+  "summary": "Large US design firm whose urban design and planning group prepares city master plans, such as the Las Vegas 2050 Master Plan.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Logan Simpson",
+  "website": "https://www.logansimpson.com",
+  "careers_url": null,
+  "evidence_url": "https://logansimpson.com/ls-projects/our-summit-community-vision-and-strategic-plan/",
+  "hq": {
+   "city": "Tempe",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Tempe",
+    "country": "US",
+    "lat": 33.43,
+    "lng": -111.94
+   },
+   {
+    "city": "Fort Collins",
+    "country": "US",
+    "lat": 40.59,
+    "lng": -105.08
+   },
+   {
+    "city": "Salt Lake City",
+    "country": "US",
+    "lat": 40.76,
+    "lng": -111.89
+   },
+   {
+    "city": "Tucson",
+    "country": "US",
+    "lat": 32.22,
+    "lng": -110.97
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "participation",
+   "landscape_urbanism",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Western US community planning, landscape architecture and environmental firm writing award-winning comprehensive plans and community visions.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Moore Ruble Yudell",
+  "website": "https://www.mryarchitects.com",
+  "careers_url": null,
+  "evidence_url": "https://www.mryarchitects.com",
+  "hq": {
+   "city": "Santa Monica",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Santa Monica",
+    "country": "US",
+    "lat": 34.02,
+    "lng": -118.49
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Santa Monica architecture and planning firm known for campus, civic and residential district master plans in the US and abroad.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "University of Hawaii Community Design Center (UHCDC)",
+  "website": "https://uhcdc.manoa.hawaii.edu",
+  "careers_url": null,
+  "evidence_url": "https://uhcdc.manoa.hawaii.edu",
+  "hq": {
+   "city": "Honolulu",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Honolulu",
+    "country": "US",
+    "lat": 21.31,
+    "lng": -157.86
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "participation",
+   "strategy_research",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "University-based design center in Honolulu where staff and students apply architecture, landscape and planning research to community projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Envision Utah",
+  "website": "https://envisionutah.org",
+  "careers_url": null,
+  "evidence_url": "https://www.envisionutah.org/about",
+  "hq": {
+   "city": "Salt Lake City",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Salt Lake City",
+    "country": "US",
+    "lat": 40.76,
+    "lng": -111.89
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research",
+   "participation",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Salt Lake City nonprofit running regional scenario planning and public visioning on how Utah communities should grow.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Ferraro Choi and Associates",
+  "website": "https://www.ferrarochoi.com",
+  "careers_url": null,
+  "evidence_url": "https://www.ferrarochoi.com",
+  "hq": {
+   "city": "Honolulu",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Honolulu",
+    "country": "US",
+    "lat": 21.31,
+    "lng": -157.86
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Honolulu architecture firm offering master planning for campuses, civic and community projects across Hawaii.",
+  "open_roles": [],
+  "careers_checked": false
+ }
+]

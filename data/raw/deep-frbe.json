@@ -1,0 +1,6876 @@
+[
+ {
+  "name": "Atelier Georges",
+  "website": "https://ateliergeorges.fr/",
+  "careers_url": null,
+  "evidence_url": "https://ateliergeorges.fr/",
+  "hq": {
+   "city": "Paris",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.35
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "public_space",
+   "landscape_urbanism",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Urbanists, landscape architects and architects designing the ecological transformation of neighbourhoods, public spaces and territories across France.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "uapS",
+  "website": "https://www.uaps.net/",
+  "careers_url": null,
+  "evidence_url": "https://www.uaps.net/",
+  "hq": {
+   "city": "Paris",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.35
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "new_districts",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "French",
+   "English"
+  ],
+  "summary": "Paris platform for architecture and urbanism led by Anne Mie Depuydt, known for large district plans such as Île de Nantes.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Atelier Ruelle",
+  "website": "https://www.atelier-ruelle.fr/",
+  "careers_url": null,
+  "evidence_url": "https://www.atelier-ruelle.fr/atelier/",
+  "hq": {
+   "city": "Paris",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.35
+   },
+   {
+    "city": "Longuenée-en-Anjou",
+    "country": "FR",
+    "lat": 47.56,
+    "lng": -0.66
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "public_space",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Urbanists, landscape architects and architects delivering urban project management, public spaces and city studies for French municipalities.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Leclercq Associés",
+  "website": "https://www.leclercqassocies.fr/",
+  "careers_url": null,
+  "evidence_url": "https://www.leclercqassocies.fr/fr",
+  "hq": {
+   "city": "Paris",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.35
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "new_districts",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Paris practice joining architecture, urbanism and landscape, with large metropolitan projects and district master plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "ANMA",
+  "website": "https://anma.fr/",
+  "careers_url": null,
+  "evidence_url": "https://anma.fr/fr/agence/",
+  "hq": {
+   "city": "Paris",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.35
+   },
+   {
+    "city": "Bordeaux",
+    "country": "FR",
+    "lat": 44.84,
+    "lng": -0.58
+   },
+   {
+    "city": "Nantes",
+    "country": "FR",
+    "lat": 47.22,
+    "lng": -1.55
+   },
+   {
+    "city": "Brussels",
+    "country": "BE",
+    "lat": 50.85,
+    "lng": 4.35
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "new_districts",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Architecture, urbanism and landscape agency founded by Nicolas Michelin, designing new districts and urban regeneration plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Carta - Reichen et Robert Associés",
+  "website": "https://www.ca-rra.fr/",
+  "careers_url": "https://www.ca-rra.fr/fr/jobs",
+  "evidence_url": "https://www.ca-rra.fr/",
+  "hq": {
+   "city": "Paris",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.35
+   },
+   {
+    "city": "Marseille",
+    "country": "FR",
+    "lat": 43.3,
+    "lng": 5.37
+   },
+   {
+    "city": "Nice",
+    "country": "FR",
+    "lat": 43.7,
+    "lng": 7.27
+   },
+   {
+    "city": "Rabat",
+    "country": "MA",
+    "lat": 34.02,
+    "lng": -6.84
+   },
+   {
+    "city": "Geneva",
+    "country": "CH",
+    "lat": 46.2,
+    "lng": 6.14
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "regeneration_waterfront",
+   "heritage"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Architects and urbanists known for converting industrial heritage and for large urban projects in France, Morocco and Switzerland.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Une Fabrique de la Ville",
+  "website": "https://unefabriquedelaville.fr/",
+  "careers_url": null,
+  "evidence_url": "https://unefabriquedelaville.fr/",
+  "hq": {
+   "city": "Paris",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.35
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "strategy_research",
+   "development_planning",
+   "planning_policy",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Urban project consultancy advising public clients on strategy, programming and delivery of large urban transformations.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "La Fabrique Urbaine",
+  "website": "https://www.lafabriqueurbaine.com/",
+  "careers_url": null,
+  "evidence_url": "https://www.lafabriqueurbaine.com/",
+  "hq": {
+   "city": "Paris",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.35
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "landscape_urbanism",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Urbanism studio founded in 2005 by architect-urbanists, working on territorial strategies, urban renewal and landscape-led urbanism.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Urban Act",
+  "website": "https://www.urban-act.com/",
+  "careers_url": null,
+  "evidence_url": "https://www.urban-act.com/",
+  "hq": {
+   "city": "Paris",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.35
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "participation",
+   "regeneration_waterfront",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Agency combining craft-based architecture with field urbanism, working on neighbourhood renewal and reuse.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Atelier Philippe Madec (APM)",
+  "website": "https://www.atelierphilippemadec.fr/",
+  "careers_url": null,
+  "evidence_url": "https://www.atelierphilippemadec.fr/voir-les-projets-durbanisme.html",
+  "hq": {
+   "city": "Paris",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.35
+   },
+   {
+    "city": "Rennes",
+    "country": "FR",
+    "lat": 48.11,
+    "lng": -1.68
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "housing_neighbourhoods",
+   "climate_resilience",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Architecture and urbanism practice focused on eco-responsible urban projects, eco-districts and rural town centres.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Ateliers 2/3/4/",
+  "website": "https://www.a234.fr/",
+  "careers_url": "https://www.a234.fr/agence/contacts/",
+  "evidence_url": "https://www.a234.fr/agence/a234/",
+  "hq": {
+   "city": "Paris",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.35
+   },
+   {
+    "city": "Remire-Montjoly",
+    "country": "GF",
+    "lat": 4.92,
+    "lng": -52.27
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "housing_neighbourhoods",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Architecture, urbanism and landscape agency based in Paris and French Guiana, working on urban projects and housing.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Anyoji Beltrando",
+  "website": "https://www.anyojibeltrando.com/",
+  "careers_url": null,
+  "evidence_url": "https://www.anyojibeltrando.com/?projets=urbanisme",
+  "hq": {
+   "city": "Paris",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.35
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "public_space",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Architecture and urbanism agency working across scales on urban plans, public space, participation and strategy.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Osty et associés",
+  "website": "https://www.osty.fr/",
+  "careers_url": null,
+  "evidence_url": "https://www.osty.fr/fr",
+  "hq": {
+   "city": "Paris",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.35
+   },
+   {
+    "city": "Nantes",
+    "country": "FR",
+    "lat": 47.22,
+    "lng": -1.55
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "public_space",
+   "masterplanning",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Landscape and urbanism office of Jacqueline Osty, designing parks, public-space master plans and urban quarters.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Ateliers Lion Associés",
+  "website": "https://atelierslion.com/",
+  "careers_url": null,
+  "evidence_url": "https://atelierslion.com/agence/",
+  "hq": {
+   "city": "Paris",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.35
+   },
+   {
+    "city": "Marseille",
+    "country": "FR",
+    "lat": 43.3,
+    "lng": 5.37
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "new_districts",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Practice founded by Yves Lion combining architecture, urbanism and landscape on large development zones and housing districts.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Atelier Franck Boutté",
+  "website": "https://www.franck-boutte.com/",
+  "careers_url": "https://www.franck-boutte.com/fr/about/nous-rejoindre",
+  "evidence_url": "https://www.franck-boutte.com/fr/news/le-grand-prix-de-lurbanisme-2022",
+  "hq": {
+   "city": "Paris",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.35
+   },
+   {
+    "city": "Nantes",
+    "country": "FR",
+    "lat": 47.22,
+    "lng": -1.55
+   },
+   {
+    "city": "Bordeaux",
+    "country": "FR",
+    "lat": 44.84,
+    "lng": -0.58
+   },
+   {
+    "city": "Rennes",
+    "country": "FR",
+    "lat": 48.11,
+    "lng": -1.68
+   },
+   {
+    "city": "Marseille",
+    "country": "FR",
+    "lat": 43.3,
+    "lng": 5.37
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "climate_resilience",
+   "strategy_research",
+   "urban_design",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Environmental engineering and co-design consultancy shaping low-carbon, climate-adapted urban projects; Grand Prix de l'urbanisme 2022.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "2Portzamparc",
+  "website": "https://www.2portzamparc.com/",
+  "careers_url": null,
+  "evidence_url": "https://www.2portzamparc.com/a-propos/",
+  "hq": {
+   "city": "Paris",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.35
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "new_districts",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "French",
+   "English"
+  ],
+  "summary": "International architecture and urbanism agency of Elizabeth and Christian de Portzamparc, known for the open-block approach to city districts.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Wilmotte & Associés",
+  "website": "https://www.wilmotte.com/",
+  "careers_url": null,
+  "evidence_url": "https://www.wilmotte.com/",
+  "hq": {
+   "city": "Paris",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.35
+   },
+   {
+    "city": "Nice",
+    "country": "FR",
+    "lat": 43.7,
+    "lng": 7.27
+   },
+   {
+    "city": "London",
+    "country": "GB",
+    "lat": 51.51,
+    "lng": -0.13
+   },
+   {
+    "city": "Milan",
+    "country": "IT",
+    "lat": 45.46,
+    "lng": 9.19
+   },
+   {
+    "city": "Venice",
+    "country": "IT",
+    "lat": 45.44,
+    "lng": 12.32
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "heritage",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "French",
+   "English"
+  ],
+  "summary": "International architecture, urbanism and design agency producing urban master plans alongside buildings and heritage conversions.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Architecturestudio",
+  "website": "https://architecturestudio.fr/",
+  "careers_url": null,
+  "evidence_url": "https://architecturestudio.fr/themes/urbanisme-mobilite/",
+  "hq": {
+   "city": "Paris",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.35
+   },
+   {
+    "city": "Shanghai",
+    "country": "CN",
+    "lat": 31.23,
+    "lng": 121.47
+   },
+   {
+    "city": "Geneva",
+    "country": "CH",
+    "lat": 46.2,
+    "lng": 6.14
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "mobility",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "French",
+   "English"
+  ],
+  "summary": "Architects' collective with an urbanism and mobility stream covering urban studies, guide plans and territorial strategies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "HYL",
+  "website": "https://hyl.fr/",
+  "careers_url": null,
+  "evidence_url": "https://hyl.fr/agence/",
+  "hq": {
+   "city": "Paris",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.35
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "public_space",
+   "urban_design",
+   "new_districts"
+  ],
+  "size": "11-50",
+  "languages": [
+   "French"
+  ],
+  "summary": "Team of architects, urbanists and landscape architects designing public spaces and urban and environmental studies for French cities.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Le Sens de la Ville",
+  "website": "https://www.lesensdelaville.com/",
+  "careers_url": null,
+  "evidence_url": "https://www.lesensdelaville.com/a-propos/",
+  "hq": {
+   "city": "Paris",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.35
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "strategy_research",
+   "development_planning",
+   "participation",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Cooperative of urbanists advising on urban strategy, programming and project set-up; Palmarès des Jeunes Urbanistes 2020.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "CoBe Architecture et Paysage",
+  "website": "https://cobe.fr/",
+  "careers_url": "https://cobe.fr/contact/",
+  "evidence_url": "https://cobe.fr/a-propos/",
+  "hq": {
+   "city": "Paris",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.35
+   },
+   {
+    "city": "Bordeaux",
+    "country": "FR",
+    "lat": 44.84,
+    "lng": -0.58
+   },
+   {
+    "city": "Lorient",
+    "country": "FR",
+    "lat": 47.75,
+    "lng": -3.37
+   },
+   {
+    "city": "Valencia",
+    "country": "ES",
+    "lat": 39.47,
+    "lng": -0.38
+   },
+   {
+    "city": "Porto",
+    "country": "PT",
+    "lat": 41.15,
+    "lng": -8.61
+   },
+   {
+    "city": "Lisbon",
+    "country": "PT",
+    "lat": 38.72,
+    "lng": -9.14
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "landscape_urbanism",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Architecture, urbanism and landscape agency with offices in France, Spain and Portugal.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Espace Ville",
+  "website": "https://www.espaceville.fr/",
+  "careers_url": null,
+  "evidence_url": "https://www.espaceville.fr/urbanisme-1",
+  "hq": {
+   "city": "Viroflay",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Viroflay",
+    "country": "FR",
+    "lat": 48.8,
+    "lng": 2.17
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "participation",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Cooperative consultancy for planning studies, local plans, environmental assessment, consultation and mapping.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Sathy",
+  "website": "https://sathy.fr/",
+  "careers_url": null,
+  "evidence_url": "https://sathy.fr/a-propos",
+  "hq": {
+   "city": "Saint-Maur-des-Fossés",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Saint-Maur-des-Fossés",
+    "country": "FR",
+    "lat": 48.8,
+    "lng": 2.49
+   },
+   {
+    "city": "Seoul",
+    "country": "KR",
+    "lat": 37.57,
+    "lng": 126.98
+   },
+   {
+    "city": "Trédion",
+    "country": "FR",
+    "lat": 47.79,
+    "lng": -2.59
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "regeneration_waterfront",
+   "participation",
+   "housing_neighbourhoods"
+  ],
+  "size": "11-50",
+  "languages": [
+   "French"
+  ],
+  "summary": "About twenty architects and urbanists working on territorial strategies, urban renewal projects, public space and consultation.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "D'ici là",
+  "website": "https://www.d-ici-la.com/",
+  "careers_url": null,
+  "evidence_url": "https://www.d-ici-la.com/projetsurbains",
+  "hq": {
+   "city": "Paris",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.35
+   },
+   {
+    "city": "Nantes",
+    "country": "FR",
+    "lat": 47.22,
+    "lng": -1.55
+   },
+   {
+    "city": "Perpignan",
+    "country": "FR",
+    "lat": 42.69,
+    "lng": 2.9
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "urban_design",
+   "public_space",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Landscape designers and urbanists leading urban projects such as Île de Nantes and Pirmil-Les Isles.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Folléa-Gautier",
+  "website": "https://follea-gautier.com/",
+  "careers_url": null,
+  "evidence_url": "https://follea-gautier.com/agence/",
+  "hq": {
+   "city": "Montrouge",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Montrouge",
+    "country": "FR",
+    "lat": 48.82,
+    "lng": 2.32
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "strategy_research",
+   "planning_policy",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Landscape architects and urbanists working on large-scale landscape plans, urbanism and territorial development.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Mutabilis",
+  "website": "https://mutabilis-paysage.com/",
+  "careers_url": "https://mutabilis-paysage.com/jobs/",
+  "evidence_url": "https://mutabilis-paysage.com/projet/centre-ville-saint-etienne/",
+  "hq": {
+   "city": "Paris",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.35
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "public_space",
+   "urban_design",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Landscape and urbanism office producing guide plans, urban project management and public spaces for city centres.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "TN+",
+  "website": "https://tnplus.fr/",
+  "careers_url": null,
+  "evidence_url": "https://tnplus.fr/agence/",
+  "hq": {
+   "city": "Paris",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.35
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "public_space",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Landscape architects and urbanists transforming public space and territories for twenty years.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Lambert Lénack",
+  "website": "https://www.lambertlenack.com/",
+  "careers_url": null,
+  "evidence_url": "https://www.lambertlenack.com/urbanisme",
+  "hq": {
+   "city": "Paris",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.35
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Architecture and urban design office founded in 2012, with housing, facilities and urbanism projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Concorde",
+  "website": "https://concorde-a-u.com/",
+  "careers_url": null,
+  "evidence_url": "https://concorde-a-u.com/",
+  "hq": {
+   "city": "Marseille",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Marseille",
+    "country": "FR",
+    "lat": 43.3,
+    "lng": 5.37
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "public_space",
+   "strategy_research",
+   "participation"
+  ],
+  "size": "1-10",
+  "languages": [
+   "French"
+  ],
+  "summary": "Architects and urbanists working on architecture, public space, urbanism and territorial foresight studies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Altitude 35",
+  "website": "https://www.altitude35.com/",
+  "careers_url": null,
+  "evidence_url": "https://www.altitude35.com/a-propos",
+  "hq": {
+   "city": "Saint-Denis",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Saint-Denis",
+    "country": "FR",
+    "lat": 48.94,
+    "lng": 2.36
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "public_space",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Landscape, urbanism and territory practice founded in 2017, designing public spaces and territorial studies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Approche.s !",
+  "website": "https://www.atelierapproches.fr/",
+  "careers_url": null,
+  "evidence_url": "https://www.atelierapproches.fr/",
+  "hq": {
+   "city": "Pantin",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Pantin",
+    "country": "FR",
+    "lat": 48.89,
+    "lng": 2.4
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "participation",
+   "urban_design",
+   "public_space",
+   "strategy_research"
+  ],
+  "size": "1-10",
+  "languages": [
+   "French"
+  ],
+  "summary": "Urbanism workshop making urban projects collective through co-design, temporary use and inclusive public-space studies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "GRAU",
+  "website": "https://grau-net.com/",
+  "careers_url": null,
+  "evidence_url": "https://grau-net.com/contact/",
+  "hq": {
+   "city": "Paris",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.35
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "French",
+   "English"
+  ],
+  "summary": "Architects and urban designers building strategies for the physical transformation of territories.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "City Linked",
+  "website": "https://citylinked.fr/",
+  "careers_url": "https://citylinked.fr/nous-rejoindre/",
+  "evidence_url": "https://citylinked.fr/",
+  "hq": {
+   "city": "Paris",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.35
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "strategy_research",
+   "development_planning",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Urban strategy consultancy supporting territorial strategies and urban projects for public and private clients.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Acadie",
+  "website": "https://www.acadie-cooperative.org/",
+  "careers_url": null,
+  "evidence_url": "https://www.acadie-cooperative.org/",
+  "hq": {
+   "city": "Paris",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.35
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Cooperative consultancy on territorial public policy, from regional planning to urban management and health-oriented urbanism.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "TVK",
+  "website": "https://www.tvk.fr/",
+  "careers_url": null,
+  "evidence_url": "https://www.tvk.fr/office",
+  "hq": {
+   "city": "Paris",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.35
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "public_space",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "French",
+   "English"
+  ],
+  "summary": "International architecture and urbanism office known for Place de la République and large metropolitan studies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "l'AUC",
+  "website": "https://laucparis.com/",
+  "careers_url": null,
+  "evidence_url": "https://laucparis.com/",
+  "hq": {
+   "city": "Paris",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.35
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "strategy_research",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "French",
+   "English"
+  ],
+  "summary": "Architecture and urbanism office led by Djamel Klouche, Grand Prix de l'urbanisme 2021, working on metropolitan strategies and urban projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "MG-AU Michel Guthmann & Associés",
+  "website": "https://mg-au.fr/",
+  "careers_url": null,
+  "evidence_url": "https://mg-au.fr/projets/",
+  "hq": {
+   "city": "Paris",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.35
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Architecture and urbanism practice with urban studies, development-zone coordination and housing.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "AAUPC Chavannes & Associés",
+  "website": "http://www.aaupc.fr/",
+  "careers_url": null,
+  "evidence_url": "http://www.aaupc.fr/projets/index/categorie/2/lang/fr",
+  "hq": {
+   "city": "Paris",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.35
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "landscape_urbanism",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Architecture, urbanism and landscape agency of Patrick Chavannes with urban projects in France and China.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Fieldwork",
+  "website": "https://www.fieldwork.archi/",
+  "careers_url": null,
+  "evidence_url": "https://www.fieldwork.archi/",
+  "hq": {
+   "city": "Paris",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.35
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "strategy_research",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Paris team of architects and programmers working on architecture and urbanism projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Atelier Xavier Lauzeral (AXL)",
+  "website": "https://lauzeral.fr/",
+  "careers_url": null,
+  "evidence_url": "https://lauzeral.fr/a-propos/",
+  "hq": {
+   "city": "Saint-Germain-en-Laye",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Saint-Germain-en-Laye",
+    "country": "FR",
+    "lat": 48.9,
+    "lng": 2.09
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "public_space",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Studio working on territory, public space, urbanism and architecture.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Atelier AUP (gautier+conquet)",
+  "website": "https://atelieraup.fr/",
+  "careers_url": null,
+  "evidence_url": "https://atelieraup.fr/",
+  "hq": {
+   "city": "Lyon",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Lyon",
+    "country": "FR",
+    "lat": 45.76,
+    "lng": 4.84
+   },
+   {
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.35
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "public_space",
+   "mobility",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Lyon and Paris studio, formerly gautier+conquet, working on public spaces, urban projects and active-mobility schemes.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "INterland",
+  "website": "https://www.interland.info/",
+  "careers_url": "https://www.interland.info/contact-job/",
+  "evidence_url": "https://www.interland.info/equipe-architecte-urbaniste/",
+  "hq": {
+   "city": "Villeurbanne",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Villeurbanne",
+    "country": "FR",
+    "lat": 45.77,
+    "lng": 4.88
+   },
+   {
+    "city": "Montreuil",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.44
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "strategy_research",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Collaborative agency of urbanists, landscape architects, architects and geographers working on urban projects and territorial strategies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Passagers des Villes",
+  "website": "https://passagersdesvilles.fr/",
+  "careers_url": null,
+  "evidence_url": "https://passagersdesvilles.fr/",
+  "hq": {
+   "city": "Lyon",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Lyon",
+    "country": "FR",
+    "lat": 45.76,
+    "lng": 4.84
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "landscape_urbanism",
+   "regeneration_waterfront",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Lyon agency with thirty years of urbanism and landscape practice on urban renewal projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Tekhnê",
+  "website": "http://www.tekhne-architectes.com/",
+  "careers_url": null,
+  "evidence_url": "http://www.tekhne-architectes.com/projets-urbanisme/",
+  "hq": {
+   "city": "Lyon",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Lyon",
+    "country": "FR",
+    "lat": 45.76,
+    "lng": 4.84
+   },
+   {
+    "city": "Mamoudzou",
+    "country": "YT",
+    "lat": -12.78,
+    "lng": 45.23
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "housing_neighbourhoods",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Architecture and urbanism cooperative with eco-district and urban study projects in Lyon and Mayotte.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Ilex paysage + urbanisme",
+  "website": "https://www.ilex-paysages.com/",
+  "careers_url": null,
+  "evidence_url": "https://www.ilex-paysages.com/equipe/",
+  "hq": {
+   "city": "Lyon",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Lyon",
+    "country": "FR",
+    "lat": 45.76,
+    "lng": 4.84
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "public_space",
+   "urban_design",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Lyon landscape and urbanism agency designing public spaces, parks and urban transformations.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "BASE",
+  "website": "https://www.baseland.fr/",
+  "careers_url": null,
+  "evidence_url": "https://www.baseland.fr/",
+  "hq": {
+   "city": "Paris",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.35
+   },
+   {
+    "city": "Lyon",
+    "country": "FR",
+    "lat": 45.76,
+    "lng": 4.84
+   },
+   {
+    "city": "Bordeaux",
+    "country": "FR",
+    "lat": 44.84,
+    "lng": -0.58
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "public_space",
+   "urban_design",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Landscape and urbanism agency with studios in Paris, Lyon and Bordeaux.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Urbalyon",
+  "website": "https://www.urbalyon.org/",
+  "careers_url": "https://www.urbalyon.org/fr/offres-emploi",
+  "evidence_url": "https://www.urbalyon.org/fr",
+  "hq": {
+   "city": "Lyon",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Lyon",
+    "country": "FR",
+    "lat": 45.76,
+    "lng": 4.84
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "mobility",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Public urban planning agency of the Lyon metropolitan area, producing planning documents, studies and observation.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "In Situ",
+  "website": "https://in-situ.fr/",
+  "careers_url": null,
+  "evidence_url": "https://in-situ.fr/",
+  "hq": {
+   "city": "Lyon",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Lyon",
+    "country": "FR",
+    "lat": 45.76,
+    "lng": 4.84
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "public_space",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Lyon landscape and urbanism studio known for riverbanks and public squares.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Commune",
+  "website": "https://commune.archi/",
+  "careers_url": null,
+  "evidence_url": "https://commune.archi/",
+  "hq": {
+   "city": "Lyon",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Lyon",
+    "country": "FR",
+    "lat": 45.76,
+    "lng": 4.84
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "strategy_research",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Lyon architecture studio awarded the Palmarès des Jeunes Urbanistes 2022, working on small-town and rural territory studies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Agam",
+  "website": "https://www.agam.org/",
+  "careers_url": "https://www.agam.org/recrutement/",
+  "evidence_url": "https://www.agam.org/category/mots-cles/projets-urbains/",
+  "hq": {
+   "city": "Marseille",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Marseille",
+    "country": "FR",
+    "lat": 43.3,
+    "lng": 5.37
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "mobility",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Urban planning agency of the Marseille agglomeration, producing studies, observatories and urban project work for public partners.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Rougerie+Tangram",
+  "website": "https://www.rougerie-tangram.com/",
+  "careers_url": "https://www.rougerie-tangram.com/agence/recrutement/",
+  "evidence_url": "https://www.rougerie-tangram.com/projets/paysage-espace-public/",
+  "hq": {
+   "city": "Marseille",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Marseille",
+    "country": "FR",
+    "lat": 43.3,
+    "lng": 5.37
+   },
+   {
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.35
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "public_space",
+   "landscape_urbanism",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "International architecture, urbanism and landscape agency based in Marseille and Paris.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "a'urba",
+  "website": "https://www.aurba.org/",
+  "careers_url": "https://www.aurba.org/offres/",
+  "evidence_url": "https://www.aurba.org/themes/amenagement-urbain/",
+  "hq": {
+   "city": "Bordeaux",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Bordeaux",
+    "country": "FR",
+    "lat": 44.84,
+    "lng": -0.58
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "mobility",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Urban planning agency of Bordeaux Aquitaine, covering urban development, mobility, housing and environment studies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Flint",
+  "website": "https://flint.fr/",
+  "careers_url": null,
+  "evidence_url": "https://flint.fr/agence-architecture/",
+  "hq": {
+   "city": "Bordeaux",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Bordeaux",
+    "country": "FR",
+    "lat": 44.84,
+    "lng": -0.58
+   },
+   {
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.35
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Architecture and urbanism agency founded in 1995, present in Bordeaux and Paris.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Créham",
+  "website": "https://creham.com/",
+  "careers_url": null,
+  "evidence_url": "https://creham.com/",
+  "hq": {
+   "city": "Bordeaux",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Bordeaux",
+    "country": "FR",
+    "lat": 44.84,
+    "lng": -0.58
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "landscape_urbanism",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Multidisciplinary team for urbanism, landscape, sociology and local development studies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Deux Degrés",
+  "website": "https://www.deuxdegres.net/",
+  "careers_url": null,
+  "evidence_url": "https://www.deuxdegres.net/lagence/",
+  "hq": {
+   "city": "Bordeaux",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Bordeaux",
+    "country": "FR",
+    "lat": 44.84,
+    "lng": -0.58
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "strategy_research",
+   "participation",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Geographers, urbanists, designers and illustrators working on lifestyles, territories and collective projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Villes Vivantes",
+  "website": "https://villesvivantes.com/",
+  "careers_url": "https://villesvivantes.com/nous-rejoindre",
+  "evidence_url": "https://villesvivantes.com/organic-urbanism-part-1",
+  "hq": {
+   "city": "Bordeaux",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Bordeaux",
+    "country": "FR",
+    "lat": 44.84,
+    "lng": -0.58
+   },
+   {
+    "city": "Toulouse",
+    "country": "FR",
+    "lat": 43.6,
+    "lng": 1.44
+   },
+   {
+    "city": "Rennes",
+    "country": "FR",
+    "lat": 48.11,
+    "lng": -1.68
+   },
+   {
+    "city": "Lyon",
+    "country": "FR",
+    "lat": 45.76,
+    "lng": 4.84
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "housing_neighbourhoods",
+   "planning_policy",
+   "strategy_research",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Organic urbanism specialists helping cities densify existing neighbourhoods through small-scale housing projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "AUAT",
+  "website": "https://www.aua-toulouse.org/",
+  "careers_url": "https://www.aua-toulouse.org/page/offres_demploi/",
+  "evidence_url": "https://www.aua-toulouse.org/",
+  "hq": {
+   "city": "Toulouse",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Toulouse",
+    "country": "FR",
+    "lat": 43.6,
+    "lng": 1.44
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "mobility",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Urban planning agency of the Toulouse metropolitan area, supporting its development for fifty years.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Dessein de Ville",
+  "website": "https://www.desseindeville.com/",
+  "careers_url": null,
+  "evidence_url": "https://www.desseindeville.com/presentation/",
+  "hq": {
+   "city": "Toulouse",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Toulouse",
+    "country": "FR",
+    "lat": 43.6,
+    "lng": 1.44
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "public_space",
+   "landscape_urbanism",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Toulouse urbanists, landscape architects, programmers and architects delivering urban projects and public spaces.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Sol et Cité",
+  "website": "https://soletcite.com/",
+  "careers_url": null,
+  "evidence_url": "https://soletcite.com/presentation/",
+  "hq": {
+   "city": "Toulouse",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Toulouse",
+    "country": "FR",
+    "lat": 43.6,
+    "lng": 1.44
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "public_space",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Toulouse agency with long experience in architecture, public spaces and urbanism.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "AURAN",
+  "website": "https://www.auran.org/",
+  "careers_url": "https://www.auran.org/rejoignez-lagence/",
+  "evidence_url": "https://www.auran.org/presentation-de-lauran/",
+  "hq": {
+   "city": "Nantes",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Nantes",
+    "country": "FR",
+    "lat": 47.22,
+    "lng": -1.55
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "mobility",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Urban planning agency of the Nantes region, providing observation, analysis and planning expertise.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Magnum",
+  "website": "http://www.agencemagnum.com/",
+  "careers_url": null,
+  "evidence_url": "http://www.agencemagnum.com/",
+  "hq": {
+   "city": "Nantes",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Nantes",
+    "country": "FR",
+    "lat": 47.22,
+    "lng": -1.55
+   },
+   {
+    "city": "Les Sables-d'Olonne",
+    "country": "FR",
+    "lat": 46.5,
+    "lng": -1.78
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Architects and urbanists based in Nantes and Les Sables-d'Olonne.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Cittànova",
+  "website": "https://www.cittanova.fr/",
+  "careers_url": "https://www.cittanova.fr/recrutement/",
+  "evidence_url": "https://www.cittanova.fr/a-propos/",
+  "hq": {
+   "city": "Nantes",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Nantes",
+    "country": "FR",
+    "lat": 47.22,
+    "lng": -1.55
+   },
+   {
+    "city": "Besançon",
+    "country": "FR",
+    "lat": 47.24,
+    "lng": 6.02
+   },
+   {
+    "city": "Quimper",
+    "country": "FR",
+    "lat": 47.99,
+    "lng": -4.1
+   },
+   {
+    "city": "Toulouse",
+    "country": "FR",
+    "lat": 43.6,
+    "lng": 1.44
+   },
+   {
+    "city": "Bordeaux",
+    "country": "FR",
+    "lat": 44.84,
+    "lng": -0.58
+   },
+   {
+    "city": "Rennes",
+    "country": "FR",
+    "lat": 48.11,
+    "lng": -1.68
+   },
+   {
+    "city": "Tours",
+    "country": "FR",
+    "lat": 47.39,
+    "lng": 0.69
+   },
+   {
+    "city": "Lille",
+    "country": "FR",
+    "lat": 50.63,
+    "lng": 3.06
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "urban_design",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Planning consultancy for local plans, environment, architecture and landscape studies, with offices across France.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "SCE",
+  "website": "https://www.sce.fr/",
+  "careers_url": "https://www.sce.fr/recrutement/fr",
+  "evidence_url": "https://www.sce.fr/domaines/les-villes-et-les-territoires/urbanisme-paysage",
+  "hq": {
+   "city": "Nantes",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Nantes",
+    "country": "FR",
+    "lat": 47.22,
+    "lng": -1.55
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "urban_design",
+   "landscape_urbanism",
+   "planning_policy",
+   "mobility",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Planning and environment engineering firm of the Keran group, combining urbanism, landscape and infrastructure expertise.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Phytolab",
+  "website": "https://www.phytolab.fr/",
+  "careers_url": null,
+  "evidence_url": "https://www.phytolab.fr/projets/ville-et-urbanisme/",
+  "hq": {
+   "city": "Nantes",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Nantes",
+    "country": "FR",
+    "lat": 47.22,
+    "lng": -1.55
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "public_space",
+   "urban_design",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Nantes landscape studio with a city and urbanism portfolio alongside parks, biodiversity and public spaces.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "ADULM",
+  "website": "https://www.adu-lille-metropole.org/",
+  "careers_url": "https://www.adu-lille-metropole.org/nous-rejoindre/",
+  "evidence_url": "https://www.adu-lille-metropole.org/agence/",
+  "hq": {
+   "city": "Lille",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Lille",
+    "country": "FR",
+    "lat": 50.63,
+    "lng": 3.06
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "mobility",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Development and urban planning agency of the Lille metropolis.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Atelier 9.81",
+  "website": "https://atelier981.org/",
+  "careers_url": null,
+  "evidence_url": "https://atelier981.org/project_category/urbanisme/",
+  "hq": {
+   "city": "Lille",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Lille",
+    "country": "FR",
+    "lat": 50.63,
+    "lng": 3.06
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "regeneration_waterfront",
+   "public_space",
+   "participation"
+  ],
+  "size": "11-50",
+  "languages": [
+   "French"
+  ],
+  "summary": "Lille agency of about twenty architects, urbanists and scenographers working on urban renewal and brownfield projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Empreinte",
+  "website": "https://www.empreinte-paysage.fr/",
+  "careers_url": null,
+  "evidence_url": "https://www.empreinte-paysage.fr/projets/urbanisme",
+  "hq": {
+   "city": "Lille",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Lille",
+    "country": "FR",
+    "lat": 50.63,
+    "lng": 3.06
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "public_space",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Lille landscape office with public space, park and urbanism projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Béal & Blanckaert",
+  "website": "https://beal-blanckaert.com/",
+  "careers_url": null,
+  "evidence_url": "https://beal-blanckaert.com/agence/presentation",
+  "hq": {
+   "city": "Lille",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Lille",
+    "country": "FR",
+    "lat": 50.63,
+    "lng": 3.06
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "housing_neighbourhoods",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Lille architects and urbanists.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "ADEUS",
+  "website": "https://www.adeus.org/",
+  "careers_url": "https://www.adeus.org/nos-offres-demplois/",
+  "evidence_url": "https://www.adeus.org/documents-durbanisme/",
+  "hq": {
+   "city": "Strasbourg",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Strasbourg",
+    "country": "FR",
+    "lat": 48.58,
+    "lng": 7.75
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "mobility",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Urban planning agency of Strasbourg and the Upper Rhine cross-border metropolitan area.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Urbitat+",
+  "website": "https://www.urbitat.fr/",
+  "careers_url": null,
+  "evidence_url": "https://www.urbitat.fr/",
+  "hq": {
+   "city": "Strasbourg",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Strasbourg",
+    "country": "FR",
+    "lat": 48.58,
+    "lng": 7.75
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "housing_neighbourhoods",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Urbanism and architecture workshop working at the interface between city and housing.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Villes & Paysages",
+  "website": "https://www.villesetpaysages.fr/",
+  "careers_url": null,
+  "evidence_url": "https://www.villesetpaysages.fr/villes-et-paysages/",
+  "hq": {
+   "city": "Lyon",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Lyon",
+    "country": "FR",
+    "lat": 45.76,
+    "lng": 4.84
+   },
+   {
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.35
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "urban_design",
+   "public_space",
+   "mobility",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Urbanism and public-space design agency of urbanists and landscape architects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Audiar",
+  "website": "https://www.audiar.org/",
+  "careers_url": "https://www.audiar.org/recrutement/",
+  "evidence_url": "https://www.audiar.org/publication/urbanisme/planification/comprendre-le-plan-local-durbanisme-intercommunal/",
+  "hq": {
+   "city": "Rennes",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Rennes",
+    "country": "FR",
+    "lat": 48.11,
+    "lng": -1.68
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "mobility",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Urban planning agency of the Rennes metropolitan area.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "A/LTA",
+  "website": "https://a-lta.fr/",
+  "careers_url": null,
+  "evidence_url": "https://a-lta.fr/",
+  "hq": {
+   "city": "Rennes",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Rennes",
+    "country": "FR",
+    "lat": 48.11,
+    "lng": -1.68
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Rennes architects and urbanists.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Ouest Am'",
+  "website": "https://www.ouestam.fr/",
+  "careers_url": "https://www.ouestam.fr/recrutement",
+  "evidence_url": "https://www.ouestam.fr/urbanisme",
+  "hq": {
+   "city": "Le Rheu",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Le Rheu",
+    "country": "FR",
+    "lat": 48.1,
+    "lng": -1.8
+   },
+   {
+    "city": "Carquefou",
+    "country": "FR",
+    "lat": 47.3,
+    "lng": -1.49
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "landscape_urbanism",
+   "climate_resilience",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Consultancy for regional planning and environment in western France, with urbanism, landscape and urban development teams.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Archipole",
+  "website": "https://www.archipole.fr/",
+  "careers_url": null,
+  "evidence_url": "https://www.archipole.fr/agence",
+  "hq": {
+   "city": "Rennes",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Rennes",
+    "country": "FR",
+    "lat": 48.11,
+    "lng": -1.68
+   },
+   {
+    "city": "Quimper",
+    "country": "FR",
+    "lat": 47.99,
+    "lng": -4.1
+   },
+   {
+    "city": "Brest",
+    "country": "FR",
+    "lat": 48.39,
+    "lng": -4.49
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "planning_policy",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Urbanism and architecture firm active for over forty years in Brittany.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "GAU",
+  "website": "https://www.gau.archi/",
+  "careers_url": "https://www.gau.archi/recrutement/",
+  "evidence_url": "https://www.gau.archi/lagence/",
+  "hq": {
+   "city": "Montpellier",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Montpellier",
+    "country": "FR",
+    "lat": 43.61,
+    "lng": 3.88
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "landscape_urbanism",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Montpellier architects, urbanists and landscape architects (formerly Garcia-Diaz) working on large urban projects for forty years.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Robin & Carbonneau",
+  "website": "https://robin-carbonneau.fr/",
+  "careers_url": null,
+  "evidence_url": "https://robin-carbonneau.fr/amenagement-urbain-et-paysage/",
+  "hq": {
+   "city": "Montpellier",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Montpellier",
+    "country": "FR",
+    "lat": 43.61,
+    "lng": 3.88
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "landscape_urbanism",
+   "public_space",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Montpellier agency for architecture, urbanism and landscape.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "AURG",
+  "website": "https://www.aurg.fr/",
+  "careers_url": "https://www.aurg.fr/1745-offres-d-emploi.htm",
+  "evidence_url": "https://www.aurg.fr/26941-urbanisme-climat.htm",
+  "hq": {
+   "city": "Grenoble",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Grenoble",
+    "country": "FR",
+    "lat": 45.19,
+    "lng": 5.72
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "climate_resilience",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Urban planning agency of the Grenoble region.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Groupe-6",
+  "website": "https://groupe-6.com/",
+  "careers_url": "https://groupe-6.com/contact/recrutement/",
+  "evidence_url": "https://groupe-6.com/projets/programme/urbanisme/selection/",
+  "hq": {
+   "city": "Grenoble",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Grenoble",
+    "country": "FR",
+    "lat": 45.19,
+    "lng": 5.72
+   },
+   {
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.35
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Architecture firm with an urbanism portfolio alongside health, research and education buildings.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Epode",
+  "website": "https://www.epode.eu/",
+  "careers_url": null,
+  "evidence_url": "https://www.epode.eu/metiers/urbanisme/",
+  "hq": {
+   "city": "Chambéry",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Chambéry",
+    "country": "FR",
+    "lat": 45.56,
+    "lng": 5.92
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "landscape_urbanism",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Alpine consultancy for urbanism, environment, landscape and lighting design.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Germe & JAM",
+  "website": "https://germeetjam.com/",
+  "careers_url": null,
+  "evidence_url": "https://germeetjam.com/projets/",
+  "hq": {
+   "city": "Paris",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.35
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "public_space",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Paris collective working on architecture, city and territory, with urban projects such as Bègles-Garonne and Vitry Seine Gare.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Obras",
+  "website": "https://www.obras.fr/",
+  "careers_url": "https://www.obras.fr/recrutement/",
+  "evidence_url": "https://www.obras.fr/projets/",
+  "hq": {
+   "city": "Paris",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.35
+   },
+   {
+    "city": "Bourg-en-Bresse",
+    "country": "FR",
+    "lat": 46.21,
+    "lng": 5.23
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "public_space",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Architects with a large urbanism and public-space portfolio, including Pirmil-Les Isles in Nantes; founder Frédéric Bonnet won the Grand Prix de l'urbanisme.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Urbicus",
+  "website": "https://www.urbicus.fr/",
+  "careers_url": null,
+  "evidence_url": "https://www.urbicus.fr/mosaique/territoires",
+  "hq": {
+   "city": "Versailles",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Versailles",
+    "country": "FR",
+    "lat": 48.8,
+    "lng": 2.13
+   },
+   {
+    "city": "Saint-Malo",
+    "country": "FR",
+    "lat": 48.65,
+    "lng": -2.02
+   },
+   {
+    "city": "Toulouse",
+    "country": "FR",
+    "lat": 43.6,
+    "lng": 1.44
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "urban_design",
+   "public_space",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Landscape, urbanism and programming agency producing town-centre master plans, district studies and public spaces.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Vizea",
+  "website": "https://vizea.fr/",
+  "careers_url": "https://vizea.fr/candidater/nos-offres.html",
+  "evidence_url": "https://vizea.fr/nos-actualites/actualites-urbanisme-durable/comment-rafraichir-un-quartier-face-aux-vagues-de-chaleur.html",
+  "hq": {
+   "city": "Malakoff",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Malakoff",
+    "country": "FR",
+    "lat": 48.82,
+    "lng": 2.3
+   },
+   {
+    "city": "Lyon",
+    "country": "FR",
+    "lat": 45.76,
+    "lng": 4.84
+   },
+   {
+    "city": "Nantes",
+    "country": "FR",
+    "lat": 47.22,
+    "lng": -1.55
+   },
+   {
+    "city": "Bordeaux",
+    "country": "FR",
+    "lat": 44.84,
+    "lng": -0.58
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "climate_resilience",
+   "strategy_research",
+   "planning_policy",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Sustainability consultancy advising on sustainable urbanism, environmental studies and low-carbon urban projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Ville en Œuvre",
+  "website": "https://www.scet.fr/entite/ville-en-oeuvre/",
+  "careers_url": "https://www.scet.fr/talents-reseau/nous-rejoindre/",
+  "evidence_url": "https://www.scet.fr/entite/ville-en-oeuvre/",
+  "hq": {
+   "city": "Paris",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.35
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "development_planning",
+   "strategy_research",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Urban programming and project set-up consultancy within the SCET group.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Filigrane Programmation",
+  "website": "https://filigrane-programmation.com/",
+  "careers_url": null,
+  "evidence_url": "https://filigrane-programmation.com/savoir-faire/",
+  "hq": {
+   "city": "Paris",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.35
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "development_planning",
+   "strategy_research",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Programming consultancy defining programmes, feasibility and delivery set-ups for urban projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Bérénice",
+  "website": "https://berenice.fr/",
+  "careers_url": null,
+  "evidence_url": "https://berenice.fr/",
+  "hq": {
+   "city": "Paris",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.35
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "strategy_research",
+   "development_planning",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Consultancy linking retail and urbanism: town-centre strategies, commercial programming and impact studies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Daquin Ferrière & Associés",
+  "website": "https://www.daquin-ferriere.fr/",
+  "careers_url": null,
+  "evidence_url": "https://www.daquin-ferriere.fr/",
+  "hq": {
+   "city": "Montreuil",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Montreuil",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.44
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "housing_neighbourhoods",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Architecture agency with a dedicated urbanism activity covering urban planning studies and renewal projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "SAROAM",
+  "website": "https://www.saroam.fr/",
+  "careers_url": null,
+  "evidence_url": "https://www.saroam.fr/",
+  "hq": {
+   "city": "Paris",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.35
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "housing_neighbourhoods",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Paris architecture and urbanism agency founded by Eva Samuel, active since 1990 in housing and urban studies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "h2o architectes",
+  "website": "https://www.h2oarchitectes.com/",
+  "careers_url": null,
+  "evidence_url": "https://www.h2oarchitectes.com/scales/urban/",
+  "hq": {
+   "city": "Paris",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.35
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "public_space",
+   "heritage"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Architects working at urban scale on districts, squares and streets alongside buildings and heritage.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "SIAM Urba",
+  "website": "https://www.siamurba.fr/",
+  "careers_url": null,
+  "evidence_url": "https://www.siamurba.fr/urbanisme-pre-operationnel-programmation/",
+  "hq": {
+   "city": "Limours",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Limours",
+    "country": "FR",
+    "lat": 48.65,
+    "lng": 2.08
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Sustainable urbanism consultancy for local plans, pre-operational studies and programming.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Altereo",
+  "website": "https://altereo.fr/",
+  "careers_url": null,
+  "evidence_url": "https://altereo.fr/urbanisme-environnement/",
+  "hq": {
+   "city": "Venelles",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Venelles",
+    "country": "FR",
+    "lat": 43.6,
+    "lng": 5.48
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "climate_resilience",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Engineering consultancy for water, urbanism and digital tools, producing planning documents and climate adaptation studies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Géonomie",
+  "website": "https://geonomie.com/",
+  "careers_url": null,
+  "evidence_url": "https://geonomie.com/",
+  "hq": {
+   "city": "Lyon",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Lyon",
+    "country": "FR",
+    "lat": 45.76,
+    "lng": 4.84
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "participation",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Lyon environment and urbanism consultancy covering urban planning, ecological expertise and consultation.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Auddicé",
+  "website": "https://www.auddice.com/",
+  "careers_url": "https://www.auddice.com/Offres-d-emplois",
+  "evidence_url": "https://www.auddice.com/URBANISME-890",
+  "hq": {
+   "city": "Roost-Warendin",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Roost-Warendin",
+    "country": "FR",
+    "lat": 50.42,
+    "lng": 3.1
+   },
+   {
+    "city": "Évreux",
+    "country": "FR",
+    "lat": 49.02,
+    "lng": 1.15
+   },
+   {
+    "city": "Saumur",
+    "country": "FR",
+    "lat": 47.26,
+    "lng": -0.08
+   },
+   {
+    "city": "Châlons-en-Champagne",
+    "country": "FR",
+    "lat": 48.96,
+    "lng": 4.36
+   },
+   {
+    "city": "Aubière",
+    "country": "FR",
+    "lat": 45.75,
+    "lng": 3.11
+   },
+   {
+    "city": "Charnay-lès-Mâcon",
+    "country": "FR",
+    "lat": 46.31,
+    "lng": 4.79
+   },
+   {
+    "city": "Saint-Rémy-lès-Chevreuse",
+    "country": "FR",
+    "lat": 48.71,
+    "lng": 2.07
+   },
+   {
+    "city": "Apt",
+    "country": "FR",
+    "lat": 43.88,
+    "lng": 5.4
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "climate_resilience",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Environment, biodiversity, urbanism and planning consultancy with offices across France.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Réalités",
+  "website": "https://www.realites-be.fr/",
+  "careers_url": null,
+  "evidence_url": "https://www.realites-be.fr/",
+  "hq": {
+   "city": "Roanne",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Roanne",
+    "country": "FR",
+    "lat": 46.04,
+    "lng": 4.07
+   },
+   {
+    "city": "Trévoux",
+    "country": "FR",
+    "lat": 45.94,
+    "lng": 4.77
+   },
+   {
+    "city": "Besançon",
+    "country": "FR",
+    "lat": 47.24,
+    "lng": 6.02
+   },
+   {
+    "city": "Tain-l'Hermitage",
+    "country": "FR",
+    "lat": 45.07,
+    "lng": 4.84
+   },
+   {
+    "city": "Clermont-Ferrand",
+    "country": "FR",
+    "lat": 45.78,
+    "lng": 3.09
+   },
+   {
+    "city": "Albertville",
+    "country": "FR",
+    "lat": 45.68,
+    "lng": 6.39
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Consultancy for urbanism, development and environment, drafting local plans and urban studies in central-eastern France.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Atelier Thierry Roche",
+  "website": "https://www.atelierthierryroche.fr/",
+  "careers_url": null,
+  "evidence_url": "https://www.atelierthierryroche.fr/",
+  "hq": {
+   "city": "Lyon",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Lyon",
+    "country": "FR",
+    "lat": 45.76,
+    "lng": 4.84
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "housing_neighbourhoods",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Lyon architecture and urbanism practice centred on ecological urbanism and eco-designed housing districts.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Epures",
+  "website": "https://www.epures.com/",
+  "careers_url": "https://www.epures.com/index.php/menu-agence/offres-d-emploi-stage",
+  "evidence_url": "https://www.epures.com/index.php/publications/epures/amenagement-urbain",
+  "hq": {
+   "city": "Saint-Étienne",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Saint-Étienne",
+    "country": "FR",
+    "lat": 45.44,
+    "lng": 4.39
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "mobility",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Urban planning agency of the Loire territories around Saint-Étienne.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "AFUT Sud-Alsace",
+  "website": "https://afut-sudalsace.org/",
+  "careers_url": "https://afut-sudalsace.org/agence/rejoignez-nous",
+  "evidence_url": "https://afut-sudalsace.org/nos-productions/urbain",
+  "hq": {
+   "city": "Mulhouse",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Mulhouse",
+    "country": "FR",
+    "lat": 47.75,
+    "lng": 7.34
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "mobility",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Public urban planning agency of the Mulhouse region (formerly AURM), covering territorial planning and urban development.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "AGURAM",
+  "website": "https://www.aguram.org/",
+  "careers_url": null,
+  "evidence_url": "https://www.aguram.org/",
+  "hq": {
+   "city": "Metz",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Metz",
+    "country": "FR",
+    "lat": 49.12,
+    "lng": 6.18
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "mobility",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Urban planning agency of the Metz agglomerations.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Scalen",
+  "website": "https://www.agencescalen.fr/",
+  "careers_url": "http://www.agencescalen.fr/emplois-stages/",
+  "evidence_url": "https://www.agencescalen.fr/seminaire-urbanisme-sante/",
+  "hq": {
+   "city": "Nancy",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Nancy",
+    "country": "FR",
+    "lat": 48.69,
+    "lng": 6.18
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Territorial development and planning agency for Nancy and southern Lorraine.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "AUDRR",
+  "website": "https://audrr.fr/",
+  "careers_url": null,
+  "evidence_url": "https://audrr.fr/",
+  "hq": {
+   "city": "Reims",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Reims",
+    "country": "FR",
+    "lat": 49.26,
+    "lng": 4.03
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Urban planning, development and foresight agency of the Reims region.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "AURH",
+  "website": "https://www.aurh.fr/",
+  "careers_url": null,
+  "evidence_url": "https://www.aurh.fr/l-agence",
+  "hq": {
+   "city": "Le Havre",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Le Havre",
+    "country": "FR",
+    "lat": 49.49,
+    "lng": 0.11
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Urban planning agency of Le Havre and the Seine estuary.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "AUCAME",
+  "website": "https://www.aucame.fr/",
+  "careers_url": null,
+  "evidence_url": "https://www.aucame.fr/presentation",
+  "hq": {
+   "city": "Caen",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Caen",
+    "country": "FR",
+    "lat": 49.18,
+    "lng": -0.37
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Urban planning agency of Caen Normandie Métropole.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "ADEUPa Brest-Bretagne",
+  "website": "https://adeupa-brest.fr/",
+  "careers_url": "https://adeupa-brest.fr/agence/recrutements",
+  "evidence_url": "https://adeupa-brest.fr/etudes/projet-urbain",
+  "hq": {
+   "city": "Brest",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Brest",
+    "country": "FR",
+    "lat": 48.39,
+    "lng": -4.49
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Urban planning agency of Brest and western Brittany: observation, strategic planning and urban project studies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "AudéLor",
+  "website": "https://www.audelor.com/",
+  "careers_url": null,
+  "evidence_url": "https://www.audelor.com/",
+  "hq": {
+   "city": "Lorient",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Lorient",
+    "country": "FR",
+    "lat": 47.75,
+    "lng": -3.37
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Urban planning and economic development agency of the Lorient area.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "ADDRN",
+  "website": "https://addrn.fr/",
+  "careers_url": null,
+  "evidence_url": "https://addrn.fr/",
+  "hq": {
+   "city": "Saint-Nazaire",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Saint-Nazaire",
+    "country": "FR",
+    "lat": 47.27,
+    "lng": -2.21
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Urban planning agency of the Saint-Nazaire region.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "AURA Angers",
+  "website": "https://www.aurangevine.org/",
+  "careers_url": "https://www.aurangevine.org/agence/emplois-stages",
+  "evidence_url": "https://www.aurangevine.org/agence/missions",
+  "hq": {
+   "city": "Angers",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Angers",
+    "country": "FR",
+    "lat": 47.47,
+    "lng": -0.55
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Urban planning agency of the Angers region, monitoring urban and territorial change.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Topos",
+  "website": "https://www.topos-urba.org/",
+  "careers_url": null,
+  "evidence_url": "https://www.topos-urba.org/topos-agence-durbanisme-un-outil-au-service-des-territoires/",
+  "hq": {
+   "city": "Orléans",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Orléans",
+    "country": "FR",
+    "lat": 47.9,
+    "lng": 1.9
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Urban planning agency of the Orléans territories.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "AGUR",
+  "website": "https://www.agur-dunkerque.org/",
+  "careers_url": "https://www.agur-dunkerque.org/agence-992/nous-rejoindre-1033/",
+  "evidence_url": "https://www.agur-dunkerque.org/",
+  "hq": {
+   "city": "Dunkirk",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Dunkirk",
+    "country": "FR",
+    "lat": 51.03,
+    "lng": 2.38
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Urban planning agency of Flanders-Dunkirk.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "AULA",
+  "website": "https://www.aulartois.fr/",
+  "careers_url": "https://www.aulartois.fr/nos-offres-demploi/",
+  "evidence_url": "https://www.aulartois.fr/",
+  "hq": {
+   "city": "Béthune",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Béthune",
+    "country": "FR",
+    "lat": 50.53,
+    "lng": 2.64
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Urban planning agency of the Artois, an engineering resource for local authorities since 2005.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "AUDAP",
+  "website": "https://www.audap.org/",
+  "careers_url": "https://www.audap.org/notre-agence/nous-rejoindre/",
+  "evidence_url": "https://www.audap.org/notre-agence/nos-missions/",
+  "hq": {
+   "city": "Bayonne",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Bayonne",
+    "country": "FR",
+    "lat": 43.49,
+    "lng": -1.47
+   },
+   {
+    "city": "Pau",
+    "country": "FR",
+    "lat": 43.3,
+    "lng": -0.37
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Urban planning agency for the Atlantic and Pyrenees area, with offices in Bayonne and Pau.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "AURCA",
+  "website": "https://www.aurca.org/",
+  "careers_url": null,
+  "evidence_url": "https://www.aurca.org/",
+  "hq": {
+   "city": "Perpignan",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Perpignan",
+    "country": "FR",
+    "lat": 42.69,
+    "lng": 2.9
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Catalan urban planning agency for the Pyrénées-Méditerranée area around Perpignan.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Audat.var",
+  "website": "https://audat.org/",
+  "careers_url": "https://audat.org/recru/",
+  "evidence_url": "https://audat.org/",
+  "hq": {
+   "city": "Ollioules",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Ollioules",
+    "country": "FR",
+    "lat": 43.14,
+    "lng": 5.85
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Urban planning agency of the Toulon area and the Var.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "AUPA",
+  "website": "https://aupa.fr/",
+  "careers_url": null,
+  "evidence_url": "https://aupa.fr/paysages-et-projet-urbain/",
+  "hq": {
+   "city": "Aix-en-Provence",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Aix-en-Provence",
+    "country": "FR",
+    "lat": 43.53,
+    "lng": 5.45
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "urban_design",
+   "landscape_urbanism"
+  ],
+  "size": "11-50",
+  "languages": [
+   "French"
+  ],
+  "summary": "Urban planning agency of the Aix-Durance area, a team of about thirty working from planning to urban projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "AURAV",
+  "website": "https://www.aurav.org/",
+  "careers_url": null,
+  "evidence_url": "https://www.aurav.org/aurav/agences-d-urbanisme/",
+  "hq": {
+   "city": "Avignon",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Avignon",
+    "country": "FR",
+    "lat": 43.95,
+    "lng": 4.81
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Urban planning agency of the Rhône-Avignon-Vaucluse area.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "AUDAB",
+  "website": "https://www.audab.org/",
+  "careers_url": "https://www.audab.org/contenu/nos-offres",
+  "evidence_url": "https://www.audab.org/missions/category/7",
+  "hq": {
+   "city": "Besançon",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Besançon",
+    "country": "FR",
+    "lat": 47.24,
+    "lng": 6.02
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Urban planning agency of Besançon and central Franche-Comté.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "AUCM",
+  "website": "https://aucm.fr/",
+  "careers_url": null,
+  "evidence_url": "https://aucm.fr/agence/",
+  "hq": {
+   "city": "Clermont-Ferrand",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Clermont-Ferrand",
+    "country": "FR",
+    "lat": 45.78,
+    "lng": 3.09
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Urban planning agency of Clermont and the Massif Central, doing observation, foresight and planning.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "AGORAH",
+  "website": "https://www.agorah.com/",
+  "careers_url": "https://www.agorah.com/index.php/recrutement/",
+  "evidence_url": "https://www.agorah.com/",
+  "hq": {
+   "city": "Saint-Denis",
+   "country": "RE"
+  },
+  "offices": [
+   {
+    "city": "Saint-Denis",
+    "country": "RE",
+    "lat": -20.88,
+    "lng": 55.45
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Urban planning agency of La Réunion.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "MAP",
+  "website": "https://www.map-architecture.fr/",
+  "careers_url": null,
+  "evidence_url": "https://www.map-architecture.fr/project_category/urbanisme-et-amenagement-du-littoral/",
+  "hq": {
+   "city": "Marseille",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Marseille",
+    "country": "FR",
+    "lat": 43.3,
+    "lng": 5.37
+   },
+   {
+    "city": "Toulon",
+    "country": "FR",
+    "lat": 43.12,
+    "lng": 5.93
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "regeneration_waterfront",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Marseille agency for architecture, urbanism and landscape, with coastal development and urban projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Moon Safari",
+  "website": "https://www.moonsafari.archi/",
+  "careers_url": null,
+  "evidence_url": "https://www.moonsafari.archi/",
+  "hq": {
+   "city": "Bordeaux",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Bordeaux",
+    "country": "FR",
+    "lat": 44.84,
+    "lng": -0.58
+   },
+   {
+    "city": "Lyon",
+    "country": "FR",
+    "lat": 45.76,
+    "lng": 4.84
+   },
+   {
+    "city": "Bayonne",
+    "country": "FR",
+    "lat": 43.49,
+    "lng": -1.47
+   },
+   {
+    "city": "Rennes",
+    "country": "FR",
+    "lat": 48.11,
+    "lng": -1.68
+   },
+   {
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.35
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "housing_neighbourhoods",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Architects and urbanists with studios in Bordeaux, Lyon, the Basque coast, Rennes and Paris.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "adh [Doazan+Hirschberger]",
+  "website": "https://doazan-hirschberger.com/",
+  "careers_url": null,
+  "evidence_url": "https://doazan-hirschberger.com/projets/urbanisme/",
+  "hq": {
+   "city": "Saint-Astier",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Saint-Astier",
+    "country": "FR",
+    "lat": 45.15,
+    "lng": 0.53
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "landscape_urbanism",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Architecture, landscape and urbanism practice in south-west France.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Bruit du Frigo",
+  "website": "https://bruitdufrigo.com/",
+  "careers_url": null,
+  "evidence_url": "https://bruitdufrigo.com/a-propos/presentation/",
+  "hq": {
+   "city": "Bordeaux",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Bordeaux",
+    "country": "FR",
+    "lat": 44.84,
+    "lng": -0.58
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "participation",
+   "public_space",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Urban creation collective of architects, artists and urbanists running participatory projects and temporary public-space installations.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Paysages",
+  "website": "https://paysages-urba.fr/",
+  "careers_url": null,
+  "evidence_url": "https://paysages-urba.fr/expertises/",
+  "hq": {
+   "city": "Blagnac",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Blagnac",
+    "country": "FR",
+    "lat": 43.64,
+    "lng": 1.39
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Consultancy for urbanism and urban development, drafting local plans for Occitanie municipalities.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Urbactis",
+  "website": "https://www.urbactis.fr/",
+  "careers_url": null,
+  "evidence_url": "https://www.urbactis.fr/projets-et-territoires",
+  "hq": {
+   "city": "Montauban",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Montauban",
+    "country": "FR",
+    "lat": 44.02,
+    "lng": 1.35
+   },
+   {
+    "city": "Toulouse",
+    "country": "FR",
+    "lat": 43.6,
+    "lng": 1.44
+   },
+   {
+    "city": "Grenade",
+    "country": "FR",
+    "lat": 43.77,
+    "lng": 1.29
+   },
+   {
+    "city": "Bouloc",
+    "country": "FR",
+    "lat": 43.78,
+    "lng": 1.4
+   },
+   {
+    "city": "Nègrepelisse",
+    "country": "FR",
+    "lat": 44.07,
+    "lng": 1.52
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "development_planning",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Group of land surveyors, urbanists and engineers serving municipalities and developers around Toulouse and Montauban.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "D'une ville à l'autre",
+  "website": "https://dunevillealautre.fr/",
+  "careers_url": "https://dunevillealautre.fr/nous-recrutons/",
+  "evidence_url": "https://dunevillealautre.fr/",
+  "hq": {
+   "city": "Toulouse",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Toulouse",
+    "country": "FR",
+    "lat": 43.6,
+    "lng": 1.44
+   },
+   {
+    "city": "Bayonne",
+    "country": "FR",
+    "lat": 43.49,
+    "lng": -1.47
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "landscape_urbanism",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Workshop for urbanism, architecture and landscape based in Toulouse and Bayonne.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Prigent & Associés",
+  "website": "https://www.prigent-associes.fr/",
+  "careers_url": null,
+  "evidence_url": "https://www.prigent-associes.fr/nos-expertises/pole-urbanisme/",
+  "hq": {
+   "city": "Rennes",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Rennes",
+    "country": "FR",
+    "lat": 48.11,
+    "lng": -1.68
+   },
+   {
+    "city": "Dinan",
+    "country": "FR",
+    "lat": 48.45,
+    "lng": -2.05
+   },
+   {
+    "city": "Dol-de-Bretagne",
+    "country": "FR",
+    "lat": 48.55,
+    "lng": -1.75
+   },
+   {
+    "city": "Saint-Malo",
+    "country": "FR",
+    "lat": 48.65,
+    "lng": -2.02
+   },
+   {
+    "city": "Dinard",
+    "country": "FR",
+    "lat": 48.63,
+    "lng": -2.06
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "development_planning",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Breton land surveying firm with an urbanism division for planning documents and residential development design.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "VE2A",
+  "website": "https://www.ve2a.com/",
+  "careers_url": null,
+  "evidence_url": "https://www.ve2a.com/",
+  "hq": {
+   "city": "Paris",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.35
+   },
+   {
+    "city": "Rouen",
+    "country": "FR",
+    "lat": 49.44,
+    "lng": 1.1
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "strategy_research",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Transdisciplinary agency dedicated to architecture, urbanism and territorial attractiveness.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "OTE Ingénierie",
+  "website": "https://www.ote-ingenierie.com/",
+  "careers_url": null,
+  "evidence_url": "https://www.ote-ingenierie.com/expertises/competences-specifiques/urbanisme/",
+  "hq": {
+   "city": "Illkirch-Graffenstaden",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Illkirch-Graffenstaden",
+    "country": "FR",
+    "lat": 48.53,
+    "lng": 7.71
+   },
+   {
+    "city": "Metz",
+    "country": "FR",
+    "lat": 49.12,
+    "lng": 6.18
+   },
+   {
+    "city": "Lille",
+    "country": "FR",
+    "lat": 50.63,
+    "lng": 3.06
+   },
+   {
+    "city": "Rezé",
+    "country": "FR",
+    "lat": 47.18,
+    "lng": -1.55
+   },
+   {
+    "city": "Bordeaux",
+    "country": "FR",
+    "lat": 44.84,
+    "lng": -0.58
+   },
+   {
+    "city": "Toulouse",
+    "country": "FR",
+    "lat": 43.6,
+    "lng": 1.44
+   },
+   {
+    "city": "Marseille",
+    "country": "FR",
+    "lat": 43.3,
+    "lng": 5.37
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "development_planning",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Multidisciplinary engineering group with an urbanism team drafting local plans and development studies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "ATIP",
+  "website": "https://www.atip67.fr/",
+  "careers_url": "https://www.atip67.fr/nos-metiers-et-offres-demploi",
+  "evidence_url": "https://www.atip67.fr/accompagnement-technique-en-urbanisme",
+  "hq": {
+   "city": "Strasbourg",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Strasbourg",
+    "country": "FR",
+    "lat": 48.58,
+    "lng": 7.75
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Public territorial engineering agency of Bas-Rhin supporting municipalities on urbanism, planning documents and development.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Tourre Sanchis Architectes",
+  "website": "https://tourresanchis.com/",
+  "careers_url": null,
+  "evidence_url": "https://tourresanchis.com/projets/urbanisme/jardin-d-alco",
+  "hq": {
+   "city": "Montpellier",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Montpellier",
+    "country": "FR",
+    "lat": 43.61,
+    "lng": 3.88
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "housing_neighbourhoods",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Montpellier practice for sustainable architecture and urbanism.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Ateliers A+",
+  "website": "https://www.ateliers-aplus.com/",
+  "careers_url": "https://www.ateliers-aplus.com/contact/nous-recrutons/",
+  "evidence_url": "https://www.ateliers-aplus.com/agence/",
+  "hq": {
+   "city": "Montpellier",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Montpellier",
+    "country": "FR",
+    "lat": 43.61,
+    "lng": 3.88
+   },
+   {
+    "city": "Nîmes",
+    "country": "FR",
+    "lat": 43.84,
+    "lng": 4.36
+   },
+   {
+    "city": "Toulouse",
+    "country": "FR",
+    "lat": 43.6,
+    "lng": 1.44
+   },
+   {
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.35
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "landscape_urbanism",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Multi-trade studio combining architecture, urbanism, landscape and engineering from Montpellier, Nîmes, Toulouse and Paris.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Atelier Sites",
+  "website": "https://www.ateliersites.fr/",
+  "careers_url": null,
+  "evidence_url": "https://www.ateliersites.fr/",
+  "hq": {
+   "city": "Montpellier",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Montpellier",
+    "country": "FR",
+    "lat": 43.61,
+    "lng": 3.88
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "public_space",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Montpellier landscape and urbanism agency designing public spaces and urban projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "BETU",
+  "website": "https://betu.fr/",
+  "careers_url": null,
+  "evidence_url": "https://betu.fr/nos-projets/urbanisme-reglementaire/",
+  "hq": {
+   "city": "Béziers",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Béziers",
+    "country": "FR",
+    "lat": 43.34,
+    "lng": 3.22
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Urbanism and development consultancy drafting and running planning documents for municipalities.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Atelier Verdance",
+  "website": "https://verdance.fr/",
+  "careers_url": null,
+  "evidence_url": "https://verdance.fr/",
+  "hq": {
+   "city": "Grenoble",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Grenoble",
+    "country": "FR",
+    "lat": 45.19,
+    "lng": 5.72
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "planning_policy",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Grenoble landscape studio also doing urban programming studies and planning documents.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Plateau Urbain",
+  "website": "https://www.plateau-urbain.com/",
+  "careers_url": null,
+  "evidence_url": "https://www.plateau-urbain.com/la-cooperative-plateau-urbain/urbanisme-transitoire/",
+  "hq": {
+   "city": "Paris",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.35
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "strategy_research",
+   "participation",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Cooperative for temporary urbanism: runs meanwhile-use sites and advises on transitional occupation of vacant buildings.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "YA+K",
+  "website": "https://yaplusk.org/",
+  "careers_url": null,
+  "evidence_url": "https://yaplusk.org/urbanisme/",
+  "hq": {
+   "city": "Paris",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.35
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "participation",
+   "public_space",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Collective of architects at the border of art, architecture, design and urbanism, doing action research on public space.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Coloco",
+  "website": "https://www.coloco.org/",
+  "careers_url": null,
+  "evidence_url": "https://www.coloco.org/",
+  "hq": {
+   "city": "Paris",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.35
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "public_space",
+   "participation",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Landscape architects, urbanists, botanists and gardeners working on living public spaces and participatory landscape projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Viguier",
+  "website": "https://viguier.com/",
+  "careers_url": null,
+  "evidence_url": "https://viguier.com/fr/agence/presentation/",
+  "hq": {
+   "city": "Courbevoie",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Courbevoie",
+    "country": "FR",
+    "lat": 48.9,
+    "lng": 2.26
+   },
+   {
+    "city": "Brussels",
+    "country": "BE",
+    "lat": 50.85,
+    "lng": 4.35
+   },
+   {
+    "city": "Casablanca",
+    "country": "MA",
+    "lat": 33.57,
+    "lng": -7.59
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "French",
+   "English"
+  ],
+  "summary": "International architecture, urbanism and landscape agency based in Paris-La Défense, Brussels and Casablanca.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "SCAU",
+  "website": "https://www.scau.com/",
+  "careers_url": null,
+  "evidence_url": "https://www.scau.com/fr/agence",
+  "hq": {
+   "city": "Paris",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.35
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Large French architecture and urbanism agency.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Béchu & Associés",
+  "website": "https://www.bechuetassocies.com/",
+  "careers_url": null,
+  "evidence_url": "https://www.bechuetassocies.com/fr/agence",
+  "hq": {
+   "city": "Paris",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.35
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "French",
+   "English"
+  ],
+  "summary": "Century-old family practice in architecture and urbanism, designing master plans and large mixed-use projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "LAN",
+  "website": "https://www.lan-paris.com/",
+  "careers_url": "https://www.lan-paris.com/careers/how-to-apply",
+  "evidence_url": "https://www.lan-paris.com/profile/profile",
+  "hq": {
+   "city": "Paris",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.35
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "housing_neighbourhoods",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "French",
+   "English"
+  ],
+  "summary": "Paris office for architectural and urban design working in Europe, the Middle East and Asia.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "PCA-Stream",
+  "website": "https://pca-stream.com/",
+  "careers_url": null,
+  "evidence_url": "https://pca-stream.com/fr/about/",
+  "hq": {
+   "city": "Paris",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.35
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "strategy_research",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "French",
+   "English"
+  ],
+  "summary": "Architecture, interior and urbanism agency with a research arm, author of the Champs-Élysées study.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "PGAA",
+  "website": "https://pgaa.archi/",
+  "careers_url": null,
+  "evidence_url": "https://pgaa.archi/territoire",
+  "hq": {
+   "city": "Paris",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.35
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "housing_neighbourhoods",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Architecture and urbanism agency of Philippe Gazeau, from housing to complex programmes and territorial studies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Petitdidier Prioux Architectes",
+  "website": "https://petitdidierprioux.com/",
+  "careers_url": null,
+  "evidence_url": "https://petitdidierprioux.com/agence/",
+  "hq": {
+   "city": "Paris",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.35
+   },
+   {
+    "city": "Lyon",
+    "country": "FR",
+    "lat": 45.76,
+    "lng": 4.84
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "housing_neighbourhoods",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Architects whose work extends to urban plans, including part of the Paris 2024 Olympic village.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Tolila+Gilliland",
+  "website": "https://www.tolilagilliland.com/",
+  "careers_url": null,
+  "evidence_url": "https://www.tolilagilliland.com/",
+  "hq": {
+   "city": "Paris",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.35
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "housing_neighbourhoods",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "French",
+   "English"
+  ],
+  "summary": "Paris studio with an urbanism portfolio alongside housing, offices and health buildings.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Praxys",
+  "website": "https://praxys-paysage.fr/",
+  "careers_url": null,
+  "evidence_url": "https://praxys-paysage.fr/fr/projets/urbanisme-territoires",
+  "hq": {
+   "city": "Montreuil",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Montreuil",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.44
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "urban_design",
+   "climate_resilience",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Landscape and urbanism agency founded in 2007, designing urban and territorial projects around water, soil and living systems.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Agence APS",
+  "website": "https://www.agenceaps.com/",
+  "careers_url": null,
+  "evidence_url": "https://www.agenceaps.com/",
+  "hq": {
+   "city": "Valence",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Valence",
+    "country": "FR",
+    "lat": 44.93,
+    "lng": 4.89
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "public_space",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Landscape architects, urbanists and architects based in Valence.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Florence Mercier Paysagiste",
+  "website": "https://www.fmpaysage.fr/",
+  "careers_url": "https://www.fmpaysage.fr/recrutement/",
+  "evidence_url": "https://www.fmpaysage.fr/",
+  "hq": {
+   "city": "Paris",
+   "country": "FR"
+  },
+  "offices": [
+   {
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.35
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "public_space",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Landscape office working in landscape and urbanism, from territorial studies to public spaces.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "51N4E",
+  "website": "https://51n4e.com/",
+  "careers_url": null,
+  "evidence_url": "https://51n4e.com/projects/",
+  "hq": {
+   "city": "Brussels",
+   "country": "BE"
+  },
+  "offices": [
+   {
+    "city": "Brussels",
+    "country": "BE",
+    "lat": 50.85,
+    "lng": 4.35
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "strategy_research",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Dutch",
+   "French"
+  ],
+  "summary": "Brussels office working on spatial transformation, from Brussels 2040 and C-Mine master plan to building conversions.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "MSA",
+  "website": "https://ms-a.be/",
+  "careers_url": "https://ms-a.be/office",
+  "evidence_url": "https://ms-a.be/urbanism",
+  "hq": {
+   "city": "Brussels",
+   "country": "BE"
+  },
+  "offices": [
+   {
+    "city": "Brussels",
+    "country": "BE",
+    "lat": 50.85,
+    "lng": 4.35
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "public_space",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "French",
+   "English",
+   "Dutch"
+  ],
+  "summary": "Brussels architecture and urbanism office doing urban studies and master plans alongside buildings.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "BRUT",
+  "website": "https://www.brut-web.be/",
+  "careers_url": "https://www.brut-web.be/bureau/",
+  "evidence_url": "https://www.brut-web.be/bureau/",
+  "hq": {
+   "city": "Brussels",
+   "country": "BE"
+  },
+  "offices": [
+   {
+    "city": "Brussels",
+    "country": "BE",
+    "lat": 50.85,
+    "lng": 4.35
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "public_space",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "Dutch",
+   "French",
+   "English"
+  ],
+  "summary": "Design office combining urban design, architecture and public space as mutually reinforcing disciplines.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "CityTools",
+  "website": "https://www.citytools.be/",
+  "careers_url": null,
+  "evidence_url": "https://www.citytools.be/fr",
+  "hq": {
+   "city": "Brussels",
+   "country": "BE"
+  },
+  "offices": [
+   {
+    "city": "Brussels",
+    "country": "BE",
+    "lat": 50.85,
+    "lng": 4.35
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "participation",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "French",
+   "Dutch",
+   "English"
+  ],
+  "summary": "Brussels studio for grounded urbanism: planning regulations, urban studies and participatory strategies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "ERU",
+  "website": "https://eru-urbanisme.be/",
+  "careers_url": null,
+  "evidence_url": "https://eru-urbanisme.be/",
+  "hq": {
+   "city": "Brussels",
+   "country": "BE"
+  },
+  "offices": [
+   {
+    "city": "Brussels",
+    "country": "BE",
+    "lat": 50.85,
+    "lng": 4.35
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "planning_policy",
+   "participation",
+   "regeneration_waterfront",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Brussels urbanism team active in neighbourhood contracts, planning studies and sustainable development.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Agora",
+  "website": "https://agora-urba.eu/",
+  "careers_url": null,
+  "evidence_url": "https://agora-urba.eu/competences/approches/urbanisme/",
+  "hq": {
+   "city": "Brussels",
+   "country": "BE"
+  },
+  "offices": [
+   {
+    "city": "Brussels",
+    "country": "BE",
+    "lat": 50.85,
+    "lng": 4.35
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "mobility",
+   "public_space",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Brussels consultancy for urbanism, planning, mobility, public space and environment.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "ARIES Consultants",
+  "website": "https://ariesconsultants.be/",
+  "careers_url": null,
+  "evidence_url": "https://ariesconsultants.be/amenagement-territoire-urbanisme/",
+  "hq": {
+   "city": "Wavre",
+   "country": "BE"
+  },
+  "offices": [
+   {
+    "city": "Wavre",
+    "country": "BE",
+    "lat": 50.72,
+    "lng": 4.61
+   },
+   {
+    "city": "Brussels",
+    "country": "BE",
+    "lat": 50.85,
+    "lng": 4.35
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "mobility",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Environmental consultancy with a spatial planning and urbanism department, producing impact studies and plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "ÁRTER",
+  "website": "https://www.arterarchitects.com/",
+  "careers_url": null,
+  "evidence_url": "https://www.arterarchitects.com/",
+  "hq": {
+   "city": "Brussels",
+   "country": "BE"
+  },
+  "offices": [
+   {
+    "city": "Brussels",
+    "country": "BE",
+    "lat": 50.85,
+    "lng": 4.35
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "urban_design",
+   "landscape_urbanism",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "Dutch",
+   "French",
+   "English"
+  ],
+  "summary": "Multidisciplinary Brussels practice of architects, town planners, landscape architects and interior designers.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Taktyk",
+  "website": "https://www.taktyk.net/",
+  "careers_url": null,
+  "evidence_url": "https://www.taktyk.net/agence",
+  "hq": {
+   "city": "Brussels",
+   "country": "BE"
+  },
+  "offices": [
+   {
+    "city": "Brussels",
+    "country": "BE",
+    "lat": 50.85,
+    "lng": 4.35
+   },
+   {
+    "city": "Paris",
+    "country": "FR",
+    "lat": 48.86,
+    "lng": 2.35
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "urban_design",
+   "climate_resilience",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "French",
+   "English"
+  ],
+  "summary": "Landscape agency combining architecture, landscape, urbanism and art, based in Brussels and Paris.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "1010 Architecture Urbanism",
+  "website": "https://www.1010au.net/",
+  "careers_url": null,
+  "evidence_url": "https://www.1010au.net/office",
+  "hq": {
+   "city": "Brussels",
+   "country": "BE"
+  },
+  "offices": [
+   {
+    "city": "Brussels",
+    "country": "BE",
+    "lat": 50.85,
+    "lng": 4.35
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "strategy_research",
+   "housing_neighbourhoods",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "Dutch",
+   "French",
+   "English"
+  ],
+  "summary": "Brussels design office for architecture and urbanism, with spatial research and urban design studies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "PLUSOFFICE",
+  "website": "https://plusoffice.eu/",
+  "careers_url": null,
+  "evidence_url": "https://plusoffice.eu/themes/dorpse-stedenbouw/",
+  "hq": {
+   "city": "Brussels",
+   "country": "BE"
+  },
+  "offices": [
+   {
+    "city": "Brussels",
+    "country": "BE",
+    "lat": 50.85,
+    "lng": 4.35
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "strategy_research",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "Dutch",
+   "French",
+   "English"
+  ],
+  "summary": "Brussels architects producing master plans such as The Loop and station-area and village urbanism studies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "&bogdan",
+  "website": "https://www.bogdan.design/",
+  "careers_url": null,
+  "evidence_url": "https://www.bogdan.design/vision/",
+  "hq": {
+   "city": "Brussels",
+   "country": "BE"
+  },
+  "offices": [
+   {
+    "city": "Brussels",
+    "country": "BE",
+    "lat": 50.85,
+    "lng": 4.35
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "housing_neighbourhoods",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Dutch",
+   "French"
+  ],
+  "summary": "International architecture and urbanism practice (formerly Bogdan & Van Broeck) based in Brussels.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Urban Platform",
+  "website": "https://www.urbanplatform.com/",
+  "careers_url": null,
+  "evidence_url": "https://www.urbanplatform.com/",
+  "hq": {
+   "city": "Brussels",
+   "country": "BE"
+  },
+  "offices": [
+   {
+    "city": "Brussels",
+    "country": "BE",
+    "lat": 50.85,
+    "lng": 4.35
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "French",
+   "English",
+   "Dutch"
+  ],
+  "summary": "Brussels architecture and urbanism practice.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "MULTIPLE",
+  "website": "https://multiple.be/",
+  "careers_url": null,
+  "evidence_url": "https://multiple.be/about",
+  "hq": {
+   "city": "Brussels",
+   "country": "BE"
+  },
+  "offices": [
+   {
+    "city": "Brussels",
+    "country": "BE",
+    "lat": 50.85,
+    "lng": 4.35
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "public_space",
+   "mobility",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "French",
+   "Dutch",
+   "English"
+  ],
+  "summary": "Brussels office for architecture, urbanism, infrastructure and public-space design.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Skope",
+  "website": "https://skope.be/",
+  "careers_url": null,
+  "evidence_url": "https://skope.be/index.php/contact-a-propos-skope/",
+  "hq": {
+   "city": "Anderlecht",
+   "country": "BE"
+  },
+  "offices": [
+   {
+    "city": "Anderlecht",
+    "country": "BE",
+    "lat": 50.84,
+    "lng": 4.31
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "landscape_urbanism",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Brussels office of architects, landscape architects and urbanists founded in 2013.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Suède 36",
+  "website": "https://www.suede36.be/",
+  "careers_url": null,
+  "evidence_url": "https://www.suede36.be/fr/tags/urbanism",
+  "hq": {
+   "city": "Brussels",
+   "country": "BE"
+  },
+  "offices": [
+   {
+    "city": "Brussels",
+    "country": "BE",
+    "lat": 50.85,
+    "lng": 4.35
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "public_space",
+   "participation",
+   "urban_design",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "French",
+   "Dutch"
+  ],
+  "summary": "Brussels studio for public space, participation, urbanism and landscape, known for school-surroundings projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "perspective.brussels",
+  "website": "https://perspective.brussels/",
+  "careers_url": null,
+  "evidence_url": "https://perspective.brussels/fr/enjeux-urbains/occupations-et-tissus-urbains/occupation-temporaire-et-urbanisme-transitoire",
+  "hq": {
+   "city": "Brussels",
+   "country": "BE"
+  },
+  "offices": [
+   {
+    "city": "Brussels",
+    "country": "BE",
+    "lat": 50.85,
+    "lng": 4.35
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "public_space",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "French",
+   "Dutch"
+  ],
+  "summary": "Planning office of the Brussels-Capital Region, responsible for territorial strategy, statistics and plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "SumProject + SumResearch",
+  "website": "https://www.sum.be/",
+  "careers_url": null,
+  "evidence_url": "https://www.sum.be/",
+  "hq": {
+   "city": "Brussels",
+   "country": "BE"
+  },
+  "offices": [
+   {
+    "city": "Brussels",
+    "country": "BE",
+    "lat": 50.85,
+    "lng": 4.35
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "strategy_research",
+   "planning_policy",
+   "heritage"
+  ],
+  "size": null,
+  "languages": [
+   "Dutch",
+   "French",
+   "English"
+  ],
+  "summary": "Brussels practice for architecture, urban design and consultancy with a research arm.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Pluris",
+  "website": "https://www.pluris.be/",
+  "careers_url": null,
+  "evidence_url": "http://www.pluris.be/competences",
+  "hq": {
+   "city": "Liège",
+   "country": "BE"
+  },
+  "offices": [
+   {
+    "city": "Liège",
+    "country": "BE",
+    "lat": 50.63,
+    "lng": 5.57
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Liège consultancy covering territorial development, urbanism and environment.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Baumans-Deffet",
+  "website": "http://baumans-deffet.be/",
+  "careers_url": null,
+  "evidence_url": "http://baumans-deffet.be/",
+  "hq": {
+   "city": "Liège",
+   "country": "BE"
+  },
+  "offices": [
+   {
+    "city": "Liège",
+    "country": "BE",
+    "lat": 50.63,
+    "lng": 5.57
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "public_space",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Liège architecture and urbanism office.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "POLO",
+  "website": "https://polo-platform.eu/",
+  "careers_url": null,
+  "evidence_url": "https://polo-platform.eu/urbanism",
+  "hq": {
+   "city": "Antwerp",
+   "country": "BE"
+  },
+  "offices": [
+   {
+    "city": "Antwerp",
+    "country": "BE",
+    "lat": 51.22,
+    "lng": 4.4
+   },
+   {
+    "city": "Brussels",
+    "country": "BE",
+    "lat": 50.85,
+    "lng": 4.35
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "strategy_research",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "Dutch",
+   "English",
+   "French"
+  ],
+  "summary": "Platform for architecture, research, interior design and urbanism with studios in Antwerp and Brussels.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Endeavour",
+  "website": "https://endeavours.eu/",
+  "careers_url": null,
+  "evidence_url": "https://endeavours.eu/over-ons",
+  "hq": {
+   "city": "Antwerp",
+   "country": "BE"
+  },
+  "offices": [
+   {
+    "city": "Antwerp",
+    "country": "BE",
+    "lat": 51.22,
+    "lng": 4.4
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "participation",
+   "strategy_research",
+   "planning_policy",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "Dutch"
+  ],
+  "summary": "Cooperative of urban planners and designers specialising in participatory spatial research and co-creation.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "B2Ai",
+  "website": "https://b2ai.com/",
+  "careers_url": null,
+  "evidence_url": "https://b2ai.com/diensten/masterplanning/",
+  "hq": {
+   "city": "Roeselare",
+   "country": "BE"
+  },
+  "offices": [
+   {
+    "city": "Roeselare",
+    "country": "BE",
+    "lat": 50.95,
+    "lng": 3.12
+   },
+   {
+    "city": "Ghent",
+    "country": "BE",
+    "lat": 51.05,
+    "lng": 3.72
+   },
+   {
+    "city": "Brussels",
+    "country": "BE",
+    "lat": 50.85,
+    "lng": 4.35
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "Dutch",
+   "French",
+   "English"
+  ],
+  "summary": "Architecture, engineering, interior and urbanism firm offering masterplanning services.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "RE-ST",
+  "website": "https://www.re-st.be/",
+  "careers_url": null,
+  "evidence_url": "https://www.re-st.be/nl/project/masterplan-schaarbeeklei-oost",
+  "hq": {
+   "city": "Antwerp",
+   "country": "BE"
+  },
+  "offices": [
+   {
+    "city": "Antwerp",
+    "country": "BE",
+    "lat": 51.22,
+    "lng": 4.4
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "strategy_research",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "Dutch"
+  ],
+  "summary": "Antwerp architects known for research on vacancy and for master plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "a2o",
+  "website": "https://www.a2o.be/",
+  "careers_url": null,
+  "evidence_url": "https://www.a2o.be/projects?studio=field",
+  "hq": {
+   "city": "Hasselt",
+   "country": "BE"
+  },
+  "offices": [
+   {
+    "city": "Hasselt",
+    "country": "BE",
+    "lat": 50.93,
+    "lng": 5.34
+   },
+   {
+    "city": "Brussels",
+    "country": "BE",
+    "lat": 50.85,
+    "lng": 4.35
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "public_space",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "Dutch",
+   "English"
+  ],
+  "summary": "Multidisciplinary designers whose Field studio delivers integrated urban master plans, public spaces and landscapes.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "UAU collectiv",
+  "website": "https://uaucollectiv.com/",
+  "careers_url": null,
+  "evidence_url": "https://uaucollectiv.com/project-type/masterplan/",
+  "hq": {
+   "city": "Hasselt",
+   "country": "BE"
+  },
+  "offices": [
+   {
+    "city": "Hasselt",
+    "country": "BE",
+    "lat": 50.93,
+    "lng": 5.34
+   },
+   {
+    "city": "Brussels",
+    "country": "BE",
+    "lat": 50.85,
+    "lng": 4.35
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "Dutch",
+   "English"
+  ],
+  "summary": "Hasselt and Brussels architecture collective with a master plan portfolio.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "ATAMA",
+  "website": "https://atama.website/",
+  "careers_url": null,
+  "evidence_url": "https://atama.website/en/",
+  "hq": {
+   "city": "Ghent",
+   "country": "BE"
+  },
+  "offices": [
+   {
+    "city": "Ghent",
+    "country": "BE",
+    "lat": 51.05,
+    "lng": 3.72
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "Dutch",
+   "English"
+  ],
+  "summary": "Ghent atelier for transformative architecture and masterplanning, formerly TRANS architectuur stedenbouw.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Arcea",
+  "website": "https://arceaweb.wixsite.com/website",
+  "careers_url": null,
+  "evidence_url": "https://arceaweb.wixsite.com/website",
+  "hq": {
+   "city": "Mons",
+   "country": "BE"
+  },
+  "offices": [
+   {
+    "city": "Mons",
+    "country": "BE",
+    "lat": 50.45,
+    "lng": 3.95
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "public_space",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Mons consultancy for spatial planning, urbanism, environment and public-space design.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Latitude Platform",
+  "website": "https://www.latitude-platform.eu/",
+  "careers_url": null,
+  "evidence_url": "https://www.latitude-platform.eu/",
+  "hq": {
+   "city": "Brussels",
+   "country": "BE"
+  },
+  "offices": [
+   {
+    "city": "Brussels",
+    "country": "BE",
+    "lat": 50.85,
+    "lng": 4.35
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "strategy_research",
+   "urban_design",
+   "participation",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "French",
+   "English",
+   "Dutch"
+  ],
+  "summary": "Brussels platform for urban research and design, working on neighbourhood contracts and landscape strategies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "DDS+",
+  "website": "https://www.dds.plus/",
+  "careers_url": null,
+  "evidence_url": "https://www.dds.plus/fr/a-propos",
+  "hq": {
+   "city": "Brussels",
+   "country": "BE"
+  },
+  "offices": [
+   {
+    "city": "Brussels",
+    "country": "BE",
+    "lat": 50.85,
+    "lng": 4.35
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "housing_neighbourhoods",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "French",
+   "Dutch",
+   "English"
+  ],
+  "summary": "Brussels architecture firm whose programmes range from housing and offices to master plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Jaspers-Eyers Architects",
+  "website": "https://www.jaspers-eyers.be/",
+  "careers_url": null,
+  "evidence_url": "https://www.jaspers-eyers.be/p/home.html",
+  "hq": {
+   "city": "Brussels",
+   "country": "BE"
+  },
+  "offices": [
+   {
+    "city": "Brussels",
+    "country": "BE",
+    "lat": 50.85,
+    "lng": 4.35
+   },
+   {
+    "city": "Leuven",
+    "country": "BE",
+    "lat": 50.88,
+    "lng": 4.7
+   },
+   {
+    "city": "Hasselt",
+    "country": "BE",
+    "lat": 50.93,
+    "lng": 5.34
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "Dutch",
+   "French",
+   "English"
+  ],
+  "summary": "Large Belgian architecture firm offering urban architecture and master planning services.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Binst Architects",
+  "website": "https://www.binstarchitects.be/",
+  "careers_url": null,
+  "evidence_url": "https://www.binstarchitects.be/visie-stedenbouw/",
+  "hq": {
+   "city": "Antwerp",
+   "country": "BE"
+  },
+  "offices": [
+   {
+    "city": "Antwerp",
+    "country": "BE",
+    "lat": 51.22,
+    "lng": 4.4
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "Dutch",
+   "English"
+  ],
+  "summary": "Antwerp architects with a dedicated urban design (stedenbouw) practice.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Veneco",
+  "website": "https://veneco.be/",
+  "careers_url": null,
+  "evidence_url": "https://veneco.be/voor-lokale-besturen/omgeving/masterplannen",
+  "hq": {
+   "city": "Destelbergen",
+   "country": "BE"
+  },
+  "offices": [
+   {
+    "city": "Destelbergen",
+    "country": "BE",
+    "lat": 51.06,
+    "lng": 3.8
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "masterplanning",
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Dutch"
+  ],
+  "summary": "Intermunicipal agency for the Ghent region producing master plans and spatial plans for local authorities.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "IOK",
+  "website": "https://www.iok.be/",
+  "careers_url": null,
+  "evidence_url": "https://www.iok.be/",
+  "hq": {
+   "city": "Geel",
+   "country": "BE"
+  },
+  "offices": [
+   {
+    "city": "Geel",
+    "country": "BE",
+    "lat": 51.16,
+    "lng": 4.99
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Dutch"
+  ],
+  "summary": "Intermunicipal development agency for the Kempen, offering spatial planning services to municipalities.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Interleuven",
+  "website": "https://www.interleuven.be/",
+  "careers_url": null,
+  "evidence_url": "https://www.interleuven.be/",
+  "hq": {
+   "city": "Leuven",
+   "country": "BE"
+  },
+  "offices": [
+   {
+    "city": "Leuven",
+    "country": "BE",
+    "lat": 50.88,
+    "lng": 4.7
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "development_planning",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "Dutch"
+  ],
+  "summary": "Intermunicipal agency for the Leuven region advising on spatial planning, mobility and development projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "WW+",
+  "website": "https://www.wwplus.eu/",
+  "careers_url": null,
+  "evidence_url": "https://www.wwplus.eu/en",
+  "hq": {
+   "city": "Esch-sur-Alzette",
+   "country": "LU"
+  },
+  "offices": [
+   {
+    "city": "Esch-sur-Alzette",
+    "country": "LU",
+    "lat": 49.5,
+    "lng": 5.98
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "participation",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "German",
+   "French",
+   "English",
+   "Luxembourgish"
+  ],
+  "summary": "Architecture and urban planning office running master plans, urban design competitions and participation processes.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Zeyen+Baumann",
+  "website": "https://zeyenbaumann.lu/",
+  "careers_url": null,
+  "evidence_url": "https://zeyenbaumann.lu/",
+  "hq": {
+   "city": "Bereldange",
+   "country": "LU"
+  },
+  "offices": [
+   {
+    "city": "Bereldange",
+    "country": "LU",
+    "lat": 49.66,
+    "lng": 6.12
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "landscape_urbanism",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "French",
+   "German",
+   "Luxembourgish"
+  ],
+  "summary": "Multidisciplinary planning office with 45 years of urbanism, spatial planning, environment and landscape work in Luxembourg.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "CO3",
+  "website": "https://co3.lu/",
+  "careers_url": null,
+  "evidence_url": "https://co3.lu/raum-und-stadtplanung/",
+  "hq": {
+   "city": "Luxembourg",
+   "country": "LU"
+  },
+  "offices": [
+   {
+    "city": "Luxembourg",
+    "country": "LU",
+    "lat": 49.61,
+    "lng": 6.13
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "participation",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "German",
+   "French",
+   "Luxembourgish"
+  ],
+  "summary": "Office for spatial and urban planning, environmental assessment and communication.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "LSC360",
+  "website": "https://lsc360.lu/",
+  "careers_url": null,
+  "evidence_url": "https://lsc360.lu/fr/metiers/amenagement-urbain/",
+  "hq": {
+   "city": "Contern",
+   "country": "LU"
+  },
+  "offices": [
+   {
+    "city": "Contern",
+    "country": "LU",
+    "lat": 49.58,
+    "lng": 6.23
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "urban_design",
+   "planning_policy",
+   "mobility",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "French",
+   "German",
+   "Luxembourgish"
+  ],
+  "summary": "Engineering group (formerly Luxplan and Zilmplan) with urban design, territorial development and mobility teams.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "papaya",
+  "website": "https://papaya.green/",
+  "careers_url": null,
+  "evidence_url": "https://papaya.green/projects/?cat=urbanisme",
+  "hq": {
+   "city": "Esch-sur-Alzette",
+   "country": "LU"
+  },
+  "offices": [
+   {
+    "city": "Esch-sur-Alzette",
+    "country": "LU",
+    "lat": 49.5,
+    "lng": 5.98
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "urban_design",
+   "landscape_urbanism",
+   "planning_policy",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "French",
+   "German",
+   "Luxembourgish"
+  ],
+  "summary": "Urbanists and landscape architects, formerly Espace et Paysages.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "BEST Ingénieurs-Conseils",
+  "website": "https://www.best.lu/",
+  "careers_url": null,
+  "evidence_url": "https://www.best.lu/all-references?mission=urbanisme",
+  "hq": {
+   "city": "Senningerberg",
+   "country": "LU"
+  },
+  "offices": [
+   {
+    "city": "Senningerberg",
+    "country": "LU",
+    "lat": 49.65,
+    "lng": 6.24
+   },
+   {
+    "city": "Niederanven",
+    "country": "LU",
+    "lat": 49.65,
+    "lng": 6.26
+   },
+   {
+    "city": "Diekirch",
+    "country": "LU",
+    "lat": 49.87,
+    "lng": 6.16
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "urban_design",
+   "planning_policy",
+   "mobility",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "French",
+   "German",
+   "Luxembourgish"
+  ],
+  "summary": "Engineering consultancy with an urbanism department designing urban projects and development plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "pact",
+  "website": "https://www.pact-lu.com/",
+  "careers_url": null,
+  "evidence_url": "https://www.pact-lu.com/stadtplanung",
+  "hq": {
+   "city": "Grevenmacher",
+   "country": "LU"
+  },
+  "offices": [
+   {
+    "city": "Grevenmacher",
+    "country": "LU",
+    "lat": 49.68,
+    "lng": 6.44
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "German",
+   "French",
+   "Luxembourgish"
+  ],
+  "summary": "Planning office for urban planning, environmental planning, spatial studies and competition management.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "BENG Architectes Associés",
+  "website": "https://www.beng.lu/",
+  "careers_url": null,
+  "evidence_url": "https://www.beng.lu/fr/agence",
+  "hq": {
+   "city": "Esch-sur-Alzette",
+   "country": "LU"
+  },
+  "offices": [
+   {
+    "city": "Esch-sur-Alzette",
+    "country": "LU",
+    "lat": 49.5,
+    "lng": 5.98
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "housing_neighbourhoods",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "French",
+   "German",
+   "Luxembourgish"
+  ],
+  "summary": "Architecture and urbanism office working on public and private projects across Luxembourg.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "STDM architectes urbanistes",
+  "website": "https://stdm.lu/",
+  "careers_url": null,
+  "evidence_url": "https://stdm.lu/about/",
+  "hq": {
+   "city": "Luxembourg",
+   "country": "LU"
+  },
+  "offices": [
+   {
+    "city": "Luxembourg",
+    "country": "LU",
+    "lat": 49.61,
+    "lng": 6.13
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "housing_neighbourhoods",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "French",
+   "German",
+   "English"
+  ],
+  "summary": "Luxembourg architects and urbanists (steinmetzdemeyer).",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Jim Clemes Associates",
+  "website": "https://jimclemes.com/",
+  "careers_url": "https://jimclemes.com/contact/",
+  "evidence_url": "https://jimclemes.com/profile/about-us/",
+  "hq": {
+   "city": "Esch-sur-Alzette",
+   "country": "LU"
+  },
+  "offices": [
+   {
+    "city": "Esch-sur-Alzette",
+    "country": "LU",
+    "lat": 49.5,
+    "lng": 5.98
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "French",
+   "German",
+   "English",
+   "Luxembourgish"
+  ],
+  "summary": "Luxembourg architecture office whose work ranges from interior design to architecture and urbanism.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "AU21",
+  "website": "https://www.au21.lu/",
+  "careers_url": null,
+  "evidence_url": "https://www.au21.lu/about",
+  "hq": {
+   "city": "Luxembourg",
+   "country": "LU"
+  },
+  "offices": [
+   {
+    "city": "Luxembourg",
+    "country": "LU",
+    "lat": 49.61,
+    "lng": 6.13
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "French",
+   "German",
+   "Luxembourgish"
+  ],
+  "summary": "Small Luxembourg office for architecture and urbanism.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Planet+",
+  "website": "https://www.planetplus.lu/",
+  "careers_url": null,
+  "evidence_url": "https://www.planetplus.lu/kategorie/urbanisme/",
+  "hq": {
+   "city": "Luxembourg",
+   "country": "LU"
+  },
+  "offices": [
+   {
+    "city": "Luxembourg",
+    "country": "LU",
+    "lat": 49.61,
+    "lng": 6.13
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "housing_neighbourhoods",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "French",
+   "German",
+   "Luxembourgish"
+  ],
+  "summary": "Architects and urbanists with an urbanism project category alongside housing and public buildings.",
+  "open_roles": [],
+  "careers_checked": false
+ }
+]

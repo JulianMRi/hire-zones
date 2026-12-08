@@ -1,0 +1,2734 @@
+[
+ {
+  "name": "Hassell",
+  "website": "https://www.hassellstudio.com",
+  "careers_url": "https://www.hassellstudio.com/emea/join",
+  "evidence_url": "https://www.hassellstudio.com/emea/projects/all",
+  "hq": {
+   "city": "Sydney",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Sydney",
+    "country": "AU",
+    "lat": -33.87,
+    "lng": 151.21
+   },
+   {
+    "city": "Melbourne",
+    "country": "AU",
+    "lat": -37.81,
+    "lng": 144.96
+   },
+   {
+    "city": "Brisbane",
+    "country": "AU",
+    "lat": -27.47,
+    "lng": 153.03
+   },
+   {
+    "city": "Perth",
+    "country": "AU",
+    "lat": -31.95,
+    "lng": 115.86
+   },
+   {
+    "city": "Hong Kong",
+    "country": "HK",
+    "lat": 22.32,
+    "lng": 114.17
+   },
+   {
+    "city": "Shanghai",
+    "country": "CN",
+    "lat": 31.23,
+    "lng": 121.47
+   },
+   {
+    "city": "Singapore",
+    "country": "SG",
+    "lat": 1.29,
+    "lng": 103.85
+   },
+   {
+    "city": "London",
+    "country": "GB",
+    "lat": 51.51,
+    "lng": -0.13
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "public_space",
+   "regeneration_waterfront",
+   "landscape_urbanism"
+  ],
+  "size": "201-1000",
+  "languages": [
+   "English"
+  ],
+  "summary": "International design practice whose urban design teams deliver precinct master plans, waterfront renewals and city-scale public realm alongside architecture and landscape.",
+  "open_roles": [],
+  "careers_checked": true
+ },
+ {
+  "name": "Architectus",
+  "website": "https://architectus.com.au",
+  "careers_url": "https://architectus.com.au/careers/",
+  "evidence_url": "https://architectus.com.au/work/urban-design/",
+  "hq": {
+   "city": "Sydney",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Sydney",
+    "country": "AU",
+    "lat": -33.87,
+    "lng": 151.21
+   },
+   {
+    "city": "Melbourne",
+    "country": "AU",
+    "lat": -37.81,
+    "lng": 144.96
+   },
+   {
+    "city": "Brisbane",
+    "country": "AU",
+    "lat": -27.47,
+    "lng": 153.03
+   },
+   {
+    "city": "Adelaide",
+    "country": "AU",
+    "lat": -34.93,
+    "lng": 138.6
+   },
+   {
+    "city": "Perth",
+    "country": "AU",
+    "lat": -31.95,
+    "lng": 115.86
+   },
+   {
+    "city": "Gold Coast",
+    "country": "AU",
+    "lat": -28.02,
+    "lng": 153.4
+   },
+   {
+    "city": "Canberra",
+    "country": "AU",
+    "lat": -35.28,
+    "lng": 149.13
+   },
+   {
+    "city": "Auckland",
+    "country": "NZ",
+    "lat": -36.85,
+    "lng": 174.76
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "planning_policy",
+   "regeneration_waterfront"
+  ],
+  "size": "201-1000",
+  "languages": [
+   "English"
+  ],
+  "summary": "Large Australasian architecture practice with dedicated urban design and urban planning teams working on precinct plans, renewal frameworks and transport-led development.",
+  "open_roles": [],
+  "careers_checked": true
+ },
+ {
+  "name": "SJB",
+  "website": "https://sjb.com.au",
+  "careers_url": "https://sjb.com.au/careers/",
+  "evidence_url": "https://sjb.com.au/studio/",
+  "hq": {
+   "city": "Melbourne",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Melbourne",
+    "country": "AU",
+    "lat": -37.81,
+    "lng": 144.96
+   },
+   {
+    "city": "Sydney",
+    "country": "AU",
+    "lat": -33.87,
+    "lng": 151.21
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "planning_policy",
+   "housing_neighbourhoods",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Australian collective of architecture, urban design, interiors and town planning studios shaping housing precincts, urban renewal sites and planning frameworks.",
+  "open_roles": [],
+  "careers_checked": true
+ },
+ {
+  "name": "Urbis",
+  "website": "https://urbis.com.au",
+  "careers_url": "https://urbis.com.au/careers",
+  "evidence_url": "https://urbis.com.au/capabilities/design",
+  "hq": {
+   "city": "Melbourne",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Melbourne",
+    "country": "AU",
+    "lat": -37.81,
+    "lng": 144.96
+   },
+   {
+    "city": "Sydney",
+    "country": "AU",
+    "lat": -33.87,
+    "lng": 151.21
+   },
+   {
+    "city": "Brisbane",
+    "country": "AU",
+    "lat": -27.47,
+    "lng": 153.03
+   },
+   {
+    "city": "Perth",
+    "country": "AU",
+    "lat": -31.95,
+    "lng": 115.86
+   },
+   {
+    "city": "Geelong",
+    "country": "AU",
+    "lat": -38.15,
+    "lng": 144.36
+   },
+   {
+    "city": "Gold Coast",
+    "country": "AU",
+    "lat": -28.02,
+    "lng": 153.4
+   },
+   {
+    "city": "Parramatta",
+    "country": "AU",
+    "lat": -33.81,
+    "lng": 151.0
+   },
+   {
+    "city": "Singapore",
+    "country": "SG",
+    "lat": 1.29,
+    "lng": 103.85
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "development_planning",
+   "strategy_research",
+   "masterplanning"
+  ],
+  "size": "201-1000",
+  "languages": [
+   "English"
+  ],
+  "summary": "Australian urban consultancy combining statutory and strategic planning, urban design, economics and research for governments and developers.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "McGregor Coxall",
+  "website": "https://mcgregorcoxall.com",
+  "careers_url": "https://mcgregorcoxall.com/company/careers/",
+  "evidence_url": "https://mcgregorcoxall.com/discipline/masterplanning/",
+  "hq": {
+   "city": "Sydney",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Sydney",
+    "country": "AU",
+    "lat": -33.87,
+    "lng": 151.21
+   },
+   {
+    "city": "Melbourne",
+    "country": "AU",
+    "lat": -37.81,
+    "lng": 144.96
+   },
+   {
+    "city": "Brisbane",
+    "country": "AU",
+    "lat": -27.47,
+    "lng": 153.03
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "masterplanning",
+   "landscape_urbanism",
+   "climate_resilience",
+   "urban_design",
+   "regeneration_waterfront"
+  ],
+  "size": "51-200",
+  "languages": [
+   "English"
+  ],
+  "summary": "Landscape-led practice applying systems thinking to evidence-based master plans, resilient city strategies and large public landscapes.",
+  "open_roles": [],
+  "careers_checked": true
+ },
+ {
+  "name": "ASPECT Studios",
+  "website": "https://www.aspect-studios.com",
+  "careers_url": "https://www.aspect-studios.com/careers",
+  "evidence_url": "https://www.aspect-studios.com/services/urban-design",
+  "hq": {
+   "city": "Melbourne",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Melbourne",
+    "country": "AU",
+    "lat": -37.81,
+    "lng": 144.96
+   },
+   {
+    "city": "Sydney",
+    "country": "AU",
+    "lat": -33.87,
+    "lng": 151.21
+   },
+   {
+    "city": "Brisbane",
+    "country": "AU",
+    "lat": -27.47,
+    "lng": 153.03
+   },
+   {
+    "city": "Perth",
+    "country": "AU",
+    "lat": -31.95,
+    "lng": 115.86
+   },
+   {
+    "city": "Adelaide",
+    "country": "AU",
+    "lat": -34.93,
+    "lng": 138.6
+   },
+   {
+    "city": "Shanghai",
+    "country": "CN",
+    "lat": 31.23,
+    "lng": 121.47
+   },
+   {
+    "city": "Dubai",
+    "country": "AE",
+    "lat": 25.2,
+    "lng": 55.27
+   },
+   {
+    "city": "London",
+    "country": "GB",
+    "lat": 51.51,
+    "lng": -0.13
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "urban_design",
+   "public_space",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Landscape architecture and urbanism studio designing public realm, precinct master plans and green infrastructure across Australia, China and the Middle East.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Hansen Partnership",
+  "website": "https://hansenpartnership.com.au",
+  "careers_url": "https://hansenpartnership.com.au/careers/",
+  "evidence_url": "https://hansenpartnership.com.au/services/urban-design/",
+  "hq": {
+   "city": "Melbourne",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Melbourne",
+    "country": "AU",
+    "lat": -37.81,
+    "lng": 144.96
+   },
+   {
+    "city": "Ho Chi Minh City",
+    "country": "VN",
+    "lat": 10.82,
+    "lng": 106.63
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "development_planning",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Melbourne consultancy integrating urban planning, urban design and landscape architecture, from strategic plans and planning approvals to structure plans.",
+  "open_roles": [
+   {
+    "title": "Planner",
+    "city": "Melbourne",
+    "url": "https://hansenpartnership.com.au/careers/"
+   }
+  ],
+  "careers_checked": true
+ },
+ {
+  "name": "Studio GL",
+  "website": "https://www.studiogl.com.au",
+  "careers_url": null,
+  "evidence_url": "https://www.studiogl.com.au/services/",
+  "hq": {
+   "city": "Sydney",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Sydney",
+    "country": "AU",
+    "lat": -33.87,
+    "lng": 151.21
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "planning_policy",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Small Sydney studio focused on urban design studies, town centre master plans, development controls and strategic planning advice for councils.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Tract",
+  "website": "https://tract.com.au",
+  "careers_url": "https://tract.com.au/careers/",
+  "evidence_url": "https://tract.com.au/urban-design/",
+  "hq": {
+   "city": "Melbourne",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Melbourne",
+    "country": "AU",
+    "lat": -37.81,
+    "lng": 144.96
+   },
+   {
+    "city": "Brisbane",
+    "country": "AU",
+    "lat": -27.47,
+    "lng": 153.03
+   },
+   {
+    "city": "Sydney",
+    "country": "AU",
+    "lat": -33.87,
+    "lng": 151.21
+   },
+   {
+    "city": "Geelong",
+    "country": "AU",
+    "lat": -38.15,
+    "lng": 144.36
+   },
+   {
+    "city": "Adelaide",
+    "country": "AU",
+    "lat": -34.93,
+    "lng": 138.6
+   },
+   {
+    "city": "Sunshine Coast",
+    "country": "AU",
+    "lat": -26.65,
+    "lng": 153.07
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "landscape_urbanism",
+   "masterplanning",
+   "new_districts"
+  ],
+  "size": "51-200",
+  "languages": [
+   "English"
+  ],
+  "summary": "Australian practice joining town planning, urban design and landscape architecture for growth-area communities, structure plans and urban renewal projects.",
+  "open_roles": [],
+  "careers_checked": true
+ },
+ {
+  "name": "Boffa Miskell",
+  "website": "https://www.boffamiskell.co.nz",
+  "careers_url": "https://www.boffamiskell.co.nz/careers",
+  "evidence_url": "https://www.boffamiskell.co.nz/what-we-do/urban-design",
+  "hq": {
+   "city": "Auckland",
+   "country": "NZ"
+  },
+  "offices": [
+   {
+    "city": "Auckland",
+    "country": "NZ",
+    "lat": -36.85,
+    "lng": 174.76
+   },
+   {
+    "city": "Whangārei",
+    "country": "NZ",
+    "lat": -35.73,
+    "lng": 174.32
+   },
+   {
+    "city": "Hamilton",
+    "country": "NZ",
+    "lat": -37.79,
+    "lng": 175.28
+   },
+   {
+    "city": "Tauranga",
+    "country": "NZ",
+    "lat": -37.69,
+    "lng": 176.17
+   },
+   {
+    "city": "Wellington",
+    "country": "NZ",
+    "lat": -41.29,
+    "lng": 174.78
+   },
+   {
+    "city": "Nelson",
+    "country": "NZ",
+    "lat": -41.27,
+    "lng": 173.28
+   },
+   {
+    "city": "Christchurch",
+    "country": "NZ",
+    "lat": -43.53,
+    "lng": 172.64
+   },
+   {
+    "city": "Queenstown",
+    "country": "NZ",
+    "lat": -45.03,
+    "lng": 168.66
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "landscape_urbanism",
+   "masterplanning",
+   "public_space"
+  ],
+  "size": "201-1000",
+  "languages": [
+   "English"
+  ],
+  "summary": "New Zealand environmental consultancy with planners, urban designers and landscape architects producing spatial plans, regeneration frameworks and public realm designs.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Isthmus",
+  "website": "https://isthmus.co.nz",
+  "careers_url": "https://isthmus.co.nz/join-the-team/",
+  "evidence_url": "https://isthmus.co.nz/project/westport/",
+  "hq": {
+   "city": "Auckland",
+   "country": "NZ"
+  },
+  "offices": [
+   {
+    "city": "Auckland",
+    "country": "NZ",
+    "lat": -36.85,
+    "lng": 174.76
+   },
+   {
+    "city": "Wellington",
+    "country": "NZ",
+    "lat": -41.29,
+    "lng": 174.78
+   },
+   {
+    "city": "Christchurch",
+    "country": "NZ",
+    "lat": -43.53,
+    "lng": 172.64
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "urban_design",
+   "landscape_urbanism",
+   "masterplanning",
+   "housing_neighbourhoods",
+   "public_space"
+  ],
+  "size": "51-200",
+  "languages": [
+   "English"
+  ],
+  "summary": "Integrated New Zealand design studio delivering town master plans, streets, housing neighbourhoods and waterfront public spaces through landscape, urban design and architecture.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Barker & Associates",
+  "website": "https://barker.co.nz",
+  "careers_url": "https://barker.co.nz/careers/",
+  "evidence_url": "https://barker.co.nz/services/",
+  "hq": {
+   "city": "Auckland",
+   "country": "NZ"
+  },
+  "offices": [
+   {
+    "city": "Auckland",
+    "country": "NZ",
+    "lat": -36.85,
+    "lng": 174.76
+   },
+   {
+    "city": "Whangārei",
+    "country": "NZ",
+    "lat": -35.73,
+    "lng": 174.32
+   },
+   {
+    "city": "Hamilton",
+    "country": "NZ",
+    "lat": -37.79,
+    "lng": 175.28
+   },
+   {
+    "city": "Tauranga",
+    "country": "NZ",
+    "lat": -37.69,
+    "lng": 176.17
+   },
+   {
+    "city": "Havelock North",
+    "country": "NZ",
+    "lat": -39.67,
+    "lng": 176.88
+   },
+   {
+    "city": "Wellington",
+    "country": "NZ",
+    "lat": -41.29,
+    "lng": 174.78
+   },
+   {
+    "city": "Christchurch",
+    "country": "NZ",
+    "lat": -43.53,
+    "lng": 172.64
+   },
+   {
+    "city": "Queenstown",
+    "country": "NZ",
+    "lat": -45.03,
+    "lng": 168.66
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "masterplanning",
+   "development_planning"
+  ],
+  "size": "51-200",
+  "languages": [
+   "English"
+  ],
+  "summary": "One of New Zealand's larger planning consultancies, covering resource consents, spatial and policy planning, master planning and urban design.",
+  "open_roles": [
+   {
+    "title": "Planner – Associate / Senior Associate (Hawke's Bay)",
+    "city": "Havelock North",
+    "url": "https://barker.co.nz/careers/"
+   },
+   {
+    "title": "Planner – Intermediate / Senior",
+    "city": "Wellington",
+    "url": "https://barker.co.nz/careers/"
+   },
+   {
+    "title": "Planner – Associate / Senior Associate",
+    "city": "Christchurch",
+    "url": "https://barker.co.nz/careers/"
+   }
+  ],
+  "careers_checked": true
+ },
+ {
+  "name": "Surbana Jurong (SJ Group)",
+  "website": "https://www.sjgroup.com",
+  "careers_url": "https://www.sjgroup.com/careers/",
+  "evidence_url": "https://www.sjgroup.com/services/planning/",
+  "hq": {
+   "city": "Singapore",
+   "country": "SG"
+  },
+  "offices": [
+   {
+    "city": "Singapore",
+    "country": "SG",
+    "lat": 1.29,
+    "lng": 103.85
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "masterplanning",
+   "new_districts",
+   "housing_neighbourhoods",
+   "development_planning",
+   "urban_design"
+  ],
+  "size": "1000+",
+  "languages": [
+   "English"
+  ],
+  "summary": "Singapore-headquartered infrastructure and urban consultancy whose planners prepare township, city and industrial master plans across Asia, Africa and the Middle East.",
+  "open_roles": [
+   {
+    "title": "Urban Designer",
+    "city": "Gandhinagar",
+    "url": "https://surbanajurong.wd3.myworkdayjobs.com/SJ_Careers/job/Gandhinagar/Urban-Designer_JR120262"
+   },
+   {
+    "title": "Senior Urban Designer",
+    "city": "Gandhinagar",
+    "url": "https://surbanajurong.wd3.myworkdayjobs.com/SJ_Careers/job/Gandhinagar/Senior-Urban-Designer_JR120261"
+   },
+   {
+    "title": "Assistant Urban Planner",
+    "city": "Dhaka",
+    "url": "https://surbanajurong.wd3.myworkdayjobs.com/SJ_Careers/job/Dhaka/Assistant-Urban-Planner_JR120183-1"
+   }
+  ],
+  "careers_checked": true
+ },
+ {
+  "name": "DP Architects",
+  "website": "https://www.dpa.com.sg",
+  "careers_url": "https://www.dpa.com.sg/join-us/",
+  "evidence_url": "https://www.dpa.com.sg/expertise/",
+  "hq": {
+   "city": "Singapore",
+   "country": "SG"
+  },
+  "offices": [
+   {
+    "city": "Singapore",
+    "country": "SG",
+    "lat": 1.29,
+    "lng": 103.85
+   },
+   {
+    "city": "Shanghai",
+    "country": "CN",
+    "lat": 31.23,
+    "lng": 121.47
+   },
+   {
+    "city": "Kuala Lumpur",
+    "country": "MY",
+    "lat": 3.14,
+    "lng": 101.69
+   },
+   {
+    "city": "Jakarta",
+    "country": "ID",
+    "lat": -6.21,
+    "lng": 106.85
+   },
+   {
+    "city": "Ho Chi Minh City",
+    "country": "VN",
+    "lat": 10.82,
+    "lng": 106.63
+   },
+   {
+    "city": "Mumbai",
+    "country": "IN",
+    "lat": 19.08,
+    "lng": 72.88
+   },
+   {
+    "city": "Dubai",
+    "country": "AE",
+    "lat": 25.2,
+    "lng": 55.27
+   },
+   {
+    "city": "London",
+    "country": "GB",
+    "lat": 51.51,
+    "lng": -0.13
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "regeneration_waterfront",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Singapore architecture group whose DP Urban unit handles urban planning and design, from city and resort plans to regeneration schemes.",
+  "open_roles": [
+   {
+    "title": "Urban Planning Trainee",
+    "city": "Singapore",
+    "url": "https://dpgroup.wd102.myworkdayjobs.com/Careers_DP/job/Singapore/Urban-Planning-Trainee_JR00533"
+   }
+  ],
+  "careers_checked": true
+ },
+ {
+  "name": "MORROW Architects & Planners",
+  "website": "https://morrow.sg",
+  "careers_url": null,
+  "evidence_url": "https://morrow.sg/tag/master-planning/",
+  "hq": {
+   "city": "Singapore",
+   "country": "SG"
+  },
+  "offices": [
+   {
+    "city": "Singapore",
+    "country": "SG",
+    "lat": 1.29,
+    "lng": 103.85
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "new_districts",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Mandarin"
+  ],
+  "summary": "Singapore practice preparing strategic city master plans and urban design schemes for Asian cities alongside architectural work.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "CPG Corporation",
+  "website": "https://cpgcorp.com.sg",
+  "careers_url": "https://cpgcorp.com.sg/careers/",
+  "evidence_url": "https://cpgcorp.com.sg/urban-placemaking/",
+  "hq": {
+   "city": "Singapore",
+   "country": "SG"
+  },
+  "offices": [
+   {
+    "city": "Singapore",
+    "country": "SG",
+    "lat": 1.29,
+    "lng": 103.85
+   },
+   {
+    "city": "Shanghai",
+    "country": "CN",
+    "lat": 31.23,
+    "lng": 121.47
+   },
+   {
+    "city": "Guangzhou",
+    "country": "CN",
+    "lat": 23.13,
+    "lng": 113.26
+   },
+   {
+    "city": "Suzhou",
+    "country": "CN",
+    "lat": 31.3,
+    "lng": 120.59
+   },
+   {
+    "city": "Ho Chi Minh City",
+    "country": "VN",
+    "lat": 10.82,
+    "lng": 106.63
+   },
+   {
+    "city": "Hanoi",
+    "country": "VN",
+    "lat": 21.03,
+    "lng": 105.85
+   },
+   {
+    "city": "Kuala Lumpur",
+    "country": "MY",
+    "lat": 3.14,
+    "lng": 101.69
+   },
+   {
+    "city": "Dubai",
+    "country": "AE",
+    "lat": 25.2,
+    "lng": 55.27
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "development_planning",
+   "mobility"
+  ],
+  "size": "1000+",
+  "languages": [
+   "English"
+  ],
+  "summary": "Singapore development consultancy offering urban planning and design, smart-city master plans, placemaking and infrastructure services across Asia.",
+  "open_roles": [],
+  "careers_checked": true
+ },
+ {
+  "name": "URBIS Limited",
+  "website": "https://www.urbis.com.hk",
+  "careers_url": "https://www.urbis.com.hk/en/careers/",
+  "evidence_url": "https://www.urbis.com.hk/en/projects/index.php?category=5",
+  "hq": {
+   "city": "Hong Kong",
+   "country": "HK"
+  },
+  "offices": [
+   {
+    "city": "Hong Kong",
+    "country": "HK",
+    "lat": 22.32,
+    "lng": 114.17
+   },
+   {
+    "city": "Shanghai",
+    "country": "CN",
+    "lat": 31.23,
+    "lng": 121.47
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "urban_design",
+   "masterplanning",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Cantonese"
+  ],
+  "summary": "Hong Kong consultancy combining town planning, urban design, master planning and landscape architecture for public and private clients.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Townland Consultants",
+  "website": "https://www.townland.com",
+  "careers_url": "https://www.townland.com/careers/",
+  "evidence_url": "https://www.townland.com/urban-design/",
+  "hq": {
+   "city": "Hong Kong",
+   "country": "HK"
+  },
+  "offices": [
+   {
+    "city": "Hong Kong",
+    "country": "HK",
+    "lat": 22.32,
+    "lng": 114.17
+   },
+   {
+    "city": "Shenzhen",
+    "country": "CN",
+    "lat": 22.54,
+    "lng": 114.06
+   },
+   {
+    "city": "Jakarta",
+    "country": "ID",
+    "lat": -6.21,
+    "lng": 106.85
+   },
+   {
+    "city": "Mumbai",
+    "country": "IN",
+    "lat": 19.08,
+    "lng": 72.88
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "planning_policy",
+   "new_districts",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Cantonese"
+  ],
+  "summary": "Hong Kong planning and design consultancy working on urban and regional plans, new town master plans and urban design across Asia.",
+  "open_roles": [
+   {
+    "title": "Principal / Senior Urban Designer / Architect",
+    "city": "Jakarta",
+    "url": "https://www.townland.com/wp-content/uploads/2026/10/SUD-PUD-Architect-Job-Ad.pdf"
+   }
+  ],
+  "careers_checked": true
+ },
+ {
+  "name": "Aedas",
+  "website": "https://www.aedas.com",
+  "careers_url": "https://www.aedas.com/en/join-us/",
+  "evidence_url": "https://www.aedas.com/en/projects/urban-design-masterplanning/",
+  "hq": {
+   "city": "Hong Kong",
+   "country": "HK"
+  },
+  "offices": [
+   {
+    "city": "Hong Kong",
+    "country": "HK",
+    "lat": 22.32,
+    "lng": 114.17
+   },
+   {
+    "city": "Beijing",
+    "country": "CN",
+    "lat": 39.9,
+    "lng": 116.41
+   },
+   {
+    "city": "Shanghai",
+    "country": "CN",
+    "lat": 31.23,
+    "lng": 121.47
+   },
+   {
+    "city": "Shenzhen",
+    "country": "CN",
+    "lat": 22.54,
+    "lng": 114.06
+   },
+   {
+    "city": "Chengdu",
+    "country": "CN",
+    "lat": 30.57,
+    "lng": 104.07
+   },
+   {
+    "city": "Singapore",
+    "country": "SG",
+    "lat": 1.29,
+    "lng": 103.85
+   },
+   {
+    "city": "Dubai",
+    "country": "AE",
+    "lat": 25.2,
+    "lng": 55.27
+   },
+   {
+    "city": "London",
+    "country": "GB",
+    "lat": 51.51,
+    "lng": -0.13
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "mobility",
+   "new_districts"
+  ],
+  "size": "1000+",
+  "languages": [
+   "English",
+   "Cantonese",
+   "Mandarin"
+  ],
+  "summary": "Global architecture firm with an urban design and masterplanning discipline centred on transit-oriented, high-density mixed-use districts.",
+  "open_roles": [],
+  "careers_checked": true
+ },
+ {
+  "name": "The Oval Partnership",
+  "website": "https://www.ovalpartnership.com",
+  "careers_url": "https://www.ovalpartnership.com/en/career/",
+  "evidence_url": "https://www.ovalpartnership.com/en/about/",
+  "hq": {
+   "city": "Hong Kong",
+   "country": "HK"
+  },
+  "offices": [
+   {
+    "city": "Hong Kong",
+    "country": "HK",
+    "lat": 22.32,
+    "lng": 114.17
+   },
+   {
+    "city": "Beijing",
+    "country": "CN",
+    "lat": 39.9,
+    "lng": 116.41
+   },
+   {
+    "city": "Shanghai",
+    "country": "CN",
+    "lat": 31.23,
+    "lng": 121.47
+   },
+   {
+    "city": "Singapore",
+    "country": "SG",
+    "lat": 1.29,
+    "lng": 103.85
+   },
+   {
+    "city": "London",
+    "country": "GB",
+    "lat": 51.51,
+    "lng": -0.13
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "heritage",
+   "participation",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Cantonese",
+   "Mandarin"
+  ],
+  "summary": "Hong Kong practice working on mixed-use masterplans, placemaking, heritage conservation and community development in Chinese cities.",
+  "open_roles": [],
+  "careers_checked": true
+ },
+ {
+  "name": "10 Design",
+  "website": "https://10design.co",
+  "careers_url": "https://10design.co/studio/career",
+  "evidence_url": "https://10design.co/projects/specialisms/masterplanning-urban-design",
+  "hq": {
+   "city": "Hong Kong",
+   "country": "HK"
+  },
+  "offices": [
+   {
+    "city": "Hong Kong",
+    "country": "HK",
+    "lat": 22.32,
+    "lng": 114.17
+   },
+   {
+    "city": "Shenzhen",
+    "country": "CN",
+    "lat": 22.54,
+    "lng": 114.06
+   },
+   {
+    "city": "Singapore",
+    "country": "SG",
+    "lat": 1.29,
+    "lng": 103.85
+   },
+   {
+    "city": "Dubai",
+    "country": "AE",
+    "lat": 25.2,
+    "lng": 55.27
+   },
+   {
+    "city": "London",
+    "country": "GB",
+    "lat": 51.51,
+    "lng": -0.13
+   },
+   {
+    "city": "Edinburgh",
+    "country": "GB",
+    "lat": 55.95,
+    "lng": -3.19
+   },
+   {
+    "city": "San Francisco",
+    "country": "US",
+    "lat": 37.77,
+    "lng": -122.42
+   },
+   {
+    "city": "Miami",
+    "country": "US",
+    "lat": 25.76,
+    "lng": -80.19
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "new_districts",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Cantonese"
+  ],
+  "summary": "International architecture studio with a masterplanning and urban design specialism covering new districts, waterfronts and large mixed-use developments.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "URBANUS",
+  "website": "http://www.urbanus.com.cn",
+  "careers_url": "http://www.urbanus.com.cn/jobs/?lang=en",
+  "evidence_url": "http://www.urbanus.com.cn/brief/?lang=en",
+  "hq": {
+   "city": "Shenzhen",
+   "country": "CN"
+  },
+  "offices": [
+   {
+    "city": "Shenzhen",
+    "country": "CN",
+    "lat": 22.54,
+    "lng": 114.06
+   },
+   {
+    "city": "Beijing",
+    "country": "CN",
+    "lat": 39.9,
+    "lng": 116.41
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "regeneration_waterfront",
+   "strategy_research",
+   "heritage",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "Mandarin",
+   "English"
+  ],
+  "summary": "Shenzhen and Beijing practice treating the city as its project, with urban village regeneration, old town renewal and urban research.",
+  "open_roles": [
+   {
+    "title": "Senior Designer (Architecture, Urban Design)",
+    "city": "Shenzhen",
+    "url": "http://www.urbanus.com.cn/jobs/?lang=en"
+   },
+   {
+    "title": "Intermediate Designer (Architecture, Urban Design)",
+    "city": "Shenzhen",
+    "url": "http://www.urbanus.com.cn/jobs/?lang=en"
+   }
+  ],
+  "careers_checked": true
+ },
+ {
+  "name": "Turenscape",
+  "website": "https://www.turenscape.com",
+  "careers_url": "https://www.turenscape.com/en/contact/join.html",
+  "evidence_url": "https://www.turenscape.com/en/home/index.html",
+  "hq": {
+   "city": "Beijing",
+   "country": "CN"
+  },
+  "offices": [
+   {
+    "city": "Beijing",
+    "country": "CN",
+    "lat": 39.9,
+    "lng": 116.41
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "climate_resilience",
+   "masterplanning",
+   "urban_design",
+   "public_space"
+  ],
+  "size": "201-1000",
+  "languages": [
+   "Mandarin",
+   "English"
+  ],
+  "summary": "Beijing firm behind the sponge city approach, combining ecological landscape design with urban and regional planning and urban design.",
+  "open_roles": [],
+  "careers_checked": true
+ },
+ {
+  "name": "Nikken Sekkei",
+  "website": "https://www.nikken.co.jp/en/",
+  "careers_url": "https://www.nikken.co.jp/en/globalcareer/",
+  "evidence_url": "https://www.nikken.co.jp/en/services/urban_development/",
+  "hq": {
+   "city": "Tokyo",
+   "country": "JP"
+  },
+  "offices": [
+   {
+    "city": "Tokyo",
+    "country": "JP",
+    "lat": 35.68,
+    "lng": 139.69
+   },
+   {
+    "city": "Shanghai",
+    "country": "CN",
+    "lat": 31.23,
+    "lng": 121.47
+   },
+   {
+    "city": "Dalian",
+    "country": "CN",
+    "lat": 38.91,
+    "lng": 121.61
+   },
+   {
+    "city": "Bangkok",
+    "country": "TH",
+    "lat": 13.76,
+    "lng": 100.5
+   },
+   {
+    "city": "Ho Chi Minh City",
+    "country": "VN",
+    "lat": 10.82,
+    "lng": 106.63
+   },
+   {
+    "city": "Hanoi",
+    "country": "VN",
+    "lat": 21.03,
+    "lng": 105.85
+   },
+   {
+    "city": "Dubai",
+    "country": "AE",
+    "lat": 25.2,
+    "lng": 55.27
+   },
+   {
+    "city": "Singapore",
+    "country": "SG",
+    "lat": 1.29,
+    "lng": 103.85
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "mobility",
+   "new_districts",
+   "regeneration_waterfront"
+  ],
+  "size": "1000+",
+  "languages": [
+   "Japanese",
+   "English"
+  ],
+  "summary": "Large Japanese design firm with an urban development and master planning group working on major urban redevelopment projects in Japan and abroad.",
+  "open_roles": [
+   {
+    "title": "Urban Planning and Development Staff",
+    "city": "Shanghai",
+    "url": "https://www.nikken.co.jp/ja/assets/document/globalcareer/a1777252656170.pdf"
+   }
+  ],
+  "careers_checked": true
+ },
+ {
+  "name": "Mitsubishi Jisho Design",
+  "website": "https://www.mjd.co.jp/en/",
+  "careers_url": "https://www.mjd.co.jp/jobs/",
+  "evidence_url": "https://www.mjd.co.jp/en/solutions/urban-development/",
+  "hq": {
+   "city": "Tokyo",
+   "country": "JP"
+  },
+  "offices": [
+   {
+    "city": "Tokyo",
+    "country": "JP",
+    "lat": 35.68,
+    "lng": 139.69
+   },
+   {
+    "city": "Osaka",
+    "country": "JP",
+    "lat": 34.69,
+    "lng": 135.5
+   },
+   {
+    "city": "Nagoya",
+    "country": "JP",
+    "lat": 35.18,
+    "lng": 136.91
+   },
+   {
+    "city": "Sapporo",
+    "country": "JP",
+    "lat": 43.06,
+    "lng": 141.35
+   },
+   {
+    "city": "Sendai",
+    "country": "JP",
+    "lat": 38.27,
+    "lng": 140.87
+   },
+   {
+    "city": "Fukuoka",
+    "country": "JP",
+    "lat": 33.59,
+    "lng": 130.4
+   },
+   {
+    "city": "Shanghai",
+    "country": "CN",
+    "lat": 31.23,
+    "lng": 121.47
+   },
+   {
+    "city": "Singapore",
+    "country": "SG",
+    "lat": 1.29,
+    "lng": 103.85
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "regeneration_waterfront",
+   "development_planning"
+  ],
+  "size": "201-1000",
+  "languages": [
+   "Japanese"
+  ],
+  "summary": "Tokyo design firm with an urban planning unit handling district redevelopment, social infrastructure, area management and outdoor public space plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "SAMOO Architects & Engineers",
+  "website": "https://www.samoo.com",
+  "careers_url": "https://www.samoo.com/en/recruit/talent/contents",
+  "evidence_url": "https://www.samoo.com/en/business/arch/urban/contents",
+  "hq": {
+   "city": "Seoul",
+   "country": "KR"
+  },
+  "offices": [
+   {
+    "city": "Seoul",
+    "country": "KR",
+    "lat": 37.57,
+    "lng": 126.98
+   },
+   {
+    "city": "Xi'an",
+    "country": "CN",
+    "lat": 34.34,
+    "lng": 108.94
+   },
+   {
+    "city": "New Delhi",
+    "country": "IN",
+    "lat": 28.61,
+    "lng": 77.21
+   },
+   {
+    "city": "Hanoi",
+    "country": "VN",
+    "lat": 21.03,
+    "lng": 105.85
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "new_districts",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "Korean",
+   "English"
+  ],
+  "summary": "Major Korean architecture firm whose urban group combines urban planning, urban design and landscape for new city and district master plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "HCP Design, Planning and Management",
+  "website": "https://hcp.co.in",
+  "careers_url": "https://hcp.co.in/careers",
+  "evidence_url": "https://hcp.co.in/urbanism",
+  "hq": {
+   "city": "Ahmedabad",
+   "country": "IN"
+  },
+  "offices": [
+   {
+    "city": "Ahmedabad",
+    "country": "IN",
+    "lat": 23.02,
+    "lng": 72.57
+   },
+   {
+    "city": "Pune",
+    "country": "IN",
+    "lat": 18.52,
+    "lng": 73.86
+   },
+   {
+    "city": "Chennai",
+    "country": "IN",
+    "lat": 13.08,
+    "lng": 80.27
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "planning_policy",
+   "regeneration_waterfront",
+   "public_space",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Gujarati",
+   "Hindi"
+  ],
+  "summary": "Ahmedabad practice whose urbanism work spans riverfronts, street upgrades, statutory development plans, local area plans and building regulation reform.",
+  "open_roles": [
+   {
+    "title": "Urban Planner",
+    "city": "Ahmedabad",
+    "url": "https://hcp.co.in/careers"
+   },
+   {
+    "title": "Urban Designer",
+    "city": "Ahmedabad",
+    "url": "https://hcp.co.in/careers"
+   },
+   {
+    "title": "Architect - Urban Design",
+    "city": "Ahmedabad",
+    "url": "https://hcp.co.in/careers"
+   },
+   {
+    "title": "Urban Planner",
+    "city": "Bhubaneswar",
+    "url": "https://hcp.co.in/careers"
+   }
+  ],
+  "careers_checked": true
+ },
+ {
+  "name": "CP Kukreja Architects",
+  "website": "https://www.cpkukreja.com",
+  "careers_url": null,
+  "evidence_url": "https://www.cpkukreja.com/projects/master-planning.html",
+  "hq": {
+   "city": "New Delhi",
+   "country": "IN"
+  },
+  "offices": [
+   {
+    "city": "New Delhi",
+    "country": "IN",
+    "lat": 28.61,
+    "lng": 77.21
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "new_districts",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Hindi"
+  ],
+  "summary": "Delhi architecture firm with master planning, urban design and infrastructure planning expertise for campuses, townships and smart city projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "INI Design Studio",
+  "website": "https://inidesignstudio.com",
+  "careers_url": "https://inidesignstudio.com/about-us/career/",
+  "evidence_url": "https://inidesignstudio.com/services/planning-urban-design/",
+  "hq": {
+   "city": "Ahmedabad",
+   "country": "IN"
+  },
+  "offices": [
+   {
+    "city": "Ahmedabad",
+    "country": "IN",
+    "lat": 23.02,
+    "lng": 72.57
+   },
+   {
+    "city": "Mumbai",
+    "country": "IN",
+    "lat": 19.08,
+    "lng": 72.88
+   },
+   {
+    "city": "Pune",
+    "country": "IN",
+    "lat": 18.52,
+    "lng": 73.86
+   },
+   {
+    "city": "Surat",
+    "country": "IN",
+    "lat": 21.17,
+    "lng": 72.83
+   },
+   {
+    "city": "Hyderabad",
+    "country": "IN",
+    "lat": 17.39,
+    "lng": 78.49
+   },
+   {
+    "city": "Bengaluru",
+    "country": "IN",
+    "lat": 12.97,
+    "lng": 77.59
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "mobility",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Hindi",
+   "Gujarati"
+  ],
+  "summary": "Indian multidisciplinary design firm offering integrated urban planning and masterplanning for campuses, pilgrimage towns, sports enclaves and smart cities.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Oasis Designs Inc.",
+  "website": "https://www.oasisdesigns.org",
+  "careers_url": null,
+  "evidence_url": "https://www.oasisdesigns.org/urbandesignmasterplanning.asp",
+  "hq": {
+   "city": "New Delhi",
+   "country": "IN"
+  },
+  "offices": [
+   {
+    "city": "New Delhi",
+    "country": "IN",
+    "lat": 28.61,
+    "lng": 77.21
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "public_space",
+   "landscape_urbanism",
+   "mobility",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Hindi"
+  ],
+  "summary": "Delhi studio focused on nature-oriented public realm: streets, greenways, transit areas and urban design master plans for Indian cities.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Jana Urban Space Foundation",
+  "website": "https://www.janausp.org",
+  "careers_url": "https://www.janausp.org/join-us",
+  "evidence_url": "https://www.janausp.org/urban-design",
+  "hq": {
+   "city": "Bengaluru",
+   "country": "IN"
+  },
+  "offices": [
+   {
+    "city": "Bengaluru",
+    "country": "IN",
+    "lat": 12.97,
+    "lng": 77.59
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "urban_design",
+   "planning_policy",
+   "public_space",
+   "mobility",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Kannada",
+   "Hindi"
+  ],
+  "summary": "Bengaluru non-profit working with governments on urban policy, planning and the design of streets, plazas and neighbourhood public spaces.",
+  "open_roles": [
+   {
+    "title": "Senior Urban Designer – Odisha Urban Design Hub (OUDH)",
+    "city": "Bhubaneswar",
+    "url": "https://www.janausp.org/senior-urban-designer"
+   }
+  ],
+  "careers_checked": true
+ },
+ {
+  "name": "Urban Design Collective",
+  "website": "https://urbandesigncollective.org",
+  "careers_url": null,
+  "evidence_url": "https://urbandesigncollective.org/projects-initiatives/urban-mapping-and-research/",
+  "hq": {
+   "city": "Chennai",
+   "country": "IN"
+  },
+  "offices": [
+   {
+    "city": "Chennai",
+    "country": "IN",
+    "lat": 13.08,
+    "lng": 80.27
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "urban_design",
+   "participation",
+   "public_space",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Tamil"
+  ],
+  "summary": "Chennai-based collaborative platform doing urban mapping and research, tactical urbanism, streetscape redesign and participatory planning with communities.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Shma",
+  "website": "https://shmadesigns.com",
+  "careers_url": "https://shmadesigns.com/contact/",
+  "evidence_url": "https://shmadesigns.com",
+  "hq": {
+   "city": "Bangkok",
+   "country": "TH"
+  },
+  "offices": [
+   {
+    "city": "Bangkok",
+    "country": "TH",
+    "lat": 13.76,
+    "lng": 100.5
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "public_space",
+   "masterplanning",
+   "strategy_research",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "Thai",
+   "English"
+  ],
+  "summary": "Bangkok landscape practice extending into master planning, urban vision strategies and placemaking for people-centred city districts.",
+  "open_roles": [],
+  "careers_checked": true
+ },
+ {
+  "name": "Landprocess",
+  "website": "https://www.landprocess.co.th",
+  "careers_url": null,
+  "evidence_url": "https://www.landprocess.co.th",
+  "hq": {
+   "city": "Bangkok",
+   "country": "TH"
+  },
+  "offices": [
+   {
+    "city": "Bangkok",
+    "country": "TH",
+    "lat": 13.76,
+    "lng": 100.5
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "climate_resilience",
+   "public_space",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "Thai",
+   "English"
+  ],
+  "summary": "Bangkok landscape architecture and urban design firm creating flood-absorbing parks, rooftop farms and climate-adaptive public spaces.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Urban Design and Development Center (UddC)",
+  "website": "https://en.uddc.net",
+  "careers_url": null,
+  "evidence_url": "https://en.uddc.net/",
+  "hq": {
+   "city": "Bangkok",
+   "country": "TH"
+  },
+  "offices": [
+   {
+    "city": "Bangkok",
+    "country": "TH",
+    "lat": 13.76,
+    "lng": 100.5
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "regeneration_waterfront",
+   "strategy_research",
+   "participation",
+   "urban_design",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "Thai",
+   "English"
+  ],
+  "summary": "Bangkok centre specialising in urban regeneration projects, urban research and data analytics, and participatory planning processes.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "URBAN+",
+  "website": "https://www.urbanplus.co.id",
+  "careers_url": null,
+  "evidence_url": "https://www.urbanplus.co.id/about/",
+  "hq": {
+   "city": "Jakarta",
+   "country": "ID"
+  },
+  "offices": [
+   {
+    "city": "Jakarta",
+    "country": "ID",
+    "lat": -6.21,
+    "lng": 106.85
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "mobility",
+   "new_districts",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "Indonesian",
+   "English"
+  ],
+  "summary": "Jakarta studio for urban design, planning and advisory, including transit-oriented districts, township master plans and civic spaces in Indonesia's new capital.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Kota Kita",
+  "website": "https://kotakita.org",
+  "careers_url": null,
+  "evidence_url": "https://kotakita.org/what-we-do",
+  "hq": {
+   "city": "Surakarta",
+   "country": "ID"
+  },
+  "offices": [
+   {
+    "city": "Surakarta",
+    "country": "ID",
+    "lat": -7.57,
+    "lng": 110.82
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "participation",
+   "planning_policy",
+   "climate_resilience",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "Indonesian",
+   "English"
+  ],
+  "summary": "Indonesian non-profit promoting citizen participation in urban planning through neighbourhood mapping, co-design and research on inclusive, climate-resilient cities.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Think City",
+  "website": "https://thinkcity.com.my",
+  "careers_url": "https://thinkcity.com.my/about/careers",
+  "evidence_url": "https://thinkcity.com.my/about/about-think-city",
+  "hq": {
+   "city": "Kuala Lumpur",
+   "country": "MY"
+  },
+  "offices": [
+   {
+    "city": "Kuala Lumpur",
+    "country": "MY",
+    "lat": 3.14,
+    "lng": 101.69
+   },
+   {
+    "city": "George Town",
+    "country": "MY",
+    "lat": 5.41,
+    "lng": 100.33
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "regeneration_waterfront",
+   "heritage",
+   "public_space",
+   "climate_resilience",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Malay"
+  ],
+  "summary": "Malaysian impact organisation delivering heritage-led urban regeneration, placemaking, climate resilience programmes and urban data analytics.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "GDP Architects",
+  "website": "https://www.gdparchitects.com",
+  "careers_url": "https://www.gdparchitects.com/careers/",
+  "evidence_url": "https://www.gdparchitects.com/projects/cities-urban-design/",
+  "hq": {
+   "city": "Kuala Lumpur",
+   "country": "MY"
+  },
+  "offices": [
+   {
+    "city": "Kuala Lumpur",
+    "country": "MY",
+    "lat": 3.14,
+    "lng": 101.69
+   },
+   {
+    "city": "George Town",
+    "country": "MY",
+    "lat": 5.41,
+    "lng": 100.33
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "new_districts",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Malay"
+  ],
+  "summary": "Kuala Lumpur architecture practice with a cities and urban design portfolio including administrative centres, waterfront districts and island master plans.",
+  "open_roles": [
+   {
+    "title": "Senior Planner",
+    "city": "Kuala Lumpur",
+    "url": "https://www.gdparchitects.com/careers/senior-planner/"
+   },
+   {
+    "title": "Town Planner",
+    "city": "Kuala Lumpur",
+    "url": "https://www.gdparchitects.com/careers/town-planner/"
+   }
+  ],
+  "careers_checked": true
+ },
+ {
+  "name": "enCity",
+  "website": "https://encity.co",
+  "careers_url": "https://encity.co/contact/",
+  "evidence_url": "https://encity.co/about-us/",
+  "hq": {
+   "city": "Ho Chi Minh City",
+   "country": "VN"
+  },
+  "offices": [
+   {
+    "city": "Ho Chi Minh City",
+    "country": "VN",
+    "lat": 10.82,
+    "lng": 106.63
+   },
+   {
+    "city": "Hanoi",
+    "country": "VN",
+    "lat": 21.03,
+    "lng": 105.85
+   },
+   {
+    "city": "Singapore",
+    "country": "SG",
+    "lat": 1.29,
+    "lng": 103.85
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "strategy_research",
+   "mobility",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "Vietnamese",
+   "English"
+  ],
+  "summary": "Vietnam and Singapore planning firm preparing city master plans, strategic vision plans, transit-oriented development and urban design for Vietnamese cities.",
+  "open_roles": [],
+  "careers_checked": true
+ },
+ {
+  "name": "Dewan Architects + Engineers",
+  "website": "https://www.dewan-architects.com",
+  "careers_url": "https://www.dewan-architects.com/careers/",
+  "evidence_url": "https://www.dewan-architects.com/expertise/urban-planning/",
+  "hq": {
+   "city": "Dubai",
+   "country": "AE"
+  },
+  "offices": [
+   {
+    "city": "Dubai",
+    "country": "AE",
+    "lat": 25.2,
+    "lng": 55.27
+   },
+   {
+    "city": "Abu Dhabi",
+    "country": "AE",
+    "lat": 24.45,
+    "lng": 54.38
+   },
+   {
+    "city": "Sharjah",
+    "country": "AE",
+    "lat": 25.35,
+    "lng": 55.39
+   },
+   {
+    "city": "Ras Al Khaimah",
+    "country": "AE",
+    "lat": 25.79,
+    "lng": 55.94
+   },
+   {
+    "city": "Riyadh",
+    "country": "SA",
+    "lat": 24.71,
+    "lng": 46.68
+   },
+   {
+    "city": "Baghdad",
+    "country": "IQ",
+    "lat": 33.31,
+    "lng": 44.36
+   },
+   {
+    "city": "Manila",
+    "country": "PH",
+    "lat": 14.6,
+    "lng": 120.98
+   },
+   {
+    "city": "Cairo",
+    "country": "EG",
+    "lat": 30.04,
+    "lng": 31.24
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "new_districts",
+   "development_planning"
+  ],
+  "size": "1000+",
+  "languages": [
+   "English",
+   "Arabic"
+  ],
+  "summary": "Dubai architecture and engineering firm with an urban planning practice for mixed-use communities and city districts across the Middle East.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "X Architects",
+  "website": "https://x-architects.com",
+  "careers_url": null,
+  "evidence_url": "https://x-architects.com/services/masterplanning-urban-design/",
+  "hq": {
+   "city": "Dubai",
+   "country": "AE"
+  },
+  "offices": [
+   {
+    "city": "Dubai",
+    "country": "AE",
+    "lat": 25.2,
+    "lng": 55.27
+   },
+   {
+    "city": "Riyadh",
+    "country": "SA",
+    "lat": 24.71,
+    "lng": 46.68
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "regeneration_waterfront",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Arabic"
+  ],
+  "summary": "Dubai studio offering masterplanning and urban design rooted in regional climate and culture, including waterfront and neighbourhood plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "AE7",
+  "website": "https://ae7.com",
+  "careers_url": "https://ae7.com/careers/",
+  "evidence_url": "https://ae7.com/expertise/master-planning/",
+  "hq": {
+   "city": "Dubai",
+   "country": "AE"
+  },
+  "offices": [
+   {
+    "city": "Dubai",
+    "country": "AE",
+    "lat": 25.2,
+    "lng": 55.27
+   },
+   {
+    "city": "Ras Al Khaimah",
+    "country": "AE",
+    "lat": 25.79,
+    "lng": 55.94
+   },
+   {
+    "city": "Riyadh",
+    "country": "SA",
+    "lat": 24.71,
+    "lng": 46.68
+   },
+   {
+    "city": "Cairo",
+    "country": "EG",
+    "lat": 30.04,
+    "lng": 31.24
+   },
+   {
+    "city": "Pittsburgh",
+    "country": "US",
+    "lat": 40.44,
+    "lng": -79.99
+   },
+   {
+    "city": "Cleveland",
+    "country": "US",
+    "lat": 41.5,
+    "lng": -81.69
+   },
+   {
+    "city": "Düsseldorf",
+    "country": "DE",
+    "lat": 51.23,
+    "lng": 6.78
+   },
+   {
+    "city": "Manila",
+    "country": "PH",
+    "lat": 14.6,
+    "lng": 120.98
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "masterplanning",
+   "new_districts",
+   "public_space",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Arabic"
+  ],
+  "summary": "Dubai-headquartered design firm with master and city planning, island and waterfront developments, and public realm expertise.",
+  "open_roles": [],
+  "careers_checked": true
+ },
+ {
+  "name": "Omrania",
+  "website": "https://omrania.com",
+  "careers_url": "https://omrania.com/working-omrania/vacancies/",
+  "evidence_url": "https://omrania.com/services/urban-design/",
+  "hq": {
+   "city": "Riyadh",
+   "country": "SA"
+  },
+  "offices": [
+   {
+    "city": "Riyadh",
+    "country": "SA",
+    "lat": 24.71,
+    "lng": 46.68
+   },
+   {
+    "city": "Jeddah",
+    "country": "SA",
+    "lat": 21.49,
+    "lng": 39.19
+   },
+   {
+    "city": "Amman",
+    "country": "JO",
+    "lat": 31.95,
+    "lng": 35.93
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "public_space",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Arabic"
+  ],
+  "summary": "Riyadh architecture and engineering practice with urban design and planning services for districts, public spaces and large Saudi developments.",
+  "open_roles": [
+   {
+    "title": "Urban Planner",
+    "city": "Riyadh",
+    "url": "https://jobs.egis-group.com/jobs?q=omrania"
+   }
+  ],
+  "careers_checked": true
+ },
+ {
+  "name": "Arab Engineering Bureau (AEB)",
+  "website": "https://aeb-qatar.com",
+  "careers_url": null,
+  "evidence_url": "https://aeb-qatar.com/masterplanning-urban-design/",
+  "hq": {
+   "city": "Doha",
+   "country": "QA"
+  },
+  "offices": [
+   {
+    "city": "Doha",
+    "country": "QA",
+    "lat": 25.29,
+    "lng": 51.53
+   },
+   {
+    "city": "Muscat",
+    "country": "OM",
+    "lat": 23.59,
+    "lng": 58.41
+   },
+   {
+    "city": "Manila",
+    "country": "PH",
+    "lat": 14.6,
+    "lng": 120.98
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "heritage",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Arabic"
+  ],
+  "summary": "Doha architecture and engineering consultancy with masterplanning and urban design work alongside public realm and heritage projects in Qatar.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "KEO International Consultants",
+  "website": "https://www.keo.com",
+  "careers_url": "https://careers.keo.com/jobs",
+  "evidence_url": "https://www.keo.com/master-planning-landscape-architecture",
+  "hq": {
+   "city": "Kuwait City",
+   "country": "KW"
+  },
+  "offices": [
+   {
+    "city": "Kuwait City",
+    "country": "KW",
+    "lat": 29.38,
+    "lng": 47.98
+   },
+   {
+    "city": "Dubai",
+    "country": "AE",
+    "lat": 25.2,
+    "lng": 55.27
+   },
+   {
+    "city": "Abu Dhabi",
+    "country": "AE",
+    "lat": 24.45,
+    "lng": 54.38
+   },
+   {
+    "city": "Riyadh",
+    "country": "SA",
+    "lat": 24.71,
+    "lng": 46.68
+   },
+   {
+    "city": "Doha",
+    "country": "QA",
+    "lat": 25.29,
+    "lng": 51.53
+   },
+   {
+    "city": "Manama",
+    "country": "BH",
+    "lat": 26.23,
+    "lng": 50.59
+   },
+   {
+    "city": "Muscat",
+    "country": "OM",
+    "lat": 23.59,
+    "lng": 58.41
+   },
+   {
+    "city": "Amman",
+    "country": "JO",
+    "lat": 31.95,
+    "lng": 35.93
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "masterplanning",
+   "landscape_urbanism",
+   "new_districts",
+   "development_planning"
+  ],
+  "size": "1000+",
+  "languages": [
+   "English",
+   "Arabic"
+  ],
+  "summary": "Kuwait-founded design and project management consultancy with a master planning and landscape architecture practice for Gulf developments.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Pace",
+  "website": "https://www.pace-me.com",
+  "careers_url": "https://careers.pace-me.com/",
+  "evidence_url": "https://www.pace-me.com/portfolio/jazan-city-waterfronts",
+  "hq": {
+   "city": "Kuwait City",
+   "country": "KW"
+  },
+  "offices": [
+   {
+    "city": "Kuwait City",
+    "country": "KW",
+    "lat": 29.38,
+    "lng": 47.98
+   },
+   {
+    "city": "Manama",
+    "country": "BH",
+    "lat": 26.23,
+    "lng": 50.59
+   },
+   {
+    "city": "Riyadh",
+    "country": "SA",
+    "lat": 24.71,
+    "lng": 46.68
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "masterplanning",
+   "regeneration_waterfront",
+   "new_districts",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "English",
+   "Arabic"
+  ],
+  "summary": "Kuwait architecture, engineering and planning firm producing waterfront and city-district master plans in Kuwait, Saudi Arabia and Bahrain.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Khatib & Alami",
+  "website": "https://www.khatibalami.com",
+  "careers_url": "https://careers.khatibalami.com/",
+  "evidence_url": "https://www.khatibalami.com/market/urban-planning-and-design/",
+  "hq": {
+   "city": "Beirut",
+   "country": "LB"
+  },
+  "offices": [
+   {
+    "city": "Beirut",
+    "country": "LB",
+    "lat": 33.89,
+    "lng": 35.5
+   },
+   {
+    "city": "Dubai",
+    "country": "AE",
+    "lat": 25.2,
+    "lng": 55.27
+   },
+   {
+    "city": "Abu Dhabi",
+    "country": "AE",
+    "lat": 24.45,
+    "lng": 54.38
+   },
+   {
+    "city": "Sharjah",
+    "country": "AE",
+    "lat": 25.35,
+    "lng": 55.39
+   },
+   {
+    "city": "Riyadh",
+    "country": "SA",
+    "lat": 24.71,
+    "lng": 46.68
+   },
+   {
+    "city": "Jeddah",
+    "country": "SA",
+    "lat": 21.49,
+    "lng": 39.19
+   },
+   {
+    "city": "Doha",
+    "country": "QA",
+    "lat": 25.29,
+    "lng": 51.53
+   },
+   {
+    "city": "Muscat",
+    "country": "OM",
+    "lat": 23.59,
+    "lng": 58.41
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "masterplanning",
+   "urban_design",
+   "strategy_research",
+   "development_planning"
+  ],
+  "size": "1000+",
+  "languages": [
+   "Arabic",
+   "English"
+  ],
+  "summary": "Beirut-founded engineering consultancy with an urban planning and design group doing regional plans, city master plans and urban observatories.",
+  "open_roles": [],
+  "careers_checked": true
+ },
+ {
+  "name": "Dar Al-Handasah",
+  "website": "https://www.dar.com",
+  "careers_url": "https://www.dar.com/careers/ourculture",
+  "evidence_url": "https://www.dar.com/work/service/urban-design",
+  "hq": {
+   "city": "Beirut",
+   "country": "LB"
+  },
+  "offices": [
+   {
+    "city": "Beirut",
+    "country": "LB",
+    "lat": 33.89,
+    "lng": 35.5
+   },
+   {
+    "city": "Cairo",
+    "country": "EG",
+    "lat": 30.04,
+    "lng": 31.24
+   },
+   {
+    "city": "London",
+    "country": "GB",
+    "lat": 51.51,
+    "lng": -0.13
+   },
+   {
+    "city": "Amman",
+    "country": "JO",
+    "lat": 31.95,
+    "lng": 35.93
+   },
+   {
+    "city": "Doha",
+    "country": "QA",
+    "lat": 25.29,
+    "lng": 51.53
+   },
+   {
+    "city": "Jeddah",
+    "country": "SA",
+    "lat": 21.49,
+    "lng": 39.19
+   },
+   {
+    "city": "Muscat",
+    "country": "OM",
+    "lat": 23.59,
+    "lng": 58.41
+   },
+   {
+    "city": "Manama",
+    "country": "BH",
+    "lat": 26.23,
+    "lng": 50.59
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "planning_policy",
+   "new_districts",
+   "mobility"
+  ],
+  "size": "1000+",
+  "languages": [
+   "Arabic",
+   "English"
+  ],
+  "summary": "Global engineering consultancy with planning and strategy teams delivering city master plans, urban design and strategic planning across Africa and the Middle East.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Mann Shinar Architects & Planners",
+  "website": "https://mann-shinar.com",
+  "careers_url": null,
+  "evidence_url": "https://mann-shinar.com/urban-design/",
+  "hq": {
+   "city": "Tel Aviv",
+   "country": "IL"
+  },
+  "offices": [
+   {
+    "city": "Tel Aviv",
+    "country": "IL",
+    "lat": 32.09,
+    "lng": 34.78
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "regeneration_waterfront",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "Hebrew",
+   "English"
+  ],
+  "summary": "Tel Aviv architects and planners whose urban design work includes city master plans, waterfront plans and new neighbourhoods in Israel.",
+  "open_roles": [],
+  "careers_checked": false
+ }
+]

@@ -1,0 +1,1383 @@
+[
+ {
+  "name": "Kadiri Associates Ltd",
+  "website": "https://kadiriassociatesltd.com.ng",
+  "careers_url": null,
+  "evidence_url": "https://kadiriassociatesltd.com.ng/services/",
+  "hq": {
+   "city": "Ota",
+   "country": "NG"
+  },
+  "offices": [
+   {
+    "city": "Ota",
+    "country": "NG",
+    "lat": 6.68,
+    "lng": 3.23
+   },
+   {
+    "city": "Lagos",
+    "country": "NG",
+    "lat": 6.52,
+    "lng": 3.38
+   },
+   {
+    "city": "Abuja",
+    "country": "NG",
+    "lat": 9.06,
+    "lng": 7.49
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Nigerian town planning consultancy preparing master plans, regional plans, urban design and land-use studies for public and private clients.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "A+M Architecture",
+  "website": "https://www.am-architecture.net",
+  "careers_url": null,
+  "evidence_url": "https://www.am-architecture.net/urban-planning",
+  "hq": {
+   "city": "La Marsa",
+   "country": "TN"
+  },
+  "offices": [
+   {
+    "city": "La Marsa",
+    "country": "TN",
+    "lat": 36.88,
+    "lng": 10.32
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "fr",
+   "ar",
+   "en"
+  ],
+  "summary": "Tunis-area architecture practice with a dedicated urban planning portfolio of subdivision and district plans alongside buildings.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Agence Urbaine d'Essaouira",
+  "website": "https://auessaouira.ma",
+  "careers_url": null,
+  "evidence_url": "https://auessaouira.ma/planification-urbaine/",
+  "hq": {
+   "city": "Essaouira",
+   "country": "MA"
+  },
+  "offices": [
+   {
+    "city": "Essaouira",
+    "country": "MA",
+    "lat": 31.51,
+    "lng": -9.77
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "fr",
+   "ar"
+  ],
+  "summary": "Public urban agency preparing and monitoring development plans (plans d'aménagement) and strategic studies for Essaouira province.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Land Use and Spatial Planning Authority (LUSPA)",
+  "website": "https://luspa.gov.gh",
+  "careers_url": null,
+  "evidence_url": "https://luspa.gov.gh/gama-structure-plan/",
+  "hq": {
+   "city": "Accra",
+   "country": "GH"
+  },
+  "offices": [
+   {
+    "city": "Accra",
+    "country": "GH",
+    "lat": 5.6,
+    "lng": -0.19
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "masterplanning",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Ghana's national spatial planning authority, producing structure plans such as the Greater Accra plan and running regional planning offices.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Stubenrauch Planning Consultants (SPC)",
+  "website": "https://www.spc.com.na",
+  "careers_url": null,
+  "evidence_url": "https://www.spc.com.na/services.html",
+  "hq": {
+   "city": "Windhoek",
+   "country": "NA"
+  },
+  "offices": [
+   {
+    "city": "Windhoek",
+    "country": "NA",
+    "lat": -22.56,
+    "lng": 17.08
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "housing_neighbourhoods",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Windhoek town planning firm doing structure plans, town planning schemes, township establishment, informal-area formalisation and urban design.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Agence pour l'Aménagement de la Vallée du Bouregreg",
+  "website": "https://www.bouregreg.com",
+  "careers_url": null,
+  "evidence_url": "https://www.bouregreg.com/plan-damenagement-global/",
+  "hq": {
+   "city": "Rabat",
+   "country": "MA"
+  },
+  "offices": [
+   {
+    "city": "Rabat",
+    "country": "MA",
+    "lat": 34.02,
+    "lng": -6.84
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "regeneration_waterfront",
+   "masterplanning",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "fr",
+   "ar"
+  ],
+  "summary": "State agency planning and developing the Bouregreg river valley between Rabat and Salé under its global and special development plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Agence de Réhabilitation et de Rénovation Urbaine (ARRU)",
+  "website": "https://www.arru.nat.tn",
+  "careers_url": null,
+  "evidence_url": "https://www.arru.nat.tn/services/notre-expertise-et-savoir-faire_2",
+  "hq": {
+   "city": "Tunis",
+   "country": "TN"
+  },
+  "offices": [
+   {
+    "city": "Tunis",
+    "country": "TN",
+    "lat": 36.81,
+    "lng": 10.18
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "regeneration_waterfront",
+   "housing_neighbourhoods",
+   "heritage"
+  ],
+  "size": null,
+  "languages": [
+   "fr",
+   "ar"
+  ],
+  "summary": "Tunisian public agency running urban rehabilitation and renewal programmes for informal neighbourhoods and historic centres.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Beglin Woods Architects",
+  "website": "https://www.beglinwoods.com",
+  "careers_url": "https://www.beglinwoods.com/careers",
+  "evidence_url": "https://www.beglinwoods.com/master-planning",
+  "hq": {
+   "city": "Nairobi",
+   "country": "KE"
+  },
+  "offices": [
+   {
+    "city": "Nairobi",
+    "country": "KE",
+    "lat": -1.29,
+    "lng": 36.82
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Nairobi architecture practice offering architectural master planning for campuses, institutional and commercial sites across East Africa.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Oshinowo Studio",
+  "website": "https://www.oshinowostudio.com",
+  "careers_url": null,
+  "evidence_url": "https://www.oshinowostudio.com/about-oshinowo-studio/",
+  "hq": {
+   "city": "Lagos",
+   "country": "NG"
+  },
+  "offices": [
+   {
+    "city": "Lagos",
+    "country": "NG",
+    "lat": 6.52,
+    "lng": 3.38
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Lagos architecture, urban and interior design practice founded by Tosin Oshinowo, working on rapidly urbanising West African contexts.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Ökoplan",
+  "website": "https://www.oekoplan.com",
+  "careers_url": "https://www.oekoplan.com/careers/",
+  "evidence_url": "https://www.oekoplan.com",
+  "hq": {
+   "city": "Cairo",
+   "country": "EG"
+  },
+  "offices": [
+   {
+    "city": "Cairo",
+    "country": "EG",
+    "lat": 30.04,
+    "lng": 31.24
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "ar",
+   "en"
+  ],
+  "summary": "Cairo design consultancy whose architecture and engineering work includes master planning and urban design for new communities around Cairo.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Distance Studio Consultants (DSC)",
+  "website": "https://distancestudio.com",
+  "careers_url": null,
+  "evidence_url": "https://distancestudio.com/services/",
+  "hq": {
+   "city": "Cairo",
+   "country": "EG"
+  },
+  "offices": [
+   {
+    "city": "Cairo",
+    "country": "EG",
+    "lat": 30.04,
+    "lng": 31.24
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "new_districts",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "ar",
+   "en"
+  ],
+  "summary": "Egyptian architecture and planning studio producing master plans and land-use plans for new cities and coastal developments.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "MASS Design Group",
+  "website": "https://modelofarchitecture.org",
+  "careers_url": "https://modelofarchitecture.org/careers",
+  "evidence_url": "https://modelofarchitecture.org/services",
+  "hq": {
+   "city": "Boston",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Boston",
+    "country": "US",
+    "lat": 42.36,
+    "lng": -71.06
+   },
+   {
+    "city": "Kigali",
+    "country": "RW",
+    "lat": -1.95,
+    "lng": 30.06
+   },
+   {
+    "city": "Santa Fe",
+    "country": "US",
+    "lat": 35.69,
+    "lng": -105.94
+   },
+   {
+    "city": "Poughkeepsie",
+    "country": "US",
+    "lat": 41.7,
+    "lng": -73.92
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "public_space",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Nonprofit architecture collective with a Kigali studio; its urban design and planning work won the Veronica Rudge Green Prize.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Pantic Architects",
+  "website": "https://www.panticarchitects.com",
+  "careers_url": null,
+  "evidence_url": "https://www.panticarchitects.com/design/town-planning/",
+  "hq": {
+   "city": "Harare",
+   "country": "ZW"
+  },
+  "offices": [
+   {
+    "city": "Harare",
+    "country": "ZW",
+    "lat": -17.83,
+    "lng": 31.05
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Harare architects and urban designers producing town plans and master plans such as Harare New City and Victoria Falls schemes.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Agence Urbaine d'Agadir",
+  "website": "https://aua.ma",
+  "careers_url": null,
+  "evidence_url": "https://aua.ma/planificationurbaine/",
+  "hq": {
+   "city": "Agadir",
+   "country": "MA"
+  },
+  "offices": [
+   {
+    "city": "Agadir",
+    "country": "MA",
+    "lat": 30.43,
+    "lng": -9.6
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "fr",
+   "ar"
+  ],
+  "summary": "Public urban agency preparing the Greater Agadir master plan (SDAU) and local development plans for the region.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Agence Urbaine de Nador-Driouch-Guercif",
+  "website": "https://aunador.ma",
+  "careers_url": null,
+  "evidence_url": "https://aunador.ma/fr/planification-urbaine/sdaus",
+  "hq": {
+   "city": "Nador",
+   "country": "MA"
+  },
+  "offices": [
+   {
+    "city": "Nador",
+    "country": "MA",
+    "lat": 35.17,
+    "lng": -2.93
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "masterplanning",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "fr",
+   "ar"
+  ],
+  "summary": "Public urban agency producing master plans, urbanism documents and resilience studies for Nador, Driouch and Guercif provinces.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Agence Urbaine de Taza-Taounate",
+  "website": "https://www.autt.ma",
+  "careers_url": null,
+  "evidence_url": "https://www.autt.ma/index.php/fr/contenu/planification-urbaine",
+  "hq": {
+   "city": "Taza",
+   "country": "MA"
+  },
+  "offices": [
+   {
+    "city": "Taza",
+    "country": "MA",
+    "lat": 34.21,
+    "lng": -4.01
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "fr",
+   "ar"
+  ],
+  "summary": "Public urban agency drawing up and monitoring urban planning documents for Taza and Taounate provinces.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Agence Urbaine de Tanger",
+  "website": "https://aut.gov.ma",
+  "careers_url": null,
+  "evidence_url": "https://aut.gov.ma/services",
+  "hq": {
+   "city": "Tangier",
+   "country": "MA"
+  },
+  "offices": [
+   {
+    "city": "Tangier",
+    "country": "MA",
+    "lat": 35.76,
+    "lng": -5.83
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "fr",
+   "ar"
+  ],
+  "summary": "Public urban agency responsible for urban planning documents and development control in the Tangier prefecture.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "JLA Group (JLA Studio / JDLA Architects)",
+  "website": "https://jla-architecture.com",
+  "careers_url": null,
+  "evidence_url": "https://jla-architecture.com/architecture/about/",
+  "hq": {
+   "city": "Rabat",
+   "country": "MA"
+  },
+  "offices": [
+   {
+    "city": "Rabat",
+    "country": "MA",
+    "lat": 34.02,
+    "lng": -6.84
+   },
+   {
+    "city": "Abu Dhabi",
+    "country": "AE",
+    "lat": 24.45,
+    "lng": 54.38
+   },
+   {
+    "city": "Riyadh",
+    "country": "SA",
+    "lat": 24.71,
+    "lng": 46.68
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "fr",
+   "ar",
+   "en"
+  ],
+  "summary": "Rabat-founded architecture and engineering consultancy offering master planning and urban design in Morocco and the Gulf.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Omattai Consult Limited",
+  "website": "https://www.omattai.com.ng",
+  "careers_url": null,
+  "evidence_url": "https://www.omattai.com.ng/services.php",
+  "hq": {
+   "city": "Abuja",
+   "country": "NG"
+  },
+  "offices": [
+   {
+    "city": "Abuja",
+    "country": "NG",
+    "lat": 9.06,
+    "lng": 7.49
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Abuja consultancy offering urban and regional planning, urban design, master plans, layouts and city development strategies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Ibudo Planning",
+  "website": "https://ibudo.com.ng",
+  "careers_url": "https://ibudo.com.ng/job-openings/",
+  "evidence_url": "https://ibudo.com.ng/",
+  "hq": {
+   "city": "Abuja",
+   "country": "NG"
+  },
+  "offices": [
+   {
+    "city": "Abuja",
+    "country": "NG",
+    "lat": 9.06,
+    "lng": 7.49
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "masterplanning",
+   "mobility",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Nigerian urban and regional planning consultancy preparing master plans, transport network plans, layout schemes and planning research.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "BAM-Olusola Urban Planning",
+  "website": "https://bamolusolaurbanplanning.com.ng",
+  "careers_url": null,
+  "evidence_url": "https://bamolusolaurbanplanning.com.ng/",
+  "hq": {
+   "city": "Lagos",
+   "country": "NG"
+  },
+  "offices": [
+   {
+    "city": "Lagos",
+    "country": "NG",
+    "lat": 6.52,
+    "lng": 3.38
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "development_planning",
+   "urban_design",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Lagos town planning firm handling layout design, development permits, land-use and traffic impact reports for developers.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "TADE Planning Services Limited",
+  "website": "https://tadeplanningservices.com.ng",
+  "careers_url": null,
+  "evidence_url": "https://tadeplanningservices.com.ng/",
+  "hq": {
+   "city": "Lagos",
+   "country": "NG"
+  },
+  "offices": [
+   {
+    "city": "Lagos",
+    "country": "NG",
+    "lat": 6.52,
+    "lng": 3.38
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "masterplanning",
+   "regeneration_waterfront",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Lagos urban and regional planning consultancy doing model city plans, regional strategies, layout schemes and community regeneration in south-west Nigeria.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "UrbanCribs",
+  "website": "https://urbancribs.com.ng",
+  "careers_url": null,
+  "evidence_url": "https://urbancribs.com.ng/pg-about-us.html",
+  "hq": {
+   "city": "Abuja",
+   "country": "NG"
+  },
+  "offices": [
+   {
+    "city": "Abuja",
+    "country": "NG",
+    "lat": 9.06,
+    "lng": 7.49
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Abuja architecture practice whose portfolio includes urban master plans, public infrastructure and civic buildings.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Urban Dimensions Ltd",
+  "website": "https://udl.co.ke",
+  "careers_url": null,
+  "evidence_url": "https://udl.co.ke/",
+  "hq": {
+   "city": "Nairobi",
+   "country": "KE"
+  },
+  "offices": [
+   {
+    "city": "Nairobi",
+    "country": "KE",
+    "lat": -1.29,
+    "lng": 36.82
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "masterplanning",
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Nairobi physical planning firm preparing local and regional development plans, master plans and strategic plans with registered planners.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Ripple Planning Associates",
+  "website": "https://rippleplanning.co.ke",
+  "careers_url": "https://rippleplanning.co.ke/career/",
+  "evidence_url": "https://rippleplanning.co.ke/",
+  "hq": {
+   "city": "Nairobi",
+   "country": "KE"
+  },
+  "offices": [
+   {
+    "city": "Nairobi",
+    "country": "KE",
+    "lat": -1.29,
+    "lng": 36.82
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "urban_design",
+   "planning_policy",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Kenyan physical and land-use planning consultancy producing integrated strategic urban development plans for towns and corridors.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Space Planners Ltd",
+  "website": "http://www.spaceplanners.co.ke",
+  "careers_url": null,
+  "evidence_url": "http://www.spaceplanners.co.ke/about-us.html",
+  "hq": {
+   "city": "Nairobi",
+   "country": "KE"
+  },
+  "offices": [
+   {
+    "city": "Nairobi",
+    "country": "KE",
+    "lat": -1.29,
+    "lng": 36.82
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "urban_design",
+   "planning_policy",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Nairobi physical planning consultancy covering regional and urban plans, urban design and master planning.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Eco Plan Kenya Limited",
+  "website": "https://ecoplankenya.co.ke",
+  "careers_url": null,
+  "evidence_url": "https://ecoplankenya.co.ke/portfolio/physical-planning",
+  "hq": {
+   "city": "Nairobi",
+   "country": "KE"
+  },
+  "offices": [
+   {
+    "city": "Nairobi",
+    "country": "KE",
+    "lat": -1.29,
+    "lng": 36.82
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Nairobi physical planning and surveying firm preparing land-use plans, subdivisions and development applications.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Peville Planners Limited",
+  "website": "https://pevilleplanners.co.ke",
+  "careers_url": null,
+  "evidence_url": "https://pevilleplanners.co.ke/projects/comprehensive-land-use-plan-malindi/",
+  "hq": {
+   "city": "Nairobi",
+   "country": "KE"
+  },
+  "offices": [
+   {
+    "city": "Nairobi",
+    "country": "KE",
+    "lat": -1.29,
+    "lng": 36.82
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "masterplanning",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Kenyan physical planning consultancy preparing comprehensive land-use plans such as Malindi alongside environmental studies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "DesignPlus Architecture",
+  "website": "https://www.designplus.co.ke",
+  "careers_url": null,
+  "evidence_url": "https://www.designplus.co.ke/practice-area/master-planning/",
+  "hq": {
+   "city": "Nairobi",
+   "country": "KE"
+  },
+  "offices": [
+   {
+    "city": "Nairobi",
+    "country": "KE",
+    "lat": -1.29,
+    "lng": 36.82
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Nairobi architecture consultancy with a master planning practice area for mixed-use, residential and industrial sites.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "GEOS Solutions & Technologies",
+  "website": "https://geos.co.tz",
+  "careers_url": null,
+  "evidence_url": "https://geos.co.tz/services/",
+  "hq": {
+   "city": "Dodoma",
+   "country": "TZ"
+  },
+  "offices": [
+   {
+    "city": "Dodoma",
+    "country": "TZ",
+    "lat": -6.16,
+    "lng": 35.75
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "en",
+   "sw"
+  ],
+  "summary": "Tanzanian consultancy offering urban planning, master planning and land-use planning alongside geospatial services.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "SOMA CEA",
+  "website": "https://soma-consult.com.et",
+  "careers_url": null,
+  "evidence_url": "https://soma-consult.com.et/",
+  "hq": {
+   "city": "Addis Ababa",
+   "country": "ET"
+  },
+  "offices": [
+   {
+    "city": "Addis Ababa",
+    "country": "ET",
+    "lat": 9.03,
+    "lng": 38.74
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "masterplanning",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "am",
+   "en"
+  ],
+  "summary": "Addis Ababa engineering, architecture and urban planning consultancy preparing master plans and land-use plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Avid Group",
+  "website": "https://avidgroup.rw",
+  "careers_url": null,
+  "evidence_url": "https://avidgroup.rw/services/item/architectural-design-master-planning/",
+  "hq": {
+   "city": "Kigali",
+   "country": "RW"
+  },
+  "offices": [
+   {
+    "city": "Kigali",
+    "country": "RW",
+    "lat": -1.95,
+    "lng": 30.06
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "masterplanning",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "en",
+   "rw"
+  ],
+  "summary": "Kigali design and engineering firm offering architectural master planning, urban planning and land surveying.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Nghivelwa Planning Consultants",
+  "website": "https://nghivelwa.com.na",
+  "careers_url": null,
+  "evidence_url": "https://nghivelwa.com.na/town-and-regional-planning/",
+  "hq": {
+   "city": "Windhoek",
+   "country": "NA"
+  },
+  "offices": [
+   {
+    "city": "Windhoek",
+    "country": "NA",
+    "lat": -22.56,
+    "lng": 17.08
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "housing_neighbourhoods",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Windhoek town and regional planning firm doing structure plans, township layouts and formalisation of informal settlements.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Telios Namibia",
+  "website": "https://teliosnamibia.com.na",
+  "careers_url": null,
+  "evidence_url": "https://teliosnamibia.com.na/index.php/our-portfolio/town-and-regional-planning",
+  "hq": {
+   "city": "Windhoek",
+   "country": "NA"
+  },
+  "offices": [
+   {
+    "city": "Windhoek",
+    "country": "NA",
+    "lat": -22.56,
+    "lng": 17.08
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Windhoek engineering and planning consultancy preparing urban structure plans and township establishments for Namibian towns.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "KEY-DECISION CONSULT",
+  "website": "https://key-decision.ma",
+  "careers_url": null,
+  "evidence_url": "https://key-decision.ma/expertises/planification-strategique",
+  "hq": {
+   "city": "Témara",
+   "country": "MA"
+  },
+  "offices": [
+   {
+    "city": "Témara",
+    "country": "MA",
+    "lat": 33.93,
+    "lng": -6.91
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "masterplanning",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "fr",
+   "ar"
+  ],
+  "summary": "Moroccan planning consultancy contributing to development plans and master plans such as the Greater Kénitra SDAU update, plus GIS work.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Orange Atelier – Derouich Architecte & Associés",
+  "website": "https://orangeatelier.ma",
+  "careers_url": null,
+  "evidence_url": "https://orangeatelier.ma/portfolio/item/urbanisme/",
+  "hq": {
+   "city": "Rabat",
+   "country": "MA"
+  },
+  "offices": [
+   {
+    "city": "Rabat",
+    "country": "MA",
+    "lat": 34.02,
+    "lng": -6.84
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "fr",
+   "ar"
+  ],
+  "summary": "Rabat architecture and urbanism practice with a portfolio of development plans and urban studies alongside buildings.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Agence Urbaine d'El Jadida-Sidi Bennour",
+  "website": "https://auejsb.ma",
+  "careers_url": null,
+  "evidence_url": "https://auejsb.ma/fr/content/plan-damenagement-pa",
+  "hq": {
+   "city": "El Jadida",
+   "country": "MA"
+  },
+  "offices": [
+   {
+    "city": "El Jadida",
+    "country": "MA",
+    "lat": 33.25,
+    "lng": -8.51
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "fr",
+   "ar"
+  ],
+  "summary": "Public urban agency preparing development plans and urbanism documents for El Jadida and Sidi Bennour provinces.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Yard Architect Consulting (Dar El-Emara)",
+  "website": "https://dar-elemara.com.eg",
+  "careers_url": null,
+  "evidence_url": "https://dar-elemara.com.eg/services/urban-planning-and-urban-design/",
+  "hq": {
+   "city": "Giza",
+   "country": "EG"
+  },
+  "offices": [
+   {
+    "city": "Giza",
+    "country": "EG",
+    "lat": 30.01,
+    "lng": 31.21
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "ar",
+   "en"
+  ],
+  "summary": "Giza architecture office offering master planning, structural planning, urban design, transport planning and land subdivision since 1996.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Canesce",
+  "website": "https://canesce.co.mz",
+  "careers_url": null,
+  "evidence_url": "https://canesce.co.mz/",
+  "hq": {
+   "city": "Nampula",
+   "country": "MZ"
+  },
+  "offices": [
+   {
+    "city": "Nampula",
+    "country": "MZ",
+    "lat": -15.12,
+    "lng": 39.27
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "climate_resilience",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "pt"
+  ],
+  "summary": "Mozambican firm combining urban planning, architecture, engineering and GIS for resilient, disaster-risk-aware urban plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "PSS Urbania Consult",
+  "website": "https://pssurbania.com",
+  "careers_url": null,
+  "evidence_url": "https://pssurbania.com/about-us/",
+  "hq": {
+   "city": "Accra",
+   "country": "GH"
+  },
+  "offices": [
+   {
+    "city": "Accra",
+    "country": "GH",
+    "lat": 5.6,
+    "lng": -0.19
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "mobility",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Accra planning consultancy working on urban and spatial planning, land-use and transport questions for Ghanaian cities.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Cabinet BIAGU",
+  "website": "https://www.cabinetbiagu.com",
+  "careers_url": null,
+  "evidence_url": "https://www.cabinetbiagu.com/",
+  "hq": {
+   "city": "Lomé",
+   "country": "TG"
+  },
+  "offices": [
+   {
+    "city": "Lomé",
+    "country": "TG",
+    "lat": 6.13,
+    "lng": 1.22
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "public_space",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "fr"
+  ],
+  "summary": "Lomé engineering office producing urban planning instruments, territorial planning studies and urban public-space works.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "VISIO Architecture",
+  "website": "https://www.visio.mu",
+  "careers_url": null,
+  "evidence_url": "https://www.visio.mu/services/",
+  "hq": {
+   "city": "Port Louis",
+   "country": "MU"
+  },
+  "offices": [
+   {
+    "city": "Port Louis",
+    "country": "MU",
+    "lat": -20.16,
+    "lng": 57.5
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "en",
+   "fr"
+  ],
+  "summary": "Mauritian architecture and urban planning practice producing master plans and smart-city schemes across the Indian Ocean and Africa.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "MAE Consults",
+  "website": "https://maeconsults.com",
+  "careers_url": null,
+  "evidence_url": "https://maeconsults.com/",
+  "hq": {
+   "city": "Addis Ababa",
+   "country": "ET"
+  },
+  "offices": [
+   {
+    "city": "Addis Ababa",
+    "country": "ET",
+    "lat": 9.03,
+    "lng": 38.74
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "masterplanning",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "am",
+   "en"
+  ],
+  "summary": "Addis Ababa architecture, urban planning and engineering firm whose planning team has prepared master plans for Ethiopian cities.",
+  "open_roles": [],
+  "careers_checked": false
+ }
+]

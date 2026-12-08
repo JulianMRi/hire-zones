@@ -1,0 +1,4 @@
+2026-12-07 dropped, website gone (checked from two networks):
+DRONAH	https://www.dronah.org	DNS failure; dronah.in is an unrelated drone company
+Risco	https://www.risco.org	HTTP 500; risco.pt is an unrelated spam site
+Buro Ursem	https://www.buroursem.nl/	connection refused from two networks

@@ -1,0 +1,3044 @@
+[
+ {
+  "name": "SITELAB urban studio",
+  "website": "https://www.sitelaburbanstudio.com",
+  "careers_url": "https://www.sitelaburbanstudio.com/career",
+  "evidence_url": "https://www.sitelaburbanstudio.com/urban-master-plans",
+  "hq": {
+   "city": "San Francisco",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "San Francisco",
+    "country": "US",
+    "lat": 37.77,
+    "lng": -122.42
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "new_districts",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Urban design studio producing urban master plans, specific plans, development standards and housing strategy for large Bay Area sites.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Van Meter Williams Pollack",
+  "website": "https://www.vmwp.com",
+  "careers_url": "https://www.vmwp.com/careers/",
+  "evidence_url": "https://www.vmwp.com/urban-design/",
+  "hq": {
+   "city": "San Francisco",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "San Francisco",
+    "country": "US",
+    "lat": 37.77,
+    "lng": -122.42
+   },
+   {
+    "city": "Denver",
+    "country": "US",
+    "lat": 39.74,
+    "lng": -104.99
+   },
+   {
+    "city": "Minneapolis",
+    "country": "US",
+    "lat": 44.98,
+    "lng": -93.27
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "housing_neighbourhoods",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Architecture and urban design firm working on transit-oriented development, corridor plans, codes, guidelines and housing master plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Dyett & Bhatia",
+  "website": "https://www.dyettandbhatia.com",
+  "careers_url": "https://www.dyettandbhatia.com/join-our-team",
+  "evidence_url": "https://www.dyettandbhatia.com/",
+  "hq": {
+   "city": "Oakland",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Oakland",
+    "country": "US",
+    "lat": 37.8,
+    "lng": -122.27
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "masterplanning",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Urban and regional planning firm drafting general plans, specific plans, zoning codes and urban design frameworks for California cities.",
+  "open_roles": [
+   {
+    "title": "Urban Planner (Intermediate)",
+    "city": "Oakland",
+    "country": "US",
+    "url": "https://www.dyettandbhatia.com/join-our-team"
+   }
+  ],
+  "careers_checked": true
+ },
+ {
+  "name": "Raimi + Associates",
+  "website": "https://www.raimiassociates.com",
+  "careers_url": null,
+  "evidence_url": "https://www.raimiassociates.com/our-firm",
+  "hq": {
+   "city": "Berkeley",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Berkeley",
+    "country": "US",
+    "lat": 37.87,
+    "lng": -122.27
+   },
+   {
+    "city": "Los Angeles",
+    "country": "US",
+    "lat": 34.05,
+    "lng": -118.24
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "strategy_research",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Planning, urban design and research firm preparing general plans, corridor and downtown plans, zoning and health and equity studies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "PlaceWorks",
+  "website": "https://placeworks.com",
+  "careers_url": "https://placeworks.com/careers/",
+  "evidence_url": "https://placeworks.com/portfolio-category/planning/",
+  "hq": {
+   "city": "Santa Ana",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Santa Ana",
+    "country": "US",
+    "lat": 33.75,
+    "lng": -117.87
+   },
+   {
+    "city": "Berkeley",
+    "country": "US",
+    "lat": 37.87,
+    "lng": -122.27
+   },
+   {
+    "city": "San Luis Obispo",
+    "country": "US",
+    "lat": 35.28,
+    "lng": -120.66
+   },
+   {
+    "city": "Los Angeles",
+    "country": "US",
+    "lat": 34.05,
+    "lng": -118.24
+   },
+   {
+    "city": "Chino",
+    "country": "US",
+    "lat": 34.01,
+    "lng": -117.69
+   },
+   {
+    "city": "Folsom",
+    "country": "US",
+    "lat": 38.68,
+    "lng": -121.18
+   },
+   {
+    "city": "San Diego",
+    "country": "US",
+    "lat": 32.72,
+    "lng": -117.16
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "development_planning",
+   "climate_resilience",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "California planning and design firm covering comprehensive planning, zoning, design standards, housing, active transportation and climate action.",
+  "open_roles": [
+   {
+    "title": "Entry-level Planner",
+    "city": "Sacramento",
+    "country": "US",
+    "url": "https://placeworks.com/careers/"
+   },
+   {
+    "title": "Senior-level Planner",
+    "city": "Los Angeles",
+    "country": "US",
+    "url": "https://placeworks.com/careers/"
+   }
+  ],
+  "careers_checked": true
+ },
+ {
+  "name": "Urban Field Studio",
+  "website": "https://www.urbanfieldstudio.com",
+  "careers_url": null,
+  "evidence_url": "https://www.urbanfieldstudio.com/esmeralda-masterplan",
+  "hq": {
+   "city": "Oakland",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Oakland",
+    "country": "US",
+    "lat": 37.8,
+    "lng": -122.27
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "public_space",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Small urban design studio doing masterplanning, specific plans, streetscape design and design standards and guidelines.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Urban Planning Partners",
+  "website": "https://www.up-partners.com",
+  "careers_url": "https://www.up-partners.com/join",
+  "evidence_url": "https://www.up-partners.com/planning-policy",
+  "hq": {
+   "city": "Oakland",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Oakland",
+    "country": "US",
+    "lat": 37.8,
+    "lng": -122.27
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Bay Area planning consultancy for housing policy, specific and neighbourhood plans, environmental review and project entitlement.",
+  "open_roles": [
+   {
+    "title": "Associate Planner",
+    "city": "Oakland",
+    "country": "US",
+    "url": "https://www.up-partners.com/join"
+   }
+  ],
+  "careers_checked": true
+ },
+ {
+  "name": "Lisa Wise Consulting",
+  "website": "https://www.lisawiseconsulting.com",
+  "careers_url": null,
+  "evidence_url": "https://www.lisawiseconsulting.com/about",
+  "hq": {
+   "city": "San Luis Obispo",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "San Luis Obispo",
+    "country": "US",
+    "lat": 35.28,
+    "lng": -120.66
+   },
+   {
+    "city": "San Francisco",
+    "country": "US",
+    "lat": 37.77,
+    "lng": -122.42
+   },
+   {
+    "city": "Los Angeles",
+    "country": "US",
+    "lat": 34.05,
+    "lng": -118.24
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning",
+   "housing_neighbourhoods",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Urban planning and economics firm specialising in zoning codes, housing elements and development feasibility.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Community Design + Architecture",
+  "website": "https://community-design.com",
+  "careers_url": null,
+  "evidence_url": "https://community-design.com/firm/",
+  "hq": {
+   "city": "Oakland",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Oakland",
+    "country": "US",
+    "lat": 37.8,
+    "lng": -122.27
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "mobility",
+   "public_space",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Planning, urban design and architecture practice focused on walkable, transit-oriented communities and street design.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "ELS Architecture and Urban Design",
+  "website": "https://elsarch.com",
+  "careers_url": "https://elsarch.com/careers",
+  "evidence_url": "https://elsarch.com/",
+  "hq": {
+   "city": "Berkeley",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Berkeley",
+    "country": "US",
+    "lat": 37.87,
+    "lng": -122.27
+   },
+   {
+    "city": "Los Angeles",
+    "country": "US",
+    "lat": 34.05,
+    "lng": -118.24
+   },
+   {
+    "city": "Sacramento",
+    "country": "US",
+    "lat": 38.58,
+    "lng": -121.49
+   },
+   {
+    "city": "San Diego",
+    "country": "US",
+    "lat": 32.72,
+    "lng": -117.16
+   },
+   {
+    "city": "Portland",
+    "country": "US",
+    "lat": 45.52,
+    "lng": -122.68
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Architecture and urban design firm with downtown, civic centre and mixed-use district planning alongside building design.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Field Paoli",
+  "website": "https://www.fieldpaoli.com",
+  "careers_url": "https://www.fieldpaoli.com/people/opportunities",
+  "evidence_url": "https://www.fieldpaoli.com/places/master-planning-urban-design",
+  "hq": {
+   "city": "San Francisco",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "San Francisco",
+    "country": "US",
+    "lat": 37.77,
+    "lng": -122.42
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Architecture practice with a master planning and urban design portfolio of town centres, mall redevelopments and campus plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "WRNS Studio",
+  "website": "https://wrnsstudio.com",
+  "careers_url": "https://wrnsstudio.com/careers/",
+  "evidence_url": "https://wrnsstudio.com/project-category/planning/",
+  "hq": {
+   "city": "San Francisco",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "San Francisco",
+    "country": "US",
+    "lat": 37.77,
+    "lng": -122.42
+   },
+   {
+    "city": "New York",
+    "country": "US",
+    "lat": 40.71,
+    "lng": -74.01
+   },
+   {
+    "city": "Seattle",
+    "country": "US",
+    "lat": 47.61,
+    "lng": -122.33
+   },
+   {
+    "city": "Honolulu",
+    "country": "US",
+    "lat": 21.31,
+    "lng": -157.86
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Architecture, interiors and planning studio whose planning work covers campus and district master plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Dahlin Group",
+  "website": "https://www.dahlingroup.com",
+  "careers_url": "https://www.dahlingroup.com/careers",
+  "evidence_url": "https://www.dahlingroup.com/projects/expertise/master-planning",
+  "hq": {
+   "city": "Pleasanton",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Pleasanton",
+    "country": "US",
+    "lat": 37.66,
+    "lng": -121.87
+   },
+   {
+    "city": "Truckee",
+    "country": "US",
+    "lat": 39.33,
+    "lng": -120.18
+   },
+   {
+    "city": "Irvine",
+    "country": "US",
+    "lat": 33.68,
+    "lng": -117.83
+   },
+   {
+    "city": "San Diego",
+    "country": "US",
+    "lat": 32.72,
+    "lng": -117.16
+   },
+   {
+    "city": "Bellevue",
+    "country": "US",
+    "lat": 47.61,
+    "lng": -122.2
+   },
+   {
+    "city": "Salt Lake City",
+    "country": "US",
+    "lat": 40.76,
+    "lng": -111.89
+   },
+   {
+    "city": "Kalispell",
+    "country": "US",
+    "lat": 48.2,
+    "lng": -114.31
+   },
+   {
+    "city": "Austin",
+    "country": "US",
+    "lat": 30.27,
+    "lng": -97.74
+   },
+   {
+    "city": "Beijing",
+    "country": "CN",
+    "lat": 39.9,
+    "lng": 116.41
+   },
+   {
+    "city": "Shanghai",
+    "country": "CN",
+    "lat": 31.23,
+    "lng": 121.47
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "housing_neighbourhoods",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Architecture and planning firm designing master-planned communities, urban infill and new neighbourhoods in the US and China.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Gates Studio (Gates + Associates)",
+  "website": "https://www.gates-studio.com",
+  "careers_url": null,
+  "evidence_url": "https://www.gates-studio.com/about",
+  "hq": {
+   "city": "Walnut Creek",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Walnut Creek",
+    "country": "US",
+    "lat": 37.91,
+    "lng": -122.07
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "urban_design",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Landscape architecture, urban design and planning studio working on streetscapes, parks and community design.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Hood Design Studio",
+  "website": "https://www.hooddesignstudio.com",
+  "careers_url": null,
+  "evidence_url": "https://www.hooddesignstudio.com/urbanism-research",
+  "hq": {
+   "city": "Oakland",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Oakland",
+    "country": "US",
+    "lat": 37.8,
+    "lng": -122.27
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "urban_design",
+   "public_space",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Art, landscape and urbanism practice with an urbanism and research portfolio of public realm and neighbourhood projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Surfacedesign",
+  "website": "https://www.sdisf.com",
+  "careers_url": null,
+  "evidence_url": "https://www.sdisf.com/studio",
+  "hq": {
+   "city": "San Francisco",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "San Francisco",
+    "country": "US",
+    "lat": 37.77,
+    "lng": -122.42
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "urban_design",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Landscape architecture and urban design firm working on waterfronts, plazas and public landscapes.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Nelson\\Nygaard",
+  "website": "https://www.nelsonnygaard.com",
+  "careers_url": "https://www.nelsonnygaard.com/careers",
+  "evidence_url": "https://www.nelsonnygaard.com/",
+  "hq": {
+   "city": "San Francisco",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "San Francisco",
+    "country": "US",
+    "lat": 37.77,
+    "lng": -122.42
+   },
+   {
+    "city": "Oakland",
+    "country": "US",
+    "lat": 37.8,
+    "lng": -122.27
+   },
+   {
+    "city": "Los Angeles",
+    "country": "US",
+    "lat": 34.05,
+    "lng": -118.24
+   },
+   {
+    "city": "Portland",
+    "country": "US",
+    "lat": 45.52,
+    "lng": -122.68
+   },
+   {
+    "city": "Seattle",
+    "country": "US",
+    "lat": 47.61,
+    "lng": -122.33
+   },
+   {
+    "city": "Denver",
+    "country": "US",
+    "lat": 39.74,
+    "lng": -104.99
+   },
+   {
+    "city": "Austin",
+    "country": "US",
+    "lat": 30.27,
+    "lng": -97.74
+   },
+   {
+    "city": "Chicago",
+    "country": "US",
+    "lat": 41.88,
+    "lng": -87.63
+   },
+   {
+    "city": "Boston",
+    "country": "US",
+    "lat": 42.36,
+    "lng": -71.06
+   },
+   {
+    "city": "New York",
+    "country": "US",
+    "lat": 40.71,
+    "lng": -74.01
+   },
+   {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.91,
+    "lng": -77.04
+   },
+   {
+    "city": "Atlanta",
+    "country": "US",
+    "lat": 33.75,
+    "lng": -84.39
+   },
+   {
+    "city": "Toronto",
+    "country": "CA",
+    "lat": 43.65,
+    "lng": -79.38
+   },
+   {
+    "city": "Vancouver",
+    "country": "CA",
+    "lat": 49.28,
+    "lng": -123.12
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "mobility",
+   "planning_policy",
+   "urban_design",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Transportation planning consultancy for transit, active mobility, parking and transit-oriented communities.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Fehr & Peers",
+  "website": "https://www.fehrandpeers.com",
+  "careers_url": "https://www.fehrandpeers.com/careers/",
+  "evidence_url": "https://www.fehrandpeers.com/about/",
+  "hq": {
+   "city": "Walnut Creek",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Walnut Creek",
+    "country": "US",
+    "lat": 37.91,
+    "lng": -122.07
+   },
+   {
+    "city": "San Francisco",
+    "country": "US",
+    "lat": 37.77,
+    "lng": -122.42
+   },
+   {
+    "city": "Oakland",
+    "country": "US",
+    "lat": 37.8,
+    "lng": -122.27
+   },
+   {
+    "city": "San Jose",
+    "country": "US",
+    "lat": 37.34,
+    "lng": -121.89
+   },
+   {
+    "city": "Sacramento",
+    "country": "US",
+    "lat": 38.58,
+    "lng": -121.49
+   },
+   {
+    "city": "Roseville",
+    "country": "US",
+    "lat": 38.75,
+    "lng": -121.29
+   },
+   {
+    "city": "Stockton",
+    "country": "US",
+    "lat": 37.96,
+    "lng": -121.29
+   },
+   {
+    "city": "Petaluma",
+    "country": "US",
+    "lat": 38.23,
+    "lng": -122.64
+   },
+   {
+    "city": "Los Angeles",
+    "country": "US",
+    "lat": 34.05,
+    "lng": -118.24
+   },
+   {
+    "city": "Long Beach",
+    "country": "US",
+    "lat": 33.77,
+    "lng": -118.19
+   },
+   {
+    "city": "Irvine",
+    "country": "US",
+    "lat": 33.68,
+    "lng": -117.83
+   },
+   {
+    "city": "Riverside",
+    "country": "US",
+    "lat": 33.95,
+    "lng": -117.4
+   },
+   {
+    "city": "San Diego",
+    "country": "US",
+    "lat": 32.72,
+    "lng": -117.16
+   },
+   {
+    "city": "Seattle",
+    "country": "US",
+    "lat": 47.61,
+    "lng": -122.33
+   },
+   {
+    "city": "Tacoma",
+    "country": "US",
+    "lat": 47.25,
+    "lng": -122.44
+   },
+   {
+    "city": "Portland",
+    "country": "US",
+    "lat": 45.52,
+    "lng": -122.68
+   },
+   {
+    "city": "Boise",
+    "country": "US",
+    "lat": 43.62,
+    "lng": -116.2
+   },
+   {
+    "city": "Salt Lake City",
+    "country": "US",
+    "lat": 40.76,
+    "lng": -111.89
+   },
+   {
+    "city": "Denver",
+    "country": "US",
+    "lat": 39.74,
+    "lng": -104.99
+   },
+   {
+    "city": "Boulder",
+    "country": "US",
+    "lat": 40.01,
+    "lng": -105.27
+   },
+   {
+    "city": "Tempe",
+    "country": "US",
+    "lat": 33.43,
+    "lng": -111.94
+   },
+   {
+    "city": "Dallas",
+    "country": "US",
+    "lat": 32.78,
+    "lng": -96.8
+   },
+   {
+    "city": "Orlando",
+    "country": "US",
+    "lat": 28.54,
+    "lng": -81.38
+   },
+   {
+    "city": "Tampa",
+    "country": "US",
+    "lat": 27.95,
+    "lng": -82.46
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "mobility",
+   "planning_policy",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Transportation planning and engineering consultancy focused on multimodal planning, street design and travel analysis.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Alta Planning + Design",
+  "website": "https://altago.com",
+  "careers_url": "https://altago.com/careers",
+  "evidence_url": "https://altago.com/resources/texas-based-tei-planning-design-joins-alta/",
+  "hq": {
+   "city": "Portland",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Portland",
+    "country": "US",
+    "lat": 45.52,
+    "lng": -122.68
+   },
+   {
+    "city": "Seattle",
+    "country": "US",
+    "lat": 47.61,
+    "lng": -122.33
+   },
+   {
+    "city": "Oakland",
+    "country": "US",
+    "lat": 37.8,
+    "lng": -122.27
+   },
+   {
+    "city": "Los Angeles",
+    "country": "US",
+    "lat": 34.05,
+    "lng": -118.24
+   },
+   {
+    "city": "El Segundo",
+    "country": "US",
+    "lat": 33.92,
+    "lng": -118.42
+   },
+   {
+    "city": "Ontario",
+    "country": "US",
+    "lat": 34.06,
+    "lng": -117.65
+   },
+   {
+    "city": "Denver",
+    "country": "US",
+    "lat": 39.74,
+    "lng": -104.99
+   },
+   {
+    "city": "Minneapolis",
+    "country": "US",
+    "lat": 44.98,
+    "lng": -93.27
+   },
+   {
+    "city": "Houston",
+    "country": "US",
+    "lat": 29.76,
+    "lng": -95.37
+   },
+   {
+    "city": "Atlanta",
+    "country": "US",
+    "lat": 33.75,
+    "lng": -84.39
+   },
+   {
+    "city": "Asheville",
+    "country": "US",
+    "lat": 35.6,
+    "lng": -82.55
+   },
+   {
+    "city": "Durham",
+    "country": "US",
+    "lat": 35.99,
+    "lng": -78.9
+   },
+   {
+    "city": "Huntsville",
+    "country": "US",
+    "lat": 34.73,
+    "lng": -86.59
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "mobility",
+   "urban_design",
+   "public_space",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Active transportation planning and design firm for walking, cycling, trails and complete streets, with landscape architecture and urban design.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "M-Group",
+  "website": "https://www.m-group.us",
+  "careers_url": "https://www.m-group.us/careers",
+  "evidence_url": "http://www.m-group.us",
+  "hq": {
+   "city": "Campbell",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Campbell",
+    "country": "US",
+    "lat": 37.29,
+    "lng": -121.95
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "heritage",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Planning consultancy offering policy planning, urban design, environmental review, historic preservation and contract city planning staff.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "De Novo Planning Group",
+  "website": "https://denovoplanning.com",
+  "careers_url": null,
+  "evidence_url": "https://denovoplanning.com/about",
+  "hq": {
+   "city": "El Dorado Hills",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "El Dorado Hills",
+    "country": "US",
+    "lat": 38.69,
+    "lng": -121.08
+   },
+   {
+    "city": "Tustin",
+    "country": "US",
+    "lat": 33.75,
+    "lng": -117.83
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Land use planning firm preparing general plans, specific plans, housing elements and environmental impact reports.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Mintier Harnish",
+  "website": "https://mintierharnish.com",
+  "careers_url": "https://mintierharnish.com/join-our-team/",
+  "evidence_url": "https://mintierharnish.com/about-us/",
+  "hq": {
+   "city": "Sacramento",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Sacramento",
+    "country": "US",
+    "lat": 38.58,
+    "lng": -121.49
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Planning consultancy specialising in general plans, zoning, housing and community development for California jurisdictions.",
+  "open_roles": [
+   {
+    "title": "Planner",
+    "city": "Sacramento",
+    "country": "US",
+    "url": "https://mintierharnish.com/join-our-team/"
+   },
+   {
+    "title": "Assistant Planner",
+    "city": "Sacramento",
+    "country": "US",
+    "url": "https://mintierharnish.com/join-our-team/"
+   }
+  ],
+  "careers_checked": true
+ },
+ {
+  "name": "Heller Manus Architects",
+  "website": "https://www.hellermanus.com",
+  "careers_url": null,
+  "evidence_url": "https://www.hellermanus.com/master-planning",
+  "hq": {
+   "city": "San Francisco",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "San Francisco",
+    "country": "US",
+    "lat": 37.77,
+    "lng": -122.42
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Architecture firm with a master planning practice for transit villages, civic centres and mixed-use districts.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "SPUR",
+  "website": "https://www.spur.org",
+  "careers_url": "https://www.spur.org/join-renew-give/donate",
+  "evidence_url": "https://www.spur.org/policy-area/planning",
+  "hq": {
+   "city": "San Francisco",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "San Francisco",
+    "country": "US",
+    "lat": 37.77,
+    "lng": -122.42
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "housing_neighbourhoods",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Bay Area nonprofit doing research, education and advocacy on planning, housing, transportation and urban governance.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Lamphier-Gregory",
+  "website": "https://lamphier-gregory.com",
+  "careers_url": null,
+  "evidence_url": "http://lamphier-gregory.com/urban-planning/",
+  "hq": {
+   "city": "Oakland",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Oakland",
+    "country": "US",
+    "lat": 37.8,
+    "lng": -122.27
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Urban planning and environmental analysis firm working on specific plans, area plans and project approvals.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "RRM Design Group",
+  "website": "https://www.rrmdesign.com",
+  "careers_url": "https://www.rrmdesign.com/careers/",
+  "evidence_url": "https://www.rrmdesign.com/planning-urban-design",
+  "hq": {
+   "city": "San Luis Obispo",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "San Luis Obispo",
+    "country": "US",
+    "lat": 35.28,
+    "lng": -120.66
+   },
+   {
+    "city": "Berkeley",
+    "country": "US",
+    "lat": 37.87,
+    "lng": -122.27
+   },
+   {
+    "city": "Seattle",
+    "country": "US",
+    "lat": 47.61,
+    "lng": -122.33
+   },
+   {
+    "city": "Santa Barbara",
+    "country": "US",
+    "lat": 34.42,
+    "lng": -119.7
+   },
+   {
+    "city": "Ventura",
+    "country": "US",
+    "lat": 34.28,
+    "lng": -119.29
+   },
+   {
+    "city": "San Juan Capistrano",
+    "country": "US",
+    "lat": 33.5,
+    "lng": -117.66
+   },
+   {
+    "city": "Chula Vista",
+    "country": "US",
+    "lat": 32.64,
+    "lng": -117.08
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "urban_design",
+   "planning_policy",
+   "masterplanning",
+   "public_space"
+  ],
+  "size": "201-1000",
+  "languages": [
+   "English"
+  ],
+  "summary": "Multidisciplinary design firm with a planning and urban design practice alongside architecture, landscape and engineering.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Community Planning Collaborative",
+  "website": "https://www.planningcollaborative.com",
+  "careers_url": null,
+  "evidence_url": "https://www.planningcollaborative.com/services/community-planning",
+  "hq": {
+   "city": "Berkeley",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Berkeley",
+    "country": "US",
+    "lat": 37.87,
+    "lng": -122.27
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "participation",
+   "housing_neighbourhoods",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Community planning firm leading resident-led planning, housing policy and sustainability and climate projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Plan to Place",
+  "website": "https://www.plantoplace.com",
+  "careers_url": null,
+  "evidence_url": "https://www.plantoplace.com/services",
+  "hq": {
+   "city": "San Anselmo",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "San Anselmo",
+    "country": "US",
+    "lat": 37.97,
+    "lng": -122.56
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "participation",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Planning and engagement collaborative supporting land use plans and community outreach for public agencies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Fletcher Studio",
+  "website": "https://www.fletcher.studio",
+  "careers_url": "https://www.fletcher.studio/careers",
+  "evidence_url": "https://www.fletcher.studio/urban-planning-design",
+  "hq": {
+   "city": "San Francisco",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "San Francisco",
+    "country": "US",
+    "lat": 37.77,
+    "lng": -122.42
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "urban_design",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Landscape architecture and urban design studio with planning and urban design, public realm and park projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "RHAA",
+  "website": "https://rhaa.com",
+  "careers_url": null,
+  "evidence_url": "https://rhaa.com/urban-design-%2B-planning",
+  "hq": {
+   "city": "Mill Valley",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Mill Valley",
+    "country": "US",
+    "lat": 37.91,
+    "lng": -122.55
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "urban_design",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Landscape architecture practice with an urban design and planning portfolio of streetscapes, waterfronts and civic spaces.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Atlas Lab",
+  "website": "https://atlaslab.com",
+  "careers_url": null,
+  "evidence_url": "https://atlaslab.com/",
+  "hq": {
+   "city": "Sacramento",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Sacramento",
+    "country": "US",
+    "lat": 38.58,
+    "lng": -121.49
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "urban_design",
+   "public_space",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Landscape architecture, urban design and public art practice working on plazas, streetscapes and active transportation.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Mogavero Architects",
+  "website": "https://mogaveroarchitects.com",
+  "careers_url": "https://mogaveroarchitects.com/team/careers/",
+  "evidence_url": "https://mogaveroarchitects.com/project-type/planning/",
+  "hq": {
+   "city": "Sacramento",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Sacramento",
+    "country": "US",
+    "lat": 38.58,
+    "lng": -121.49
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "housing_neighbourhoods",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Architecture, planning and development firm with urban design and planning projects alongside affordable housing.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Civic Thread",
+  "website": "https://civicthread.org",
+  "careers_url": null,
+  "evidence_url": "https://civicthread.org/our-work/rancho-cordova-srts-master-plan/",
+  "hq": {
+   "city": "Sacramento",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Sacramento",
+    "country": "US",
+    "lat": 38.58,
+    "lng": -121.49
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "mobility",
+   "participation",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Nonprofit planning organisation working on safe routes, active transportation plans and community engagement in the Sacramento region.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "CivicWell",
+  "website": "https://civicwell.org",
+  "careers_url": "https://civicwell.org/careers/",
+  "evidence_url": "https://civicwell.org/service/participatory-planning-design/",
+  "hq": {
+   "city": "Sacramento",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Sacramento",
+    "country": "US",
+    "lat": 38.58,
+    "lng": -121.49
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "participation",
+   "climate_resilience",
+   "planning_policy",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Nonprofit supporting local governments with participatory planning and design charrettes, climate and community design programmes.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Ascent",
+  "website": "https://ascent.inc",
+  "careers_url": "https://ascent.inc/careers/",
+  "evidence_url": "https://ascent.inc/services/urban-design-planning/housing/",
+  "hq": {
+   "city": "Sacramento",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Sacramento",
+    "country": "US",
+    "lat": 38.58,
+    "lng": -121.49
+   },
+   {
+    "city": "Berkeley",
+    "country": "US",
+    "lat": 37.87,
+    "lng": -122.27
+   },
+   {
+    "city": "Stateline",
+    "country": "US",
+    "lat": 38.96,
+    "lng": -119.94
+   },
+   {
+    "city": "Irvine",
+    "country": "US",
+    "lat": 33.68,
+    "lng": -117.83
+   },
+   {
+    "city": "San Diego",
+    "country": "US",
+    "lat": 32.72,
+    "lng": -117.16
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "climate_resilience",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Environmental, planning and design consultancy with an urban design and planning service for specific, community and master plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Architectural Resources Group",
+  "website": "https://www.argcreate.com",
+  "careers_url": "https://www.argcreate.com/about/careers/",
+  "evidence_url": "https://www.argcreate.com/services/planning/",
+  "hq": {
+   "city": "San Francisco",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "San Francisco",
+    "country": "US",
+    "lat": 37.77,
+    "lng": -122.42
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "heritage",
+   "planning_policy",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Preservation architecture and planning firm offering cultural resource planning, design guidelines and urban design.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Merrill Morris Partners",
+  "website": "https://merrill-morris.com",
+  "careers_url": "https://merrill-morris.com/careers",
+  "evidence_url": "https://merrill-morris.com/firm",
+  "hq": {
+   "city": "San Francisco",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "San Francisco",
+    "country": "US",
+    "lat": 37.77,
+    "lng": -122.42
+   },
+   {
+    "city": "Oakland",
+    "country": "US",
+    "lat": 37.8,
+    "lng": -122.27
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "urban_design",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Landscape architects, planners and urban designers working on public realm, transit and infrastructure landscapes.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "EMC Planning Group",
+  "website": "https://emcplanning.com",
+  "careers_url": "https://emcplanning.com/careers/",
+  "evidence_url": "https://emcplanning.com/company-profile/",
+  "hq": {
+   "city": "Monterey",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Monterey",
+    "country": "US",
+    "lat": 36.6,
+    "lng": -121.89
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Land use planning and environmental consultancy serving Central Coast cities, counties and developers.",
+  "open_roles": [
+   {
+    "title": "Principal Planner",
+    "city": "Monterey",
+    "country": "US",
+    "url": "https://emcplanning.com/careers/"
+   }
+  ],
+  "careers_checked": true
+ },
+ {
+  "name": "Wood Rodgers",
+  "website": "https://www.woodrodgers.com",
+  "careers_url": "https://www.woodrodgers.com/careers",
+  "evidence_url": "https://www.woodrodgers.com/services/planning",
+  "hq": {
+   "city": "Sacramento",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Sacramento",
+    "country": "US",
+    "lat": 38.58,
+    "lng": -121.49
+   },
+   {
+    "city": "Oakland",
+    "country": "US",
+    "lat": 37.8,
+    "lng": -122.27
+   },
+   {
+    "city": "Pleasanton",
+    "country": "US",
+    "lat": 37.66,
+    "lng": -121.87
+   },
+   {
+    "city": "Roseville",
+    "country": "US",
+    "lat": 38.75,
+    "lng": -121.29
+   },
+   {
+    "city": "San Diego",
+    "country": "US",
+    "lat": 32.72,
+    "lng": -117.16
+   },
+   {
+    "city": "Orange",
+    "country": "US",
+    "lat": 33.79,
+    "lng": -117.85
+   },
+   {
+    "city": "Reno",
+    "country": "US",
+    "lat": 39.53,
+    "lng": -119.81
+   },
+   {
+    "city": "Las Vegas",
+    "country": "US",
+    "lat": 36.17,
+    "lng": -115.14
+   },
+   {
+    "city": "Carson City",
+    "country": "US",
+    "lat": 39.16,
+    "lng": -119.77
+   },
+   {
+    "city": "Denver",
+    "country": "US",
+    "lat": 39.74,
+    "lng": -104.99
+   },
+   {
+    "city": "Lakewood",
+    "country": "US",
+    "lat": 39.7,
+    "lng": -105.08
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "development_planning",
+   "urban_design",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Engineering firm with a planning group for master-planned communities, infill site design, streetscape corridors and urban design.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "LMN Architects",
+  "website": "https://lmnarchitects.com",
+  "careers_url": "https://lmnarchitects.com/careers",
+  "evidence_url": "https://lmnarchitects.com/type/urban-design",
+  "hq": {
+   "city": "Seattle",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Seattle",
+    "country": "US",
+    "lat": 47.61,
+    "lng": -122.33
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "public_space",
+   "mobility",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Architecture firm with an urban design portfolio of waterfront, transit and public realm projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "MAKERS architecture and urban design",
+  "website": "https://www.makersarch.com",
+  "careers_url": "https://www.makersarch.com/employment-opportunities/",
+  "evidence_url": "https://makersarch.com/facility-planning",
+  "hq": {
+   "city": "Seattle",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Seattle",
+    "country": "US",
+    "lat": 47.61,
+    "lng": -122.33
+   },
+   {
+    "city": "San Diego",
+    "country": "US",
+    "lat": 32.72,
+    "lng": -117.16
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "planning_policy",
+   "masterplanning",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Planning, urban design, landscape and architecture firm for community plans, subarea plans and campus master plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Schemata Workshop",
+  "website": "https://www.schemataworkshop.com",
+  "careers_url": "https://www.schemataworkshop.com/careers",
+  "evidence_url": "https://www.schemataworkshop.com/planning",
+  "hq": {
+   "city": "Seattle",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Seattle",
+    "country": "US",
+    "lat": 47.61,
+    "lng": -122.33
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "housing_neighbourhoods",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Community-focused architecture and urban design practice with planning work on design guidelines and station areas.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Berger Partnership",
+  "website": "https://www.bergerpartnership.com",
+  "careers_url": null,
+  "evidence_url": "https://www.bergerpartnership.com/studio/",
+  "hq": {
+   "city": "Seattle",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Seattle",
+    "country": "US",
+    "lat": 47.61,
+    "lng": -122.33
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "urban_design",
+   "public_space",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Landscape architecture and urban design firm working on campus master plans, waterfront parks and greenways.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "BERK Consulting",
+  "website": "https://www.berkconsulting.com",
+  "careers_url": "https://www.berkconsulting.com/careers",
+  "evidence_url": "https://www.berkconsulting.com/planning",
+  "hq": {
+   "city": "Seattle",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Seattle",
+    "country": "US",
+    "lat": 47.61,
+    "lng": -122.33
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Strategy, policy and planning consultancy preparing comprehensive plans, subarea plans and environmental impact statements.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "AHBL",
+  "website": "https://www.ahbl.com",
+  "careers_url": "https://www.ahbl.com/careers/",
+  "evidence_url": "https://www.ahbl.com/services/land-use-planning/",
+  "hq": {
+   "city": "Tacoma",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Tacoma",
+    "country": "US",
+    "lat": 47.25,
+    "lng": -122.44
+   },
+   {
+    "city": "Seattle",
+    "country": "US",
+    "lat": 47.61,
+    "lng": -122.33
+   },
+   {
+    "city": "Spokane",
+    "country": "US",
+    "lat": 47.66,
+    "lng": -117.43
+   },
+   {
+    "city": "Pasco",
+    "country": "US",
+    "lat": 46.24,
+    "lng": -119.1
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "development_planning",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Engineering and planning firm with land use and policy planning, comprehensive plans and landscape architecture.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "SCJ Alliance",
+  "website": "https://www.scjalliance.com",
+  "careers_url": "https://www.scjalliance.com/careers/",
+  "evidence_url": "https://www.scjalliance.com/service/planning/",
+  "hq": {
+   "city": "Lacey",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Lacey",
+    "country": "US",
+    "lat": 47.03,
+    "lng": -122.82
+   },
+   {
+    "city": "Seattle",
+    "country": "US",
+    "lat": 47.61,
+    "lng": -122.33
+   },
+   {
+    "city": "Spokane",
+    "country": "US",
+    "lat": 47.66,
+    "lng": -117.43
+   },
+   {
+    "city": "Wenatchee",
+    "country": "US",
+    "lat": 47.42,
+    "lng": -120.31
+   },
+   {
+    "city": "Sandpoint",
+    "country": "US",
+    "lat": 48.28,
+    "lng": -116.55
+   },
+   {
+    "city": "Butte",
+    "country": "US",
+    "lat": 46.0,
+    "lng": -112.53
+   },
+   {
+    "city": "Denver",
+    "country": "US",
+    "lat": 39.74,
+    "lng": -104.99
+   },
+   {
+    "city": "Boulder",
+    "country": "US",
+    "lat": 40.01,
+    "lng": -105.27
+   },
+   {
+    "city": "Crested Butte",
+    "country": "US",
+    "lat": 38.87,
+    "lng": -106.99
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "masterplanning",
+   "development_planning",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Consulting firm with a planning service for subarea plans, master planning and regulatory processes.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Broadview Planning",
+  "website": "https://www.broadviewplanning.com",
+  "careers_url": null,
+  "evidence_url": "https://www.broadviewplanning.com/about",
+  "hq": {
+   "city": "Seattle",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Seattle",
+    "country": "US",
+    "lat": 47.61,
+    "lng": -122.33
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "participation",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Seattle consultancy specialising in community planning and public engagement.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "GGLO",
+  "website": "https://www.gglo.com",
+  "careers_url": null,
+  "evidence_url": "https://www.gglo.com/about/",
+  "hq": {
+   "city": "Seattle",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Seattle",
+    "country": "US",
+    "lat": 47.61,
+    "lng": -122.33
+   },
+   {
+    "city": "Boise",
+    "country": "US",
+    "lat": 43.62,
+    "lng": -116.2
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "housing_neighbourhoods",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Architecture, landscape and urban design firm working on mixed-use neighbourhoods and public spaces.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "BCRA",
+  "website": "https://www.bcradesign.com",
+  "careers_url": "https://www.bcradesign.com/careers/",
+  "evidence_url": "https://www.bcradesign.com/service/land-use-planning/",
+  "hq": {
+   "city": "Tacoma",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Tacoma",
+    "country": "US",
+    "lat": 47.25,
+    "lng": -122.44
+   },
+   {
+    "city": "Spokane",
+    "country": "US",
+    "lat": 47.66,
+    "lng": -117.43
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "development_planning",
+   "masterplanning",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Multidisciplinary design firm with land use planning, master plans and entitlement services.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Weinstein A+U",
+  "website": "https://www.weinsteinau.com",
+  "careers_url": "https://www.weinsteinau.com/opportunities",
+  "evidence_url": "https://www.weinsteinau.com/firm",
+  "hq": {
+   "city": "Seattle",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Seattle",
+    "country": "US",
+    "lat": 47.61,
+    "lng": -122.33
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Architecture and urban design practice working on civic, housing and mixed-use projects.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "ZGF",
+  "website": "https://www.zgf.com",
+  "careers_url": "https://www.zgf.com/careers/",
+  "evidence_url": "https://www.zgf.com/about",
+  "hq": {
+   "city": "Portland",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Portland",
+    "country": "US",
+    "lat": 45.52,
+    "lng": -122.68
+   },
+   {
+    "city": "Seattle",
+    "country": "US",
+    "lat": 47.61,
+    "lng": -122.33
+   },
+   {
+    "city": "Los Angeles",
+    "country": "US",
+    "lat": 34.05,
+    "lng": -118.24
+   },
+   {
+    "city": "Denver",
+    "country": "US",
+    "lat": 39.74,
+    "lng": -104.99
+   },
+   {
+    "city": "New York",
+    "country": "US",
+    "lat": 40.71,
+    "lng": -74.01
+   },
+   {
+    "city": "Washington",
+    "country": "US",
+    "lat": 38.91,
+    "lng": -77.04
+   },
+   {
+    "city": "Vancouver",
+    "country": "CA",
+    "lat": 49.28,
+    "lng": -123.12
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Large design firm in which urban planning and district-scale design inform campus, civic and mixed-use work.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "SERA Architects",
+  "website": "https://www.seradesign.com",
+  "careers_url": "https://www.seradesign.com/careers",
+  "evidence_url": "https://www.seradesign.com/collections/urban-design-planning/",
+  "hq": {
+   "city": "Portland",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Portland",
+    "country": "US",
+    "lat": 45.52,
+    "lng": -122.68
+   },
+   {
+    "city": "Oakland",
+    "country": "US",
+    "lat": 37.8,
+    "lng": -122.27
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "regeneration_waterfront",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Architecture firm with an urban design and planning studio for main streets, districts and master plans.",
+  "open_roles": [
+   {
+    "title": "Urban Design Job Captain",
+    "city": "Oakland",
+    "country": "US",
+    "url": "https://www.seradesign.com/careers"
+   }
+  ],
+  "careers_checked": true
+ },
+ {
+  "name": "Otak",
+  "website": "https://www.otak.com",
+  "careers_url": "https://www.otak.com/careers/",
+  "evidence_url": "https://www.otak.com/services/planning-landscape/",
+  "hq": {
+   "city": "Portland",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Portland",
+    "country": "US",
+    "lat": 45.52,
+    "lng": -122.68
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "landscape_urbanism",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Integrated design and engineering firm with planning, urban design and landscape architecture practices.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Crandall Arambula",
+  "website": "https://www.ca-city.com",
+  "careers_url": null,
+  "evidence_url": "https://www.ca-city.com/about-us",
+  "hq": {
+   "city": "Portland",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Portland",
+    "country": "US",
+    "lat": 45.52,
+    "lng": -122.68
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "regeneration_waterfront",
+   "mobility",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Urban design firm focused on revitalising downtowns and districts by integrating land use and transportation.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Urbsworks",
+  "website": "https://www.urbsworks.com",
+  "careers_url": null,
+  "evidence_url": "https://www.urbsworks.com/about",
+  "hq": {
+   "city": "Portland",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Portland",
+    "country": "US",
+    "lat": 45.52,
+    "lng": -122.68
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "planning_policy",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Urban design firm working on design codes, charrettes and neighbourhood planning.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Mayer/Reed",
+  "website": "https://www.mayerreed.com",
+  "careers_url": null,
+  "evidence_url": "https://www.mayerreed.com/contact/",
+  "hq": {
+   "city": "Portland",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Portland",
+    "country": "US",
+    "lat": 45.52,
+    "lng": -122.68
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "urban_design",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Landscape architecture, urban design and visual communications firm for waterfronts, transit and civic spaces.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "PLACE",
+  "website": "https://place.la",
+  "careers_url": null,
+  "evidence_url": "https://place.la/",
+  "hq": {
+   "city": "Portland",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Portland",
+    "country": "US",
+    "lat": 45.52,
+    "lng": -122.68
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "urban_design",
+   "planning_policy",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Studio combining landscape architecture, planning, art and urban design.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "First Forty Feet",
+  "website": "https://www.firstfortyfeet.com",
+  "careers_url": "https://www.firstfortyfeet.com/careers",
+  "evidence_url": "https://www.firstfortyfeet.com/master-planning",
+  "hq": {
+   "city": "Portland",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Portland",
+    "country": "US",
+    "lat": 45.52,
+    "lng": -122.68
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "new_districts",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Urban design and planning firm producing master plans, town expansions and mixed-use district frameworks.",
+  "open_roles": [
+   {
+    "title": "Urban Designer",
+    "city": "Portland",
+    "country": "US",
+    "url": "https://www.firstfortyfeet.com/careers"
+   }
+  ],
+  "careers_checked": true
+ },
+ {
+  "name": "Cascadia Partners",
+  "website": "https://www.cascadia-partners.com",
+  "careers_url": null,
+  "evidence_url": "https://www.cascadia-partners.com/work/visioning",
+  "hq": {
+   "city": "Portland",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Portland",
+    "country": "US",
+    "lat": 45.52,
+    "lng": -122.68
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "housing_neighbourhoods",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Planning firm offering spatial planning, visioning, urban analytics and housing strategy for public agencies.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "3J Consulting",
+  "website": "https://www.3jconsulting.com",
+  "careers_url": "https://www.3jconsulting.com/careers/",
+  "evidence_url": "https://www.3jconsulting.com/community-planning/",
+  "hq": {
+   "city": "Beaverton",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Beaverton",
+    "country": "US",
+    "lat": 45.49,
+    "lng": -122.8
+   },
+   {
+    "city": "University Place",
+    "country": "US",
+    "lat": 47.24,
+    "lng": -122.55
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "participation",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Civil engineering and community planning firm providing land use planning and public involvement.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Winterbrook Planning",
+  "website": "https://winterbrookplanning.com",
+  "careers_url": "https://winterbrookplanning.com/career-opportunities/",
+  "evidence_url": "https://winterbrookplanning.com/services/",
+  "hq": {
+   "city": "Portland",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Portland",
+    "country": "US",
+    "lat": 45.52,
+    "lng": -122.68
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Land use and environmental planning firm for comprehensive plans, master plans, urban growth boundaries and permitting.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Ankrom Moisan",
+  "website": "https://ankrommoisan.com",
+  "careers_url": "https://ankrommoisan.com/careers",
+  "evidence_url": "https://ankrommoisan.com/planning/",
+  "hq": {
+   "city": "Portland",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Portland",
+    "country": "US",
+    "lat": 45.52,
+    "lng": -122.68
+   },
+   {
+    "city": "Seattle",
+    "country": "US",
+    "lat": 47.61,
+    "lng": -122.33
+   },
+   {
+    "city": "San Francisco",
+    "country": "US",
+    "lat": 37.77,
+    "lng": -122.42
+   },
+   {
+    "city": "Austin",
+    "country": "US",
+    "lat": 30.27,
+    "lng": -97.74
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Architecture, interiors and planning firm with a planning team for master plans and site design.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Kittelson & Associates",
+  "website": "https://www.kittelson.com",
+  "careers_url": "https://www.kittelson.com/careers/",
+  "evidence_url": "https://www.kittelson.com/work/",
+  "hq": {
+   "city": "Portland",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Portland",
+    "country": "US",
+    "lat": 45.52,
+    "lng": -122.68
+   },
+   {
+    "city": "Bend",
+    "country": "US",
+    "lat": 44.06,
+    "lng": -121.32
+   },
+   {
+    "city": "Eugene",
+    "country": "US",
+    "lat": 44.05,
+    "lng": -123.09
+   },
+   {
+    "city": "Seattle",
+    "country": "US",
+    "lat": 47.61,
+    "lng": -122.33
+   },
+   {
+    "city": "Bellevue",
+    "country": "US",
+    "lat": 47.61,
+    "lng": -122.2
+   },
+   {
+    "city": "Spokane",
+    "country": "US",
+    "lat": 47.66,
+    "lng": -117.43
+   },
+   {
+    "city": "Boise",
+    "country": "US",
+    "lat": 43.62,
+    "lng": -116.2
+   },
+   {
+    "city": "Sacramento",
+    "country": "US",
+    "lat": 38.58,
+    "lng": -121.49
+   },
+   {
+    "city": "Oakland",
+    "country": "US",
+    "lat": 37.8,
+    "lng": -122.27
+   },
+   {
+    "city": "Orange",
+    "country": "US",
+    "lat": 33.79,
+    "lng": -117.85
+   },
+   {
+    "city": "Phoenix",
+    "country": "US",
+    "lat": 33.45,
+    "lng": -112.07
+   },
+   {
+    "city": "Tucson",
+    "country": "US",
+    "lat": 32.22,
+    "lng": -110.97
+   },
+   {
+    "city": "Dallas",
+    "country": "US",
+    "lat": 32.78,
+    "lng": -96.8
+   },
+   {
+    "city": "College Station",
+    "country": "US",
+    "lat": 30.63,
+    "lng": -96.33
+   },
+   {
+    "city": "Orlando",
+    "country": "US",
+    "lat": 28.54,
+    "lng": -81.38
+   },
+   {
+    "city": "Tampa",
+    "country": "US",
+    "lat": 27.95,
+    "lng": -82.46
+   },
+   {
+    "city": "Miami",
+    "country": "US",
+    "lat": 25.76,
+    "lng": -80.19
+   },
+   {
+    "city": "Fort Lauderdale",
+    "country": "US",
+    "lat": 26.12,
+    "lng": -80.14
+   },
+   {
+    "city": "Tallahassee",
+    "country": "US",
+    "lat": 30.44,
+    "lng": -84.28
+   },
+   {
+    "city": "Gainesville",
+    "country": "US",
+    "lat": 29.65,
+    "lng": -82.32
+   },
+   {
+    "city": "DeLand",
+    "country": "US",
+    "lat": 29.03,
+    "lng": -81.3
+   },
+   {
+    "city": "Charlotte",
+    "country": "US",
+    "lat": 35.23,
+    "lng": -80.84
+   },
+   {
+    "city": "Raleigh",
+    "country": "US",
+    "lat": 35.78,
+    "lng": -78.64
+   },
+   {
+    "city": "Wilmington",
+    "country": "US",
+    "lat": 34.23,
+    "lng": -77.94
+   },
+   {
+    "city": "Baltimore",
+    "country": "US",
+    "lat": 39.29,
+    "lng": -76.61
+   },
+   {
+    "city": "Reston",
+    "country": "US",
+    "lat": 38.96,
+    "lng": -77.36
+   },
+   {
+    "city": "Charlottesville",
+    "country": "US",
+    "lat": 38.03,
+    "lng": -78.48
+   },
+   {
+    "city": "Harrisburg",
+    "country": "US",
+    "lat": 40.27,
+    "lng": -76.88
+   },
+   {
+    "city": "Philadelphia",
+    "country": "US",
+    "lat": 39.95,
+    "lng": -75.17
+   },
+   {
+    "city": "Boston",
+    "country": "US",
+    "lat": 42.36,
+    "lng": -71.06
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "mobility",
+   "planning_policy",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Transportation engineering and planning firm working on multimodal corridors, safety and community transport plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Rowell Brokaw",
+  "website": "https://rowellbrokaw.com",
+  "careers_url": "https://rowellbrokaw.com/careers",
+  "evidence_url": "https://rowellbrokaw.com/planning-gallery",
+  "hq": {
+   "city": "Eugene",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Eugene",
+    "country": "US",
+    "lat": 44.05,
+    "lng": -123.09
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Architecture firm with a planning portfolio of urban design plans, town centres and master plans.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "The Urban Collaborative",
+  "website": "https://urbancollaborative.com",
+  "careers_url": "https://urbancollaborative.com/a-career-defined-by-service-paula-loomis-receives-apa-virginias-larson-award/",
+  "evidence_url": "https://urbancollaborative.com/master-planning",
+  "hq": {
+   "city": "Eugene",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Eugene",
+    "country": "US",
+    "lat": 44.05,
+    "lng": -123.09
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Master planning and urban design firm known for form-based plans for campuses and installations.",
+  "open_roles": [],
+  "careers_checked": false
+ },
+ {
+  "name": "Salazar Architect",
+  "website": "https://www.salazarch.com",
+  "careers_url": "https://www.salazarch.com/careers",
+  "evidence_url": "https://www.salazarch.com/firm",
+  "hq": {
+   "city": "Portland",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Portland",
+    "country": "US",
+    "lat": 45.52,
+    "lng": -122.68
+   },
+   {
+    "city": "Sacramento",
+    "country": "US",
+    "lat": 38.58,
+    "lng": -121.49
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "housing_neighbourhoods",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Public interest architecture and urban design practice focused on affordable housing and community projects.",
+  "open_roles": [],
+  "careers_checked": false
+ }
+]
