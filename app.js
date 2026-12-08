@@ -776,8 +776,8 @@ function renderPanel() {
     const countries = [...D.countries.values()].map((k) => { const fs = firmsIn(k.code); return { k, firms: fs.length, roles: fs.reduce((s, f) => s + f.roles.filter((r) => roleAt(r, k.code)).length, 0) }; }).filter((x) => x.firms).sort((a, b) => b.firms - a.firms || a.k.name.localeCompare(b.k.name));
     const cities = [...D.cities.values()].map((c) => ({ c, n: cityCount.get(c.key) || 0 })).filter((x) => x.n).sort((a, b) => b.n - a.n).slice(0, 14);
     const n = facetCount();
-    el.innerHTML = `<div><h1>Find the firms that do urbanism, and who's hiring.</h1>
-        <p class="lede">Urban design and planning teams sit inside architecture and engineering firms, so a web search misses most of them. Here they are, with the positions they have open.</p></div>
+    el.innerHTML = `<div><h1>Find the firms that do urbanism and are hiring.</h1>
+        <p class="lede">Urban design and planning teams sit inside architecture and engineering firms, so a web search misses most of them. Here you'll find them with the positions they have open.</p></div>
       ${statsHtml(t, ['firms', 'cities', 'countries', 'roles'])}
       ${n ? `<p class="note" style="margin:0">${plural(n, 'filter', 'filters')} on. <button class="linkbtn" type="button" data-clear>Clear</button></p>` : ''}
       <div class="sec"><div class="sec-head"><h3>Cities with the most firms</h3></div><div class="chips">${cities.map(({ c, n: m }) => `<button class="chip" type="button" data-go="city-${esc(c.key)}">${esc(c.name)}<b>${m}</b></button>`).join('')}</div></div>
