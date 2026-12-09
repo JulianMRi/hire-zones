@@ -51,6 +51,7 @@ const CITY_ALIAS = {
 const ALIAS_ONLY = { 'newcastle': 'GB', 'cambridge, ma': 'US', 'portland, or': 'US', 'portland, oregon': 'US', 'saint paul': 'US', 'st paul': 'US', 'washington': 'US', 'delhi': 'IN', 'quebec': 'CA', 'québec': 'CA' };
 const cityName = (c, cc) => { const t = String(c).trim().replace(/\s+/g, ' '), k = t.toLowerCase(); return (CITY_ALIAS[k] && (!cc || !ALIAS_ONLY[k] || ALIAS_ONLY[k] === cc)) ? CITY_ALIAS[k] : t; };
 
+const SHARED_MAILBOX = /^(info|careers?|jobs?|hr|[a-z]*hr|recruit[a-z]*|recrutement|bewerbung[a-z]*|office|mail|contact|kontakt|hello|studio|admin|people|talent|personal|work|join|joinus|apply|application|emploi|employment[a-z]*|vacatures?|sollicitatie|jobb|empleo|staff|team|general|enquiries|post|bureau|reception|candidatures?|rh|karriere|career|hiring|resumes?|cv|workwithus|humanresources|toborzas|internships?|jobinfo|grow|hireme|marketing)@/i;
 const problems = [];
 const notes = [];
 const readJson = (p) => { try { return JSON.parse(fs.readFileSync(p, 'utf8')); } catch (e) { problems.push(`${path.basename(p)}: cannot be parsed (${e.message.slice(0, 60)})`); return null; } };
@@ -226,7 +227,13 @@ for (const file of jobFiles(/^jobs-careers-.+\.json$/)) {
     if (r.open_applications === true) {
       f.openApplications = true;
       const c = String(r.open_applications_contact || '').trim();
-      if (isUrl(c) || /^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i.test(c)) f.openApplicationsContact = c;
+      // No personal data on a public site: an address is kept only when it is a shared mailbox (careers@, info@ ...).
+      // A named person's address is replaced by the careers page.
+      if (isUrl(c)) f.openApplicationsContact = c;
+      else if (/^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i.test(c)) {
+        if (SHARED_MAILBOX.test(c)) f.openApplicationsContact = c;
+        else { problems.push(`${f.name}: open-application address looks personal, careers page used instead`); if (f.careers) f.openApplicationsContact = f.careers; }
+      }
     }
     if (r.internships === true) f.internships = true;
   }

@@ -22,6 +22,7 @@ Read `docs/NEXT-PROMPT.md` (current state and open tasks) and `docs/JOBS-RESEARC
   | `research_policy` | urban researcher or policy analyst at a think tank, university lab, NGO or international organisation |
 
   Not included: pure building architecture, interiors, BIM modelling, civil or road design without planning, GIS for utilities, telecoms, oil, mining or defence, generic data science, real-estate brokerage, land surveying and cadastre. Roles on the boundary go into a separate `boundary` list with one line on why, until the rule is settled. The site (`app.js`) does not show the new fields yet.
+- No personal data: the site and this repository are public. No names of people (founders, partners, recruiters), no personal email addresses or phone numbers. Contact addresses only as shared mailboxes (`careers@`, `jobs@`, `info@`); otherwise link the careers page. The build replaces any other address with the careers page.
 - Respect robots.txt and site terms. Prefer JSON or RSS feeds and job-system APIs. Never log in, never bypass bot checks or CAPTCHAs, rate-limit requests.
 
 ## Workflow
