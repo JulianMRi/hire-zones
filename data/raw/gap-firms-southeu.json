@@ -1,0 +1,2599 @@
+[
+ {
+  "name": "Fernández Carballada y Asociados",
+  "website": "https://fernandezcarballada.com/",
+  "careers_url": null,
+  "evidence_url": "https://fernandezcarballada.com/planeamientos/",
+  "hq": {
+   "city": null,
+   "country": "ES"
+  },
+  "offices": [],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "es"
+  ],
+  "summary": "Architecture and urbanism studio drafting municipal and partial plans (planeamiento) alongside building projects.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://fernandezcarballada.com/planeamientos/",
+  "found_in": [
+   "es-ted-awards"
+  ],
+  "staff": null,
+  "country": "ES"
+ },
+ {
+  "name": "Gesplan",
+  "website": "https://www.gesplan.es/",
+  "careers_url": "https://www.gesplan.es/trabaja-en-gesplan/",
+  "evidence_url": "https://www.gesplan.es/gesplan-se-posiciona-a-la-vanguardia-de-la-innovacion-en-gestion-territorial-en-la-conf",
+  "hq": {
+   "city": null,
+   "country": "ES"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "es"
+  ],
+  "summary": "Public company of the Canary Islands government for territorial and environmental planning and management.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.gesplan.es/gesplan-se-posiciona-a-la-vanguardia-de-la-innovacion-en-gestion-territorial-en-la-conf",
+  "found_in": [
+   "es-ted-awards"
+  ],
+  "staff": null,
+  "country": "ES"
+ },
+ {
+  "name": "Tomás Llavador Arquitectos e Ingenieros",
+  "website": "https://www.tomasllavador.com/",
+  "careers_url": null,
+  "evidence_url": "https://www.tomasllavador.com/index.php/es/proyectos/arquitectura-y-urbanismo/1/listado",
+  "hq": {
+   "city": "Valencia",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Valencia",
+    "country": "ES",
+    "lat": 39.47,
+    "lng": -0.38
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "es"
+  ],
+  "summary": "Architecture and engineering firm with an architecture and urbanism practice covering masterplans, urban regeneration and planning.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "evidence": "https://www.tomasllavador.com/index.php/es/proyectos/arquitectura-y-urbanismo/1/listado",
+  "found_in": [
+   "es-ted-awards"
+  ],
+  "staff": null,
+  "country": "ES"
+ },
+ {
+  "name": "Cinesi",
+  "website": "https://cinesi.es/",
+  "careers_url": null,
+  "evidence_url": "https://cinesi.es/plans-de-mobilitat-urbana-sostenible/",
+  "hq": {
+   "city": "Barcelona",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Barcelona",
+    "country": "ES",
+    "lat": 41.39,
+    "lng": 2.17
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "mobility",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "ca",
+   "es"
+  ],
+  "summary": "Mobility planning consultancy preparing sustainable urban mobility plans and mobility impact studies for municipalities.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "evidence": "https://cinesi.es/plans-de-mobilitat-urbana-sostenible/",
+  "found_in": [
+   "es-cat-contract-register"
+  ],
+  "staff": null,
+  "country": "ES"
+ },
+ {
+  "name": "Tecplan Enginyeria i Urbanisme",
+  "website": "https://tecplan.cat/",
+  "careers_url": null,
+  "evidence_url": "https://tecplan.cat/",
+  "hq": {
+   "city": "Girona",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Girona",
+    "country": "ES",
+    "lat": 41.98,
+    "lng": 2.82
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "ca",
+   "es"
+  ],
+  "summary": "Engineering and urbanism office working on urban plans, land reparcelling, valuations and mobility projects.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://tecplan.cat/",
+  "found_in": [
+   "es-cat-contract-register"
+  ],
+  "staff": null,
+  "country": "ES"
+ },
+ {
+  "name": "TRN Táryet",
+  "website": "https://www.trntaryet.com/",
+  "careers_url": null,
+  "evidence_url": "https://www.trntaryet.com/index.php/movilidad",
+  "hq": {
+   "city": "Madrid",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Madrid",
+    "country": "ES",
+    "lat": 40.42,
+    "lng": -3.7
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "mobility",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "es"
+  ],
+  "summary": "Transport and logistics consultancy whose mobility practice covers transport demand studies and mobility planning.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "evidence": "https://www.trntaryet.com/index.php/movilidad",
+  "found_in": [
+   "es-cat-contract-register",
+   "es-ted-awards"
+  ],
+  "staff": null,
+  "country": "ES"
+ },
+ {
+  "name": "AAUP Jordi Romero i Associats",
+  "website": "https://www.aaup.cat/",
+  "careers_url": null,
+  "evidence_url": "https://www.aaup.cat/projectes/pla-dordenacio-urbanistica-plurimunicipal-de-la-cerdanya/?origin=featured",
+  "hq": {
+   "city": null,
+   "country": "ES"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "ca",
+   "es"
+  ],
+  "summary": "Urban planning office drafting municipal and multi-municipal land-use plans, special plans and masterplans in Catalonia.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.aaup.cat/projectes/pla-dordenacio-urbanistica-plurimunicipal-de-la-cerdanya/?origin=featured",
+  "found_in": [
+   "es-cat-contract-register"
+  ],
+  "staff": null,
+  "country": "ES"
+ },
+ {
+  "name": "Institut Cerdà",
+  "website": "https://www.icerda.org/ca/",
+  "careers_url": null,
+  "evidence_url": "https://www.icerda.org/ca/inici/qui-som/equip-professional/",
+  "hq": {
+   "city": null,
+   "country": "ES"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "mobility",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "ca",
+   "es"
+  ],
+  "summary": "Private foundation advising public bodies, with a mobility area among its urban and territorial consultancy work.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "evidence": "https://www.icerda.org/ca/inici/qui-som/equip-professional/",
+  "found_in": [
+   "es-cat-contract-register"
+  ],
+  "staff": null,
+  "country": "ES"
+ },
+ {
+  "name": "Institut Metròpoli (IERMB)",
+  "website": "https://www.institutmetropoli.cat/en/",
+  "careers_url": null,
+  "evidence_url": "https://www.institutmetropoli.cat/en/research/mobility/",
+  "hq": {
+   "city": "Barcelona",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Barcelona",
+    "country": "ES",
+    "lat": 41.39,
+    "lng": 2.17
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "ca",
+   "es"
+  ],
+  "summary": "Metropolitan research institute studying mobility, housing and urban development in the Barcelona region.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "evidence": "https://www.institutmetropoli.cat/en/research/mobility/",
+  "found_in": [
+   "es-cat-contract-register"
+  ],
+  "staff": null,
+  "country": "ES"
+ },
+ {
+  "name": "Arku3 Urban",
+  "website": "https://www.arku3.com/",
+  "careers_url": null,
+  "evidence_url": "https://www.arku3.com/urbanisme",
+  "hq": {
+   "city": "Lleida",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Lleida",
+    "country": "ES",
+    "lat": 41.62,
+    "lng": 0.62
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "ca",
+   "es"
+  ],
+  "summary": "Lleida architecture and urbanism studio with a dedicated urban planning practice.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.arku3.com/urbanisme",
+  "found_in": [
+   "es-cat-contract-register"
+  ],
+  "staff": null,
+  "country": "ES"
+ },
+ {
+  "name": "INECO",
+  "website": "https://www.ineco.com/",
+  "careers_url": "https://www.ineco.com/ineco/talento/ofertas-de-empleo-publico",
+  "evidence_url": "https://www.ineco.com/ineco/sectores/movilidad",
+  "hq": {
+   "city": null,
+   "country": "ES"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "mobility",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "es"
+  ],
+  "summary": "State-owned transport engineering and consultancy firm with sustainable mobility and urban planning work.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "evidence": "https://www.ineco.com/ineco/sectores/movilidad",
+  "found_in": [
+   "es-ted-awards"
+  ],
+  "staff": 6000,
+  "country": "ES"
+ },
+ {
+  "name": "TPF Getinsa Euroestudios",
+  "website": "https://tpfingenieria.com/es",
+  "careers_url": "https://tpfingenieria.com/es/career",
+  "evidence_url": "https://tpfingenieria.com/es",
+  "hq": {
+   "city": "Madrid",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Madrid",
+    "country": "ES",
+    "lat": 40.42,
+    "lng": -3.7
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "mobility",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "es"
+  ],
+  "summary": "Engineering consultancy with buildings-and-cities, urbanism and transport-mobility sectors.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://tpfingenieria.com/es",
+  "found_in": [
+   "es-ted-awards",
+   "es-tecniberia-members",
+   "es-cat-contract-register"
+  ],
+  "staff": null,
+  "country": "ES"
+ },
+ {
+  "name": "Antea Group Spain",
+  "website": "https://anteagroup.es/",
+  "careers_url": null,
+  "evidence_url": "https://anteagroup.es/services/40-anos-desarrollando-territorios-para-las-personas",
+  "hq": {
+   "city": null,
+   "country": "ES"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "es"
+  ],
+  "summary": "Engineering consultancy with a territorial and urban development practice and mobility management services.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://anteagroup.es/services/40-anos-desarrollando-territorios-para-las-personas",
+  "found_in": [
+   "es-ted-awards",
+   "es-tecniberia-members"
+  ],
+  "staff": null,
+  "country": "ES"
+ },
+ {
+  "name": "Tekia Ingenieros",
+  "website": "https://tekia.es/",
+  "careers_url": null,
+  "evidence_url": "https://tekia.es/en/engineering-and-consulting/smart-mobility-engineering-services",
+  "hq": {
+   "city": null,
+   "country": "ES"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "es"
+  ],
+  "summary": "Mobility engineering consultancy preparing road safety and sustainable mobility plans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "evidence": "https://tekia.es/en/engineering-and-consulting/smart-mobility-engineering-services",
+  "found_in": [
+   "es-ted-awards",
+   "es-tecniberia-members"
+  ],
+  "staff": null,
+  "country": "ES"
+ },
+ {
+  "name": "Vectio",
+  "website": "https://vectio.com/",
+  "careers_url": null,
+  "evidence_url": "https://vectio.com/about-vectio/",
+  "hq": {
+   "city": null,
+   "country": "ES"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "es"
+  ],
+  "summary": "Independent traffic and transport planning consultancy working on mobility plans and transport studies.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "evidence": "https://vectio.com/about-vectio/",
+  "found_in": [
+   "es-tecniberia-members"
+  ],
+  "staff": null,
+  "country": "ES"
+ },
+ {
+  "name": "PLANZ Planeamiento Urbanístico",
+  "website": "https://www.planz.es/",
+  "careers_url": null,
+  "evidence_url": "https://www.planz.es/trabajos_ordenacion_territorial/",
+  "hq": {
+   "city": "Valladolid",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Valladolid",
+    "country": "ES",
+    "lat": 41.65,
+    "lng": -4.72
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "heritage"
+  ],
+  "size": null,
+  "languages": [
+   "es"
+  ],
+  "summary": "Urban planning firm drafting general plans, special plans and territorial plans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.planz.es/trabajos_ordenacion_territorial/",
+  "found_in": [
+   "es-ted-awards"
+  ],
+  "staff": null,
+  "country": "ES"
+ },
+ {
+  "name": "Nasuvinsa (Navarra de Suelo y Vivienda)",
+  "website": "https://www.nasuvinsa.es/",
+  "careers_url": null,
+  "evidence_url": "https://www.nasuvinsa.es/es/servicios/planeamiento",
+  "hq": {
+   "city": "Pamplona",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Pamplona",
+    "country": "ES",
+    "lat": 42.82,
+    "lng": -1.64
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "housing_neighbourhoods",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "es"
+  ],
+  "summary": "Navarre public land and housing company running territorial planning, urban planning and regeneration programmes.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.nasuvinsa.es/es/servicios/planeamiento",
+  "found_in": [
+   "es-ted-awards"
+  ],
+  "staff": null,
+  "country": "ES"
+ },
+ {
+  "name": "Movea Consulting Mobility",
+  "website": "https://www.moveaconsulting.com/",
+  "careers_url": null,
+  "evidence_url": "https://www.moveaconsulting.com/proyectos/plataforma-movilidad-riba-roja",
+  "hq": {
+   "city": null,
+   "country": "ES"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "es"
+  ],
+  "summary": "Sustainable urban mobility consultancy working for municipalities and companies.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "evidence": "https://www.moveaconsulting.com/proyectos/plataforma-movilidad-riba-roja",
+  "found_in": [
+   "es-cat-contract-register"
+  ],
+  "staff": null,
+  "country": "ES"
+ },
+ {
+  "name": "AUG Arquitectos",
+  "website": "https://www.aug-arquitectos.com/",
+  "careers_url": null,
+  "evidence_url": "https://www.aug-arquitectos.com/es/urbanismo/",
+  "hq": {
+   "city": "Castellón",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Castellón",
+    "country": "ES",
+    "lat": 39.99,
+    "lng": -0.05
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "es"
+  ],
+  "summary": "Architecture firm with territorial, general and sectoral planning and urban management services.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.aug-arquitectos.com/es/urbanismo/",
+  "found_in": [
+   "es-ted-awards"
+  ],
+  "staff": null,
+  "country": "ES"
+ },
+ {
+  "name": "Ekolur",
+  "website": "https://www.ekolur.com/",
+  "careers_url": null,
+  "evidence_url": "https://www.ekolur.com/servicios/",
+  "hq": {
+   "city": null,
+   "country": "ES"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "climate_resilience",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "es"
+  ],
+  "summary": "Environmental consultancy doing environmental studies for municipal urban plans and territorial planning.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "climate_environment",
+  "evidence": "https://www.ekolur.com/servicios/",
+  "found_in": [],
+  "staff": null,
+  "country": "ES"
+ },
+ {
+  "name": "Lur Paisajistak",
+  "website": "http://lurpaisajistak.com/",
+  "careers_url": null,
+  "evidence_url": "http://lurpaisajistak.com/v2/",
+  "hq": {
+   "city": "San Sebastián",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "San Sebastián",
+    "country": "ES",
+    "lat": 43.32,
+    "lng": -1.98
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "es"
+  ],
+  "summary": "Landscape architecture office designing parks and working on territorial planning and urbanism.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "evidence": "http://lurpaisajistak.com/v2/",
+  "found_in": [],
+  "staff": null,
+  "country": "ES"
+ },
+ {
+  "name": "Jornet Llop Pastor",
+  "website": "https://jlp.cat/",
+  "careers_url": null,
+  "evidence_url": "https://jlp.cat/ca/projectes",
+  "hq": {
+   "city": "Barcelona",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Barcelona",
+    "country": "ES",
+    "lat": 41.39,
+    "lng": 2.17
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "ca",
+   "es"
+  ],
+  "summary": "Barcelona architecture and urban planning office drafting municipal plans and urban projects.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://jlp.cat/ca/projectes",
+  "found_in": [
+   "es-ted-awards",
+   "es-cat-contract-register"
+  ],
+  "staff": null,
+  "country": "ES"
+ },
+ {
+  "name": "Projectes Urbans Arquitectura i Territori",
+  "website": "https://projectesurbans.com/",
+  "careers_url": null,
+  "evidence_url": "https://projectesurbans.com/",
+  "hq": {
+   "city": "Barcelona",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Barcelona",
+    "country": "ES",
+    "lat": 41.39,
+    "lng": 2.17
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "ca",
+   "es"
+  ],
+  "summary": "Urbanism office working on urban planning with a focus on housing and gender.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://projectesurbans.com/",
+  "found_in": [
+   "es-cat-contract-register"
+  ],
+  "staff": null,
+  "country": "ES"
+ },
+ {
+  "name": "Peralta Urbanisme",
+  "website": "https://www.peraltaurbanisme.com/",
+  "careers_url": null,
+  "evidence_url": "https://www.peraltaurbanisme.com/ca/projectes",
+  "hq": {
+   "city": null,
+   "country": "ES"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "ca",
+   "es"
+  ],
+  "summary": "Urban planning office preparing land-use plans and territorial studies.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.peraltaurbanisme.com/ca/projectes",
+  "found_in": [
+   "es-cat-contract-register"
+  ],
+  "staff": null,
+  "country": "ES"
+ },
+ {
+  "name": "VAIC Mobility",
+  "website": "https://vaicmobility.com/",
+  "careers_url": null,
+  "evidence_url": "https://vaicmobility.com/serveis/plans-de-mobilitat/",
+  "hq": {
+   "city": "Barcelona",
+   "country": "ES"
+  },
+  "offices": [
+   {
+    "city": "Barcelona",
+    "country": "ES",
+    "lat": 41.39,
+    "lng": 2.17
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "ca",
+   "es"
+  ],
+  "summary": "Sustainable mobility consultancy preparing mobility plans and studies.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "evidence": "https://vaicmobility.com/serveis/plans-de-mobilitat/",
+  "found_in": [
+   "es-cat-contract-register"
+  ],
+  "staff": null,
+  "country": "ES"
+ },
+ {
+  "name": "GMG Plans i Projectes",
+  "website": "https://www.gmg.cat/",
+  "careers_url": null,
+  "evidence_url": "https://www.gmg.cat/serveis/urbanisme/",
+  "hq": {
+   "city": null,
+   "country": "ES"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "ca",
+   "es"
+  ],
+  "summary": "Architecture, urbanism and engineering office with an urban planning service.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.gmg.cat/serveis/urbanisme/",
+  "found_in": [
+   "es-cat-contract-register"
+  ],
+  "staff": null,
+  "country": "ES"
+ },
+ {
+  "name": "Urbanstudio",
+  "website": "https://urbanstudio.it/",
+  "careers_url": null,
+  "evidence_url": "https://urbanstudio.it/",
+  "hq": {
+   "city": "Milan",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Milan",
+    "country": "IT",
+    "lat": 45.46,
+    "lng": 9.19
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "mobility",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "it"
+  ],
+  "summary": "Interdisciplinary office for urban and territorial planning, urban design, landscape and mobility.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://urbanstudio.it/",
+  "found_in": [
+   "it-ted-awards"
+  ],
+  "staff": null,
+  "country": "IT"
+ },
+ {
+  "name": "Proger",
+  "website": "https://www.proger.it/",
+  "careers_url": "https://www.proger.it/career-page/",
+  "evidence_url": "https://www.proger.it/projects/",
+  "hq": {
+   "city": null,
+   "country": "IT"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "regeneration_waterfront",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "it"
+  ],
+  "summary": "Engineering and management consultancy whose projects include urban redevelopment and sustainable mobility.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.proger.it/projects/",
+  "found_in": [
+   "it-oice-members",
+   "it-ted-awards"
+  ],
+  "staff": null,
+  "country": "IT"
+ },
+ {
+  "name": "Italconsult",
+  "website": "https://www.italconsult.com/",
+  "careers_url": null,
+  "evidence_url": "https://www.italconsult.com/en/projects",
+  "hq": {
+   "city": "Rome",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Rome",
+    "country": "IT",
+    "lat": 41.9,
+    "lng": 12.5
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "mobility",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "it"
+  ],
+  "summary": "Engineering consultancy preparing transport master plans and strategic transport models abroad.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "evidence": "https://www.italconsult.com/en/projects",
+  "found_in": [
+   "it-oice-members"
+  ],
+  "staff": 1350,
+  "country": "IT"
+ },
+ {
+  "name": "Technital",
+  "website": "https://www.technital.net/",
+  "careers_url": "https://www.technital.net/it/lavora-con-noi",
+  "evidence_url": "https://www.technital.net/it/progetti/urbanistica-edilizia-ed-architettura",
+  "hq": {
+   "city": "Verona",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Verona",
+    "country": "IT",
+    "lat": 45.44,
+    "lng": 10.99
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "it"
+  ],
+  "summary": "Engineering firm with an urban planning, building and architecture division.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.technital.net/it/progetti/urbanistica-edilizia-ed-architettura",
+  "found_in": [
+   "it-oice-members",
+   "it-ted-awards"
+  ],
+  "staff": null,
+  "country": "IT"
+ },
+ {
+  "name": "Planarch",
+  "website": "https://www.planarch.it/",
+  "careers_url": "https://www.planarch.it/index.php?page=lavora-con-noi",
+  "evidence_url": "https://www.planarch.it/",
+  "hq": {
+   "city": "Rome",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Rome",
+    "country": "IT",
+    "lat": 41.9,
+    "lng": 12.5
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "it"
+  ],
+  "summary": "Engineering and architecture studio working on urban regeneration and planning for cities and territories.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.planarch.it/",
+  "found_in": [
+   "it-oice-members"
+  ],
+  "staff": null,
+  "country": "IT"
+ },
+ {
+  "name": "Keios Development Consulting",
+  "website": "https://www.keios.it/",
+  "careers_url": null,
+  "evidence_url": "https://www.keios.it/territorial-and-urban-planning/",
+  "hq": {
+   "city": "Rome",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Rome",
+    "country": "IT",
+    "lat": 41.9,
+    "lng": 12.5
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "it"
+  ],
+  "summary": "Development consultancy offering territorial and urban planning and urban projects.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.keios.it/territorial-and-urban-planning/",
+  "found_in": [
+   "it-oice-members"
+  ],
+  "staff": null,
+  "country": "IT"
+ },
+ {
+  "name": "3TI Progetti",
+  "website": "https://www.3tiprogetti.it/",
+  "careers_url": "https://www.3tiprogetti.it/jobs/",
+  "evidence_url": "https://www.3tiprogetti.it/services/",
+  "hq": {
+   "city": "Rome",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Rome",
+    "country": "IT",
+    "lat": 41.9,
+    "lng": 12.5
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "urban_design",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "it"
+  ],
+  "summary": "Engineering firm with a landscape architecture and urban design service line.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "evidence": "https://www.3tiprogetti.it/services/",
+  "found_in": [
+   "it-oice-members"
+  ],
+  "staff": null,
+  "country": "IT"
+ },
+ {
+  "name": "AI Engineering",
+  "website": "https://www.aigroup.it/",
+  "careers_url": null,
+  "evidence_url": "https://www.aigroup.it/portfolio/urbanistica/",
+  "hq": {
+   "city": "Turin",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Turin",
+    "country": "IT",
+    "lat": 45.07,
+    "lng": 7.69
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "it"
+  ],
+  "summary": "Engineering and architecture group with an urban planning practice covering plans and urban regeneration.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.aigroup.it/portfolio/urbanistica/",
+  "found_in": [
+   "it-oice-members"
+  ],
+  "staff": null,
+  "country": "IT"
+ },
+ {
+  "name": "Cooprogetti",
+  "website": "https://cooprogetti.it/",
+  "careers_url": null,
+  "evidence_url": "https://cooprogetti.it/profile/",
+  "hq": {
+   "city": "Gubbio",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Gubbio",
+    "country": "IT",
+    "lat": 43.35,
+    "lng": 12.58
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "it"
+  ],
+  "summary": "Cooperative of engineers and architects doing planning, design and urban regeneration.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://cooprogetti.it/profile/",
+  "found_in": [
+   "it-ted-awards"
+  ],
+  "staff": null,
+  "country": "IT"
+ },
+ {
+  "name": "Felloni Lateral Office",
+  "website": "https://fellonilateraloffice.it/",
+  "careers_url": null,
+  "evidence_url": "https://fellonilateraloffice.it/atlas/",
+  "hq": {
+   "city": null,
+   "country": "IT"
+  },
+  "offices": [],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "it"
+  ],
+  "summary": "Architecture and planning office preparing municipal urban plans (PUG).",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://fellonilateraloffice.it/atlas/",
+  "found_in": [
+   "it-oice-members"
+  ],
+  "staff": null,
+  "country": "IT"
+ },
+ {
+  "name": "Studio FC & RR Associati",
+  "website": "https://www.studiofcrr.it/",
+  "careers_url": null,
+  "evidence_url": "https://www.studiofcrr.it/",
+  "hq": {
+   "city": "Messina",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Messina",
+    "country": "IT",
+    "lat": 38.19,
+    "lng": 15.55
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "strategy_research",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "it"
+  ],
+  "summary": "Engineering company providing technical assistance and strategic and territorial planning.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.studiofcrr.it/",
+  "found_in": [
+   "it-oice-members"
+  ],
+  "staff": null,
+  "country": "IT"
+ },
+ {
+  "name": "Netmobility",
+  "website": "https://netmobility.it/",
+  "careers_url": null,
+  "evidence_url": "https://netmobility.it/it/projects",
+  "hq": {
+   "city": "Verona",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Verona",
+    "country": "IT",
+    "lat": 45.44,
+    "lng": 10.99
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "mobility",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "it"
+  ],
+  "summary": "Mobility planning and public space design consultancy (PUMS, masterplans).",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "evidence": "https://netmobility.it/it/projects",
+  "found_in": [],
+  "staff": null,
+  "country": "IT"
+ },
+ {
+  "name": "Nomisma",
+  "website": "https://www.nomisma.it/",
+  "careers_url": "https://www.nomisma.it/lavora-con-noi/",
+  "evidence_url": "https://www.nomisma.it/soluzioni/servizi-tecnici/consulenza-pa/pianificazione-urbanistica/",
+  "hq": {
+   "city": "Bologna",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Bologna",
+    "country": "IT",
+    "lat": 44.49,
+    "lng": 11.34
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "strategy_research",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "it"
+  ],
+  "summary": "Research and advisory firm offering urban planning consulting to public administrations.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "evidence": "https://www.nomisma.it/soluzioni/servizi-tecnici/consulenza-pa/pianificazione-urbanistica/",
+  "found_in": [],
+  "staff": null,
+  "country": "IT"
+ },
+ {
+  "name": "ETACONS",
+  "website": "https://www.etacons.it/",
+  "careers_url": null,
+  "evidence_url": "https://www.etacons.it/attivita/",
+  "hq": {
+   "city": "Lecce",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Lecce",
+    "country": "IT",
+    "lat": 40.35,
+    "lng": 18.17
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "it"
+  ],
+  "summary": "Engineering firm with a territorial and urban planning activity.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.etacons.it/attivita/",
+  "found_in": [
+   "it-oice-members"
+  ],
+  "staff": null,
+  "country": "IT"
+ },
+ {
+  "name": "European Engineering",
+  "website": "https://europeanengineering.net/",
+  "careers_url": null,
+  "evidence_url": "https://europeanengineering.net/category/projects/urban-planning-and-environment",
+  "hq": {
+   "city": "Rome",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Rome",
+    "country": "IT",
+    "lat": 41.9,
+    "lng": 12.5
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "regeneration_waterfront",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "it"
+  ],
+  "summary": "Engineering consortium with an urban planning and environment project line, including urban regeneration.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://europeanengineering.net/category/projects/urban-planning-and-environment",
+  "found_in": [
+   "it-oice-members"
+  ],
+  "staff": null,
+  "country": "IT"
+ },
+ {
+  "name": "Pooleng",
+  "website": "https://pooleng.it/",
+  "careers_url": null,
+  "evidence_url": "https://pooleng.it/about-us",
+  "hq": {
+   "city": null,
+   "country": "IT"
+  },
+  "offices": [],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "it"
+  ],
+  "summary": "Architecture and engineering firm integrating urbanism, architecture and civil engineering.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "evidence": "https://pooleng.it/about-us",
+  "found_in": [
+   "it-oice-members"
+  ],
+  "staff": null,
+  "country": "IT"
+ },
+ {
+  "name": "Progin",
+  "website": "https://www.progin.it/",
+  "careers_url": null,
+  "evidence_url": "https://www.progin.it/settori/",
+  "hq": {
+   "city": "Naples",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Naples",
+    "country": "IT",
+    "lat": 40.85,
+    "lng": 14.27
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "it"
+  ],
+  "summary": "Engineering company whose services include territorial planning and feasibility studies.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.progin.it/settori/",
+  "found_in": [
+   "it-oice-members"
+  ],
+  "staff": null,
+  "country": "IT"
+ },
+ {
+  "name": "TPS Pro",
+  "website": "https://tpspro.it/",
+  "careers_url": null,
+  "evidence_url": "https://tpspro.it/works/pianificazione-strategica/",
+  "hq": {
+   "city": "Bologna",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Bologna",
+    "country": "IT",
+    "lat": 44.49,
+    "lng": 11.34
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "mobility",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "it"
+  ],
+  "summary": "Transport engineering and planning consultancy (PUMS, strategic planning, mobility data).",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "evidence": "https://tpspro.it/works/pianificazione-strategica/",
+  "found_in": [],
+  "staff": null,
+  "country": "IT"
+ },
+ {
+  "name": "Fondazione Housing Sociale",
+  "website": "https://www.fhs.it/",
+  "careers_url": null,
+  "evidence_url": "https://www.fhs.it/attivita/",
+  "hq": {
+   "city": "Milan",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Milan",
+    "country": "IT",
+    "lat": 45.46,
+    "lng": 9.19
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "housing_neighbourhoods",
+   "regeneration_waterfront",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "it"
+  ],
+  "summary": "Foundation developing social housing and urban regeneration projects with place-making and community engagement.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "housing_regeneration",
+  "evidence": "https://www.fhs.it/attivita/",
+  "found_in": [],
+  "staff": null,
+  "country": "IT"
+ },
+ {
+  "name": "Urban@it",
+  "website": "https://www.urbanit.it/",
+  "careers_url": null,
+  "evidence_url": "https://www.urbanit.it/gruppo-1/",
+  "hq": {
+   "city": "Bologna",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Bologna",
+    "country": "IT",
+    "lat": 44.49,
+    "lng": 11.34
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "it"
+  ],
+  "summary": "National research centre on urban policy with working groups on urban regeneration.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "evidence": "https://www.urbanit.it/gruppo-1/",
+  "found_in": [],
+  "staff": null,
+  "country": "IT"
+ },
+ {
+  "name": "Avanzi",
+  "website": "https://www.avanzi.org/",
+  "careers_url": null,
+  "evidence_url": "https://www.avanzi.org/",
+  "hq": {
+   "city": "Milan",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Milan",
+    "country": "IT",
+    "lat": 45.46,
+    "lng": 9.19
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "regeneration_waterfront",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "it"
+  ],
+  "summary": "Sustainability consultancy with an urban regeneration and local development practice.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "housing_regeneration",
+  "evidence": "https://www.avanzi.org/",
+  "found_in": [],
+  "staff": null,
+  "country": "IT"
+ },
+ {
+  "name": "ISFORT",
+  "website": "https://www.isfort.it/",
+  "careers_url": null,
+  "evidence_url": "https://www.isfort.it/",
+  "hq": {
+   "city": "Rome",
+   "country": "IT"
+  },
+  "offices": [
+   {
+    "city": "Rome",
+    "country": "IT",
+    "lat": 41.9,
+    "lng": 12.5
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "mobility",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "it"
+  ],
+  "summary": "Transport research institute doing transport policy analysis, strategic planning and PUMS support.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "evidence": "https://www.isfort.it/",
+  "found_in": [],
+  "staff": null,
+  "country": "IT"
+ },
+ {
+  "name": "TStudio",
+  "website": "https://tstudio.it/",
+  "careers_url": null,
+  "evidence_url": "https://tstudio.it/",
+  "hq": {
+   "city": null,
+   "country": "IT"
+  },
+  "offices": [],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "it"
+  ],
+  "summary": "Rome architecture and research studio working on urban regeneration and waterfront projects.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "evidence": "https://tstudio.it/",
+  "found_in": [],
+  "staff": null,
+  "country": "IT"
+ },
+ {
+  "name": "RR Planning",
+  "website": "https://www.rrplanning.pt/",
+  "careers_url": null,
+  "evidence_url": "https://www.rrplanning.pt/areas_atuacao/projetos/",
+  "hq": {
+   "city": null,
+   "country": "PT"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "pt"
+  ],
+  "summary": "Planning consultancy preparing municipal master plans, detail plans and territorial plans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.rrplanning.pt/areas_atuacao/projetos/",
+  "found_in": [
+   "pt-base-contracts-2026"
+  ],
+  "staff": null,
+  "country": "PT"
+ },
+ {
+  "name": "Figueira de Sousa",
+  "website": "https://www.figueiradesousa.pt/",
+  "careers_url": null,
+  "evidence_url": "https://www.figueiradesousa.pt/index.php/2020/02/24/estrategia-2030-aml-reune-peritos-para-debater-mobilidade-",
+  "hq": {
+   "city": null,
+   "country": "PT"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "pt"
+  ],
+  "summary": "Transport and mobility planning consultancy.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "evidence": "https://www.figueiradesousa.pt/index.php/2020/02/24/estrategia-2030-aml-reune-peritos-para-debater-mobilidade-",
+  "found_in": [
+   "pt-base-contracts-2026"
+  ],
+  "staff": null,
+  "country": "PT"
+ },
+ {
+  "name": "H.L.(AND) Consultores em Ordenamento do Território",
+  "website": "https://hland.pt/",
+  "careers_url": null,
+  "evidence_url": "https://hland.pt/planeamento-estrategico-e-ordenamento-do-territorio/",
+  "hq": {
+   "city": "Matosinhos",
+   "country": "PT"
+  },
+  "offices": [
+   {
+    "city": "Matosinhos",
+    "country": "PT",
+    "lat": 41.18,
+    "lng": -8.69
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "pt"
+  ],
+  "summary": "Consultancy for spatial planning, urbanism and urban rehabilitation.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://hland.pt/planeamento-estrategico-e-ordenamento-do-territorio/",
+  "found_in": [
+   "pt-base-contracts-2026"
+  ],
+  "staff": null,
+  "country": "PT"
+ },
+ {
+  "name": "OPT - Optimização e Planeamento de Transportes",
+  "website": "https://www.opt.pt/",
+  "careers_url": null,
+  "evidence_url": "https://www.opt.pt/en/projects/",
+  "hq": {
+   "city": "Porto",
+   "country": "PT"
+  },
+  "offices": [
+   {
+    "city": "Porto",
+    "country": "PT",
+    "lat": 41.15,
+    "lng": -8.61
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "pt"
+  ],
+  "summary": "Transport planning and optimisation consultancy.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "evidence": "https://www.opt.pt/en/projects/",
+  "found_in": [
+   "pt-base-contracts-2026"
+  ],
+  "staff": null,
+  "country": "PT"
+ },
+ {
+  "name": "Engimind",
+  "website": "https://www.engimind.pt/",
+  "careers_url": null,
+  "evidence_url": "https://www.engimind.pt/pt/servicos/planos-de-mobilidade",
+  "hq": {
+   "city": null,
+   "country": "PT"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "pt"
+  ],
+  "summary": "Mobility and transport consultancy preparing mobility plans such as sustainable urban mobility plans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "evidence": "https://www.engimind.pt/pt/servicos/planos-de-mobilidade",
+  "found_in": [
+   "pt-base-contracts-2026",
+   "pt-ted-awards"
+  ],
+  "staff": null,
+  "country": "PT"
+ },
+ {
+  "name": "Core Concept",
+  "website": "https://www.coreconcept.pt/",
+  "careers_url": null,
+  "evidence_url": "https://www.coreconcept.pt/en/services/",
+  "hq": {
+   "city": "Maia",
+   "country": "PT"
+  },
+  "offices": [
+   {
+    "city": "Maia",
+    "country": "PT",
+    "lat": 41.24,
+    "lng": -8.62
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "pt"
+  ],
+  "summary": "Architecture, engineering and landscape office with an urban planning team.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.coreconcept.pt/en/services/",
+  "found_in": [
+   "pt-base-contracts-2026",
+   "pt-ted-awards"
+  ],
+  "staff": null,
+  "country": "PT"
+ },
+ {
+  "name": "GeoXXI",
+  "website": "https://geoxxi.pt/",
+  "careers_url": "https://geoxxi.pt/recrutamento/",
+  "evidence_url": "https://geoxxi.pt/planeamento-estrategico-e-do-territorio/",
+  "hq": {
+   "city": "Leiria",
+   "country": "PT"
+  },
+  "offices": [
+   {
+    "city": "Leiria",
+    "country": "PT",
+    "lat": 39.74,
+    "lng": -8.81
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "pt"
+  ],
+  "summary": "Territorial development consultancy preparing municipal plans, detail plans and urban rehabilitation areas.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://geoxxi.pt/planeamento-estrategico-e-do-territorio/",
+  "found_in": [
+   "pt-base-contracts-2026",
+   "pt-ted-awards"
+  ],
+  "staff": null,
+  "country": "PT"
+ },
+ {
+  "name": "Profico",
+  "website": "https://www.profico.pt/",
+  "careers_url": null,
+  "evidence_url": "https://www.profico.pt/empresa.php",
+  "hq": {
+   "city": "Lisbon",
+   "country": "PT"
+  },
+  "offices": [
+   {
+    "city": "Lisbon",
+    "country": "PT",
+    "lat": 38.72,
+    "lng": -9.14
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "pt"
+  ],
+  "summary": "Engineering consultancy whose services include urbanism and spatial planning.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.profico.pt/empresa.php",
+  "found_in": [
+   "pt-ted-awards",
+   "pt-base-contracts-2026"
+  ],
+  "staff": null,
+  "country": "PT"
+ },
+ {
+  "name": "Prospectiva",
+  "website": "https://prospectiva.pt/",
+  "careers_url": null,
+  "evidence_url": "https://prospectiva.pt/",
+  "hq": {
+   "city": "Lisbon",
+   "country": "PT"
+  },
+  "offices": [
+   {
+    "city": "Lisbon",
+    "country": "PT",
+    "lat": 38.72,
+    "lng": -9.14
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "pt"
+  ],
+  "summary": "Engineering and environment consultancy with spatial planning, masterplan and mobility work.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://prospectiva.pt/",
+  "found_in": [
+   "pt-ted-awards"
+  ],
+  "staff": null,
+  "country": "PT"
+ },
+ {
+  "name": "NaturalGIS",
+  "website": "https://www.naturalgis.pt/",
+  "careers_url": null,
+  "evidence_url": "https://www.naturalgis.pt/",
+  "hq": {
+   "city": "Évora",
+   "country": "PT"
+  },
+  "offices": [
+   {
+    "city": "Évora",
+    "country": "PT",
+    "lat": 38.57,
+    "lng": -7.91
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "pt"
+  ],
+  "summary": "GIS consultancy supporting spatial planning and mobility analysis.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "spatial_analysis",
+  "evidence": "https://www.naturalgis.pt/",
+  "found_in": [
+   "pt-base-contracts-2026"
+  ],
+  "staff": null,
+  "country": "PT"
+ },
+ {
+  "name": "RT Geo",
+  "website": "https://www.rtgeo.pt/",
+  "careers_url": null,
+  "evidence_url": "https://www.rtgeo.pt/o-que-fazemos/",
+  "hq": {
+   "city": null,
+   "country": "PT"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "pt"
+  ],
+  "summary": "Spatial planning and urbanism consultancy working on municipal plans and urban rehabilitation.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.rtgeo.pt/o-que-fazemos/",
+  "found_in": [
+   "pt-base-contracts-2026"
+  ],
+  "staff": null,
+  "country": "PT"
+ },
+ {
+  "name": "Trenmo Engenharia",
+  "website": "https://www.trenmo.com/",
+  "careers_url": null,
+  "evidence_url": "https://www.trenmo.com/estrategias-de-mobilidade/",
+  "hq": {
+   "city": null,
+   "country": "PT"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "mobility",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "pt"
+  ],
+  "summary": "Transport engineering firm preparing mobility strategies and urban rehabilitation studies.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "evidence": "https://www.trenmo.com/estrategias-de-mobilidade/",
+  "found_in": [
+   "pt-base-contracts-2026"
+  ],
+  "staff": null,
+  "country": "PT"
+ },
+ {
+  "name": "Agenda Urbana",
+  "website": "https://agendaurbana.pt/",
+  "careers_url": null,
+  "evidence_url": "https://agendaurbana.pt/",
+  "hq": {
+   "city": null,
+   "country": "PT"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "housing_neighbourhoods",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "pt"
+  ],
+  "summary": "Urban studies consultancy preparing municipal housing charters, plans and urban rehabilitation strategies.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://agendaurbana.pt/",
+  "found_in": [
+   "pt-base-contracts-2026"
+  ],
+  "staff": null,
+  "country": "PT"
+ },
+ {
+  "name": "Geocódice",
+  "website": "https://geocodice.com/",
+  "careers_url": null,
+  "evidence_url": "https://geocodice.com/",
+  "hq": {
+   "city": "Évora",
+   "country": "PT"
+  },
+  "offices": [
+   {
+    "city": "Évora",
+    "country": "PT",
+    "lat": 38.57,
+    "lng": -7.91
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "planning_policy",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "pt"
+  ],
+  "summary": "Studio working from territorial planning to detailed design of outdoor spaces.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://geocodice.com/",
+  "found_in": [
+   "pt-base-contracts-2026"
+  ],
+  "staff": null,
+  "country": "PT"
+ },
+ {
+  "name": "Topodomiki",
+  "website": "https://www.topodomiki.gr/",
+  "careers_url": null,
+  "evidence_url": "https://www.topodomiki.gr/el/poleodomikes-meletes-praxeis-efarmogis",
+  "hq": {
+   "city": null,
+   "country": "GR"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "el"
+  ],
+  "summary": "Study firm preparing urban and spatial plans and urban implementation acts.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.topodomiki.gr/el/poleodomikes-meletes-praxeis-efarmogis",
+  "found_in": [
+   "gr-ted-awards",
+   "gr-kimdis-planning-contracts"
+  ],
+  "staff": null,
+  "country": "GR"
+ },
+ {
+  "name": "Schediasmos",
+  "website": "https://schediasmos.gr/",
+  "careers_url": null,
+  "evidence_url": "https://schediasmos.gr/ipiresies",
+  "hq": {
+   "city": "Thessaloniki",
+   "country": "GR"
+  },
+  "offices": [
+   {
+    "city": "Thessaloniki",
+    "country": "GR",
+    "lat": 40.64,
+    "lng": 22.94
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "el"
+  ],
+  "summary": "Consultancy preparing spatial and urban plans (local and special urban plans).",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://schediasmos.gr/ipiresies",
+  "found_in": [
+   "gr-ted-awards",
+   "gr-kimdis-planning-contracts"
+  ],
+  "staff": null,
+  "country": "GR"
+ },
+ {
+  "name": "ENVECO",
+  "website": "https://www.enveco.gr/",
+  "careers_url": null,
+  "evidence_url": "https://www.enveco.gr/service/urban-planning/",
+  "hq": {
+   "city": "Marousi",
+   "country": "GR"
+  },
+  "offices": [
+   {
+    "city": "Marousi",
+    "country": "GR",
+    "lat": 38.05,
+    "lng": 23.81
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "el"
+  ],
+  "summary": "Environmental consultancy with an urban planning service line.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.enveco.gr/service/urban-planning/",
+  "found_in": [
+   "gr-ted-awards",
+   "gr-kimdis-planning-contracts"
+  ],
+  "staff": 48,
+  "country": "GR"
+ },
+ {
+  "name": "RE.DE-PLAN",
+  "website": "https://redeplan.gr/",
+  "careers_url": null,
+  "evidence_url": "https://redeplan.gr/technikes-kai-eidikes-meletes/",
+  "hq": {
+   "city": "Athens",
+   "country": "GR"
+  },
+  "offices": [
+   {
+    "city": "Athens",
+    "country": "GR",
+    "lat": 37.98,
+    "lng": 23.73
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "el"
+  ],
+  "summary": "Technical consultancy preparing urban and spatial planning studies.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://redeplan.gr/technikes-kai-eidikes-meletes/",
+  "found_in": [
+   "gr-kimdis-planning-contracts"
+  ],
+  "staff": null,
+  "country": "GR"
+ },
+ {
+  "name": "Lever",
+  "website": "https://www.lever.gr/",
+  "careers_url": null,
+  "evidence_url": "https://www.lever.gr/ypiresies-dimosiou-tomea/",
+  "hq": {
+   "city": null,
+   "country": "GR"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "mobility",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "el"
+  ],
+  "summary": "Development consultancy preparing sustainable mobility strategies and masterplans for municipalities.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "evidence": "https://www.lever.gr/ypiresies-dimosiou-tomea/",
+  "found_in": [
+   "gr-kimdis-planning-contracts"
+  ],
+  "staff": null,
+  "country": "GR"
+ },
+ {
+  "name": "Encodia",
+  "website": "https://www.encodia.gr/",
+  "careers_url": null,
+  "evidence_url": "https://www.encodia.gr/projects/urban-planning/",
+  "hq": {
+   "city": "Athens",
+   "country": "GR"
+  },
+  "offices": [
+   {
+    "city": "Athens",
+    "country": "GR",
+    "lat": 37.98,
+    "lng": 23.73
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "el"
+  ],
+  "summary": "Engineering firm with urban, spatial and regulatory planning studies.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.encodia.gr/projects/urban-planning/",
+  "found_in": [
+   "gr-ted-awards",
+   "gr-kimdis-planning-contracts"
+  ],
+  "staff": null,
+  "country": "GR"
+ },
+ {
+  "name": "ASPA-KST",
+  "website": "https://www.aspa-kst.com/",
+  "careers_url": null,
+  "evidence_url": "https://www.aspa-kst.com/about-us/",
+  "hq": {
+   "city": "Athens",
+   "country": "GR"
+  },
+  "offices": [
+   {
+    "city": "Athens",
+    "country": "GR",
+    "lat": 37.98,
+    "lng": 23.73
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "el"
+  ],
+  "summary": "Athens architecture, urban design and planning office founded in 1990.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "evidence": "https://www.aspa-kst.com/about-us/",
+  "found_in": [
+   "gr-ted-awards",
+   "gr-kimdis-planning-contracts"
+  ],
+  "staff": null,
+  "country": "GR"
+ },
+ {
+  "name": "Orio Consulting Engineers",
+  "website": "https://orio.gr/",
+  "careers_url": null,
+  "evidence_url": "https://orio.gr/",
+  "hq": {
+   "city": "Athens",
+   "country": "GR"
+  },
+  "offices": [
+   {
+    "city": "Athens",
+    "country": "GR",
+    "lat": 37.98,
+    "lng": 23.73
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "mobility",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "el"
+  ],
+  "summary": "Study firm focused on transport, hydraulic and spatial planning works, including urban regeneration studies.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "evidence": "https://orio.gr/",
+  "found_in": [
+   "gr-ted-awards",
+   "gr-kimdis-planning-contracts"
+  ],
+  "staff": null,
+  "country": "GR"
+ },
+ {
+  "name": "LDK Consultants",
+  "website": "https://ldk.gr/",
+  "careers_url": null,
+  "evidence_url": "https://ldk.gr/sectors/environment.html",
+  "hq": {
+   "city": "Athens",
+   "country": "GR"
+  },
+  "offices": [
+   {
+    "city": "Athens",
+    "country": "GR",
+    "lat": 37.98,
+    "lng": 23.73
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "masterplanning",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "el"
+  ],
+  "summary": "Engineering and consulting firm with master planning work such as the Hellinikon metropolitan pole.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://ldk.gr/sectors/environment.html",
+  "found_in": [],
+  "staff": null,
+  "country": "GR"
+ },
+ {
+  "name": "Enviroplan",
+  "website": "https://www.enviroplan.gr/",
+  "careers_url": null,
+  "evidence_url": "https://www.enviroplan.gr/sectors.php",
+  "hq": {
+   "city": "Athens",
+   "country": "GR"
+  },
+  "offices": [
+   {
+    "city": "Athens",
+    "country": "GR",
+    "lat": 37.98,
+    "lng": 23.73
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "el"
+  ],
+  "summary": "Consultants and engineers with an urban planning sub-sector.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.enviroplan.gr/sectors.php",
+  "found_in": [],
+  "staff": null,
+  "country": "GR"
+ },
+ {
+  "name": "Theorema",
+  "website": "https://theorema.gr/",
+  "careers_url": null,
+  "evidence_url": "https://theorema.gr/",
+  "hq": {
+   "city": "Athens",
+   "country": "GR"
+  },
+  "offices": [
+   {
+    "city": "Athens",
+    "country": "GR",
+    "lat": 37.98,
+    "lng": 23.73
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "el"
+  ],
+  "summary": "Development consultancy offering spatial planning, urban planning and GIS.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://theorema.gr/",
+  "found_in": [
+   "gr-ted-awards",
+   "gr-kimdis-planning-contracts"
+  ],
+  "staff": null,
+  "country": "GR"
+ },
+ {
+  "name": "Efpalinos Meletitiki",
+  "website": "https://www.efpalinos.com/",
+  "careers_url": null,
+  "evidence_url": "https://www.efpalinos.com/",
+  "hq": {
+   "city": "Paphos",
+   "country": "CY"
+  },
+  "offices": [
+   {
+    "city": "Paphos",
+    "country": "CY",
+    "lat": 34.77,
+    "lng": 32.42
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "urban_design",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "el",
+   "en"
+  ],
+  "summary": "Consulting engineers whose work includes urban design, town planning and transport master plans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "evidence": "https://www.efpalinos.com/",
+  "found_in": [],
+  "staff": null,
+  "country": "CY"
+ }
+]

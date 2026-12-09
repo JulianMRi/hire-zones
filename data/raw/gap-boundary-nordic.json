@@ -1,0 +1,186 @@
+[
+ {
+  "kind": "firm",
+  "name": "LE34",
+  "employer": null,
+  "url": "https://www.le34.dk/da/ydelser/",
+  "country": "DK",
+  "why": "Land-surveying firm (cadastre) that also prepares local plans and urban development work; surveying is out of scope, planning unit is in."
+ },
+ {
+  "kind": "firm",
+  "name": "LIFA Landinspektører",
+  "employer": null,
+  "url": "https://lifa.dk/fagomrader/ejendomsdannelse/",
+  "country": "DK",
+  "why": "Surveying firm that drafts local plans as part of property formation."
+ },
+ {
+  "kind": "firm",
+  "name": "Landbjørn Landinspektører",
+  "employer": null,
+  "url": "https://landbjorn.dk",
+  "country": "DK",
+  "why": "Surveyor offering local-plan and rural-zone permit work."
+ },
+ {
+  "kind": "firm",
+  "name": "Norsyn",
+  "employer": null,
+  "url": "https://norsyn.dk/ydelser/",
+  "country": "DK",
+  "why": "District-heating engineers that list town planning and master plans among services."
+ },
+ {
+  "kind": "firm",
+  "name": "Tækker Group",
+  "employer": null,
+  "url": "https://www.taekker.dk/",
+  "country": "DK",
+  "why": "Private developer running a large urban development project; developer, not a consultancy."
+ },
+ {
+  "kind": "firm",
+  "name": "ZESO Architects",
+  "employer": null,
+  "url": "https://zeso.dk/page/expertise",
+  "country": "DK",
+  "why": "Airport masterplanning only; not cities or towns."
+ },
+ {
+  "kind": "firm",
+  "name": "Drees & Sommer Nordic",
+  "employer": null,
+  "url": "https://www.dreso.com/",
+  "country": "DK",
+  "why": "Listed under FRI byplanlægning but site shows project management, no planning evidence found."
+ },
+ {
+  "kind": "firm",
+  "name": "Systra Danmark",
+  "employer": null,
+  "url": "http://www.systra.com/denmark",
+  "country": "DK",
+  "why": "Transport planning consultancy (FRI byplan, trafik, GIS); French HQ, site blocked (403), not added."
+ },
+ {
+  "kind": "firm",
+  "name": "Artelia Danmark",
+  "employer": null,
+  "url": "https://arteliagroup.dk/",
+  "country": "DK",
+  "why": "FRI lists byplan, trafik, miljøplan and GIS; French HQ group; Danish homepage showed no planning text."
+ },
+ {
+  "kind": "firm",
+  "name": "Jacobs Danmark",
+  "employer": null,
+  "url": "https://www.jacobs.com/",
+  "country": "DK",
+  "why": "FRI byplan/trafik member; US HQ global firm, not in Hire Zones at all."
+ },
+ {
+  "kind": "firm",
+  "name": "Buro Happold ApS",
+  "employer": null,
+  "url": "https://www.burohappold.com/",
+  "country": "DK",
+  "why": "FRI byplan member; UK HQ global firm, not in Hire Zones at all."
+ },
+ {
+  "kind": "firm",
+  "name": "INUPLAN A/S",
+  "employer": null,
+  "url": "http://www.inuplan.gl",
+  "country": "GL",
+  "why": "FRI byplan member based in Greenland; outside the five-country territory."
+ },
+ {
+  "kind": "firm",
+  "name": "Field Geospatial",
+  "employer": null,
+  "url": "https://fieldgeo.com/area/public-and-urban",
+  "country": "NO",
+  "why": "Mapping and survey firm (13 TED awards) with a public and urban sector; mostly surveying, GIS for planning is a minor part."
+ },
+ {
+  "kind": "firm",
+  "name": "Opak",
+  "employer": null,
+  "url": "https://www.opak.no/",
+  "country": "NO",
+  "why": "Project-management firm that also prepared a zoning plan for a cycle path."
+ },
+ {
+  "kind": "firm",
+  "name": "Terraplan",
+  "employer": null,
+  "url": "https://terraplan.no",
+  "country": "NO",
+  "why": "Geotechnical consultancy mentioning area plans; geotech is out of scope."
+ },
+ {
+  "kind": "firm",
+  "name": "Agaia",
+  "employer": null,
+  "url": "https://www.agaia.no/om-oss/",
+  "country": "NO",
+  "why": "Landscape contractor (planning to maintenance); construction, not planning."
+ },
+ {
+  "kind": "firm",
+  "name": "Hifab",
+  "employer": null,
+  "url": "https://www.hifab.se/",
+  "country": "SE",
+  "why": "Project management consultancy (400 staff); no planning service page found."
+ },
+ {
+  "kind": "firm",
+  "name": "Ecogain",
+  "employer": null,
+  "url": "https://ecogain.se",
+  "country": "SE",
+  "why": "Biodiversity consultancy with 7 TED planning-CPV awards; site shows ecology, not spatial planning."
+ },
+ {
+  "kind": "firm",
+  "name": "Mitta",
+  "employer": null,
+  "url": "https://mitta.se/tjanster/",
+  "country": "SE",
+  "why": "Geoscience and surveying firm; infrastructure planning in the surveying sense."
+ },
+ {
+  "kind": "firm",
+  "name": "Trafikia",
+  "employer": null,
+  "url": "https://trafikia.se",
+  "country": "SE",
+  "why": "Traffic information and analysis firm; no planning text found on homepage."
+ },
+ {
+  "kind": "firm",
+  "name": "Ympäristönsuunnittelu Oy Pirkanmaa",
+  "employer": null,
+  "url": "https://teknologiateollisuus.fi/skol/tietoa-meista/jasenet/",
+  "country": "FI",
+  "why": "SKOL member and TED winner; own website not found, so not verified."
+ },
+ {
+  "kind": "firm",
+  "name": "Nosto Consulting",
+  "employer": null,
+  "url": "https://www.nostoconsulting.fi/",
+  "country": "FI",
+  "why": "Development consultancy with 3 TED planning awards; site blocked (403)."
+ },
+ {
+  "kind": "firm",
+  "name": "Maveplan",
+  "employer": null,
+  "url": "https://maveplan.fi",
+  "country": "FI",
+  "why": "SKOL member; site shows water and surveying, no zoning evidence."
+ }
+]

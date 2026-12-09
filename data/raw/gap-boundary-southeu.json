@@ -1,0 +1,258 @@
+[
+ {
+  "kind": "firm",
+  "name": "Ikertalde Grupo Consultor",
+  "employer": null,
+  "url": "https://ikertalde.com/",
+  "country": "ES",
+  "why": "Economic consultancy and statistics firm; urban regeneration and housing is one of many service areas."
+ },
+ {
+  "kind": "firm",
+  "name": "Sener",
+  "employer": null,
+  "url": "https://www.group.sener",
+  "country": "ES",
+  "why": "Large engineering group; mobility work found is rail and multimodal engineering, not network or urban planning."
+ },
+ {
+  "kind": "firm",
+  "name": "GPYO",
+  "employer": null,
+  "url": "https://gpyo.es/servicios/transporte-y-movilidad/",
+  "country": "ES",
+  "why": "Civil engineering consultancy; sustainable mobility appears inside road-safety projects."
+ },
+ {
+  "kind": "firm",
+  "name": "Viarium",
+  "employer": null,
+  "url": "https://viariumgroup.com/en/ingenieria/estudios-planificacion-infraestructuras/",
+  "country": "ES",
+  "why": "Infrastructure master planning and feasibility studies; unclear whether urban or only infrastructure."
+ },
+ {
+  "kind": "firm",
+  "name": "Proyeco",
+  "employer": null,
+  "url": "https://proyeco.es/",
+  "country": "ES",
+  "why": "Engineering services company with some urban mobility news items; no planning service line seen."
+ },
+ {
+  "kind": "firm",
+  "name": "Mott MacDonald",
+  "employer": null,
+  "url": "https://www.mottmac.com/en/markets-and-services/engineering/urban-planning-and-design/",
+  "country": "GB",
+  "why": "Has an urban planning and design service and won Spanish awards, but HQ is in the UK and the firm is not in Hire Zones at all; leave to the UK agent."
+ },
+ {
+  "kind": "firm",
+  "name": "Ingerop",
+  "employer": null,
+  "url": "https://www.ingerop.fr/notre-offre/nos-domaines-dactivites/batiment/",
+  "country": "FR",
+  "why": "French engineering group with urbanism expertise and a Spanish branch; HQ outside this territory."
+ },
+ {
+  "kind": "firm",
+  "name": "Aretian Urban Analytics and Design",
+  "employer": null,
+  "url": "https://www.aretian.com/our-work",
+  "country": "US",
+  "why": "Urban analytics and design firm that wins Catalan contracts, but the site names Cambridge, Massachusetts; no Spanish office confirmed."
+ },
+ {
+  "kind": "firm",
+  "name": "SCOB Arquitectura i Paisatge",
+  "employer": null,
+  "url": "https://scob.es/somos-scob/",
+  "country": "ES",
+  "why": "Landscape and architecture studio; urbanism appears only in the founders profile."
+ },
+ {
+  "kind": "firm",
+  "name": "Estudi Martí Franch (EMF)",
+  "employer": null,
+  "url": "https://www.emf.cat/ca/equip.html",
+  "country": "ES",
+  "why": "Landscape architecture office; urbanism only in team CVs; public-space focus not confirmed on a services page."
+ },
+ {
+  "kind": "firm",
+  "name": "Aimsun",
+  "employer": null,
+  "url": "https://www.aimsun.com/about-aimsun/",
+  "country": "ES",
+  "why": "Transport modelling software and services for transport planning; mainly a software vendor."
+ },
+ {
+  "kind": "firm",
+  "name": "Geograma",
+  "employer": null,
+  "url": "https://www.geograma.com",
+  "country": "ES",
+  "why": "GIS data and services firm (traffic floating car data, cadastre); clients not mainly planning."
+ },
+ {
+  "kind": "firm",
+  "name": "Saitec",
+  "employer": null,
+  "url": "https://www.saitec.es/es/saitec_sobre_nosotros.html",
+  "country": "ES",
+  "why": "Engineering firm listing urbanism among many sectors; awards found are roads and rail."
+ },
+ {
+  "kind": "firm",
+  "name": "ALG Transportation",
+  "employer": null,
+  "url": "https://www.alg-global.com",
+  "country": "ES",
+  "why": "Strategy consultancy for transport; master plans found are national road and infrastructure plans."
+ },
+ {
+  "kind": "firm",
+  "name": "Parma Ingeniería",
+  "employer": null,
+  "url": "https://parmaingenieria.com/nosotros/",
+  "country": "ES",
+  "why": "Infrastructure engineering firm focused on mobility infrastructure design and maintenance."
+ },
+ {
+  "kind": "firm",
+  "name": "Lavola (Anthesis Catalunya)",
+  "employer": null,
+  "url": "https://www.anthesisgroup.com/ca/",
+  "country": "ES",
+  "why": "Sustainability consultancy now part of Anthesis; no urban planning page found."
+ },
+ {
+  "kind": "firm",
+  "name": "F&M Ingegneria",
+  "employer": null,
+  "url": "https://fm-ingegneria.com/progetti/",
+  "country": "IT",
+  "why": "Engineering firm; masterplan is one project category among buildings and infrastructure."
+ },
+ {
+  "kind": "firm",
+  "name": "Rina Consulting",
+  "employer": null,
+  "url": "https://www.rina.org/en/sectors/construction-development",
+  "country": "IT",
+  "why": "Large engineering and certification group; master plan mention concerns sanitation infrastructure."
+ },
+ {
+  "kind": "firm",
+  "name": "Pro Iter",
+  "employer": null,
+  "url": "https://www.proiter.it",
+  "country": "IT",
+  "why": "Infrastructure engineering group; urban development appears only as a project counter."
+ },
+ {
+  "kind": "firm",
+  "name": "Trend Project",
+  "employer": null,
+  "url": "https://www.trendproject.it/servizi/",
+  "country": "IT",
+  "why": "Planning here means planning of civil and environmental works, not land-use planning."
+ },
+ {
+  "kind": "firm",
+  "name": "Geocart",
+  "employer": null,
+  "url": "https://www.geocartspa.it/english/index.php/services/earth-observation/satellite-data.html",
+  "country": "IT",
+  "why": "Aerial survey and earth observation firm; land-use mapping only."
+ },
+ {
+  "kind": "firm",
+  "name": "Finepro",
+  "employer": null,
+  "url": "https://finepro.it/portfolio-category/rigenerazione-urbana/",
+  "country": "IT",
+  "why": "Engineering firm with an urban regeneration project category made of public works (sports grounds)."
+ },
+ {
+  "kind": "firm",
+  "name": "FS Engineering",
+  "employer": null,
+  "url": "https://www.gruppofsengineering.it/it/chi-siamo.html",
+  "country": "IT",
+  "why": "Rail engineering company of the FS group; sustainable mobility is rail infrastructure."
+ },
+ {
+  "kind": "firm",
+  "name": "Progettisti Associati Tecnarc",
+  "employer": null,
+  "url": "https://progettisti-associati.it/profilo/",
+  "country": "IT",
+  "why": "Architecture and engineering firm; urban planning mentioned once in a partner profile."
+ },
+ {
+  "kind": "firm",
+  "name": "Sigea STP",
+  "employer": null,
+  "url": "https://www.sigeastp.com/servizi/ingegneria-inerente-il-settore-urbanistica-e-pa",
+  "country": "IT",
+  "why": "Engineering services to municipal urbanism and property departments; unclear whether it prepares plans."
+ },
+ {
+  "kind": "firm",
+  "name": "CRESME",
+  "employer": null,
+  "url": "https://www.cresme.it/chi-siamo",
+  "country": "IT",
+  "why": "Construction market research centre with some territorial and urban studies."
+ },
+ {
+  "kind": "firm",
+  "name": "TPF Consultores (Portugal)",
+  "employer": null,
+  "url": "https://tpf.pt/home.php",
+  "country": "PT",
+  "why": "Engineering design and supervision firm; planning here means project planning."
+ },
+ {
+  "kind": "firm",
+  "name": "Afaplan",
+  "employer": null,
+  "url": "https://afaplan.com/about",
+  "country": "PT",
+  "why": "Project management company; planeamento means project planning."
+ },
+ {
+  "kind": "firm",
+  "name": "Pengest",
+  "employer": null,
+  "url": "http://www.pengest.pt/A-Pengest/empresas-participadas.html",
+  "country": "PT",
+  "why": "Engineering and management firm; no spatial planning service seen."
+ },
+ {
+  "kind": "firm",
+  "name": "IP Engenharia",
+  "employer": null,
+  "url": "https://www.ipengenharia.pt",
+  "country": "PT",
+  "why": "Engineering subsidiary of the national infrastructure company; mobility work is road and rail."
+ },
+ {
+  "kind": "firm",
+  "name": "Hydroment",
+  "employer": null,
+  "url": "https://www.hydroment.gr/services/yphresies-proetoimasias-anaptyksis-ergon/",
+  "country": "GR",
+  "why": "Engineering consultancy; master planning is listed for project development, sectors water, transport, energy."
+ },
+ {
+  "kind": "firm",
+  "name": "Cadastre and cartography winners (e.g. Tracasa, Cartografia e Medicions, Asirec)",
+  "employer": null,
+  "url": null,
+  "country": "ES",
+  "why": "Many Spanish and Greek TED winners under CPV 71354 are cadastre and mapping firms; GIS for land registry, not planning."
+ }
+]

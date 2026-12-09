@@ -1,0 +1,51 @@
+[
+ {
+  "employer": "City of Troy",
+  "firm_name": null,
+  "employer_website": "https://www.troyny.gov/",
+  "employer_type": "public",
+  "title": "Commissioner of Planning and Community Development",
+  "city": "Troy",
+  "country": "US",
+  "url": "https://www.troyny.gov/Jobs.aspx?UniqueId=99&From=All&CommunityJobs=False&JobID=Commissioner-of-Planning-and-Community-D-230",
+  "source": "City of Troy jobs page",
+  "posted": null,
+  "field": "planning",
+  "channel": "employer careers page",
+  "why_missed": "firm_not_listed",
+  "old_definition": true
+ },
+ {
+  "employer": "Alamo Area Metropolitan Planning Organization",
+  "firm_name": null,
+  "employer_website": "https://www.alamoareampo.org/",
+  "employer_type": "public",
+  "title": "Air Quality (AQ) Conformity Analyst",
+  "city": "San Antonio",
+  "country": "US",
+  "url": "https://www.alamoareampo.org/joinourteam/jobs/postings/AQ-conformity-analyst/Air_Quality_Conformity_Analyst_October2026_final.pdf",
+  "source": "AAMPO careers page",
+  "posted": null,
+  "field": "mobility",
+  "channel": "employer careers page",
+  "why_missed": "firm_not_listed",
+  "old_definition": false
+ },
+ {
+  "employer": "Northwest Arkansas Regional Planning Commission",
+  "firm_name": null,
+  "employer_website": "https://www.nwarpc.org/",
+  "employer_type": "public",
+  "title": "Regional Planning Internship (Planning Intern)",
+  "city": "Springdale",
+  "country": "US",
+  "url": "https://www.nwarpc.org/wp-content/uploads/2026/11/Regional-Planning-Intern-Job-Description.pdf",
+  "source": "NWARPC website",
+  "posted": null,
+  "valid_through": "2026-12-11",
+  "field": "planning",
+  "channel": "employer careers page",
+  "why_missed": "firm_not_listed",
+  "old_definition": true
+ }
+]

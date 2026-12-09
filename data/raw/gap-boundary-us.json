@@ -1,0 +1,162 @@
+[
+ {
+  "kind": "firm",
+  "name": "Woolpert",
+  "employer": null,
+  "url": "https://woolpert.com/solutions/planning-and-consulting/",
+  "country": "US",
+  "why": "Architecture/engineering/geospatial firm; planning and consulting mainly aviation and facilities, geospatial mostly utilities and federal mapping."
+ },
+ {
+  "kind": "firm",
+  "name": "Stanley Consultants",
+  "employer": null,
+  "url": "https://stanleyconsultants.com/business-insights/master-planning",
+  "country": "US",
+  "why": "Master planning is facility/industrial and campus planning, not city planning."
+ },
+ {
+  "kind": "firm",
+  "name": "Foth",
+  "employer": null,
+  "url": "https://www.foth.com/services/consulting-planning/",
+  "country": "US",
+  "why": "Strategic planning for facilities and operations, not land-use planning."
+ },
+ {
+  "kind": "firm",
+  "name": "McKim & Creed",
+  "employer": null,
+  "url": "https://www.mckimcreed.com/services/engineering-services/master-planning/",
+  "country": "US",
+  "why": "Master planning covers campuses, communities and utility systems; community share unclear."
+ },
+ {
+  "kind": "firm",
+  "name": "DLR Group",
+  "employer": null,
+  "url": "https://www.dlrgroup.com/services/planning/",
+  "country": "US",
+  "why": "Architecture firm; planning service is mainly building and campus planning."
+ },
+ {
+  "kind": "firm",
+  "name": "Mead & Hunt",
+  "employer": null,
+  "url": "https://meadhunt.com/services/planning/",
+  "country": "US",
+  "why": "Planning practice is largely airport and transportation facility planning."
+ },
+ {
+  "kind": "firm",
+  "name": "KLJ Engineering",
+  "employer": null,
+  "url": "https://kljeng.com",
+  "country": "US",
+  "why": "Engineering and planning firm; planning examples seen are airport and bridge planning."
+ },
+ {
+  "kind": "firm",
+  "name": "Larson Design Group",
+  "employer": null,
+  "url": "https://www.larsondesigngroup.com/services/planning/",
+  "country": "US",
+  "why": "Planning is facility programming and federal master planning."
+ },
+ {
+  "kind": "firm",
+  "name": "Keyser Marston Associates",
+  "employer": null,
+  "url": "https://www.keysermarston.com/",
+  "country": "US",
+  "why": "Real-estate advisory to public agencies (P3, affordable housing policy, land use economics); between housing policy and brokerage advice."
+ },
+ {
+  "kind": "firm",
+  "name": "Chronicle Heritage",
+  "employer": null,
+  "url": "https://www.chronicleheritage.com/",
+  "country": "US",
+  "why": "Cultural resource management (archaeology, architectural history) for project permitting, not conservation planning."
+ },
+ {
+  "kind": "firm",
+  "name": "Meridian Consultants",
+  "employer": null,
+  "url": "https://www.meridianconsultantsllc.com/",
+  "country": "US",
+  "why": "CEQA environmental planning consultancy; environmental review rather than spatial planning."
+ },
+ {
+  "kind": "firm",
+  "name": "Aspen Environmental Group",
+  "employer": null,
+  "url": "https://www.aspeneg.com/",
+  "country": "US",
+  "why": "Environmental review and permitting firm."
+ },
+ {
+  "kind": "firm",
+  "name": "FirstCarbon Solutions",
+  "employer": null,
+  "url": "https://www.firstcarbonsolutions.com/",
+  "country": "US",
+  "why": "Environmental compliance and sustainability consulting; CEQA work."
+ },
+ {
+  "kind": "firm",
+  "name": "LSA",
+  "employer": null,
+  "url": "https://lsa.net",
+  "country": "US",
+  "why": "CEQA/NEPA, air, noise, cultural and GIS services; environmental review rather than planning."
+ },
+ {
+  "kind": "firm",
+  "name": "Tetra Tech",
+  "employer": null,
+  "url": "https://www.tetratech.com/solutions/transportation/",
+  "country": "US",
+  "why": "Very large engineering/science firm; no urban planning service page found on the site."
+ },
+ {
+  "kind": "firm",
+  "name": "GHD",
+  "employer": null,
+  "url": "https://www.ghd.com/en/expertise",
+  "country": "US",
+  "why": "Global engineering firm; no US urban planning page found."
+ },
+ {
+  "kind": "firm",
+  "name": "Burgess & Niple",
+  "employer": null,
+  "url": "https://www.burgessniple.com/",
+  "country": "US",
+  "why": "Engineering firm; only an insight article on bike/ped networks and land use seen."
+ },
+ {
+  "kind": "firm",
+  "name": "Teague Nall and Perkins",
+  "employer": null,
+  "url": "https://www.tnpinc.com/",
+  "country": "US",
+  "why": "Civil engineering firm stating planning services; no planning page seen."
+ },
+ {
+  "kind": "firm",
+  "name": "General Code",
+  "employer": null,
+  "url": "https://www.planning.org/consultants/directory/general-code/",
+  "country": "US",
+  "why": "Zoning and municipal code codification publisher listed in APA directory."
+ },
+ {
+  "kind": "firm",
+  "name": "ETC Institute",
+  "employer": null,
+  "url": "https://www.planning.org/consultants/directory/etc-institute/",
+  "country": "US",
+  "why": "Community survey research firm listed in APA directory."
+ }
+]

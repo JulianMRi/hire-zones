@@ -1,0 +1,2857 @@
+[
+ {
+  "name": "UrbanFootprint",
+  "website": "https://urbanfootprint.com",
+  "careers_url": "https://urbanfootprint.com/careers/",
+  "evidence_url": "https://urbanfootprint.com/",
+  "evidence": "https://urbanfootprint.com/",
+  "hq": {
+   "city": null,
+   "country": "US"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "strategy_research",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "Decision-intelligence platform with land-use, building, transport and community data for urban, climate and resilience planning.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "spatial_analysis",
+  "found_in": [
+   "spatial-seed"
+  ],
+  "staff": null,
+  "kind": "urban_tech_or_spatial_firm",
+  "note": "Country from site/domain; HQ city not checked. Evidence = page fetched 2026-12-09 whose title/description/text names urban/planning use."
+ },
+ {
+  "name": "Replica",
+  "website": "https://www.replicahq.com",
+  "careers_url": null,
+  "evidence_url": "https://replicahq.com/",
+  "evidence": "https://replicahq.com/",
+  "hq": {
+   "city": null,
+   "country": "US"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "mobility",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "Data platform on the built environment and travel that helps public agencies make transportation and land-use decisions.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "spatial_analysis",
+  "found_in": [
+   "spatial-seed"
+  ],
+  "staff": null,
+  "kind": "urban_tech_or_spatial_firm",
+  "note": "Country from site/domain; HQ city not checked. Evidence = page fetched 2026-12-09 whose title/description/text names urban/planning use."
+ },
+ {
+  "name": "StreetLight Data",
+  "website": "https://www.streetlightdata.com",
+  "careers_url": null,
+  "evidence_url": "https://www.streetlightdata.com/",
+  "evidence": "https://www.streetlightdata.com/",
+  "hq": {
+   "city": null,
+   "country": "US"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "mobility",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "Transportation analytics platform measuring travel patterns to support mobility and infrastructure planning.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "spatial_analysis",
+  "found_in": [
+   "spatial-seed"
+  ],
+  "staff": null,
+  "kind": "urban_tech_or_spatial_firm",
+  "note": "Country from site/domain; HQ city not checked. Evidence = page fetched 2026-12-09 whose title/description/text names urban/planning use."
+ },
+ {
+  "name": "Gridics",
+  "website": "https://gridics.com",
+  "careers_url": null,
+  "evidence_url": "https://gridics.com/",
+  "evidence": "https://gridics.com/",
+  "hq": {
+   "city": null,
+   "country": "US"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "Digitises zoning codes and maps; government tools (MuniMap, CodeHUB) alongside zoning data for real estate.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "spatial_analysis",
+  "found_in": [
+   "spatial-seed"
+  ],
+  "staff": null,
+  "kind": "urban_tech_or_spatial_firm",
+  "note": "Country from site/domain; HQ city not checked. Evidence = page fetched 2026-12-09 whose title/description/text names urban/planning use."
+ },
+ {
+  "name": "Ride Report",
+  "website": "https://www.ridereport.com",
+  "careers_url": "https://www.ridereport.com/jobs",
+  "evidence_url": "https://www.ridereport.com/",
+  "evidence": "https://www.ridereport.com/",
+  "hq": {
+   "city": null,
+   "country": "US"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "mobility"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "Platform helping cities launch, manage and evaluate shared scooter, bike and car programmes with data.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "found_in": [
+   "spatial-seed"
+  ],
+  "staff": null,
+  "kind": "urban_tech_or_spatial_firm",
+  "note": "Country from site/domain; HQ city not checked. Evidence = page fetched 2026-12-09 whose title/description/text names urban/planning use."
+ },
+ {
+  "name": "Populus",
+  "website": "https://www.populus.ai",
+  "careers_url": null,
+  "evidence_url": "https://www.populus.ai/",
+  "evidence": "https://www.populus.ai/",
+  "hq": {
+   "city": null,
+   "country": "US"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "mobility",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "Digital curb and street management platform for city transportation departments.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "found_in": [
+   "spatial-seed"
+  ],
+  "staff": null,
+  "kind": "urban_tech_or_spatial_firm",
+  "note": "Country from site/domain; HQ city not checked. Evidence = page fetched 2026-12-09 whose title/description/text names urban/planning use."
+ },
+ {
+  "name": "UrbanLogiq",
+  "website": "https://urbanlogiq.com",
+  "careers_url": null,
+  "evidence_url": "https://urbanlogiq.com/",
+  "evidence": "https://urbanlogiq.com/",
+  "hq": {
+   "city": null,
+   "country": "CA"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "AI data platform connecting community data so governments can analyse effects of planning and policy decisions.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "spatial_analysis",
+  "found_in": [
+   "spatial-seed"
+  ],
+  "staff": null,
+  "kind": "urban_tech_or_spatial_firm",
+  "note": "Country from site/domain; HQ city not checked. Evidence = page fetched 2026-12-09 whose title/description/text names urban/planning use."
+ },
+ {
+  "name": "CyberCity3D",
+  "website": "https://www.cybercity3d.com",
+  "careers_url": null,
+  "evidence_url": "https://www.cybercity3d.com/",
+  "evidence": "https://www.cybercity3d.com/",
+  "hq": {
+   "city": null,
+   "country": "US"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "Produces 3D city models and digital twins for urban visualisation and analysis.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "spatial_analysis",
+  "found_in": [
+   "spatial-seed"
+  ],
+  "staff": null,
+  "kind": "urban_tech_or_spatial_firm",
+  "note": "Country from site/domain; HQ city not checked. Evidence = page fetched 2026-12-09 whose title/description/text names urban/planning use."
+ },
+ {
+  "name": "Conveyal",
+  "website": "https://conveyal.com",
+  "careers_url": null,
+  "evidence_url": "https://conveyal.com/",
+  "evidence": "https://conveyal.com/",
+  "hq": {
+   "city": null,
+   "country": "US"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "mobility",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "Accessibility analysis platform for testing transport and land-use scenarios for cities and agencies.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "spatial_analysis",
+  "found_in": [
+   "spatial-seed"
+  ],
+  "staff": null,
+  "kind": "urban_tech_or_spatial_firm",
+  "note": "Country from site/domain; HQ city not checked. Evidence = page fetched 2026-12-09 whose title/description/text names urban/planning use."
+ },
+ {
+  "name": "mySidewalk",
+  "website": "https://www.mysidewalk.com",
+  "careers_url": null,
+  "evidence_url": "https://www.mysidewalk.com/",
+  "evidence": "https://www.mysidewalk.com/",
+  "hq": {
+   "city": null,
+   "country": "US"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "Community data platform where governments and civic teams map data and publish neighbourhood reports.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "spatial_analysis",
+  "found_in": [
+   "spatial-seed"
+  ],
+  "staff": null,
+  "kind": "urban_tech_or_spatial_firm",
+  "note": "Country from site/domain; HQ city not checked. Evidence = page fetched 2026-12-09 whose title/description/text names urban/planning use."
+ },
+ {
+  "name": "Tolemi",
+  "website": "https://www.tolemi.com",
+  "careers_url": null,
+  "evidence_url": "https://www.tolemi.com/",
+  "evidence": "https://www.tolemi.com/",
+  "hq": {
+   "city": null,
+   "country": "US"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "housing_neighbourhoods",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "Spatial data and workflow software for local governments working on housing conditions and neighbourhood revitalisation.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "spatial_analysis",
+  "found_in": [
+   "spatial-seed"
+  ],
+  "staff": null,
+  "kind": "urban_tech_or_spatial_firm",
+  "note": "Country from site/domain; HQ city not checked. Evidence = page fetched 2026-12-09 whose title/description/text names urban/planning use."
+ },
+ {
+  "name": "Giraffe",
+  "website": "https://www.giraffe.build",
+  "careers_url": null,
+  "evidence_url": "https://www.giraffe.build/",
+  "evidence": "https://www.giraffe.build/",
+  "hq": {
+   "city": null,
+   "country": "AU"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "masterplanning",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "Web platform for planning, masterplanning and development feasibility, including a product for cities.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "spatial_analysis",
+  "found_in": [
+   "spatial-seed"
+  ],
+  "staff": null,
+  "kind": "urban_tech_or_spatial_firm",
+  "note": "Country from site/domain; HQ city not checked. Evidence = page fetched 2026-12-09 whose title/description/text names urban/planning use."
+ },
+ {
+  "name": "Digital Blue Foam",
+  "website": "https://www.digitalbluefoam.com",
+  "careers_url": null,
+  "evidence_url": "https://www.digitalbluefoam.com/",
+  "evidence": "https://www.digitalbluefoam.com/",
+  "hq": {
+   "city": null,
+   "country": "SG"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "masterplanning",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "AI city planning and spatial scenario software used for urban planning and other sectors.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "spatial_analysis",
+  "found_in": [
+   "spatial-seed"
+  ],
+  "staff": null,
+  "kind": "urban_tech_or_spatial_firm",
+  "note": "Country from site/domain; HQ city not checked. Evidence = page fetched 2026-12-09 whose title/description/text names urban/planning use."
+ },
+ {
+  "name": "Modelur",
+  "website": "https://www.modelur.com",
+  "careers_url": null,
+  "evidence_url": "https://modelur.com/",
+  "evidence": "https://modelur.com/",
+  "hq": {
+   "city": null,
+   "country": "SI"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "urban_design",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "Early-stage urban design software that calculates urban parameters for development alternatives.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "spatial_analysis",
+  "found_in": [
+   "spatial-seed"
+  ],
+  "staff": null,
+  "kind": "urban_tech_or_spatial_firm",
+  "note": "Country from site/domain; HQ city not checked. Evidence = page fetched 2026-12-09 whose title/description/text names urban/planning use."
+ },
+ {
+  "name": "VU.CITY",
+  "website": "https://www.vu.city",
+  "careers_url": "https://www.vu.city/team-careers",
+  "evidence_url": "https://www.vu.city/",
+  "evidence": "https://www.vu.city/",
+  "hq": {
+   "city": null,
+   "country": "GB"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "urban_design",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "3D digital twin platform of cities used by planners and local authorities to model urban change.",
+  "open_roles": [],
+  "careers_checked": true,
+  "field": "spatial_analysis",
+  "found_in": [
+   "spatial-seed",
+   "gb-digital-planning-directory"
+  ],
+  "staff": null,
+  "kind": "urban_tech_or_spatial_firm",
+  "note": "Country from site/domain; HQ city not checked. Evidence = page fetched 2026-12-09 whose title/description/text names urban/planning use."
+ },
+ {
+  "name": "Urban Intelligence",
+  "website": "https://www.urbanintelligence.co.uk",
+  "careers_url": null,
+  "evidence_url": "https://www.urbanintelligence.co.uk/",
+  "evidence": "https://www.urbanintelligence.co.uk/",
+  "hq": {
+   "city": null,
+   "country": "GB"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "PlaceMaker platform for digital local plans and site assessment used by planning authorities.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "spatial_analysis",
+  "found_in": [
+   "spatial-seed",
+   "gb-digital-planning-directory"
+  ],
+  "staff": null,
+  "kind": "urban_tech_or_spatial_firm",
+  "note": "Country from site/domain; HQ city not checked. Evidence = page fetched 2026-12-09 whose title/description/text names urban/planning use."
+ },
+ {
+  "name": "Podaris",
+  "website": "https://www.podaris.com",
+  "careers_url": null,
+  "evidence_url": "https://www.podaris.com/",
+  "evidence": "https://www.podaris.com/",
+  "hq": {
+   "city": null,
+   "country": "GB"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "mobility"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "Cloud software for transport and development planners to sketch and evaluate networks.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "found_in": [
+   "spatial-seed",
+   "gb-digital-planning-directory"
+  ],
+  "staff": null,
+  "kind": "urban_tech_or_spatial_firm",
+  "note": "Country from site/domain; HQ city not checked. Evidence = page fetched 2026-12-09 whose title/description/text names urban/planning use."
+ },
+ {
+  "name": "Open Systems Lab (PlanX)",
+  "website": "https://www.opensystemslab.io",
+  "careers_url": null,
+  "evidence_url": "https://www.planx.uk/",
+  "evidence": "https://www.planx.uk/",
+  "hq": {
+   "city": null,
+   "country": "GB"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "Builds PlanX, digital planning-application and planning-service software made with councils' planners.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "spatial-seed",
+   "gb-digital-planning-directory"
+  ],
+  "staff": null,
+  "kind": "urban_tech_or_spatial_firm",
+  "note": "Country from site/domain; HQ city not checked. Evidence = page fetched 2026-12-09 whose title/description/text names urban/planning use."
+ },
+ {
+  "name": "PlaceChangers",
+  "website": "https://www.placechangers.co.uk",
+  "careers_url": null,
+  "evidence_url": "https://www.placechangers.co.uk/",
+  "evidence": "https://www.placechangers.co.uk/",
+  "hq": {
+   "city": null,
+   "country": "GB"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "participation",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "Interactive community engagement and mapping tools for urban planning and design teams.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "spatial_analysis",
+  "found_in": [
+   "gb-digital-planning-directory"
+  ],
+  "staff": null,
+  "kind": "urban_tech_or_spatial_firm",
+  "note": "Country from site/domain; HQ city not checked. Evidence = page fetched 2026-12-09 whose title/description/text names urban/planning use."
+ },
+ {
+  "name": "Novaya Labs",
+  "website": "https://novaya.co.uk",
+  "careers_url": null,
+  "evidence_url": "https://novaya.co.uk/",
+  "evidence": "https://novaya.co.uk/",
+  "hq": {
+   "city": null,
+   "country": "GB"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "development_planning",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "Data-driven digital tools for town planning, property development and urban regeneration.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "spatial_analysis",
+  "found_in": [
+   "gb-digital-planning-directory"
+  ],
+  "staff": null,
+  "kind": "urban_tech_or_spatial_firm",
+  "note": "Country from site/domain; HQ city not checked. Evidence = page fetched 2026-12-09 whose title/description/text names urban/planning use."
+ },
+ {
+  "name": "Spatial Design Hub",
+  "website": "https://www.spatialdesignhub.com",
+  "careers_url": null,
+  "evidence_url": "https://www.spatialdesignhub.com/",
+  "evidence": "https://www.spatialdesignhub.com/",
+  "hq": {
+   "city": null,
+   "country": "GB"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "mobility",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "GIS consultancy using spatial data for urban planning, transport planning and 15-minute-city analysis.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "spatial_analysis",
+  "found_in": [
+   "gb-digital-planning-directory"
+  ],
+  "staff": null,
+  "kind": "urban_tech_or_spatial_firm",
+  "note": "Country from site/domain; HQ city not checked. Evidence = page fetched 2026-12-09 whose title/description/text names urban/planning use."
+ },
+ {
+  "name": "Valon",
+  "website": "https://www.valon-ai.com",
+  "careers_url": null,
+  "evidence_url": "https://www.valon-ai.com/",
+  "evidence": "https://www.valon-ai.com/",
+  "hq": {
+   "city": null,
+   "country": "GB"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "AI software built for UK local authority planning departments to process applications.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "gb-digital-planning-directory"
+  ],
+  "staff": null,
+  "kind": "urban_tech_or_spatial_firm",
+  "note": "Country from site/domain; HQ city not checked. Evidence = page fetched 2026-12-09 whose title/description/text names urban/planning use."
+ },
+ {
+  "name": "JDi Solutions",
+  "website": "https://www.jdi-solutions.co.uk",
+  "careers_url": null,
+  "evidence_url": "https://www.jdi-solutions.co.uk/",
+  "evidence": "https://www.jdi-solutions.co.uk/",
+  "hq": {
+   "city": null,
+   "country": "GB"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "participation",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "OpusConsult software for online local plan and planning policy consultations by councils.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "gb-digital-planning-directory"
+  ],
+  "staff": null,
+  "kind": "urban_tech_or_spatial_firm",
+  "note": "Country from site/domain; HQ city not checked. Evidence = page fetched 2026-12-09 whose title/description/text names urban/planning use."
+ },
+ {
+  "name": "GoCollaborate",
+  "website": "https://www.gocollaborate.co.uk",
+  "careers_url": null,
+  "evidence_url": "https://www.gocollaborate.co.uk/",
+  "evidence": "https://www.gocollaborate.co.uk/",
+  "hq": {
+   "city": null,
+   "country": "GB"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "participation",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "Online collaboration tool for communities, parishes and planning authorities preparing plans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "gb-digital-planning-directory"
+  ],
+  "staff": null,
+  "kind": "urban_tech_or_spatial_firm",
+  "note": "Country from site/domain; HQ city not checked. Evidence = page fetched 2026-12-09 whose title/description/text names urban/planning use."
+ },
+ {
+  "name": "GD3D (Garsdale Design)",
+  "website": "https://gd3d.co.uk",
+  "careers_url": null,
+  "evidence_url": "https://gd3d.co.uk/",
+  "evidence": "https://gd3d.co.uk/",
+  "hq": {
+   "city": null,
+   "country": "GB"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "3D city modelling and digital twin services for planning context.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "spatial_analysis",
+  "found_in": [
+   "gb-digital-planning-directory"
+  ],
+  "staff": null,
+  "kind": "urban_tech_or_spatial_firm",
+  "note": "Country from site/domain; HQ city not checked. Evidence = page fetched 2026-12-09 whose title/description/text names urban/planning use."
+ },
+ {
+  "name": "AccuCities",
+  "website": "https://www.accucities.com",
+  "careers_url": null,
+  "evidence_url": "https://accucities.com/",
+  "evidence": "https://accucities.com/",
+  "hq": {
+   "city": null,
+   "country": "GB"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "Accurate 3D city models of London and UK cities for architecture, planning and construction.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "spatial_analysis",
+  "found_in": [
+   "spatial-seed"
+  ],
+  "staff": null,
+  "kind": "urban_tech_or_spatial_firm",
+  "note": "Country from site/domain; HQ city not checked. Evidence = page fetched 2026-12-09 whose title/description/text names urban/planning use."
+ },
+ {
+  "name": "Tygron",
+  "website": "https://www.tygron.com",
+  "careers_url": null,
+  "evidence_url": "https://www.tygron.com/",
+  "evidence": "https://www.tygron.com/",
+  "hq": {
+   "city": null,
+   "country": "NL"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "climate_resilience",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "Cloud geodesign platform for spatial professionals to simulate scenarios such as flooding and heat.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "spatial_analysis",
+  "found_in": [
+   "spatial-seed"
+  ],
+  "staff": null,
+  "kind": "urban_tech_or_spatial_firm",
+  "note": "Country from site/domain; HQ city not checked. Evidence = page fetched 2026-12-09 whose title/description/text names urban/planning use."
+ },
+ {
+  "name": "virtualcitysystems",
+  "website": "https://vc.systems",
+  "careers_url": null,
+  "evidence_url": "https://vc.systems/",
+  "evidence": "https://vc.systems/",
+  "hq": {
+   "city": null,
+   "country": "DE"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "urban_design",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "3D city models, urban simulation and urban digital twins for digital city planning.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "spatial_analysis",
+  "found_in": [
+   "spatial-seed"
+  ],
+  "staff": null,
+  "kind": "urban_tech_or_spatial_firm",
+  "note": "Country from site/domain; HQ city not checked. Evidence = page fetched 2026-12-09 whose title/description/text names urban/planning use."
+ },
+ {
+  "name": "ui! the urban institute",
+  "website": "https://www.ui.city",
+  "careers_url": null,
+  "evidence_url": "https://www.ui.city/",
+  "evidence": "https://www.ui.city/",
+  "hq": {
+   "city": null,
+   "country": "DE"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "Smart city and region technology group (incl. Urban Software Institute) supporting integrated urban development.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "spatial_analysis",
+  "found_in": [
+   "spatial-seed"
+  ],
+  "staff": null,
+  "kind": "urban_tech_or_spatial_firm",
+  "note": "Country from site/domain; HQ city not checked. Evidence = page fetched 2026-12-09 whose title/description/text names urban/planning use."
+ },
+ {
+  "name": "Plan4Better",
+  "website": "https://plan4better.de",
+  "careers_url": null,
+  "evidence_url": "https://www.plan4better.de/de/",
+  "evidence": "https://www.plan4better.de/de/",
+  "hq": {
+   "city": null,
+   "country": "DE"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "mobility",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "WebGIS and consulting for urban, transport and environmental planning, incl. accessibility analysis.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "spatial_analysis",
+  "found_in": [
+   "spatial-seed"
+  ],
+  "staff": null,
+  "kind": "urban_tech_or_spatial_firm",
+  "note": "Country from site/domain; HQ city not checked. Evidence = page fetched 2026-12-09 whose title/description/text names urban/planning use."
+ },
+ {
+  "name": "PTV Group",
+  "website": "https://www.ptvgroup.com",
+  "careers_url": null,
+  "evidence_url": "https://www.ptvgroup.com/en",
+  "evidence": "https://www.ptvgroup.com/en",
+  "hq": {
+   "city": null,
+   "country": "DE"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "mobility"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "Mobility software letting cities, municipalities and companies plan, model and simulate transport.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "found_in": [
+   "spatial-seed"
+  ],
+  "staff": null,
+  "kind": "urban_tech_or_spatial_firm",
+  "note": "Country from site/domain; HQ city not checked. Evidence = page fetched 2026-12-09 whose title/description/text names urban/planning use."
+ },
+ {
+  "name": "Teralytics",
+  "website": "https://teralytics.net",
+  "careers_url": null,
+  "evidence_url": "https://teralytics.net/",
+  "evidence": "https://teralytics.net/",
+  "hq": {
+   "city": null,
+   "country": "CH"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "mobility"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "Mobility data products giving transit agencies ridership flows for data-driven planning.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "spatial_analysis",
+  "found_in": [
+   "spatial-seed"
+  ],
+  "staff": null,
+  "kind": "urban_tech_or_spatial_firm",
+  "note": "Country from site/domain; HQ city not checked. Evidence = page fetched 2026-12-09 whose title/description/text names urban/planning use."
+ },
+ {
+  "name": "Simunto",
+  "website": "https://www.simunto.com",
+  "careers_url": null,
+  "evidence_url": "https://www.simunto.com/",
+  "evidence": "https://www.simunto.com/",
+  "hq": {
+   "city": null,
+   "country": "CH"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "mobility"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "Transport planning and MATSim simulation experts.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "found_in": [
+   "spatial-seed"
+  ],
+  "staff": null,
+  "kind": "urban_tech_or_spatial_firm",
+  "note": "Country from site/domain; HQ city not checked. Evidence = page fetched 2026-12-09 whose title/description/text names urban/planning use."
+ },
+ {
+  "name": "Kermap",
+  "website": "https://kermap.com",
+  "careers_url": null,
+  "evidence_url": "https://kermap.com/",
+  "evidence": "https://kermap.com/",
+  "hq": {
+   "city": null,
+   "country": "FR"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "climate_resilience",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "Satellite and aerial imagery analysis for spatial planning (aménagement), urbanism and environment.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "spatial_analysis",
+  "found_in": [
+   "spatial-seed"
+  ],
+  "staff": null,
+  "kind": "urban_tech_or_spatial_firm",
+  "note": "Country from site/domain; HQ city not checked. Evidence = page fetched 2026-12-09 whose title/description/text names urban/planning use."
+ },
+ {
+  "name": "Vianova",
+  "website": "https://www.vianova.io",
+  "careers_url": null,
+  "evidence_url": "https://www.vianova.io/",
+  "evidence": "https://www.vianova.io/",
+  "hq": {
+   "city": null,
+   "country": "FR"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "mobility",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "AI spatial intelligence platform for cities: curbside management and mobility analytics.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "spatial_analysis",
+  "found_in": [
+   "spatial-seed"
+  ],
+  "staff": null,
+  "kind": "urban_tech_or_spatial_firm",
+  "note": "Country from site/domain; HQ city not checked. Evidence = page fetched 2026-12-09 whose title/description/text names urban/planning use."
+ },
+ {
+  "name": "Aimsun",
+  "website": "https://www.aimsun.com",
+  "careers_url": null,
+  "evidence_url": "https://www.aimsun.com/",
+  "evidence": "https://www.aimsun.com/",
+  "hq": {
+   "city": null,
+   "country": "ES"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "mobility"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "Transport modelling and simulation software and digital twins for planning transport networks.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "found_in": [
+   "spatial-seed"
+  ],
+  "staff": null,
+  "kind": "urban_tech_or_spatial_firm",
+  "note": "Country from site/domain; HQ city not checked. Evidence = page fetched 2026-12-09 whose title/description/text names urban/planning use."
+ },
+ {
+  "name": "Augment City",
+  "website": "https://www.augmentcity.no",
+  "careers_url": null,
+  "evidence_url": "https://www.augmentcity.no/",
+  "evidence": "https://www.augmentcity.no/",
+  "hq": {
+   "city": null,
+   "country": "NO"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "participation",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "Collaborative 3D/data workspace for planners and spatial projects, including digital twins.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "spatial_analysis",
+  "found_in": [
+   "spatial-seed"
+  ],
+  "staff": null,
+  "kind": "urban_tech_or_spatial_firm",
+  "note": "Country from site/domain; HQ city not checked. Evidence = page fetched 2026-12-09 whose title/description/text names urban/planning use."
+ },
+ {
+  "name": "Optimal Cities",
+  "website": "https://optimalcities.com",
+  "careers_url": null,
+  "evidence_url": "https://optimalcities.com/",
+  "evidence": "https://optimalcities.com/",
+  "hq": {
+   "city": null,
+   "country": "GB"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "strategy_research",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "PlanTech firm using satellites and AI for city planning.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "spatial_analysis",
+  "found_in": [
+   "spatial-seed"
+  ],
+  "staff": null,
+  "kind": "urban_tech_or_spatial_firm",
+  "note": "Country from site/domain; HQ city not checked. Evidence = page fetched 2026-12-09 whose title/description/text names urban/planning use."
+ },
+ {
+  "name": "Urban Foresight",
+  "website": "https://urbanforesight.com",
+  "careers_url": null,
+  "evidence_url": "https://urbanforesight.com/",
+  "evidence": "https://urbanforesight.com/",
+  "hq": {
+   "city": null,
+   "country": "GB"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "Consultancy for places producing strategies and research for UK towns, cities and regions.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "found_in": [
+   "spatial-seed"
+  ],
+  "staff": null,
+  "kind": "urban_tech_or_spatial_firm",
+  "note": "Country from site/domain; HQ city not checked. Evidence = page fetched 2026-12-09 whose title/description/text names urban/planning use."
+ },
+ {
+  "name": "Brookings Institution (Brookings Metro)",
+  "website": "https://www.brookings.edu",
+  "careers_url": "https://careers-brookings.icims.com/jobs/search",
+  "evidence_url": "https://www.brookings.edu/",
+  "evidence": "https://www.brookings.edu/",
+  "hq": {
+   "city": null,
+   "country": "US"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "Washington think tank with research on cities and communities and metropolitan policy.",
+  "open_roles": [],
+  "careers_checked": true,
+  "field": "research_policy",
+  "found_in": [
+   "research-seed"
+  ],
+  "staff": null,
+  "kind": "research_policy_employer",
+  "note": "Country = head office as generally known; HQ city not checked."
+ },
+ {
+  "name": "Lincoln Institute of Land Policy",
+  "website": "https://www.lincolninst.edu",
+  "careers_url": "https://www.lincolninst.edu/about-lincoln-institute/careers/",
+  "evidence_url": "https://www.lincolninst.edu/",
+  "evidence": "https://www.lincolninst.edu/",
+  "hq": {
+   "city": null,
+   "country": "US"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "Research foundation on land policy, property tax and cities, incl. data tools on cities.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "found_in": [
+   "research-seed"
+  ],
+  "staff": null,
+  "kind": "research_policy_employer",
+  "note": "Country = head office as generally known; HQ city not checked."
+ },
+ {
+  "name": "NYU Marron Institute of Urban Management",
+  "website": "https://marroninstitute.nyu.edu",
+  "careers_url": null,
+  "evidence_url": "https://marroninstitute.nyu.edu/",
+  "evidence": "https://marroninstitute.nyu.edu/",
+  "hq": {
+   "city": null,
+   "country": "US"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "NYU institute working with cities on health, safety, mobility, transportation and land use.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "found_in": [
+   "research-seed"
+  ],
+  "staff": null,
+  "kind": "research_policy_employer",
+  "note": "Country = head office as generally known; HQ city not checked."
+ },
+ {
+  "name": "MIT Senseable City Lab",
+  "website": "https://senseable.mit.edu",
+  "careers_url": null,
+  "evidence_url": "https://senseable.mit.edu/",
+  "evidence": "https://senseable.mit.edu/",
+  "hq": {
+   "city": null,
+   "country": "US"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "MIT research lab studying cities through data, design and science.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "found_in": [
+   "research-seed"
+  ],
+  "staff": null,
+  "kind": "research_policy_employer",
+  "note": "Country = head office as generally known; HQ city not checked."
+ },
+ {
+  "name": "Terner Center for Housing Innovation",
+  "website": "https://ternercenter.berkeley.edu",
+  "careers_url": null,
+  "evidence_url": "https://ternercenter.berkeley.edu/",
+  "evidence": "https://ternercenter.berkeley.edu/",
+  "hq": {
+   "city": null,
+   "country": "US"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "housing_neighbourhoods",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "UC Berkeley centre researching housing and land-use policy.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "found_in": [
+   "research-seed"
+  ],
+  "staff": null,
+  "kind": "research_policy_employer",
+  "note": "Country = head office as generally known; HQ city not checked."
+ },
+ {
+  "name": "UCLA Lewis Center for Regional Policy Studies",
+  "website": "https://www.lewis.ucla.edu",
+  "careers_url": null,
+  "evidence_url": "https://lewis.ucla.edu/",
+  "evidence": "https://lewis.ucla.edu/",
+  "hq": {
+   "city": null,
+   "country": "US"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "UCLA research centre on regional policy, planning and transportation.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "found_in": [
+   "research-seed"
+  ],
+  "staff": null,
+  "kind": "research_policy_employer",
+  "note": "Country = head office as generally known; HQ city not checked."
+ },
+ {
+  "name": "Strong Towns",
+  "website": "https://www.strongtowns.org",
+  "careers_url": null,
+  "evidence_url": "https://www.strongtowns.org/",
+  "evidence": "https://www.strongtowns.org/",
+  "hq": {
+   "city": null,
+   "country": "US"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "Nonprofit advocating incremental development and fiscally resilient towns and cities.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "found_in": [
+   "research-seed"
+  ],
+  "staff": null,
+  "kind": "research_policy_employer",
+  "note": "Country = head office as generally known; HQ city not checked."
+ },
+ {
+  "name": "National League of Cities",
+  "website": "https://www.nlc.org",
+  "careers_url": null,
+  "evidence_url": "https://www.nlc.org/",
+  "evidence": "https://www.nlc.org/",
+  "hq": {
+   "city": null,
+   "country": "US"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "Association of US cities doing advocacy and research for local governments.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "found_in": [
+   "research-seed"
+  ],
+  "staff": null,
+  "kind": "research_policy_employer",
+  "note": "Country = head office as generally known; HQ city not checked."
+ },
+ {
+  "name": "Bloomberg Center for Cities at Harvard",
+  "website": "https://cities.harvard.edu",
+  "careers_url": null,
+  "evidence_url": "https://www.cities.harvard.edu/",
+  "evidence": "https://www.cities.harvard.edu/",
+  "hq": {
+   "city": null,
+   "country": "US"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "Harvard centre equipping city leaders with management skills and research.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "found_in": [
+   "research-seed"
+  ],
+  "staff": null,
+  "kind": "research_policy_employer",
+  "note": "Country = head office as generally known; HQ city not checked."
+ },
+ {
+  "name": "Urban Design Forum",
+  "website": "https://urbandesignforum.org",
+  "careers_url": null,
+  "evidence_url": "https://urbandesignforum.org/",
+  "evidence": "https://urbandesignforum.org/",
+  "hq": {
+   "city": null,
+   "country": "US"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "urban_design",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "New York civic organisation running programmes and research on the city's design and housing.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "found_in": [
+   "research-seed"
+  ],
+  "staff": null,
+  "kind": "research_policy_employer",
+  "note": "Country = head office as generally known; HQ city not checked."
+ },
+ {
+  "name": "Center for an Urban Future",
+  "website": "https://nycfuture.org",
+  "careers_url": null,
+  "evidence_url": "https://nycfuture.org/",
+  "evidence": "https://nycfuture.org/",
+  "hq": {
+   "city": null,
+   "country": "US"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "New York think tank on economic and urban policy.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "found_in": [
+   "research-seed"
+  ],
+  "staff": null,
+  "kind": "research_policy_employer",
+  "note": "Country = head office as generally known; HQ city not checked."
+ },
+ {
+  "name": "WRI Ross Center for Sustainable Cities",
+  "website": "https://www.wri.org/cities",
+  "careers_url": null,
+  "evidence_url": "https://www.wri.org/cities",
+  "evidence": "https://www.wri.org/cities",
+  "hq": {
+   "city": null,
+   "country": "US"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "World Resources Institute programme on making cities work better.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "found_in": [
+   "research-seed"
+  ],
+  "staff": null,
+  "kind": "research_policy_employer",
+  "note": "Country = head office as generally known; HQ city not checked."
+ },
+ {
+  "name": "ITDP",
+  "website": "https://itdp.org",
+  "careers_url": null,
+  "evidence_url": "https://itdp.org/",
+  "evidence": "https://itdp.org/",
+  "hq": {
+   "city": null,
+   "country": "US"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "mobility",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "Global organisation promoting sustainable urban transport and urban development.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "found_in": [
+   "research-seed"
+  ],
+  "staff": null,
+  "kind": "research_policy_employer",
+  "note": "Country = head office as generally known; HQ city not checked."
+ },
+ {
+  "name": "Kinder Institute for Urban Research",
+  "website": "https://kinder.rice.edu",
+  "careers_url": null,
+  "evidence_url": "https://kinder.rice.edu/",
+  "evidence": "https://kinder.rice.edu/",
+  "hq": {
+   "city": null,
+   "country": "US"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "Rice University institute using data and research to improve cities.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "found_in": [
+   "research-seed"
+  ],
+  "staff": null,
+  "kind": "research_policy_employer",
+  "note": "Country = head office as generally known; HQ city not checked."
+ },
+ {
+  "name": "Eno Center for Transportation",
+  "website": "https://enotrans.org",
+  "careers_url": null,
+  "evidence_url": "https://enotrans.org/",
+  "evidence": "https://enotrans.org/",
+  "hq": {
+   "city": null,
+   "country": "US"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "mobility",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "Transportation policy think tank.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "found_in": [
+   "research-seed"
+  ],
+  "staff": null,
+  "kind": "research_policy_employer",
+  "note": "Country = head office as generally known; HQ city not checked."
+ },
+ {
+  "name": "TransitCenter",
+  "website": "https://transitcenter.org",
+  "careers_url": null,
+  "evidence_url": "https://transitcenter.org/",
+  "evidence": "https://transitcenter.org/",
+  "hq": {
+   "city": null,
+   "country": "US"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "mobility"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "Foundation and advocacy organisation for better public transportation.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "found_in": [
+   "research-seed"
+  ],
+  "staff": null,
+  "kind": "research_policy_employer",
+  "note": "Country = head office as generally known; HQ city not checked."
+ },
+ {
+  "name": "Up for Growth",
+  "website": "https://upforgrowth.org",
+  "careers_url": null,
+  "evidence_url": "https://upforgrowth.org/",
+  "evidence": "https://upforgrowth.org/",
+  "hq": {
+   "city": null,
+   "country": "US"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "housing_neighbourhoods",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "Housing policy organisation working to remove barriers to building homes.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "found_in": [
+   "research-seed"
+  ],
+  "staff": null,
+  "kind": "research_policy_employer",
+  "note": "Country = head office as generally known; HQ city not checked."
+ },
+ {
+  "name": "Open Mobility Foundation",
+  "website": "https://www.openmobilityfoundation.org",
+  "careers_url": null,
+  "evidence_url": "https://www.openmobilityfoundation.org/",
+  "evidence": "https://www.openmobilityfoundation.org/",
+  "hq": {
+   "city": null,
+   "country": "US"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "mobility"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "Nonprofit bringing cities and mobility companies together on urban mobility data standards.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "found_in": [
+   "research-seed"
+  ],
+  "staff": null,
+  "kind": "research_policy_employer",
+  "note": "Country = head office as generally known; HQ city not checked."
+ },
+ {
+  "name": "Global Designing Cities Initiative",
+  "website": "https://globaldesigningcities.org",
+  "careers_url": null,
+  "evidence_url": "https://globaldesigningcities.org/",
+  "evidence": "https://globaldesigningcities.org/",
+  "hq": {
+   "city": null,
+   "country": "US"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "public_space",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "Initiative transforming streets in cities worldwide through street design guidance.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "found_in": [
+   "research-seed"
+  ],
+  "staff": null,
+  "kind": "research_policy_employer",
+  "note": "Country = head office as generally known; HQ city not checked."
+ },
+ {
+  "name": "MIT Leventhal Center for Advanced Urbanism",
+  "website": "https://lcau.mit.edu",
+  "careers_url": null,
+  "evidence_url": "https://lcau.mit.edu/",
+  "evidence": "https://lcau.mit.edu/",
+  "hq": {
+   "city": null,
+   "country": "US"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "MIT centre for research on digital urbanism and equitable resilience.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "found_in": [
+   "research-seed"
+  ],
+  "staff": null,
+  "kind": "research_policy_employer",
+  "note": "Country = head office as generally known; HQ city not checked."
+ },
+ {
+  "name": "Urban Systems Lab (The New School)",
+  "website": "https://urbansystemslab.com",
+  "careers_url": null,
+  "evidence_url": "https://urbansystemslab.com/",
+  "evidence": "https://urbansystemslab.com/",
+  "hq": {
+   "city": null,
+   "country": "US"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "climate_resilience",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "Research lab on science, design and engagement for equitable, resilient cities.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "found_in": [
+   "research-seed"
+  ],
+  "staff": null,
+  "kind": "research_policy_employer",
+  "note": "Country = head office as generally known; HQ city not checked."
+ },
+ {
+  "name": "Resilient Cities Network",
+  "website": "https://resilientcitiesnetwork.org",
+  "careers_url": null,
+  "evidence_url": "https://resilientcitiesnetwork.org/",
+  "evidence": "https://resilientcitiesnetwork.org/",
+  "hq": {
+   "city": null,
+   "country": "US"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "Global network of cities working on urban resilience.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "found_in": [
+   "research-seed"
+  ],
+  "staff": null,
+  "kind": "research_policy_employer",
+  "note": "Country = head office as generally known; HQ city not checked."
+ },
+ {
+  "name": "ICLEI – Local Governments for Sustainability",
+  "website": "https://iclei.org",
+  "careers_url": null,
+  "evidence_url": "https://iclei.org/",
+  "evidence": "https://iclei.org/",
+  "hq": {
+   "city": null,
+   "country": "DE"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "climate_resilience",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "Global network of local governments on sustainable urban development.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "found_in": [
+   "research-seed"
+  ],
+  "staff": null,
+  "kind": "research_policy_employer",
+  "note": "Country = head office as generally known; HQ city not checked."
+ },
+ {
+  "name": "Centre for Cities",
+  "website": "https://www.centreforcities.org",
+  "careers_url": null,
+  "evidence_url": "https://www.centreforcities.org/",
+  "evidence": "https://www.centreforcities.org/",
+  "hq": {
+   "city": null,
+   "country": "GB"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "Think tank on the economies of UK cities, incl. housing and transport.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "found_in": [
+   "research-seed"
+  ],
+  "staff": null,
+  "kind": "research_policy_employer",
+  "note": "Country = head office as generally known; HQ city not checked."
+ },
+ {
+  "name": "LSE Cities",
+  "website": "https://www.lse.ac.uk/cities",
+  "careers_url": null,
+  "evidence_url": "https://www.lse.ac.uk/cities",
+  "evidence": "https://www.lse.ac.uk/cities",
+  "hq": {
+   "city": null,
+   "country": "GB"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "LSE research centre on cities.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "found_in": [
+   "research-seed"
+  ],
+  "staff": null,
+  "kind": "research_policy_employer",
+  "note": "Country = head office as generally known; HQ city not checked."
+ },
+ {
+  "name": "Centre for London",
+  "website": "https://centreforlondon.org",
+  "careers_url": null,
+  "evidence_url": "https://centreforlondon.org/",
+  "evidence": "https://centreforlondon.org/",
+  "hq": {
+   "city": null,
+   "country": "GB"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "Think tank on London's challenges incl. transport and housing.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "found_in": [
+   "research-seed"
+  ],
+  "staff": null,
+  "kind": "research_policy_employer",
+  "note": "Country = head office as generally known; HQ city not checked."
+ },
+ {
+  "name": "Town and Country Planning Association",
+  "website": "https://www.tcpa.org.uk",
+  "careers_url": null,
+  "evidence_url": "https://www.tcpa.org.uk/",
+  "evidence": "https://www.tcpa.org.uk/",
+  "hq": {
+   "city": null,
+   "country": "GB"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "Charity campaigning on planning, new towns and garden cities and healthy place-making.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "found_in": [
+   "research-seed"
+  ],
+  "staff": null,
+  "kind": "research_policy_employer",
+  "note": "Country = head office as generally known; HQ city not checked."
+ },
+ {
+  "name": "Connected Places Catapult",
+  "website": "https://cp.catapult.org.uk",
+  "careers_url": "https://cpcatapult.pinpointhq.com",
+  "evidence_url": "https://cp.catapult.org.uk/",
+  "evidence": "https://cp.catapult.org.uk/",
+  "hq": {
+   "city": null,
+   "country": "GB"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "UK innovation accelerator for cities, transport and place leadership.",
+  "open_roles": [],
+  "careers_checked": true,
+  "field": "research_policy",
+  "found_in": [
+   "research-seed"
+  ],
+  "staff": null,
+  "kind": "research_policy_employer",
+  "note": "Country = head office as generally known; HQ city not checked."
+ },
+ {
+  "name": "Urban Design Group",
+  "website": "https://www.udg.org.uk",
+  "careers_url": null,
+  "evidence_url": "https://www.udg.org.uk/",
+  "evidence": "https://www.udg.org.uk/",
+  "hq": {
+   "city": null,
+   "country": "GB"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "Membership organisation for urban design in UK cities, towns and villages.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "found_in": [
+   "research-seed"
+  ],
+  "staff": null,
+  "kind": "research_policy_employer",
+  "note": "Country = head office as generally known; HQ city not checked."
+ },
+ {
+  "name": "BBSR – Federal Institute for Research on Building, Urban Affairs and Spatial Development",
+  "website": "https://www.bbsr.bund.de",
+  "careers_url": null,
+  "evidence_url": "https://www.bbsr.bund.de/BBSR/DE/startseite/_node.html",
+  "evidence": "https://www.bbsr.bund.de/BBSR/DE/startseite/_node.html",
+  "hq": {
+   "city": null,
+   "country": "DE"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "German federal research institute advising on urban and regional development.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "found_in": [
+   "research-seed"
+  ],
+  "staff": null,
+  "kind": "research_policy_employer",
+  "note": "Country = head office as generally known; HQ city not checked."
+ },
+ {
+  "name": "ILS – Research Institute for Regional and Urban Development",
+  "website": "https://www.ils-forschung.de",
+  "careers_url": null,
+  "evidence_url": "https://www.ils-forschung.de/",
+  "evidence": "https://www.ils-forschung.de/",
+  "hq": {
+   "city": null,
+   "country": "DE"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "Dortmund institute researching urban change, mobility and spatial inequality.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "found_in": [
+   "research-seed"
+  ],
+  "staff": null,
+  "kind": "research_policy_employer",
+  "note": "Country = head office as generally known; HQ city not checked."
+ },
+ {
+  "name": "IÖR – Leibniz Institute of Ecological Urban and Regional Development",
+  "website": "https://www.ioer.de",
+  "careers_url": null,
+  "evidence_url": "https://www.ioer.de/",
+  "evidence": "https://www.ioer.de/",
+  "hq": {
+   "city": null,
+   "country": "DE"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "Dresden Leibniz institute on ecological spatial development.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "found_in": [
+   "research-seed"
+  ],
+  "staff": null,
+  "kind": "research_policy_employer",
+  "note": "Country = head office as generally known; HQ city not checked."
+ },
+ {
+  "name": "ARL – Academy for Territorial Development",
+  "website": "https://www.arl-net.de",
+  "careers_url": null,
+  "evidence_url": "https://www.arl-net.de/",
+  "evidence": "https://www.arl-net.de/",
+  "hq": {
+   "city": null,
+   "country": "DE"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "Leibniz academy on spatial planning and territorial development.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "found_in": [
+   "research-seed"
+  ],
+  "staff": null,
+  "kind": "research_policy_employer",
+  "note": "Country = head office as generally known; HQ city not checked."
+ },
+ {
+  "name": "IRS – Leibniz Institute for Research on Society and Space",
+  "website": "https://leibniz-irs.de",
+  "careers_url": null,
+  "evidence_url": "https://leibniz-irs.de/",
+  "evidence": "https://leibniz-irs.de/",
+  "hq": {
+   "city": null,
+   "country": "DE"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "Erkner Leibniz institute with research groups on planning and urban development policy.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "found_in": [
+   "research-seed"
+  ],
+  "staff": null,
+  "kind": "research_policy_employer",
+  "note": "Country = head office as generally known; HQ city not checked."
+ },
+ {
+  "name": "vhw – Bundesverband für Wohnen und Stadtentwicklung",
+  "website": "https://www.vhw.de",
+  "careers_url": null,
+  "evidence_url": "https://www.vhw.de/",
+  "evidence": "https://www.vhw.de/",
+  "hq": {
+   "city": null,
+   "country": "DE"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "housing_neighbourhoods",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "Association combining training and research on housing and urban development.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "found_in": [
+   "research-seed"
+  ],
+  "staff": null,
+  "kind": "research_policy_employer",
+  "note": "Country = head office as generally known; HQ city not checked."
+ },
+ {
+  "name": "HCU CityScienceLab",
+  "website": "https://www.hcu-hamburg.de/research/csl",
+  "careers_url": null,
+  "evidence_url": "https://www.hcu-hamburg.de/research/csl",
+  "evidence": "https://www.hcu-hamburg.de/research/csl",
+  "hq": {
+   "city": null,
+   "country": "DE"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "HafenCity University Hamburg lab for urban data and digital city science.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "found_in": [
+   "research-seed"
+  ],
+  "staff": null,
+  "kind": "research_policy_employer",
+  "note": "Country = head office as generally known; HQ city not checked."
+ },
+ {
+  "name": "PBL Netherlands Environmental Assessment Agency",
+  "website": "https://www.pbl.nl",
+  "careers_url": null,
+  "evidence_url": "https://www.pbl.nl/",
+  "evidence": "https://www.pbl.nl/",
+  "hq": {
+   "city": null,
+   "country": "NL"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "National knowledge institute on environment, nature and spatial planning.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "found_in": [
+   "research-seed"
+  ],
+  "staff": null,
+  "kind": "research_policy_employer",
+  "note": "Country = head office as generally known; HQ city not checked."
+ },
+ {
+  "name": "KiM Netherlands Institute for Transport Policy Analysis",
+  "website": "https://www.kimnet.nl",
+  "careers_url": null,
+  "evidence_url": "https://www.kimnet.nl/",
+  "evidence": "https://www.kimnet.nl/",
+  "hq": {
+   "city": null,
+   "country": "NL"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "mobility"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "Knowledge institute supplying analysis for Dutch mobility policy.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "found_in": [
+   "research-seed"
+  ],
+  "staff": null,
+  "kind": "research_policy_employer",
+  "note": "Country = head office as generally known; HQ city not checked."
+ },
+ {
+  "name": "AMS Institute",
+  "website": "https://www.ams-institute.org",
+  "careers_url": null,
+  "evidence_url": "https://www.ams-institute.org/",
+  "evidence": "https://www.ams-institute.org/",
+  "hq": {
+   "city": null,
+   "country": "NL"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "Amsterdam institute researching and designing urban solutions with the city.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "found_in": [
+   "research-seed"
+  ],
+  "staff": null,
+  "kind": "research_policy_employer",
+  "note": "Country = head office as generally known; HQ city not checked."
+ },
+ {
+  "name": "Platform31",
+  "website": "https://www.platform31.nl",
+  "careers_url": null,
+  "evidence_url": "https://www.platform31.nl/",
+  "evidence": "https://www.platform31.nl/",
+  "hq": {
+   "city": null,
+   "country": "NL"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "Knowledge and network organisation for city and region.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "found_in": [
+   "research-seed"
+  ],
+  "staff": null,
+  "kind": "research_policy_employer",
+  "note": "Country = head office as generally known; HQ city not checked."
+ },
+ {
+  "name": "Vereniging Deltametropool",
+  "website": "https://deltametropool.nl",
+  "careers_url": null,
+  "evidence_url": "https://deltametropool.nl/",
+  "evidence": "https://deltametropool.nl/",
+  "hq": {
+   "city": null,
+   "country": "NL"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "Association working on spatial choices for the Dutch metropolitan region.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "found_in": [
+   "research-seed"
+  ],
+  "staff": null,
+  "kind": "research_policy_employer",
+  "note": "Country = head office as generally known; HQ city not checked."
+ },
+ {
+  "name": "TU Delft Department of Urbanism",
+  "website": "https://www.tudelft.nl/en/architecture-and-the-built-environment/about-the-faculty/departments/urbanism",
+  "careers_url": null,
+  "evidence_url": "https://www.tudelft.nl/en/architecture-and-the-built-environment/about-the-faculty/departments/urbanism",
+  "evidence": "https://www.tudelft.nl/en/architecture-and-the-built-environment/about-the-faculty/departments/urbanism",
+  "hq": {
+   "city": null,
+   "country": "NL"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "University department for urbanism research and teaching.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "found_in": [
+   "research-seed"
+  ],
+  "staff": null,
+  "kind": "research_policy_employer",
+  "note": "Country = head office as generally known; HQ city not checked."
+ },
+ {
+  "name": "IHS – Institute for Housing and Urban Development Studies",
+  "website": "https://www.ihs.nl",
+  "careers_url": null,
+  "evidence_url": "https://www.ihs.nl/en",
+  "evidence": "https://www.ihs.nl/en",
+  "hq": {
+   "city": null,
+   "country": "NL"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "Erasmus University institute for research, training and advice on urban management.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "found_in": [
+   "research-seed"
+  ],
+  "staff": null,
+  "kind": "research_policy_employer",
+  "note": "Country = head office as generally known; HQ city not checked."
+ },
+ {
+  "name": "EUKN – European Urban Knowledge Network",
+  "website": "https://eukn.eu",
+  "careers_url": null,
+  "evidence_url": "https://eukn.eu/",
+  "evidence": "https://eukn.eu/",
+  "hq": {
+   "city": null,
+   "country": "NL"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "Network of European governments promoting sustainable urban development.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "found_in": [
+   "research-seed"
+  ],
+  "staff": null,
+  "kind": "research_policy_employer",
+  "note": "Country = head office as generally known; HQ city not checked."
+ },
+ {
+  "name": "ISOCARP",
+  "website": "https://isocarp.org",
+  "careers_url": null,
+  "evidence_url": "https://isocarp.org/",
+  "evidence": "https://isocarp.org/",
+  "hq": {
+   "city": null,
+   "country": "NL"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "International Society of City and Regional Planners.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "found_in": [
+   "research-seed"
+  ],
+  "staff": null,
+  "kind": "research_policy_employer",
+  "note": "Country = head office as generally known; HQ city not checked."
+ },
+ {
+  "name": "ETH Future Cities Lab",
+  "website": "https://fcl.ethz.ch",
+  "careers_url": null,
+  "evidence_url": "https://fcl.ethz.ch/",
+  "evidence": "https://fcl.ethz.ch/",
+  "hq": {
+   "city": null,
+   "country": "CH"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "ETH Zurich research programme on future cities.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "found_in": [
+   "research-seed"
+  ],
+  "staff": null,
+  "kind": "research_policy_employer",
+  "note": "Country = head office as generally known; HQ city not checked."
+ },
+ {
+  "name": "FNAU – Fédération nationale des agences d'urbanisme",
+  "website": "https://www.fnau.org",
+  "careers_url": null,
+  "evidence_url": "https://fnau.org/fr/accueil/",
+  "evidence": "https://fnau.org/fr/accueil/",
+  "hq": {
+   "city": null,
+   "country": "FR"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "Federation of French urban planning agencies; publishes jobs across agencies.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "found_in": [
+   "research-seed"
+  ],
+  "staff": null,
+  "kind": "research_policy_employer",
+  "note": "Country = head office as generally known; HQ city not checked."
+ },
+ {
+  "name": "Cerema",
+  "website": "https://www.cerema.fr",
+  "careers_url": null,
+  "evidence_url": "https://www.cerema.fr/fr/activites/expertise-ingenierie-territoriale",
+  "evidence": "https://www.cerema.fr/fr/activites/expertise-ingenierie-territoriale",
+  "hq": {
+   "city": null,
+   "country": "FR"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "French public expertise body for spatial planning and territorial strategies.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "found_in": [
+   "research-seed"
+  ],
+  "staff": null,
+  "kind": "research_policy_employer",
+  "note": "Country = head office as generally known; HQ city not checked."
+ },
+ {
+  "name": "La Fabrique de la Cité",
+  "website": "https://www.lafabriquedelacite.com",
+  "careers_url": null,
+  "evidence_url": "https://www.lafabriquedelacite.com/",
+  "evidence": "https://www.lafabriquedelacite.com/",
+  "hq": {
+   "city": null,
+   "country": "FR"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "Think tank on urban transitions.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "found_in": [
+   "research-seed"
+  ],
+  "staff": null,
+  "kind": "research_policy_employer",
+  "note": "Country = head office as generally known; HQ city not checked."
+ },
+ {
+  "name": "URBACT",
+  "website": "https://urbact.eu",
+  "careers_url": null,
+  "evidence_url": "https://urbact.eu/",
+  "evidence": "https://urbact.eu/",
+  "hq": {
+   "city": null,
+   "country": "FR"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "EU programme helping cities develop integrated sustainable urban actions.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "found_in": [
+   "research-seed"
+  ],
+  "staff": null,
+  "kind": "research_policy_employer",
+  "note": "Country = head office as generally known; HQ city not checked."
+ },
+ {
+  "name": "Eurocities",
+  "website": "https://eurocities.eu",
+  "careers_url": null,
+  "evidence_url": "https://eurocities.eu/",
+  "evidence": "https://eurocities.eu/",
+  "hq": {
+   "city": null,
+   "country": "BE"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "Network of European cities working on EU urban policy.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "found_in": [
+   "research-seed"
+  ],
+  "staff": null,
+  "kind": "research_policy_employer",
+  "note": "Country = head office as generally known; HQ city not checked."
+ },
+ {
+  "name": "POLIS Network",
+  "website": "https://www.polisnetwork.eu",
+  "careers_url": null,
+  "evidence_url": "https://www.polisnetwork.eu/",
+  "evidence": "https://www.polisnetwork.eu/",
+  "hq": {
+   "city": null,
+   "country": "BE"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "mobility"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "Network of European cities and regions for transport innovation.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "found_in": [
+   "research-seed"
+  ],
+  "staff": null,
+  "kind": "research_policy_employer",
+  "note": "Country = head office as generally known; HQ city not checked."
+ },
+ {
+  "name": "EIT Urban Mobility",
+  "website": "https://www.eiturbanmobility.eu",
+  "careers_url": null,
+  "evidence_url": "https://www.eiturbanmobility.eu/",
+  "evidence": "https://www.eiturbanmobility.eu/",
+  "hq": {
+   "city": null,
+   "country": "ES"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "mobility"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "EU community accelerating sustainable urban mobility innovation in cities.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "found_in": [
+   "research-seed"
+  ],
+  "staff": null,
+  "kind": "research_policy_employer",
+  "note": "Country = head office as generally known; HQ city not checked."
+ },
+ {
+  "name": "Metropolis – World Association of Major Metropolises",
+  "website": "https://www.metropolis.org",
+  "careers_url": null,
+  "evidence_url": "https://www.metropolis.org/",
+  "evidence": "https://www.metropolis.org/",
+  "hq": {
+   "city": null,
+   "country": "ES"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "Global network of major cities and metropolitan areas.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "found_in": [
+   "research-seed"
+  ],
+  "staff": null,
+  "kind": "research_policy_employer",
+  "note": "Country = head office as generally known; HQ city not checked."
+ },
+ {
+  "name": "UCLG – United Cities and Local Governments",
+  "website": "https://www.uclg.org",
+  "careers_url": null,
+  "evidence_url": "https://uclg.org/",
+  "evidence": "https://uclg.org/",
+  "hq": {
+   "city": null,
+   "country": "ES"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "World organisation of local and regional governments, with research work.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "found_in": [
+   "research-seed"
+  ],
+  "staff": null,
+  "kind": "research_policy_employer",
+  "note": "Country = head office as generally known; HQ city not checked."
+ },
+ {
+  "name": "Nordregio",
+  "website": "https://nordregio.org",
+  "careers_url": null,
+  "evidence_url": "https://nordregio.org/",
+  "evidence": "https://nordregio.org/",
+  "hq": {
+   "city": null,
+   "country": "SE"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "Nordic research institute for regional development and planning.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "found_in": [
+   "research-seed"
+  ],
+  "staff": null,
+  "kind": "research_policy_employer",
+  "note": "Country = head office as generally known; HQ city not checked."
+ },
+ {
+  "name": "C40 Cities",
+  "website": "https://www.c40.org",
+  "careers_url": "https://www.c40.org/careers/",
+  "evidence_url": "https://www.c40.org/",
+  "evidence": "https://www.c40.org/",
+  "hq": {
+   "city": null,
+   "country": "GB"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "Global network of mayors for climate action in cities; hubs in London, New York, Johannesburg.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "found_in": [
+   "research-seed"
+  ],
+  "staff": null,
+  "kind": "research_policy_employer",
+  "note": "Country = head office as generally known; HQ city not checked."
+ },
+ {
+  "name": "World Bank – Urban Development",
+  "website": "https://www.worldbank.org/ext/en/topic/urban-development",
+  "careers_url": null,
+  "evidence_url": "https://www.worldbank.org/ext/en/topic/urban-development",
+  "evidence": "https://www.worldbank.org/ext/en/topic/urban-development",
+  "hq": {
+   "city": null,
+   "country": "US"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "World Bank Group urban development work on cities and municipal services.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "found_in": [
+   "research-seed"
+  ],
+  "staff": null,
+  "kind": "research_policy_employer",
+  "note": "Country = head office as generally known; HQ city not checked."
+ },
+ {
+  "name": "European Investment Bank – Sustainable cities and regions",
+  "website": "https://www.eib.org",
+  "careers_url": null,
+  "evidence_url": "https://www.eib.org/en/projects/topics/sustainable-cities-regions/index",
+  "evidence": "https://www.eib.org/en/projects/topics/sustainable-cities-regions/index",
+  "hq": {
+   "city": null,
+   "country": "LU"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "EIB lending and advisory for sustainable urban projects.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "found_in": [
+   "research-seed"
+  ],
+  "staff": null,
+  "kind": "research_policy_employer",
+  "note": "Country = head office as generally known; HQ city not checked."
+ },
+ {
+  "name": "EBRD Green Cities",
+  "website": "https://www.ebrdgreencities.com",
+  "careers_url": null,
+  "evidence_url": "https://www.ebrdgreencities.com/",
+  "evidence": "https://www.ebrdgreencities.com/",
+  "hq": {
+   "city": null,
+   "country": "GB"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "EBRD programme for green city action plans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "found_in": [
+   "research-seed"
+  ],
+  "staff": null,
+  "kind": "research_policy_employer",
+  "note": "Country = head office as generally known; HQ city not checked."
+ },
+ {
+  "name": "Asian Development Bank – Urban Development",
+  "website": "https://www.adb.org",
+  "careers_url": null,
+  "evidence_url": "https://www.adb.org/what-we-do/topics/urban-development",
+  "evidence": "https://www.adb.org/what-we-do/topics/urban-development",
+  "hq": {
+   "city": null,
+   "country": "PH"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [],
+  "summary": "ADB urban development assistance in Asia and the Pacific.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "found_in": [
+   "research-seed"
+  ],
+  "staff": null,
+  "kind": "research_policy_employer",
+  "note": "Country = head office as generally known; HQ city not checked."
+ }
+]

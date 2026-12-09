@@ -1,0 +1,234 @@
+[
+ {
+  "kind": "firm",
+  "name": "Ingérop",
+  "employer": null,
+  "url": "https://www.ingerop.fr",
+  "country": "FR",
+  "why": "Large engineering group; home page shows mobility but no urban planning unit seen."
+ },
+ {
+  "kind": "firm",
+  "name": "TPF Ingénierie",
+  "employer": null,
+  "url": "https://www.tpf-i.fr",
+  "country": "FR",
+  "why": "Engineering group (4,900 staff) with urbanists, but main work is building and infrastructure engineering."
+ },
+ {
+  "kind": "firm",
+  "name": "Adéquation",
+  "employer": null,
+  "url": "https://adequation.fr/",
+  "country": "FR",
+  "why": "Housing and real-estate market studies for territories; planning-adjacent consultancy."
+ },
+ {
+  "kind": "firm",
+  "name": "Groupe Merlin (Cabinet d'études Marc Merlin)",
+  "employer": null,
+  "url": "https://www.cabinet-merlin.fr",
+  "country": "FR",
+  "why": "Civil/VRD engineering with public-space and development work; planning share unclear."
+ },
+ {
+  "kind": "firm",
+  "name": "Oteis",
+  "employer": null,
+  "url": "https://www.oteis.fr",
+  "country": "FR",
+  "why": "Engineering and building consultancy that mentions urbanisme; mostly building and infrastructure."
+ },
+ {
+  "kind": "firm",
+  "name": "Ingetec",
+  "employer": null,
+  "url": "https://www.ingetec.fr",
+  "country": "FR",
+  "why": "Infrastructure engineering (80 staff) working on urban projects and public spaces; engineering-led."
+ },
+ {
+  "kind": "firm",
+  "name": "Algoé",
+  "employer": null,
+  "url": "https://www.algoe.fr",
+  "country": "FR",
+  "why": "Management consultancy with mobility work; not a planning firm."
+ },
+ {
+  "kind": "firm",
+  "name": "Espelia",
+  "employer": null,
+  "url": "https://www.espelia.fr",
+  "country": "FR",
+  "why": "Public-management consultancy with some SCoT and mobility work."
+ },
+ {
+  "kind": "firm",
+  "name": "Antea Group France",
+  "employer": null,
+  "url": "https://www.anteagroup.fr",
+  "country": "FR",
+  "why": "Environmental engineering; planning share unclear."
+ },
+ {
+  "kind": "firm",
+  "name": "Hekladonia",
+  "employer": null,
+  "url": "https://www.hekladonia.com",
+  "country": "FR",
+  "why": "Soil and urban-ecology consultancy; on the edge of climate_environment."
+ },
+ {
+  "kind": "firm",
+  "name": "B&L évolution",
+  "employer": null,
+  "url": "https://www.bl-evolution.com",
+  "country": "FR",
+  "why": "Climate-transition consultancy with territorial planning missions."
+ },
+ {
+  "kind": "firm",
+  "name": "Interface Transport",
+  "employer": null,
+  "url": "https://interface-transport.com/",
+  "country": "FR",
+  "why": "Freight and logistics planning consultancy; urban logistics only part of the work."
+ },
+ {
+  "kind": "firm",
+  "name": "Terao",
+  "employer": null,
+  "url": "https://www.terao.fr",
+  "country": "FR",
+  "why": "Building-sustainability engineering that also advises urban projects."
+ },
+ {
+  "kind": "firm",
+  "name": "Michel Desvigne Paysagiste (MDP)",
+  "employer": null,
+  "url": "https://www.micheldesvignepaysagiste.com",
+  "country": "FR",
+  "why": "Well-known landscape practice; home page did not show urban/public-space wording in the fetched text."
+ },
+ {
+  "kind": "firm",
+  "name": "Tractebel",
+  "employer": null,
+  "url": "https://tractebel-engie.com/en/",
+  "country": "BE",
+  "why": "Engineering group that wins Flemish masterplan awards (e.g. Turnhout with OFFICE KGDVS) but site shows only engineering/mobility."
+ },
+ {
+  "kind": "firm",
+  "name": "Antea Group Belgium",
+  "employer": null,
+  "url": "https://anteagroup.be",
+  "country": "BE",
+  "why": "Engineering bureau with landscape and mobility concepts; planning share unclear."
+ },
+ {
+  "kind": "firm",
+  "name": "Value Partners",
+  "employer": null,
+  "url": "https://valuepartners.be/",
+  "country": "BE",
+  "why": "Real-estate / area-development advisers; developer-side."
+ },
+ {
+  "kind": "firm",
+  "name": "DBV Architecten",
+  "employer": null,
+  "url": "https://www.dbv-architecten.be",
+  "country": "BE",
+  "why": "Architecture practice with some masterplanning projects."
+ },
+ {
+  "kind": "firm",
+  "name": "Schroeder & Associés",
+  "employer": null,
+  "url": "https://www.schroeder.lu/fr/homepage",
+  "country": "LU",
+  "why": "Engineering group (500 staff) mentioning territorial development; urban planning unit not confirmed."
+ },
+ {
+  "kind": "firm",
+  "name": "Clafis / Eiffel",
+  "employer": null,
+  "url": "https://www.eiffel.nl/",
+  "country": "NL",
+  "why": "Engineering bureau (BNSP member) with an urban design and public-space expertise page; engineering-led."
+ },
+ {
+  "kind": "firm",
+  "name": "AM",
+  "employer": null,
+  "url": "https://www.am.nl",
+  "country": "NL",
+  "why": "Real-estate developer doing area development (gebiedsontwikkeling), BNSP member."
+ },
+ {
+  "kind": "firm",
+  "name": "BPD (Bouwfonds Gebiedsontwikkeling)",
+  "employer": null,
+  "url": "https://www.bpd.nl/",
+  "country": "NL",
+  "why": "Area developer that wins planning tenders; developer, not planning consultancy."
+ },
+ {
+  "kind": "firm",
+  "name": "CROW",
+  "employer": null,
+  "url": "https://www.crow.nl/",
+  "country": "NL",
+  "why": "Knowledge platform for infrastructure, public space and mobility; standards body more than planner."
+ },
+ {
+  "kind": "firm",
+  "name": "atelier PRO",
+  "employer": null,
+  "url": "https://www.atelierpro.nl/",
+  "country": "NL",
+  "why": "Architecture practice with public-space work; mostly buildings."
+ },
+ {
+  "kind": "firm",
+  "name": "Peutz",
+  "employer": null,
+  "url": "https://peutz.nl/",
+  "country": "NL",
+  "why": "Acoustics/building physics firm (BNSP member) with spatial-planning noise studies."
+ },
+ {
+  "kind": "firm",
+  "name": "Donker Design",
+  "employer": null,
+  "url": "https://donkergroep.com/nl/donker-design",
+  "country": "NL",
+  "why": "Landscape product/design company working in public space."
+ },
+ {
+  "kind": "firm",
+  "name": "Corvus Infra",
+  "employer": null,
+  "url": "https://www.corvus-infra.nl/",
+  "country": "NL",
+  "why": "Civil/infrastructure design for public space (NVTL member)."
+ },
+ {
+  "kind": "firm",
+  "name": "LOS stadomland",
+  "employer": null,
+  "url": "https://losruimte.nl/",
+  "country": "NL",
+  "why": "TED winner; probably the firm Hire Zones lists as 'LOS ruimte maak je samen' (not confirmed)."
+ },
+ {
+  "kind": "firm",
+  "name": "Compagnie O.",
+  "employer": null,
+  "url": "https://www.compagnie-o.be",
+  "country": "BE",
+  "why": "Architecture practice with an architect-urbanist on the team, selected for Open Oproep urban projects; urbanism share unclear."
+ }
+]

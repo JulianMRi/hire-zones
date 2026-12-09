@@ -1,0 +1,5554 @@
+{
+ "generated": "2026-12-09",
+ "note": "Every reference list and job channel used in the gap analysis of 2026-12-09. Coverage numbers per list are in docs/GAP-REPORT.md.",
+ "reference_lists": [
+  {
+   "id": "pl-bzp-planning-awards",
+   "name": "Biuletyn Zamówień Publicznych: award notices for CPV 71410000 (spatial planning services), Oct 2023 to Dec 2026",
+   "country": "PL",
+   "kind": "tender_awards",
+   "url": "https://ezamowienia.gov.pl/mo-board/api/v1/notice?NoticeType=TenderResultNotice&CpvCode=71410000-5",
+   "read": "2026-12-09",
+   "size": 462,
+   "complete": true,
+   "scriptable": true,
+   "note": "2442 below-EU-threshold award notices (mostly the new plany ogólne and local plans); winners parsed from 1411 notices and merged by NIP; PageNumber is ignored by the API so the pull uses date windows under 100 notices.",
+   "region": "ceeu",
+   "entries_read": 462,
+   "in_hire_zones": 5
+  },
+  {
+   "id": "ted-bg",
+   "name": "TED award notices, BG: CPV 71410000 or urbanism term in title (from CPV 71400000/71410000/71335000/71354000 pull), Oct 2023 to Dec 2026",
+   "country": "BG",
+   "kind": "tender_awards",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "read": "2026-12-09",
+   "size": 33,
+   "complete": true,
+   "scriptable": true,
+   "note": "Winners of notices with CPV 71410000 or a local-language planning term in the title; pure architecture, surveying and (RO) 71354300 cadastre winners left out.",
+   "region": "ceeu",
+   "entries_read": 33,
+   "in_hire_zones": 1
+  },
+  {
+   "id": "ted-cz",
+   "name": "TED award notices, CZ: CPV 71410000 or urbanism term in title (from CPV 71400000/71410000/71335000/71354000 pull), Oct 2023 to Dec 2026",
+   "country": "CZ",
+   "kind": "tender_awards",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "read": "2026-12-09",
+   "size": 27,
+   "complete": true,
+   "scriptable": true,
+   "note": "Winners of notices with CPV 71410000 or a local-language planning term in the title; pure architecture, surveying and (RO) 71354300 cadastre winners left out.",
+   "region": "ceeu",
+   "entries_read": 27,
+   "in_hire_zones": 3
+  },
+  {
+   "id": "ted-ee",
+   "name": "TED award notices, EE: CPV 71410000 or urbanism term in title (from CPV 71400000/71410000/71335000/71354000 pull), Oct 2023 to Dec 2026",
+   "country": "EE",
+   "kind": "tender_awards",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "read": "2026-12-09",
+   "size": 2,
+   "complete": true,
+   "scriptable": true,
+   "note": "Winners of notices with CPV 71410000 or a local-language planning term in the title; pure architecture, surveying and (RO) 71354300 cadastre winners left out.",
+   "region": "ceeu",
+   "entries_read": 2,
+   "in_hire_zones": 0
+  },
+  {
+   "id": "ted-hr",
+   "name": "TED award notices, HR: CPV 71410000 or urbanism term in title (from CPV 71400000/71410000/71335000/71354000 pull), Oct 2023 to Dec 2026",
+   "country": "HR",
+   "kind": "tender_awards",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "read": "2026-12-09",
+   "size": 13,
+   "complete": true,
+   "scriptable": true,
+   "note": "Winners of notices with CPV 71410000 or a local-language planning term in the title; pure architecture, surveying and (RO) 71354300 cadastre winners left out.",
+   "region": "ceeu",
+   "entries_read": 13,
+   "in_hire_zones": 2
+  },
+  {
+   "id": "ted-hu",
+   "name": "TED award notices, HU: CPV 71410000 or urbanism term in title (from CPV 71400000/71410000/71335000/71354000 pull), Oct 2023 to Dec 2026",
+   "country": "HU",
+   "kind": "tender_awards",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "read": "2026-12-09",
+   "size": 12,
+   "complete": true,
+   "scriptable": true,
+   "note": "Winners of notices with CPV 71410000 or a local-language planning term in the title; pure architecture, surveying and (RO) 71354300 cadastre winners left out.",
+   "region": "ceeu",
+   "entries_read": 12,
+   "in_hire_zones": 3
+  },
+  {
+   "id": "ted-lt",
+   "name": "TED award notices, LT: CPV 71410000 or urbanism term in title (from CPV 71400000/71410000/71335000/71354000 pull), Oct 2023 to Dec 2026",
+   "country": "LT",
+   "kind": "tender_awards",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "read": "2026-12-09",
+   "size": 11,
+   "complete": true,
+   "scriptable": true,
+   "note": "Winners of notices with CPV 71410000 or a local-language planning term in the title; pure architecture, surveying and (RO) 71354300 cadastre winners left out.",
+   "region": "ceeu",
+   "entries_read": 11,
+   "in_hire_zones": 2
+  },
+  {
+   "id": "ted-lv",
+   "name": "TED award notices, LV: CPV 71410000 or urbanism term in title (from CPV 71400000/71410000/71335000/71354000 pull), Oct 2023 to Dec 2026",
+   "country": "LV",
+   "kind": "tender_awards",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "read": "2026-12-09",
+   "size": 12,
+   "complete": true,
+   "scriptable": true,
+   "note": "Winners of notices with CPV 71410000 or a local-language planning term in the title; pure architecture, surveying and (RO) 71354300 cadastre winners left out.",
+   "region": "ceeu",
+   "entries_read": 12,
+   "in_hire_zones": 9
+  },
+  {
+   "id": "ted-pl",
+   "name": "TED award notices, PL: CPV 71410000 or urbanism term in title (from CPV 71400000/71410000/71335000/71354000 pull), Oct 2023 to Dec 2026",
+   "country": "PL",
+   "kind": "tender_awards",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "read": "2026-12-09",
+   "size": 77,
+   "complete": true,
+   "scriptable": true,
+   "note": "In PL, CPV 71400000 on TED is mostly building design; urbanism contracts sit below the EU threshold (see pl-bzp-planning-awards).",
+   "region": "ceeu",
+   "entries_read": 77,
+   "in_hire_zones": 0
+  },
+  {
+   "id": "ted-ro",
+   "name": "TED award notices, RO: CPV 71410000 or urbanism term in title (from CPV 71400000/71410000/71335000/71354000 pull), Oct 2023 to Dec 2026",
+   "country": "RO",
+   "kind": "tender_awards",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "read": "2026-12-09",
+   "size": 36,
+   "complete": true,
+   "scriptable": true,
+   "note": "Winners of notices with CPV 71410000 or a local-language planning term in the title; pure architecture, surveying and (RO) 71354300 cadastre winners left out.",
+   "region": "ceeu",
+   "entries_read": 36,
+   "in_hire_zones": 2
+  },
+  {
+   "id": "ted-sk",
+   "name": "TED award notices, SK: CPV 71410000 or urbanism term in title (from CPV 71400000/71410000/71335000/71354000 pull), Oct 2023 to Dec 2026",
+   "country": "SK",
+   "kind": "tender_awards",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "read": "2026-12-09",
+   "size": 1,
+   "complete": true,
+   "scriptable": true,
+   "note": "Winners of notices with CPV 71410000 or a local-language planning term in the title; pure architecture, surveying and (RO) 71354300 cadastre winners left out.",
+   "region": "ceeu",
+   "entries_read": 1,
+   "in_hire_zones": 0
+  },
+  {
+   "id": "ted-si",
+   "name": "TED award notices, SI: CPV 71410000 or urbanism term in title (from CPV 71400000/71410000/71335000/71354000 pull), Oct 2023 to Dec 2026",
+   "country": "SI",
+   "kind": "tender_awards",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "read": "2026-12-09",
+   "size": 17,
+   "complete": true,
+   "scriptable": true,
+   "note": "Winners of notices with CPV 71410000 or a local-language planning term in the title; pure architecture, surveying and (RO) 71354300 cadastre winners left out.",
+   "region": "ceeu",
+   "entries_read": 17,
+   "in_hire_zones": 5
+  },
+  {
+   "id": "ee-planeerijad",
+   "name": "Eesti Planeerijate Ühing: offices linked to members (Liikmetega seotud bürood)",
+   "country": "EE",
+   "kind": "professional_body",
+   "url": "https://www.planeerijad.ee/liikmed/",
+   "read": "2026-12-09",
+   "size": 11,
+   "complete": true,
+   "scriptable": true,
+   "note": "Association has 110+ individual members; this is its short list of member-linked planning offices.",
+   "region": "ceeu",
+   "entries_read": 11,
+   "in_hire_zones": 5
+  },
+  {
+   "id": "cz-upr2026",
+   "name": "Urbanistický projekt roku 2026: designers (projektant) of the 12 nominated projects",
+   "country": "CZ",
+   "kind": "competition",
+   "url": "https://www.stavbaroku.cz/urbanisticky-projekt-roku-2026/",
+   "read": "2026-12-09",
+   "size": 12,
+   "complete": true,
+   "scriptable": true,
+   "note": "National urbanism award run with AUÚP; 2024 and 2025 pages no longer list the entries.",
+   "region": "ceeu",
+   "entries_read": 12,
+   "in_hire_zones": 2
+  },
+  {
+   "id": "de-ted-urbanplanning",
+   "name": "TED contract award notices, buyer DE, CPV 71400000/71410000 (urban planning), 2023-11 to 2026-12",
+   "country": "DE",
+   "kind": "tender_awards",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "read": "2026-12-09",
+   "size": 499,
+   "complete": true,
+   "scriptable": true,
+   "note": "Winning tenderers from eForms award notices (can-standard/can-modif/can-social/can-desg) with urban planning CPV; anonymous API.",
+   "region": "dach",
+   "entries_read": 499,
+   "in_hire_zones": 82
+  },
+  {
+   "id": "de-ted-landscape",
+   "name": "TED contract award notices, buyer DE, CPV 71420000 (landscape architecture) only, 2023-11 to 2026-12",
+   "country": "DE",
+   "kind": "tender_awards",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "read": "2026-12-09",
+   "size": 184,
+   "complete": true,
+   "scriptable": true,
+   "note": "Winners of landscape-architecture awards without an urban planning CPV; many are pure landscape (out of scope unless public space).",
+   "region": "dach",
+   "entries_read": 184,
+   "in_hire_zones": 9
+  },
+  {
+   "id": "de-ted-transport",
+   "name": "TED contract award notices, buyer DE, CPV 71311200/90712000 (transport systems consultancy, environmental planning), 2023-11 to 2026-12",
+   "country": "DE",
+   "kind": "tender_awards",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "read": "2026-12-09",
+   "size": 172,
+   "complete": true,
+   "scriptable": true,
+   "note": "Mostly rail and road engineering consultants; mobility-planning firms are a minority.",
+   "region": "dach",
+   "entries_read": 172,
+   "in_hire_zones": 1
+  },
+  {
+   "id": "at-ted-awards",
+   "name": "TED contract award notices, buyer AT, CPV 71400000/71410000/71420000/71311200/90712000, 2023-11 to 2026-12",
+   "country": "AT",
+   "kind": "tender_awards",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "read": "2026-12-09",
+   "size": 31,
+   "complete": false,
+   "scriptable": true,
+   "note": "Few Austrian planning contracts exceed EU thresholds; CPV 71335000/71354000 queries hit HTTP 429 and were skipped.",
+   "region": "dach",
+   "entries_read": 31,
+   "in_hire_zones": 2
+  },
+  {
+   "id": "de-btu-praktikum-planungsbueros",
+   "name": "BTU Cottbus-Senftenberg, FG Regionalplanung: Praktikumsstellen in Planungsbüros",
+   "country": "DE",
+   "kind": "other",
+   "url": "https://www.b-tu.de/fg-regionalplanung/lehre/praktikumsstellen/planungsbueros",
+   "read": "2026-12-09",
+   "size": 11,
+   "complete": true,
+   "scriptable": true,
+   "note": "University list of planning offices taking interns; small but independent of procurement.",
+   "region": "dach",
+   "entries_read": 11,
+   "in_hire_zones": 4
+  },
+  {
+   "id": "ch-simap-awards",
+   "name": "simap.ch award notices (Zuschlag/adjudication), CPV 71400000/71410000/71420000, 2023-2026",
+   "country": "CH",
+   "kind": "tender_awards",
+   "url": "https://www.simap.ch/api/publications/v2/project/project-search",
+   "read": "2026-12-09",
+   "size": 196,
+   "complete": false,
+   "scriptable": true,
+   "note": "Public simap API (no key); first result pages per CPV only, 109 award notices read; many CPV 71420000 winners are architects.",
+   "region": "dach",
+   "entries_read": 196,
+   "in_hire_zones": 15
+  },
+  {
+   "id": "ch-fsu-romandie-annuaire",
+   "name": "FSU section romande: Répertoire des bureaux",
+   "country": "CH",
+   "kind": "professional_body",
+   "url": "https://www.fsu-r.ch/annuaire/",
+   "read": "2026-12-09",
+   "size": 62,
+   "complete": true,
+   "scriptable": true,
+   "note": "Offices of FSU members in western Switzerland (some firms listed per branch office).",
+   "region": "dach",
+   "entries_read": 62,
+   "in_hire_zones": 20
+  },
+  {
+   "id": "ch-fsu-praktikumsplaetze",
+   "name": "FSU Vorpraktikumsplätze (Stand 19.10.2026)",
+   "country": "CH",
+   "kind": "professional_body",
+   "url": "https://www.f-s-u.ch/wp-content/uploads/2026/10/FSU_Praktikumsplaetze_19.10.26.pdf",
+   "read": "2026-12-09",
+   "size": 40,
+   "complete": true,
+   "scriptable": true,
+   "note": "FSU list of offices and authorities offering pre-study internships in spatial planning; 25 private, 15 public.",
+   "region": "dach",
+   "entries_read": 40,
+   "in_hire_zones": 8
+  },
+  {
+   "id": "at-wko-raumplanung",
+   "name": "WKO Firmen A-Z, search term Raumplanung",
+   "country": "AT",
+   "kind": "other",
+   "url": "https://firmen.wko.at/raumplanung/",
+   "read": "2026-12-09",
+   "size": 447,
+   "complete": false,
+   "scriptable": false,
+   "note": "Austrian chamber of commerce register, 447 hits; paging fails outside a browser session, so only first pages per Land were read.",
+   "region": "dach",
+   "entries_read": 66,
+   "in_hire_zones": 4
+  },
+  {
+   "id": "fr-fnau-agences",
+   "name": "FNAU annuaire des agences d'urbanisme",
+   "country": "FR",
+   "kind": "public_employers",
+   "url": "https://fnau.org/fr/annuaire/",
+   "read": "2026-12-09",
+   "size": 52,
+   "complete": true,
+   "scriptable": true,
+   "note": "All 52 agences d urbanisme from the FNAU agency sitemap (wp-sitemap-posts-agence-1.xml); website taken from each FNAU agency page.",
+   "region": "frbenl",
+   "entries_read": 52,
+   "in_hire_zones": 33
+  },
+  {
+   "id": "fr-opqu-structures",
+   "name": "OPQU annuaire entreprises (qualified urbanism structures)",
+   "country": "FR",
+   "kind": "professional_body",
+   "url": "https://opqu.org/annuaire-entreprises",
+   "read": "2026-12-09",
+   "size": 16,
+   "complete": true,
+   "scriptable": true,
+   "note": "Structures holding the OPQU structure qualification; small because the structure qualification is new (2020 onward). Individual qualified urbanists are not public by employer.",
+   "region": "frbenl",
+   "entries_read": 16,
+   "in_hire_zones": 3
+  },
+  {
+   "id": "fr-ted-awards-714",
+   "name": "TED contract award notices, CPV 71400000/71410000, buyer France, since 2023-11 (eForms)",
+   "country": "FR",
+   "kind": "tender_awards",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "read": "2026-12-09",
+   "size": 1382,
+   "complete": true,
+   "scriptable": true,
+   "note": "651 award notices; winner names split from groupement strings by a script, so some entries are fragments or engineering/architecture co-contractors; n_awards = notices won.",
+   "region": "frbenl",
+   "entries_read": 1382,
+   "in_hire_zones": 80
+  },
+  {
+   "id": "fr-boamp-awards-urba",
+   "name": "BOAMP résultats de marché with urbanism terms in the object (PLU, PLUi, SCoT, étude urbaine, plan guide, MOE urbaine, urbaniste), since 2024-01",
+   "country": "FR",
+   "kind": "tender_awards",
+   "url": "https://boamp-datadila.opendatasoft.com/explore/dataset/boamp/",
+   "read": "2026-12-09",
+   "size": 827,
+   "complete": true,
+   "scriptable": true,
+   "note": "1016 award notices from the BOAMP open-data API, incl. MAPA below EU thresholds; overlaps TED for EU-level notices; matches also catch water/road engineering firms (in_scope mostly unchecked).",
+   "region": "frbenl",
+   "entries_read": 827,
+   "in_hire_zones": 65
+  },
+  {
+   "id": "nl-bnsp-leden",
+   "name": "BNSP leden (bureaus, gemeenten, provincies) from the BNSP member map",
+   "country": "NL",
+   "kind": "professional_body",
+   "url": "https://www.bnsp.nl/leden",
+   "read": "2026-12-09",
+   "size": 138,
+   "complete": true,
+   "scriptable": true,
+   "note": "138 organisational members embedded as JS data in the page: 103 bureaus, 32 municipalities, 3 provinces (municipalities/provinces are public employers).",
+   "region": "frbenl",
+   "entries_read": 138,
+   "in_hire_zones": 63
+  },
+  {
+   "id": "nl-nvtl-bureaus",
+   "name": "NVTL bureauleden op naam (landscape architecture practices)",
+   "country": "NL",
+   "kind": "professional_body",
+   "url": "https://nvtl.nl/bureaus/bureaus-op-naam/",
+   "read": "2026-12-09",
+   "size": 119,
+   "complete": true,
+   "scriptable": true,
+   "note": "Landscape-architecture member practices; many are garden or pure landscape studios, so only part is in scope (landscape_public_space / urban_design).",
+   "region": "frbenl",
+   "entries_read": 119,
+   "in_hire_zones": 36
+  },
+  {
+   "id": "nl-ted-awards-714",
+   "name": "TED contract award notices, CPV 71400000/71410000, buyer Netherlands, since 2023-11 (eForms)",
+   "country": "NL",
+   "kind": "tender_awards",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "read": "2026-12-09",
+   "size": 153,
+   "complete": true,
+   "scriptable": true,
+   "note": "114 award notices; includes landscape-contracting and engineering winners; n_awards = notices won.",
+   "region": "frbenl",
+   "entries_read": 153,
+   "in_hire_zones": 45
+  },
+  {
+   "id": "be-ted-awards-714",
+   "name": "TED contract award notices, CPV 71400000/71410000, buyer Belgium, since 2023-11 (eForms)",
+   "country": "BE",
+   "kind": "tender_awards",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "read": "2026-12-09",
+   "size": 81,
+   "complete": true,
+   "scriptable": true,
+   "note": "85 award notices; includes landscape-contracting and engineering winners; n_awards = notices won.",
+   "region": "frbenl",
+   "entries_read": 81,
+   "in_hire_zones": 20
+  },
+  {
+   "id": "lu-ted-awards-714",
+   "name": "TED contract award notices, CPV 71400000/71410000, buyer Luxembourg, since 2023-11 (eForms)",
+   "country": "LU",
+   "kind": "tender_awards",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "read": "2026-12-09",
+   "size": 16,
+   "complete": true,
+   "scriptable": true,
+   "note": "8 award notices; includes landscape-contracting and engineering winners; n_awards = notices won.",
+   "region": "frbenl",
+   "entries_read": 16,
+   "in_hire_zones": 6
+  },
+  {
+   "id": "be-vrp-partners",
+   "name": "VRP partners: ontwerp- en studiebureaus",
+   "country": "BE",
+   "kind": "partner_directory",
+   "url": "https://vrp.be/partners/",
+   "read": "2026-12-09",
+   "size": 18,
+   "complete": true,
+   "scriptable": true,
+   "note": "Design and study bureaus that sponsor the Flemish planning association VRP (logo links; names taken from the domains).",
+   "region": "frbenl",
+   "entries_read": 18,
+   "in_hire_zones": 7
+  },
+  {
+   "id": "be-vrp-vacatures",
+   "name": "VRP vacatures (jobs board of the Flemish planning association), employers listed on 2026-12-09",
+   "country": "BE",
+   "kind": "other",
+   "url": "https://vrp.be/vacatures/",
+   "read": "2026-12-09",
+   "size": 15,
+   "complete": true,
+   "scriptable": true,
+   "note": "15 open roles today; mostly municipalities (public employers) plus three private bureaus; a snapshot, not a directory.",
+   "region": "frbenl",
+   "entries_read": 15,
+   "in_hire_zones": 0
+  },
+  {
+   "id": "be-vb-openoproep",
+   "name": "Vlaams Bouwmeester Open Oproep: awarded and selected design teams on urban projects (masterplans, public space, centres, sites)",
+   "country": "BE",
+   "kind": "competition",
+   "url": "https://www.vlaamsbouwmeester.be/nl/projecten",
+   "read": "2026-12-09",
+   "size": 555,
+   "complete": false,
+   "scriptable": true,
+   "note": "150 most recent of 208 Open Oproep project pages whose URL names an urban topic (from the sitemap; 769 project pages in all); team names from the Gunning and Selectie sections; includes many NL and foreign teams and building architects, so in-scope share is low; n_projects = pages naming the team.",
+   "region": "frbenl",
+   "entries_read": 555,
+   "in_hire_zones": 62
+  },
+  {
+   "id": "dk-danskeark-members",
+   "name": "Danske Arkitektvirksomheder: Find arkitekt (member directory)",
+   "country": "DK",
+   "kind": "professional_body",
+   "url": "https://www.danskeark.dk/find-arkitekt",
+   "read": "2026-12-09",
+   "size": 312,
+   "complete": true,
+   "scriptable": true,
+   "note": "Full member directory (312 firms, paged HTML); no byplan filter, so planning keywords in each profile text were used only to pick candidates.",
+   "region": "nordic",
+   "entries_read": 312,
+   "in_hire_zones": 30
+  },
+  {
+   "id": "dk-fri-planning",
+   "name": "FRI Find rådgiver, filtered by Byplanlægning / Trafikplanlægning / Miljø- og kommunal planlægning / GIS og kort",
+   "country": "DK",
+   "kind": "professional_body",
+   "url": "https://www.frinet.dk/find-raadgiver/",
+   "read": "2026-12-09",
+   "size": 49,
+   "complete": true,
+   "scriptable": true,
+   "note": "JSON endpoint /Umbraco/Search/SearchApi/SearchCompany?siteId=3195&categoryIds=247 (byplan 29, trafik 22, miljø/kommunal plan 31, GIS 24; 237 members in all).",
+   "region": "nordic",
+   "entries_read": 49,
+   "in_hire_zones": 6
+  },
+  {
+   "id": "se-innovationsforetagen",
+   "name": "Innovationsföretagen: Våra medlemmar",
+   "country": "SE",
+   "kind": "professional_body",
+   "url": "https://www.innovationsforetagen.se/om-oss/vara-medlemmar/",
+   "read": "2026-12-09",
+   "size": 904,
+   "complete": true,
+   "scriptable": true,
+   "note": "Full member list of the Swedish architecture/engineering consultancy association (904), embedded as deflate+base64 JSON in the page; no service filter.",
+   "region": "nordic",
+   "entries_read": 904,
+   "in_hire_zones": 69
+  },
+  {
+   "id": "fi-atl-members",
+   "name": "Arkkitehtitoimistojen liitto ATL: Jäsentoimistot",
+   "country": "FI",
+   "kind": "professional_body",
+   "url": "https://www.atl.fi/jasentoimistot/",
+   "read": "2026-12-09",
+   "size": 177,
+   "complete": true,
+   "scriptable": true,
+   "note": "Members that allowed publication (177), via admin-ajax action atl_member_offices; website inferred from contact e-mail domain where not a webmail.",
+   "region": "nordic",
+   "entries_read": 177,
+   "in_hire_zones": 23
+  },
+  {
+   "id": "fi-skol-members",
+   "name": "SKOL ry (Finnish Association of Consulting Firms): Jäsenet",
+   "country": "FI",
+   "kind": "professional_body",
+   "url": "https://teknologiateollisuus.fi/skol/tietoa-meista/jasenet/",
+   "read": "2026-12-09",
+   "size": 111,
+   "complete": true,
+   "scriptable": true,
+   "note": "Plain-HTML list of all member firm names (111, updated 17.06.2026); no websites or service tags.",
+   "region": "nordic",
+   "entries_read": 111,
+   "in_hire_zones": 10
+  },
+  {
+   "id": "no-arkitektbedriftene",
+   "name": "Arkitektbedriftene i Norge: Finn arkitekt",
+   "country": "NO",
+   "kind": "professional_body",
+   "url": "https://arkitektbedriftene.no/finn-arkitekt",
+   "read": "2026-12-09",
+   "size": 605,
+   "complete": true,
+   "scriptable": true,
+   "note": "617 member profile pages from the sitemap, each with staff count, about text and website; the Arealplanlegging filter is client-side only, so planning keywords in the about text picked candidates.",
+   "region": "nordic",
+   "entries_read": 605,
+   "in_hire_zones": 80
+  },
+  {
+   "id": "dk-ted-awards",
+   "name": "TED contract award notices, CPV 71400000/71410000/71335000/71354000, buyers in Denmark, published 2023-10-01 to 2026-12-09",
+   "country": "DK",
+   "kind": "tender_awards",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "read": "2026-12-09",
+   "size": 81,
+   "complete": true,
+   "scriptable": true,
+   "note": "Anonymous TED v3 search API (POST, no key); winners of award notices grouped by cleaned name; includes many non-urbanism winners (surveying, geotech, aerial imaging).",
+   "region": "nordic",
+   "entries_read": 81,
+   "in_hire_zones": 19
+  },
+  {
+   "id": "se-ted-awards",
+   "name": "TED contract award notices, CPV 71400000/71410000/71335000/71354000, buyers in Sweden, published 2023-10-01 to 2026-12-09",
+   "country": "SE",
+   "kind": "tender_awards",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "read": "2026-12-09",
+   "size": 243,
+   "complete": true,
+   "scriptable": true,
+   "note": "Anonymous TED v3 search API (POST, no key); winners of award notices grouped by cleaned name; includes many non-urbanism winners (surveying, geotech, aerial imaging).",
+   "region": "nordic",
+   "entries_read": 243,
+   "in_hire_zones": 32
+  },
+  {
+   "id": "no-ted-awards",
+   "name": "TED contract award notices, CPV 71400000/71410000/71335000/71354000, buyers in Norway, published 2023-10-01 to 2026-12-09",
+   "country": "NO",
+   "kind": "tender_awards",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "read": "2026-12-09",
+   "size": 195,
+   "complete": true,
+   "scriptable": true,
+   "note": "Anonymous TED v3 search API (POST, no key); winners of award notices grouped by cleaned name; includes many non-urbanism winners (surveying, geotech, aerial imaging).",
+   "region": "nordic",
+   "entries_read": 195,
+   "in_hire_zones": 21
+  },
+  {
+   "id": "fi-ted-awards",
+   "name": "TED contract award notices, CPV 71400000/71410000/71335000/71354000, buyers in Finland, published 2023-10-01 to 2026-12-09",
+   "country": "FI",
+   "kind": "tender_awards",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "read": "2026-12-09",
+   "size": 105,
+   "complete": true,
+   "scriptable": true,
+   "note": "Anonymous TED v3 search API (POST, no key); winners of award notices grouped by cleaned name; includes many non-urbanism winners (surveying, geotech, aerial imaging).",
+   "region": "nordic",
+   "entries_read": 105,
+   "in_hire_zones": 14
+  },
+  {
+   "id": "is-ted-awards",
+   "name": "TED contract award notices, CPV 71400000/71410000/71335000/71354000, buyers in Iceland, published 2023-10-01 to 2026-12-09",
+   "country": "IS",
+   "kind": "tender_awards",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "read": "2026-12-09",
+   "size": 3,
+   "complete": true,
+   "scriptable": true,
+   "note": "Anonymous TED v3 search API (POST, no key); winners of award notices grouped by cleaned name; includes many non-urbanism winners (surveying, geotech, aerial imaging).",
+   "region": "nordic",
+   "entries_read": 3,
+   "in_hire_zones": 2
+  },
+  {
+   "id": "ca-appi-consultants",
+   "name": "APPI (Alberta Professional Planners Institute) Consultant Directory",
+   "country": "CA",
+   "kind": "professional_body",
+   "url": "https://www.albertaplanners.com/hire-planner/consultant-directory",
+   "read": "2026-12-09",
+   "size": 28,
+   "complete": true,
+   "scriptable": true,
+   "note": "Five static HTML pages (?page=0..4); paid listing of firms with an RPP on staff.",
+   "region": "row",
+   "entries_read": 28,
+   "in_hire_zones": 19
+  },
+  {
+   "id": "ca-pibc-consultants",
+   "name": "PIBC (Planning Institute of BC) Consultant Listings",
+   "country": "CA",
+   "kind": "professional_body",
+   "url": "https://pibc.bc.ca/consultant-listings",
+   "read": "2026-12-09",
+   "size": 58,
+   "complete": true,
+   "scriptable": true,
+   "note": "One HTML page with all listings (firm, website, specialisations); many one-person practices, some with only a LinkedIn profile.",
+   "region": "row",
+   "entries_read": 58,
+   "in_hire_zones": 26
+  },
+  {
+   "id": "ca-oppi-consultants",
+   "name": "OPPI (Ontario Professional Planners Institute) Consultants Directory",
+   "country": "CA",
+   "kind": "professional_body",
+   "url": "https://ontarioplanners.ca/about-planning/find-a-planner/consultants-directory",
+   "read": "2026-12-09",
+   "size": 13,
+   "complete": true,
+   "scriptable": true,
+   "note": "Default search shows 13 listings (12 + 1 on page 2); NPG Planning Solutions appears with three offices; websites only on detail pages. robots Crawl-delay 10.",
+   "region": "row",
+   "entries_read": 10,
+   "in_hire_zones": 2
+  },
+  {
+   "id": "nz-nzpi-consultants",
+   "name": "NZPI Online Consultants Directory (Browse All)",
+   "country": "NZ",
+   "kind": "professional_body",
+   "url": "https://planningconsultants.org.nz/listings.asp",
+   "read": "2026-12-09",
+   "size": 61,
+   "complete": true,
+   "scriptable": true,
+   "note": "Classic ASP pages; Browse All lists every firm, each detail page (listings.asp?id=N) has the website.",
+   "region": "row",
+   "entries_read": 61,
+   "in_hire_zones": 11
+  },
+  {
+   "id": "nz-nzpi-supporters",
+   "name": "NZPI Supporters (employers of planners in the Supporter Initiative Programme; logo strip on planning.org.nz)",
+   "country": "NZ",
+   "kind": "partner_directory",
+   "url": "https://planning.org.nz/about-nzpi/supporters-and-affiliations",
+   "read": "2026-12-09",
+   "size": 37,
+   "complete": true,
+   "scriptable": true,
+   "note": "Logos with links only (names taken from the domains); includes four councils and Auckland Transport as public employers.",
+   "region": "row",
+   "entries_read": 37,
+   "in_hire_zones": 8
+  },
+  {
+   "id": "au-pia-awards-2026",
+   "name": "PIA state Awards for Planning Excellence 2026 (NSW, VIC, WA, SA, TAS, ACT pages): private firms named as winners or partners",
+   "country": "AU",
+   "kind": "competition",
+   "url": "https://www.planning.org.au/pia/awards/awards-for-planning-excellence-past-winners/nsw.aspx",
+   "read": "2026-12-09",
+   "size": 46,
+   "complete": false,
+   "scriptable": true,
+   "note": "Firms extracted by hand from award texts; councils and state agencies left out; QLD and NT pages did not parse into winner lines.",
+   "region": "row",
+   "entries_read": 46,
+   "in_hire_zones": 19
+  },
+  {
+   "id": "au-known-practices",
+   "name": "Agent-compiled list of well-known Australian planning and urban design practices (no public directory found)",
+   "country": "AU",
+   "kind": "other",
+   "url": null,
+   "read": "2026-12-09",
+   "size": 21,
+   "complete": true,
+   "scriptable": false,
+   "note": "Compiled from general knowledge because PIA has no readable consultant directory; Ethos Urban site redirects to Colliers, Element Advisory to SLR, Calibre and Elton to WSP, Premise to Amey; several guessed domains did not answer.",
+   "region": "row",
+   "entries_read": 21,
+   "in_hire_zones": 1
+  },
+  {
+   "id": "xx-multinationals",
+   "name": "Multinational engineering/design consultancies with urban planning teams (agent-compiled, per task)",
+   "country": "XX",
+   "kind": "other",
+   "url": null,
+   "read": "2026-12-09",
+   "size": 21,
+   "complete": true,
+   "scriptable": false,
+   "note": "Checked by name against Hire Zones; Arcadis is listed only with NL offices although APPI lists Arcadis Professional Services in Alberta.",
+   "region": "row",
+   "entries_read": 21,
+   "in_hire_zones": 9
+  },
+  {
+   "id": "jp-toshicon-members",
+   "name": "Planning Consultants Association of Japan (都市計画コンサルタント協会) member list",
+   "country": "JP",
+   "kind": "professional_body",
+   "url": "https://www.toshicon.or.jp/meibo",
+   "read": "2026-12-09",
+   "size": 118,
+   "complete": true,
+   "scriptable": true,
+   "note": "One HTML table: full, associate and supporting members with official-site links; matching is by domain only since HZ uses English names, so some matches may be missed.",
+   "region": "row",
+   "entries_read": 118,
+   "in_hire_zones": 35
+  },
+  {
+   "id": "es-ted-awards",
+   "name": "TED contract award notices, ES, urban planning and related CPVs",
+   "country": "ES",
+   "kind": "tender_awards",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "read": "2026-12-09",
+   "size": 568,
+   "complete": true,
+   "scriptable": true,
+   "note": "Award notices (CPV 71400000/71410000/71335000/71354000/71311200/90712000 as main CPV, plus full-text searches for planning terms with 71/73/79 CPVs), Oct 2023 to today; includes cadastre, cartography and road-engineering winners.",
+   "region": "southeu",
+   "entries_read": 568,
+   "in_hire_zones": 32
+  },
+  {
+   "id": "it-ted-awards",
+   "name": "TED contract award notices, IT, urban planning and related CPVs",
+   "country": "IT",
+   "kind": "tender_awards",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "read": "2026-12-09",
+   "size": 463,
+   "complete": true,
+   "scriptable": true,
+   "note": "Award notices for planning CPVs plus full-text searches (rigenerazione urbana, PUMS, piano urbanistico ...), Oct 2023 to today; Italian notices are sparse on TED and mix engineering, remote sensing and archaeology.",
+   "region": "southeu",
+   "entries_read": 463,
+   "in_hire_zones": 15
+  },
+  {
+   "id": "pt-ted-awards",
+   "name": "TED contract award notices, PT, urban planning and related CPVs",
+   "country": "PT",
+   "kind": "tender_awards",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "read": "2026-12-09",
+   "size": 88,
+   "complete": true,
+   "scriptable": true,
+   "note": "Award notices, Oct 2023 to today; dominated by engineering consultancies (CPV 71335000 framework contracts).",
+   "region": "southeu",
+   "entries_read": 88,
+   "in_hire_zones": 3
+  },
+  {
+   "id": "gr-ted-awards",
+   "name": "TED contract award notices, GR, urban planning and related CPVs",
+   "country": "GR",
+   "kind": "tender_awards",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "read": "2026-12-09",
+   "size": 230,
+   "complete": true,
+   "scriptable": true,
+   "note": "Award notices, Oct 2023 to today; many individual engineers and cadastre consortia alongside planning firms.",
+   "region": "southeu",
+   "entries_read": 230,
+   "in_hire_zones": 11
+  },
+  {
+   "id": "mt-ted-awards",
+   "name": "TED contract award notices, MT, urban planning and related CPVs",
+   "country": "MT",
+   "kind": "tender_awards",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "read": "2026-12-09",
+   "size": 6,
+   "complete": true,
+   "scriptable": true,
+   "note": "Award notices, Oct 2023 to today; only gardening and environmental services winners, no planning firm.",
+   "region": "southeu",
+   "entries_read": 6,
+   "in_hire_zones": 0
+  },
+  {
+   "id": "cy-ted-awards",
+   "name": "TED contract award notices, CY, urban planning and related CPVs",
+   "country": "CY",
+   "kind": "tender_awards",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "read": "2026-12-09",
+   "size": 1,
+   "complete": true,
+   "scriptable": true,
+   "note": "Award notices, Oct 2023 to today; one winner under the main planning CPVs.",
+   "region": "southeu",
+   "entries_read": 1,
+   "in_hire_zones": 0
+  },
+  {
+   "id": "es-cat-contract-register",
+   "name": "Registre públic de contractes de Catalunya (Socrata dataset hb6v-jcbf), winners of contracts with CPV 7140/7141/713112, 2023 onward",
+   "country": "ES",
+   "kind": "tender_awards",
+   "url": "https://analisi.transparenciacatalunya.cat/resource/hb6v-jcbf.json",
+   "read": "2026-12-09",
+   "size": 431,
+   "complete": true,
+   "scriptable": true,
+   "note": "All Catalan public bodies incl. municipalities, below and above EU thresholds; mixes planning firms, individual architects, lawyers and rail suppliers.",
+   "region": "southeu",
+   "entries_read": 431,
+   "in_hire_zones": 17
+  },
+  {
+   "id": "es-tecniberia-members",
+   "name": "Tecniberia (Spanish association of engineering and consultancy firms) member logos",
+   "country": "ES",
+   "kind": "professional_body",
+   "url": "https://tecniberia.es/asociados/",
+   "read": "2026-12-09",
+   "size": 100,
+   "complete": true,
+   "scriptable": true,
+   "note": "Engineering and testing firms; only a minority do planning or mobility. Names taken from logo alt texts and linked domains.",
+   "region": "southeu",
+   "entries_read": 100,
+   "in_hire_zones": 9
+  },
+  {
+   "id": "it-oice-members",
+   "name": "OICE associati (Italian association of engineering and architecture firms) with specialisation flags",
+   "country": "IT",
+   "kind": "professional_body",
+   "url": "https://www.oice.it/adon.pl?act=Associati&idspec=0&Mode=Load&spec=1",
+   "read": "2026-12-09",
+   "size": 432,
+   "complete": true,
+   "scriptable": true,
+   "note": "47 members flag 'Urbanistica e Territorio'; websites derived from member email domains, not checked.",
+   "region": "southeu",
+   "entries_read": 432,
+   "in_hire_zones": 17
+  },
+  {
+   "id": "pt-base-contracts-2026",
+   "name": "Portal BASE public contracts 2026 (dados.gov.pt), winners of contracts with CPV 7140/7141 or planning terms",
+   "country": "PT",
+   "kind": "tender_awards",
+   "url": "https://dados.gov.pt/datasets/contratos-publicos-portal-base-impic-contratos-de-2012-a-2026",
+   "read": "2026-12-09",
+   "size": 169,
+   "complete": true,
+   "scriptable": true,
+   "note": "Contracts signed in 2026 (file of 2026-12-06), incl. direct awards; filter = main CPV 7140/7141, or 71x/73x/90712 CPV with a planning keyword in the object.",
+   "region": "southeu",
+   "entries_read": 169,
+   "in_hire_zones": 11
+  },
+  {
+   "id": "gr-kimdis-planning-contracts",
+   "name": "KIMDIS (Greek central register of public contracts) open-data API, contracts with CPV 71410000/71400000, 2024 to today",
+   "country": "GR",
+   "kind": "tender_awards",
+   "url": "https://cerpp.eprocurement.gov.gr/khmdhs-opendata/contract",
+   "read": "2026-12-09",
+   "size": 208,
+   "complete": true,
+   "scriptable": true,
+   "note": "340 contracts; the API rate-limits (HTTP 429) and returned only 50 contracts for 2025, so 2025 may be incomplete.",
+   "region": "southeu",
+   "entries_read": 208,
+   "in_hire_zones": 7
+  },
+  {
+   "id": "gb-digital-planning-directory",
+   "name": "Digital Planning Directory (UK, MHCLG-backed) – providers",
+   "country": "GB",
+   "kind": "partner_directory",
+   "url": "https://digitalplanningdirectory.org/providers/",
+   "read": "2026-12-09",
+   "size": 97,
+   "complete": true,
+   "scriptable": true,
+   "note": "Planning-tech and consultancy providers to English councils; read via the site's WordPress REST endpoint /wp-json/wp/v2/Listings (website taken from each profile page).",
+   "region": "spatial",
+   "entries_read": 97,
+   "in_hire_zones": 12
+  },
+  {
+   "id": "eu-ted-mapping-dataanalysis-awards",
+   "name": "TED award notices, CPV 72316000 (data analysis) and 71354000 (mapping), 2024-01-01 to 2026-12-09, titles with planning/urban/mobility words",
+   "country": "XX",
+   "kind": "tender_awards",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "read": "2026-12-09",
+   "size": 331,
+   "complete": true,
+   "scriptable": true,
+   "note": "2229 award notices; 264 had planning-related title words; winners listed. Dominated by Romanian and Spanish cadastre/topography firms (out of scope); very few urban-tech winners.",
+   "region": "spatial",
+   "entries_read": 331,
+   "in_hire_zones": 3
+  },
+  {
+   "id": "eu-polis-members",
+   "name": "POLIS Network members",
+   "country": "XX",
+   "kind": "other",
+   "url": "https://www.polisnetwork.eu/members/",
+   "read": "2026-12-09",
+   "size": null,
+   "complete": false,
+   "scriptable": true,
+   "note": "Cities, regions and research bodies in transport; only the first page (A–F) is in the static HTML, rest loads by script. Mostly public employers.",
+   "region": "spatial",
+   "entries_read": 32,
+   "in_hire_zones": 0
+  },
+  {
+   "id": "spatial-seed",
+   "name": "Agent seed list of urban-tech / spatial-analysis firms (US/EU focus), each checked on its own site",
+   "country": "XX",
+   "kind": "other",
+   "url": null,
+   "read": "2026-12-09",
+   "size": 112,
+   "complete": true,
+   "scriptable": false,
+   "note": "Not a published list: compiled from knowledge of the sector plus Startus/Seedtable search snippets; included so coverage can be measured.",
+   "region": "spatial",
+   "entries_read": 112,
+   "in_hire_zones": 0
+  },
+  {
+   "id": "research-seed",
+   "name": "Agent seed list of urban research/policy employers (think tanks, university labs, international organisations)",
+   "country": "XX",
+   "kind": "research_intl",
+   "url": null,
+   "read": "2026-12-09",
+   "size": 93,
+   "complete": true,
+   "scriptable": false,
+   "note": "Not a published list; compiled from knowledge, each checked on its own site; 403-blocked sites left in_scope null.",
+   "region": "spatial",
+   "entries_read": 93,
+   "in_hire_zones": 8
+  },
+  {
+   "id": "gb-udg-practices",
+   "name": "Urban Design Group Practice Index",
+   "country": "GB",
+   "kind": "professional_body",
+   "url": "https://www.udg.org.uk/directory/practices",
+   "read": "2026-12-09",
+   "size": 126,
+   "complete": true,
+   "scriptable": true,
+   "note": "All 126 practices on one HTML page; websites taken from each practice profile page.",
+   "region": "ukie",
+   "entries_read": 126,
+   "in_hire_zones": 95
+  },
+  {
+   "id": "ie-ipi-consultants",
+   "name": "Irish Planning Institute Planning Consultants Directory",
+   "country": "IE",
+   "kind": "professional_body",
+   "url": "https://ipi.ie/directory/",
+   "read": "2026-12-09",
+   "size": 104,
+   "complete": true,
+   "scriptable": true,
+   "note": "Single WordPress page with every listed consultancy; duplicate branch entries merged; some websites in the directory are malformed and set to null.",
+   "region": "ukie",
+   "entries_read": 104,
+   "in_hire_zones": 23
+  },
+  {
+   "id": "gb-li-registered-practices",
+   "name": "Landscape Institute Registered Practices (subset naming urban design, masterplanning, placemaking, public realm or townscape)",
+   "country": "GB",
+   "kind": "professional_body",
+   "url": "https://portal.landscapeinstitute.org/directory/index",
+   "read": "2026-12-09",
+   "size": 194,
+   "complete": true,
+   "scriptable": true,
+   "note": "Directory API returned 458 registered-practice records (419 unique names); kept the 194 whose own directory description names urban design, masterplanning, placemaking, public realm, urbanism or townscape.",
+   "region": "ukie",
+   "entries_read": 194,
+   "in_hire_zones": 52
+  },
+  {
+   "id": "gb-contractsfinder-planning-awards",
+   "name": "UK Contracts Finder awarded contracts for planning, urban design and related services (2023-01 to 2026-12)",
+   "country": "GB",
+   "kind": "tender_awards",
+   "url": "https://www.contractsfinder.service.gov.uk/api/rest/2/search_notices/json",
+   "read": "2026-12-09",
+   "size": 502,
+   "complete": true,
+   "scriptable": true,
+   "note": "Public search API without login; 10,921 awarded notices pulled by CPV 71400000/71410000/71354000 and planning keywords, kept 961 awards whose CPV and title or title alone name planning work; entries are distinct supplier names (some variants of one firm remain, and framework lots add contractors).",
+   "region": "ukie",
+   "entries_read": 502,
+   "in_hire_zones": 80
+  },
+  {
+   "id": "ie-ted-planning-awards",
+   "name": "TED contract award notices from Irish buyers for planning, landscape, transport-systems and environmental-planning services (2023-01 to 2026-12)",
+   "country": "IE",
+   "kind": "tender_awards",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "read": "2026-12-09",
+   "size": 423,
+   "complete": true,
+   "scriptable": true,
+   "note": "TED v3 search API (anonymous); 619 award notices, kept 905 winner rows whose CPV is 714/71354/90712 or whose title names planning work; noisy (architects, QS and landscaping contractors), and winners may be non-Irish firms.",
+   "region": "ukie",
+   "entries_read": 423,
+   "in_hire_zones": 32
+  },
+  {
+   "id": "us-enr-top500-2026",
+   "name": "ENR Top 500 Design Firms 2026 (rank, firm, firm type)",
+   "country": "US",
+   "kind": "ranking",
+   "url": "https://www.enr.com/toplists/2026-Top-500-Design-Firms-1",
+   "read": "2026-12-09",
+   "size": 500,
+   "complete": true,
+   "scriptable": true,
+   "note": "Five HTML pages (1-100 ... 401-500), names with HQ city; engineering-heavy, urbanism share is a minority. One row did not parse (499 of 500). robots.txt asks Crawl-delay 10.",
+   "region": "us",
+   "entries_read": 499,
+   "in_hire_zones": 73
+  },
+  {
+   "id": "us-dvrpc-tcdi-2026",
+   "name": "DVRPC prequalified consultants for professional planning services 2026 (TCDI)",
+   "country": "US",
+   "kind": "tender_awards",
+   "url": "https://www.dvrpc.org/sites/default/files/acc/2026%20Prequalified%20TCDI%20Consultants%20and%20Categories.pdf",
+   "read": "2026-12-09",
+   "size": 94,
+   "complete": true,
+   "scriptable": true,
+   "note": "Philadelphia-region MPO bench, six planning categories; independent of ENR, good second list for overlap.",
+   "region": "us",
+   "entries_read": 94,
+   "in_hire_zones": 26
+  },
+  {
+   "id": "us-apa-consultant-directory",
+   "name": "APA Planning Consultant Directory (national, paid listings)",
+   "country": "US",
+   "kind": "professional_body",
+   "url": "https://www.planning.org/consultants/find/",
+   "read": "2026-12-09",
+   "size": 44,
+   "complete": true,
+   "scriptable": true,
+   "note": "Paid national listings; almost all planning-oriented.",
+   "region": "us",
+   "entries_read": 44,
+   "in_hire_zones": 14
+  },
+  {
+   "id": "us-apa-colorado-consultants",
+   "name": "APA Colorado Consultant Directory (Google Sheet)",
+   "country": "US",
+   "kind": "professional_body",
+   "url": "https://docs.google.com/spreadsheets/d/1ufEocag-t5nukbF3yYVyC1MxS1lUkm00VJTdqAjU0-s/edit",
+   "read": "2026-12-09",
+   "size": 13,
+   "complete": true,
+   "scriptable": true,
+   "note": "Paid chapter listing, readable as CSV export.",
+   "region": "us",
+   "entries_read": 13,
+   "in_hire_zones": 4
+  },
+  {
+   "id": "us-apa-arizona-consultants",
+   "name": "APA Arizona Directory of Consultants & Land Use Attorneys",
+   "country": "US",
+   "kind": "professional_body",
+   "url": "https://arizona.planning.org/knowledge-center/consultant-directory/",
+   "read": "2026-12-09",
+   "size": 25,
+   "complete": true,
+   "scriptable": true,
+   "note": "19 consultants plus 6 land-use law firms (law firms out of scope).",
+   "region": "us",
+   "entries_read": 25,
+   "in_hire_zones": 8
+  },
+  {
+   "id": "us-longbeach-oncall-planning",
+   "name": "City of Long Beach on-call environmental, planning, outreach and affordable housing consultant list (rev. 2025-06-16)",
+   "country": "US",
+   "kind": "tender_awards",
+   "url": "https://www.longbeach.gov/globalassets/lbcd/media-library/documents/planning/environmental/environmental-planning/on-call-consultant-list",
+   "read": "2026-12-09",
+   "size": 21,
+   "complete": true,
+   "scriptable": true,
+   "note": "Council-approved bench Dec 2024; mix of CEQA and planning firms.",
+   "region": "us",
+   "entries_read": 21,
+   "in_hire_zones": 14
+  },
+  {
+   "id": "us-berkeley-oncall-planning",
+   "name": "City of Berkeley on-call planning and environmental services contracts (Council item 2024-12-03)",
+   "country": "US",
+   "kind": "tender_awards",
+   "url": "https://berkeleyca.gov/sites/default/files/documents/2024-12-03%20Item%2010%20Contracts%20%20On-Call%20Planning%20and%20Environmental%20Services.pdf",
+   "read": "2026-12-09",
+   "size": 16,
+   "complete": true,
+   "scriptable": true,
+   "note": "16 firms; mostly CEQA environmental consultants.",
+   "region": "us",
+   "entries_read": 16,
+   "in_hire_zones": 6
+  },
+  {
+   "id": "us-census-places-50k",
+   "name": "US Census Bureau Vintage 2024 population estimates, incorporated places (SUMLEV 162) with 2024 population >= 50,000",
+   "country": "US",
+   "kind": "public_employers",
+   "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2024/cities/totals/sub-est2024.csv",
+   "read": "2026-12-09",
+   "size": 817,
+   "complete": true,
+   "scriptable": true,
+   "note": "Universe of municipal employers; 75 matched to a public employer in jobs.json/firms.json by normalised name (8 of those name-only, state not confirmed).",
+   "region": "uspublic",
+   "entries_read": 817,
+   "in_hire_zones": 75
+  },
+  {
+   "id": "us-census-counties-50k",
+   "name": "US Census Bureau Vintage 2024 population estimates, counties and county-equivalents (SUMLEV 050) with 2024 population >= 50,000",
+   "country": "US",
+   "kind": "public_employers",
+   "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2024/cities/totals/sub-est2024.csv",
+   "read": "2026-12-09",
+   "size": 1010,
+   "complete": true,
+   "scriptable": true,
+   "note": "County governments (incl. independent cities and parishes); 56 matched by normalised name and state.",
+   "region": "uspublic",
+   "entries_read": 1010,
+   "in_hire_zones": 56
+  },
+  {
+   "id": "us-bts-ntad-mpo",
+   "name": "BTS National Transportation Atlas Database: Metropolitan Planning Organizations (FHWA boundaries)",
+   "country": "US",
+   "kind": "public_employers",
+   "url": "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_Metropolitan_Planning_Organizations/FeatureServer/0/query?where=1%3D1&outFields=MPO_ID,MPO_NAME,STATE&returnGeometry=false&f=json",
+   "read": "2026-12-09",
+   "size": 411,
+   "complete": true,
+   "scriptable": true,
+   "note": "411 MPO polygons (a few MPOs appear once per state they cover); 28 matched, including MPOs staffed by a listed council or city (e.g. CRTPO via City of Charlotte). AMPO has no machine-readable directory.",
+   "region": "uspublic",
+   "entries_read": 411,
+   "in_hire_zones": 28
+  },
+  {
+   "id": "us-ntd-2024-top100",
+   "name": "FTA National Transit Database 2024 Reporter Agency Information, top 100 full reporters by vehicles operated in maximum service (VOMS)",
+   "country": "US",
+   "kind": "public_employers",
+   "url": "https://data.transportation.gov/resource/ccvf-fykn.json",
+   "read": "2026-12-09",
+   "size": 100,
+   "complete": true,
+   "scriptable": true,
+   "note": "Ranked by total_voms as a size proxy (the agency file has no ridership); 524 full reporters in all, of which the top 100 were taken; includes MTA subsidiaries and some private contractors.",
+   "region": "uspublic",
+   "entries_read": 100,
+   "in_hire_zones": 10
+  },
+  {
+   "id": "us-state-dots",
+   "name": "State departments of transportation (50 states + DC), from FHWA \"State Transportation Web Sites\"",
+   "country": "US",
+   "kind": "public_employers",
+   "url": "https://www.fhwa.dot.gov/about/webstate.cfm",
+   "read": "2026-12-09",
+   "size": 51,
+   "complete": true,
+   "scriptable": true,
+   "note": "No state DOT appears by name in jobs.json or firms.json; PA, WA and HI appear only as whole-state employers.",
+   "region": "uspublic",
+   "entries_read": 51,
+   "in_hire_zones": 0
+  }
+ ],
+ "unreadable_lists": [
+  {
+   "name": "Registrul Urbaniștilor din România (RUR): Tabloul Național al Urbaniștilor",
+   "url": "https://www.rur.ro/tabloul-urbanistilor",
+   "why": "not found",
+   "api_or_feed": "PDF register (https://www.rur.ro/download/9483) lists only individual urbanists with signing rights, no firms",
+   "region": "ceeu"
+  },
+  {
+   "name": "ČKA register of authorised architects (A.2 územní plánování)",
+   "url": "https://www.cka.cz",
+   "why": "script-only",
+   "api_or_feed": null,
+   "region": "ceeu"
+  },
+  {
+   "name": "AUÚP (Asociace pro urbanismus a územní plánování) members",
+   "url": "http://www.urbanismus.cz/clenstvi",
+   "why": "not found",
+   "api_or_feed": "Member list names about 245 individuals only, no firms",
+   "region": "ceeu"
+  },
+  {
+   "name": "EÚPČ Evidence územně plánovací činnosti (plans and their makers)",
+   "url": "https://eupc.uur.cz/dokumentaceakcesestava",
+   "why": "script-only",
+   "api_or_feed": "Angular app; export function exists but not read",
+   "region": "ceeu"
+  },
+  {
+   "name": "ISVZ / VVZ Czech public procurement open data",
+   "url": "https://isvz.nipez.cz/opendata/nova",
+   "why": "script-only",
+   "api_or_feed": "JSON open data documented at isvz.nipez.cz (bulk files), not pulled in this run",
+   "region": "ceeu"
+  },
+  {
+   "name": "Magyar Építész Kamara névjegyzék (TT településtervező)",
+   "url": "https://eugyintezes.mekon.hu/index.php?u=nevjegyzek",
+   "why": "script-only",
+   "api_or_feed": null,
+   "region": "ceeu"
+  },
+  {
+   "name": "Magyar Urbanisztikai Társaság",
+   "url": "https://mut.hu/",
+   "why": "not found",
+   "api_or_feed": "No member or firm list on the site",
+   "region": "ceeu"
+  },
+  {
+   "name": "TED award notices, Serbia",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "why": "not found",
+   "api_or_feed": "0 award notices for these CPVs since Oct 2023 (Serbia uses its own portal)",
+   "region": "ceeu"
+  },
+  {
+   "name": "TED award notices 2019 to Sep 2023 (pre-eForms)",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "why": "not found",
+   "api_or_feed": "Old-format notices carry no winner-name field in the search API",
+   "region": "ceeu"
+  },
+  {
+   "name": "SRL Vereinigung für Stadt-, Regional- und Landesplanung: list of member planning offices",
+   "url": "https://www.srl.de/",
+   "why": "not found",
+   "api_or_feed": null,
+   "region": "dach"
+  },
+  {
+   "name": "DASL Deutsche Akademie für Städtebau und Landesplanung members",
+   "url": "https://www.dasl.de/",
+   "why": "not found",
+   "api_or_feed": "Members are individuals; no firm list published",
+   "region": "dach"
+  },
+  {
+   "name": "Bayerische Architektenkammer Architektensuche (Stadtplaner) and Büroverzeichnis",
+   "url": "https://www.byak.de/planen-und-bauen/architektensuche/stadtplaner.html",
+   "why": "bot check",
+   "api_or_feed": "POST search form with a challenge field",
+   "region": "dach"
+  },
+  {
+   "name": "Architektenkammer Berlin Mitgliedersuche (Stadtplanerliste)",
+   "url": "https://www.ak-berlin.de/",
+   "why": "robots",
+   "api_or_feed": "robots.txt disallows query URLs (/*?) and sets Crawl-delay 30",
+   "region": "dach"
+  },
+  {
+   "name": "Architektenkammer Baden-Württemberg Architektenführer",
+   "url": "https://www.akbw.de/",
+   "why": "robots",
+   "api_or_feed": "/api/architektenfuehrer/ disallowed in robots.txt",
+   "region": "dach"
+  },
+  {
+   "name": "Architektenkammer NRW online Architektenliste",
+   "url": "https://www.aknw.de/berufspraxis/architektensuche/online-architektenliste",
+   "why": "script-only",
+   "api_or_feed": null,
+   "region": "dach"
+  },
+  {
+   "name": "competitionline Ergebnisse (Städtebau)",
+   "url": "https://www.competitionline.com/de/ergebnisse/",
+   "why": "robots",
+   "api_or_feed": "robots.txt allows AI crawlers only /de/jobs",
+   "region": "dach"
+  },
+  {
+   "name": "wettbewerbe aktuell results",
+   "url": "https://www.wettbewerbe-aktuell.de/",
+   "why": "robots",
+   "api_or_feed": "ClaudeBot disallowed",
+   "region": "dach"
+  },
+  {
+   "name": "architekturwettbewerb.at results (Austria)",
+   "url": "https://www.architekturwettbewerb.at/",
+   "why": "robots",
+   "api_or_feed": "Disallow: / for all agents",
+   "region": "dach"
+  },
+  {
+   "name": "bdla Planungsbürosuche",
+   "url": "https://www.bdla.de/de/informationen-fuer-auftraggeber/planungsbuerosuche",
+   "why": "script-only",
+   "api_or_feed": null,
+   "region": "dach"
+  },
+  {
+   "name": "Kammer der ZiviltechnikerInnen ZT-Suche (Raumplanung und Raumordnung)",
+   "url": "https://www.arching.at/",
+   "why": "not found",
+   "api_or_feed": "Search lives at the Länderkammern; not located without a browser",
+   "region": "dach"
+  },
+  {
+   "name": "FSU national member office directory (Switzerland)",
+   "url": "https://www.f-s-u.ch/",
+   "why": "not found",
+   "api_or_feed": "Only the Romandie section publishes a répertoire (read)",
+   "region": "dach"
+  },
+  {
+   "name": "WKO Firmen A-Z pages 2+ for Raumplanung",
+   "url": "https://firmen.wko.at/raumplanung/",
+   "why": "script-only",
+   "api_or_feed": "?page=N redirects to an error page outside a browser session",
+   "region": "dach"
+  },
+  {
+   "name": "TED award notices AT for CPV 71335000/71354000",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "why": "bot check",
+   "api_or_feed": "HTTP 429 rate limit; retry later",
+   "region": "dach"
+  },
+  {
+   "name": "Club Ville Aménagement members",
+   "url": "https://www.club-ville-amenagement.org/",
+   "why": "not found",
+   "api_or_feed": null,
+   "region": "frbenl"
+  },
+  {
+   "name": "BNSP individual members (Mijn BNSP)",
+   "url": "https://www.bnspleden.nl/mijn-bnsp/ledenzoekenleden",
+   "why": "login",
+   "api_or_feed": null,
+   "region": "frbenl"
+  },
+  {
+   "name": "OAI Luxembourg annuaire des membres",
+   "url": "https://www.oai.lu/fr/9/topmenu/annuaire-membres/",
+   "why": "script-only",
+   "api_or_feed": "Page queries an Algolia index from the browser (search-only key in page); not used",
+   "region": "frbenl"
+  },
+  {
+   "name": "Architectenweb bedrijven (stedenbouw)",
+   "url": "https://architectenweb.nl/bedrijven/default.aspx",
+   "why": "robots",
+   "api_or_feed": "No urban-design category for firms (only 'Architecten'); robots.txt crawl-delay 20 s makes a full read impractical",
+   "region": "frbenl"
+  },
+  {
+   "name": "OPQU qualified individual urbanists by employer",
+   "url": "https://opqu.org/annuaires",
+   "why": "not found",
+   "api_or_feed": null,
+   "region": "frbenl"
+  },
+  {
+   "name": "CINOV / SYNTEC-Ingénierie urbanisme member directories",
+   "url": "https://www.cinov.fr/",
+   "why": "not found",
+   "api_or_feed": "No public member list found on the home page; not searched further",
+   "region": "frbenl"
+  },
+  {
+   "name": "Docurba bureaux d'études (state planning-document tool)",
+   "url": "https://docurba.beta.gouv.fr/",
+   "why": "login",
+   "api_or_feed": null,
+   "region": "frbenl"
+  },
+  {
+   "name": "TenderNed gunningen CPV 71400000",
+   "url": "https://www.tenderned.nl/papi/tenderned-rs-tns/v2/publicaties?cpvCodes=71400000-2&publicatieType=AGO",
+   "why": "script-only",
+   "api_or_feed": "Open JSON API works, but award records carry no winner name in list or detail JSON (only PDF); 92 of the first 100 awards since 2024 are European and so already in TED",
+   "region": "frbenl"
+  },
+  {
+   "name": "Sveriges Arkitekter: planarkitekter / firm directory",
+   "url": "https://www.arkitekt.se/",
+   "why": "not found",
+   "api_or_feed": null,
+   "region": "nordic"
+  },
+  {
+   "name": "Svensk Byggtjänst / Byggfakta upphandlingar award notices",
+   "url": "https://byggtjanst.se/",
+   "why": "paywall",
+   "api_or_feed": null,
+   "region": "nordic"
+  },
+  {
+   "name": "RIF (Rådgivende Ingeniørers Forening) member firm list",
+   "url": "https://www.rif.no/medlemskap",
+   "why": "not found",
+   "api_or_feed": null,
+   "region": "nordic"
+  },
+  {
+   "name": "Doffin award notices (reguleringsplan / områderegulering)",
+   "url": "https://api.doffin.no/public/v2/search",
+   "why": "login",
+   "api_or_feed": "https://api.doffin.no/public/v2/search needs an Azure APIM subscription key (401 without); above-threshold awards are covered via TED",
+   "region": "nordic"
+  },
+  {
+   "name": "Hilma award notices (kaavoitus / maankäyttö)",
+   "url": "https://www.hankintailmoitukset.fi/",
+   "why": "script-only",
+   "api_or_feed": "Hilma open-data API requires a registered subscription key; above-threshold awards covered via TED",
+   "region": "nordic"
+  },
+  {
+   "name": "SAFA (Finnish Association of Architects) firm list",
+   "url": "https://www.safa.fi/",
+   "why": "not found",
+   "api_or_feed": null,
+   "region": "nordic"
+  },
+  {
+   "name": "Norsk Form",
+   "url": "https://www.norskform.no/",
+   "why": "not found",
+   "api_or_feed": null,
+   "region": "nordic"
+  },
+  {
+   "name": "Arkitektafélag Íslands / FRV (Iceland) member firm lists",
+   "url": "https://ai.is/fagfelog/arkitektafelag-islands",
+   "why": "not found",
+   "api_or_feed": null,
+   "region": "nordic"
+  },
+  {
+   "name": "PIA (Planning Institute of Australia) consultant directory",
+   "url": "https://www.planning.org.au/",
+   "why": "not found",
+   "api_or_feed": null,
+   "region": "row"
+  },
+  {
+   "name": "PIA Employment Directory (Smart Jobs)",
+   "url": "https://www.planning.org.au/jobs",
+   "why": "script-only",
+   "api_or_feed": "iMIS /api/query endpoint used by the page; needs the site's request token, not used",
+   "region": "row"
+  },
+  {
+   "name": "AILA practice directory",
+   "url": "https://www.aila.org.au/",
+   "why": "not found",
+   "api_or_feed": null,
+   "region": "row"
+  },
+  {
+   "name": "AusTender standing offers (planning panels)",
+   "url": "https://www.tenders.gov.au/",
+   "why": "not found",
+   "api_or_feed": "AusTender OCDS API exists (api.tenders.gov.au); the federal panels seen were property/architecture, not urban planning",
+   "region": "row"
+  },
+  {
+   "name": "Consult Australia member directory",
+   "url": "https://www.consultaustralia.com.au/home/about-us/our-members",
+   "why": "script-only",
+   "api_or_feed": null,
+   "region": "row"
+  },
+  {
+   "name": "Ethos Urban (now redirects to Colliers urban planning page)",
+   "url": "https://www.colliers.com.au/en-au/services/urban-planning",
+   "why": "bot check",
+   "api_or_feed": null,
+   "region": "row"
+  },
+  {
+   "name": "Hames Sharley",
+   "url": "https://www.hamessharley.com.au/",
+   "why": "bot check",
+   "api_or_feed": null,
+   "region": "row"
+  },
+  {
+   "name": "SAACPP (South African Association of Consulting Professional Planners) member list",
+   "url": "https://saacpp.org.za/",
+   "why": "not found",
+   "api_or_feed": "WordPress REST lists pages; no member list page",
+   "region": "row"
+  },
+  {
+   "name": "SACPLAN registered persons",
+   "url": "https://sacplan.org.za/",
+   "why": "not found",
+   "api_or_feed": null,
+   "region": "row"
+  },
+  {
+   "name": "Singapore Institute of Planners",
+   "url": "https://www.sip.org.sg/",
+   "why": "not found",
+   "api_or_feed": "site did not answer today",
+   "region": "row"
+  },
+  {
+   "name": "NSW I Work for NSW (public jobs)",
+   "url": "https://iworkfor.nsw.gov.au/",
+   "why": "robots",
+   "api_or_feed": null,
+   "region": "row"
+  },
+  {
+   "name": "Plataforma de Contratación del Sector Público (Spain) ATOM/ZIP syndication",
+   "url": "https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/",
+   "why": "bot check",
+   "api_or_feed": "Monthly ZIP/ATOM feeds exist (licitacionesPerfilesContratanteCompleto3_YYYYMM.zip); every request from this network timed out with no response, as did contrataciondelestado.es, so the block is at network level.",
+   "region": "southeu"
+  },
+  {
+   "name": "AETU Asociación Española de Técnicos Urbanistas, Junta y Socios",
+   "url": "https://www.aetu.es/junta/",
+   "why": "script-only",
+   "api_or_feed": null,
+   "region": "southeu"
+  },
+  {
+   "name": "INU Istituto Nazionale di Urbanistica, archivio soci",
+   "url": "https://www.inu.it/sezione/archivio-soci/",
+   "why": "not found",
+   "api_or_feed": "Readable, but lists individual members and public bodies (enti) only, no firms.",
+   "region": "southeu"
+  },
+  {
+   "name": "ANAC open data (Italian public contracts, aggiudicatari)",
+   "url": "https://dati.anticorruzione.it/opendata/dataset",
+   "why": "bot check",
+   "api_or_feed": "CKAN portal answers scripts with a WAF Request Rejected page.",
+   "region": "southeu"
+  },
+  {
+   "name": "AUP Associação dos Urbanistas Portugueses",
+   "url": "https://www.aup.org.pt/",
+   "why": "not found",
+   "api_or_feed": "Connection failed (no response).",
+   "region": "southeu"
+  },
+  {
+   "name": "Osservatorio PUMS, elenco completo",
+   "url": "https://www.osservatoriopums.it/osservatorio/pums/",
+   "why": "not found",
+   "api_or_feed": "Readable list of 217 Italian PUMS, but it names cities and plan status only, not the consultants.",
+   "region": "southeu"
+  },
+  {
+   "name": "ΜΗ.Μ.Ε.Δ.Ε. Greek register of design firms (category 1 spatial and urban planning studies)",
+   "url": "https://mitos.gov.gr/",
+   "why": "not found",
+   "api_or_feed": "No public searchable list of registered firms found (search did not surface one).",
+   "region": "southeu"
+  },
+  {
+   "name": "OGC Member Directory",
+   "url": "https://www.ogc.org/ogc-member-directory/",
+   "why": "script-only",
+   "api_or_feed": "No member post type in /wp-json/wp/v2/types; directory loads by script. robots crawl-delay 10.",
+   "region": "spatial"
+  },
+  {
+   "name": "Digital Twin Consortium members",
+   "url": "https://www.digitaltwinconsortium.org/membership/members/",
+   "why": "bot check",
+   "api_or_feed": null,
+   "region": "spatial"
+  },
+  {
+   "name": "Open & Agile Smart Cities (OASC) members",
+   "url": "https://oascities.org/members/",
+   "why": "not found",
+   "api_or_feed": null,
+   "region": "spatial"
+  },
+  {
+   "name": "EIT Urban Mobility partners",
+   "url": "https://www.eiturbanmobility.eu/partners/",
+   "why": "script-only",
+   "api_or_feed": "Page shows partner logos without names in static HTML.",
+   "region": "spatial"
+  },
+  {
+   "name": "Esri Partner Network directory (find a partner)",
+   "url": "https://www.esri.com/en-us/partners/find-a-partner",
+   "why": "not found",
+   "api_or_feed": "Guessed URL 404; no JSON backend found within budget.",
+   "region": "spatial"
+  },
+  {
+   "name": "ISOCARP corporate members",
+   "url": "https://isocarp.org/",
+   "why": "not found",
+   "api_or_feed": null,
+   "region": "spatial"
+  },
+  {
+   "name": "CB Insights – urban infrastructure planning software",
+   "url": "https://www.cbinsights.com/esp/industrials/construction-tech/urban-infrastructure-planning-software",
+   "why": "paywall",
+   "api_or_feed": null,
+   "region": "spatial"
+  },
+  {
+   "name": "UN-Habitat partners list",
+   "url": "https://unhabitat.org",
+   "why": "not found",
+   "api_or_feed": "Not attempted beyond search; UN-Habitat itself already in Hire Zones.",
+   "region": "spatial"
+  },
+  {
+   "name": "RTPI Directory of Planning Consultants",
+   "url": "https://www.rtpi.org.uk/find-a-planner/directory-of-planning-consultants/",
+   "why": "bot check",
+   "api_or_feed": null,
+   "region": "ukie"
+  },
+  {
+   "name": "Planning (Planning Resource) Planning Consultancy Survey / Market Report",
+   "url": "https://www.planningresource.co.uk/",
+   "why": "paywall",
+   "api_or_feed": null,
+   "region": "ukie"
+  },
+  {
+   "name": "AJ100 (Architects Journal)",
+   "url": "https://www.architectsjournal.co.uk/aj100",
+   "why": "paywall",
+   "api_or_feed": null,
+   "region": "ukie"
+  },
+  {
+   "name": "Building Design WA100",
+   "url": "https://www.bdonline.co.uk/wa100",
+   "why": "not found",
+   "api_or_feed": null,
+   "region": "ukie"
+  },
+  {
+   "name": "Transport Planning Society members / sponsors",
+   "url": "https://tps.org.uk/",
+   "why": "bot check",
+   "api_or_feed": null,
+   "region": "ukie"
+  },
+  {
+   "name": "eTenders Ireland award notices",
+   "url": "https://www.etenders.gov.ie/",
+   "why": "script-only",
+   "api_or_feed": "Above-threshold Irish awards read via TED v3 API instead (ie-ted-planning-awards); below-threshold eTenders awards not read",
+   "region": "ukie"
+  },
+  {
+   "name": "ENR Top 500 Design Firms 2025 / full revenue tables",
+   "url": "https://www.enr.com/toplists/2025-Top-500-Design-Firms-Preview",
+   "why": "paywall",
+   "api_or_feed": "Excel/CSV sold via ENRCostData.com; 2026 HTML name list read instead",
+   "region": "us"
+  },
+  {
+   "name": "APA Los Angeles consultant directory",
+   "url": "https://apalosangeles.org/consultant-directory/",
+   "why": "bot check",
+   "api_or_feed": null,
+   "region": "us"
+  },
+  {
+   "name": "APA California consultant directory",
+   "url": "https://www.apacalifornia.org/consultant-directory/",
+   "why": "bot check",
+   "api_or_feed": null,
+   "region": "us"
+  },
+  {
+   "name": "APA Ohio consultant directory",
+   "url": "https://ohioplanning.org/aws/APAOH/pt/sp/consultant-directory",
+   "why": "script-only",
+   "api_or_feed": "Search form (Find button) only, no static list",
+   "region": "us"
+  },
+  {
+   "name": "APA New York Metro consultant directory",
+   "url": "https://www.nyplanning.org/consultant-directory/",
+   "why": "not found",
+   "api_or_feed": null,
+   "region": "us"
+  },
+  {
+   "name": "APA Florida / APA Texas consultant directories",
+   "url": "https://florida.planning.org/consultant-directory/",
+   "why": "not found",
+   "api_or_feed": "Guessed URLs 404; not searched further",
+   "region": "us"
+  },
+  {
+   "name": "City of Los Angeles on-call planning/urban design consultants (PLUM report 24-0606-S1)",
+   "url": "https://cityclerk.lacity.org/onlinedocs/2024/24-0606-S1_rpt_PLUM_06-23-26.pdf",
+   "why": "script-only",
+   "api_or_feed": "URL returned an HTML viewer shell, not the PDF",
+   "region": "us"
+  },
+  {
+   "name": "ODOT transportation planning price agreement holders",
+   "url": "https://www.oregon.gov/odot/business/procurement/pages/fs.aspx",
+   "why": "not found",
+   "api_or_feed": "Only full-service engineering lists located",
+   "region": "us"
+  },
+  {
+   "name": "GovernmentJobs.com (NEOGOV) agency career pages",
+   "url": "https://www.governmentjobs.com/robots.txt",
+   "why": "robots",
+   "api_or_feed": "robots.txt disallows all user agents except named search engines; NEOGOV REST API (api.neogov.com) needs an agency key",
+   "region": "uspublic"
+  },
+  {
+   "name": "AMPO MPO directory",
+   "url": "https://ampo.org/",
+   "why": "not found",
+   "api_or_feed": "no directory page in the sitemap; only https://ampo.org/locations.kml (offices of the association)",
+   "region": "uspublic"
+  },
+  {
+   "name": "City websites behind Cloudflare challenge (19 of 40 sampled cities, plus SACOG and three MPO host cities)",
+   "url": "https://www.cosatx.us/",
+   "why": "bot check",
+   "api_or_feed": null,
+   "region": "uspublic"
+  },
+  {
+   "name": "CalOpps (California public jobs)",
+   "url": "https://www.calopps.org/",
+   "why": "bot check",
+   "api_or_feed": null,
+   "region": "uspublic"
+  },
+  {
+   "name": "Paycom ATS",
+   "url": "https://www.paycomonline.net/",
+   "why": "robots",
+   "api_or_feed": null,
+   "region": "uspublic"
+  },
+  {
+   "name": "UKG Pro (recruiting.ultipro.com) job board data",
+   "url": "https://recruiting.ultipro.com/robots.txt",
+   "why": "robots",
+   "api_or_feed": "JobBoardView/LoadSearchResults JSON exists but is disallowed",
+   "region": "uspublic"
+  },
+  {
+   "name": "UKG Ready (saashr.com) careers",
+   "url": "https://secure6.saashr.com/",
+   "why": "robots",
+   "api_or_feed": null,
+   "region": "uspublic"
+  },
+  {
+   "name": "Tyler Portico (tylerportico.com) civil-service boards",
+   "url": "https://lafayettecsdgovla.tylerportico.com/tess/citizen/jobs/job-list/",
+   "why": "bot check",
+   "api_or_feed": null,
+   "region": "uspublic"
+  }
+ ],
+ "channels": {
+  "DK": [
+   {
+    "name": "Arkitektforeningen Jobbørs",
+    "url": "https://arkitektforeningen.dk/jobbors/",
+    "plan_section": "5",
+    "status": "read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": 1,
+    "note": "9 ads, 1 urbanism (Hørsholm byplanlægger, already in Hire Zones via Jobindex)",
+    "region": "roleseuns"
+   },
+   {
+    "name": "Akademikernes Jobbank",
+    "url": "https://www.jobbank.dk/job/?q=byplanl%C3%A6gger",
+    "plan_section": "5",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "robots allow /job/; the q parameter did not filter the plain-HTML list, so the search needs the site form",
+    "region": "roleseuns"
+   },
+   {
+    "name": "Jobindex (kommuner and all employers)",
+    "url": "https://www.jobindex.dk/jobsoegning?q=byplanl%C3%A6gger",
+    "plan_section": "4",
+    "status": "read",
+    "why": null,
+    "api_or_feed": "RSS link on result pages; robots disallow page=, so only page 1 per query",
+    "urbanism_roles_today": 14,
+    "note": "12 one-word queries (planning, landscape, GIS, mobility, climate, heritage terms); 3 of 14 roles already in Hire Zones",
+    "region": "roleseuns"
+   },
+   {
+    "name": "Jobnet",
+    "url": "https://jobnet.dk/",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "JavaScript app, not opened",
+    "region": "roleseuns"
+   },
+   {
+    "name": "Københavns Kommune – Job",
+    "url": "https://www.kk.dk/om-kommunen/job",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "roleseuns"
+   },
+   {
+    "name": "Aarhus Kommune – Job",
+    "url": "https://aarhus.dk/job",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "roleseuns"
+   },
+   {
+    "name": "Dansk Byplanlaboratorium Jobbørs",
+    "url": "https://byplanlab.dk/da/jobboers",
+    "plan_section": "5",
+    "status": "read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": 0,
+    "note": "no ads listed today",
+    "region": "roleseuns"
+   },
+   {
+    "name": "Danske Arkitektvirksomheder – Ledige stillinger",
+    "url": "https://www.danskeark.dk/search?type%5Bjob_page%5D=job_page",
+    "plan_section": "5",
+    "status": "read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": 1,
+    "note": "2 ads, 1 urbanism (ZoffmannHolm landscape: klimatilpasning, byrum)",
+    "region": "roleseuns"
+   },
+   {
+    "name": "Dansk Byplanlaboratorium (network)",
+    "url": "https://byplanlab.dk/da",
+    "plan_section": "10",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "roleseuns"
+   }
+  ],
+  "SE": [
+   {
+    "name": "Platsbanken via JobTech JobSearch API",
+    "url": "https://jobsearch.api.jobtechdev.se/search?q=planarkitekt",
+    "plan_section": "4",
+    "status": "read",
+    "why": null,
+    "api_or_feed": "https://jobsearch.api.jobtechdev.se (public, no key)",
+    "urbanism_roles_today": 22,
+    "note": "25 queries, 199 distinct ads; 22 urbanism, 6 already in Hire Zones",
+    "region": "roleseuns"
+   },
+   {
+    "name": "Offentliga Jobb",
+    "url": "https://www.offentligajobb.se/",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "search URL guessed returned 404; no feed found",
+    "region": "roleseuns"
+   },
+   {
+    "name": "Malmö stad – Jobb",
+    "url": "https://malmo.se/jobb",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "roleseuns"
+   },
+   {
+    "name": "Göteborgs Stad – Jobba hos oss",
+    "url": "https://goteborg.se/wps/portal/start/jobba-i-goteborgs-stad",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "Göteborg ads also appear in Platsbanken",
+    "region": "roleseuns"
+   },
+   {
+    "name": "Uppsala kommun – Jobba hos oss",
+    "url": "https://www.uppsala.se/jobb/",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "roleseuns"
+   },
+   {
+    "name": "Sveriges Arkitekter – Lediga jobb (now Arkitekten platsannonser)",
+    "url": "https://arkitekten.se/platsannonser/",
+    "plan_section": "5",
+    "status": "blocked",
+    "why": "robots: arkitekten.se disallows ClaudeBot; the arkitekt.se page only links there",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "roleseuns"
+   },
+   {
+    "name": "Föreningen för Samhällsplanering",
+    "url": "https://www.planering.org/",
+    "plan_section": "10",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "roleseuns"
+   },
+   {
+    "name": "Sveriges Arkitekters tävlingar",
+    "url": "https://www.arkitekt.se/tavlingar/",
+    "plan_section": "8",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "roleseuns"
+   }
+  ],
+  "NO": [
+   {
+    "name": "arbeidsplassen.nav.no (NAV)",
+    "url": "https://arbeidsplassen.nav.no/stillinger?q=arealplanlegger",
+    "plan_section": "4",
+    "status": "read",
+    "why": null,
+    "api_or_feed": "search page embeds JSON; NAV also has pam-stilling-feed (token-based public feed)",
+    "urbanism_roles_today": 20,
+    "note": "19 queries; 20 urbanism, 11 already in Hire Zones",
+    "region": "roleseuns"
+   },
+   {
+    "name": "FINN Jobb",
+    "url": "https://www.finn.no/job/search?q=arealplanlegger",
+    "plan_section": "5",
+    "status": "blocked",
+    "why": "robots: /job/ disallowed for ClaudeBot",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "roleseuns"
+   },
+   {
+    "name": "Jobbnorge",
+    "url": "https://www.jobbnorge.no/search?keyword=arealplanlegger",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "search is rendered by JavaScript; no public feed found",
+    "region": "roleseuns"
+   },
+   {
+    "name": "Oslo kommune – Jobb",
+    "url": "https://www.oslo.kommune.no/jobb-i-oslo-kommune/",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "roleseuns"
+   },
+   {
+    "name": "Stavanger kommune – Jobb",
+    "url": "https://www.stavanger.kommune.no/jobb/",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "roleseuns"
+   },
+   {
+    "name": "Statens vegvesen – Jobb",
+    "url": "https://www.vegvesen.no/om-oss/jobb/",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "roleseuns"
+   },
+   {
+    "name": "Arkitektur.no – Ledige stillinger (NAL)",
+    "url": "https://www.arkitektur.no/ledige-stillinger/",
+    "plan_section": "5",
+    "status": "read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": 1,
+    "note": "3 ads, 1 urbanism (PV arkitekter arealplanlegger)",
+    "region": "roleseuns"
+   },
+   {
+    "name": "Arkitektnytt – stillinger",
+    "url": "https://www.arkitektnytt.no/stillinger",
+    "plan_section": "5",
+    "status": "blocked",
+    "why": "not found (no connection to host today)",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "roleseuns"
+   },
+   {
+    "name": "Norske arkitekters landsforbund",
+    "url": "https://www.arkitektforbundet.no/",
+    "plan_section": "10",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "roleseuns"
+   }
+  ],
+  "FI": [
+   {
+    "name": "Kuntarekry",
+    "url": "https://kuntarekry.fi/fi/tyopaikat/?keyword=kaavoittaja",
+    "plan_section": "4",
+    "status": "blocked",
+    "why": "script-only: ads load by JavaScript, none in HTML",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "roleseuns"
+   },
+   {
+    "name": "Työmarkkinatori",
+    "url": "https://tyomarkkinatori.fi/henkiloasiakkaat/avoimet-tyopaikat?q=kaavoittaja",
+    "plan_section": "4",
+    "status": "blocked",
+    "why": "robots disallow /api/ and the page is script-only",
+    "api_or_feed": "KEHA-keskus open job-ad interface would need to be requested",
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "roleseuns"
+   },
+   {
+    "name": "Valtiolle.fi",
+    "url": "https://valtiolle.fi/",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "roleseuns"
+   },
+   {
+    "name": "Helsingin kaupunki – Avoimet työpaikat",
+    "url": "https://www.hel.fi/fi/avoimet-tyopaikat",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "roleseuns"
+   },
+   {
+    "name": "Tampereen kaupunki – Avoimet työpaikat",
+    "url": "https://www.tampere.fi/tyo-ja-yrittaminen/meille-toihin/avoimet-tyopaikat",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "roleseuns"
+   },
+   {
+    "name": "SAFA – Työpaikat",
+    "url": "https://www.safa.fi/koulutus-ja-ura/tyopaikat/",
+    "plan_section": "5",
+    "status": "read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": 0,
+    "note": "no ads in the page HTML today",
+    "region": "roleseuns"
+   },
+   {
+    "name": "Arkkitehtiuutiset",
+    "url": "https://www.arkkitehtiuutiset.fi/",
+    "plan_section": "5",
+    "status": "blocked",
+    "why": "not found (no connection to host today)",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "roleseuns"
+   },
+   {
+    "name": "Duunitori (general board)",
+    "url": "https://duunitori.fi/",
+    "plan_section": "5",
+    "status": "blocked",
+    "why": "robots: User-agent * Disallow /",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "roleseuns"
+   },
+   {
+    "name": "Yhdyskuntasuunnittelun seura (YSS)",
+    "url": "https://www.yss.fi/",
+    "plan_section": "10",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "roleseuns"
+   },
+   {
+    "name": "SAFA – Arkkitehtuurikilpailut",
+    "url": "https://www.safa.fi/kilpailut/",
+    "plan_section": "8",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "roleseuns"
+   }
+  ],
+  "ES": [
+   {
+    "name": "Punto de Acceso General – Empleo público",
+    "url": "https://administracion.gob.es/empleopublico",
+    "plan_section": "4",
+    "status": "blocked",
+    "why": "robots disallow /buscador (the search); landing page only",
+    "api_or_feed": "weekly bulletin https://administracion.gob.es/empleopublico/boletin (not read)",
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "roleseuns"
+   },
+   {
+    "name": "BOE – oposiciones (open-data API)",
+    "url": "https://www.boe.es/datosabiertos/api/boe/sumario/20261209",
+    "plan_section": "4",
+    "status": "read",
+    "why": null,
+    "api_or_feed": "https://www.boe.es/datosabiertos/api/boe/sumario/YYYYMMDD (public JSON)",
+    "urbanism_roles_today": 0,
+    "note": "7 daily summaries 2–9 Dec; 92 local-government notices opened; 0 urbanism, 8 municipal architect notices in boundary",
+    "region": "roleseuns"
+   },
+   {
+    "name": "Comunidad de Madrid – Empleo público",
+    "url": "https://www.comunidad.madrid/empleo/empleo-publico",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "roleseuns"
+   },
+   {
+    "name": "COAM – Empleo y becas nacional",
+    "url": "https://www.coam.org/servicios/servicios/empleo/empleo-y-becas-nacional/",
+    "plan_section": "5",
+    "status": "blocked",
+    "why": "login: the job portal is for members; the public page carries employment news only",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "roleseuns"
+   },
+   {
+    "name": "AETU",
+    "url": "https://aetu.es/",
+    "plan_section": "5",
+    "status": "read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": 0,
+    "note": "no job listings on the site",
+    "region": "roleseuns"
+   },
+   {
+    "name": "InfoJobs (urbanista search)",
+    "url": "https://www.infojobs.net/",
+    "plan_section": "5",
+    "status": "blocked",
+    "why": "robots disallow the listing pages",
+    "api_or_feed": "InfoJobs developer API (developer.infojobs.net) needs a key the user would request",
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "roleseuns"
+   },
+   {
+    "name": "COAM – Concursos",
+    "url": "https://www.coam.org/concursos-coam/concursos/",
+    "plan_section": "8",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "roleseuns"
+   },
+   {
+    "name": "COAC – Concursos",
+    "url": "https://www.arquitectes.cat/ca/concursos",
+    "plan_section": "8",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "roleseuns"
+   }
+  ],
+  "IT": [
+   {
+    "name": "inPA – Portale del reclutamento",
+    "url": "https://www.inpa.gov.it/",
+    "plan_section": "4",
+    "status": "blocked",
+    "why": "script-only: bandi load by JavaScript, none in HTML; local concorsi now publish here rather than in the Gazzetta",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "roleseuns"
+   },
+   {
+    "name": "Gazzetta Ufficiale – 4ª serie concorsi (30 giorni)",
+    "url": "https://www.gazzettaufficiale.it/30giorni/concorsi",
+    "plan_section": "4",
+    "status": "read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": 0,
+    "note": "4 issues (24 Nov–4 Dec), about 311 notices; only one local-authority notice; 0 urbanism",
+    "region": "roleseuns"
+   },
+   {
+    "name": "Concorsi.it",
+    "url": "https://www.concorsi.it/",
+    "plan_section": "4",
+    "status": "blocked",
+    "why": "robots: ClaudeBot disallowed",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "roleseuns"
+   },
+   {
+    "name": "Città di Torino – Lavorare in Comune",
+    "url": "https://www.comune.torino.it/argomenti/comune/lavorare-comune",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "roleseuns"
+   },
+   {
+    "name": "Ordine Architetti Milano – job ads",
+    "url": "https://ordinearchitetti.mi.it/en/professione/cerco-offro/annunci-pubblicati?page=1",
+    "plan_section": "5",
+    "status": "read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": 0,
+    "note": "page 1 only; architecture, BIM and interiors ads, no urbanism",
+    "region": "roleseuns"
+   },
+   {
+    "name": "INU – Istituto Nazionale di Urbanistica",
+    "url": "https://inu.it/",
+    "plan_section": "5",
+    "status": "read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": 0,
+    "note": "news only, no job listings",
+    "region": "roleseuns"
+   },
+   {
+    "name": "Archiportale",
+    "url": "https://www.archiportale.com/",
+    "plan_section": "5",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "no job section opened",
+    "region": "roleseuns"
+   },
+   {
+    "name": "InfoJobs Italia (general board)",
+    "url": "https://www.infojobs.it/",
+    "plan_section": "5",
+    "status": "blocked",
+    "why": "not found: the site shows a closing page (\"Grazie Italia\")",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "roleseuns"
+   },
+   {
+    "name": "CNAPPC – Concorsi piattaforma",
+    "url": "https://www.awn.it/servizi/concorsi-piattaforma",
+    "plan_section": "8",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "roleseuns"
+   },
+   {
+    "name": "CAN – Competition Architecture Network",
+    "url": "https://competitionarchitecturenetwork.it/",
+    "plan_section": "8",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "roleseuns"
+   }
+  ],
+  "PT": [
+   {
+    "name": "BEP – Bolsa de Emprego Público",
+    "url": "https://www.bep.gov.pt/pages/oferta/oferta_pesquisa.aspx",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "results need an ASP.NET form post; no feed",
+    "region": "roleseuns"
+   },
+   {
+    "name": "IEFP – EURES",
+    "url": "https://www.iefp.pt/in/eures",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "roleseuns"
+   },
+   {
+    "name": "Câmara Municipal do Porto – Recursos Humanos",
+    "url": "https://www.cm-porto.pt/recursos-humanos",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "roleseuns"
+   },
+   {
+    "name": "Ordem dos Arquitectos – Bolsa de Emprego",
+    "url": "https://www.ordemdosarquitectos.org/bolsa_emprego",
+    "plan_section": "5",
+    "status": "blocked",
+    "why": "robots: ClaudeBot disallowed",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "roleseuns"
+   },
+   {
+    "name": "APU – Associação Portuguesa de Urbanistas",
+    "url": "https://apu.pt/",
+    "plan_section": "10",
+    "status": "read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": 0,
+    "note": "no job listings",
+    "region": "roleseuns"
+   },
+   {
+    "name": "Net-Empregos (general board)",
+    "url": "https://www.net-empregos.com/",
+    "plan_section": "5",
+    "status": "blocked",
+    "why": "bot check (JavaScript challenge page)",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "roleseuns"
+   }
+  ],
+  "PL": [
+   {
+    "name": "Praca w służbie cywilnej (nabory.kprm.gov.pl)",
+    "url": "https://nabory.kprm.gov.pl/",
+    "plan_section": "4",
+    "status": "read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": 0,
+    "note": "since 6 Nov 2026 new ads appear only on rekrutacje.gov.pl",
+    "region": "roleseuns"
+   },
+   {
+    "name": "rekrutacje.gov.pl",
+    "url": "https://rekrutacje.gov.pl/",
+    "plan_section": "4",
+    "status": "blocked",
+    "why": "script-only app with reCAPTCHA",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "roleseuns"
+   },
+   {
+    "name": "Warszawa ETO – Praca",
+    "url": "https://eto.um.warszawa.pl/category/93",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "roleseuns"
+   },
+   {
+    "name": "Gdańsk – Praca w urzędzie",
+    "url": "https://www.gdansk.pl/urzad-miejski/praca",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "roleseuns"
+   },
+   {
+    "name": "MBPR – Oferty pracy",
+    "url": "https://mbpr.pl/kategoria/oferty-pracy/",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "roleseuns"
+   },
+   {
+    "name": "BPPM Gdynia – Oferty pracy",
+    "url": "https://bppmg.pl/index.php/praca/",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "roleseuns"
+   },
+   {
+    "name": "BPPM Szczecin – Oferty pracy",
+    "url": "https://bppm.szczecin.pl/komunikaty/oferty-pracy",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "roleseuns"
+   },
+   {
+    "name": "Biuro Rozwoju Gdańska – Praca",
+    "url": "https://www.brg.gda.pl/praca-w-brg-i-wyniki-naborow",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "roleseuns"
+   },
+   {
+    "name": "IRMiR – Aktualne oferty pracy",
+    "url": "https://irmir.pl/o-irmir/aktualne-oferty-pracy/",
+    "plan_section": "7",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "roleseuns"
+   },
+   {
+    "name": "Miejska Pracownia Urbanistyczna w Poznaniu",
+    "url": "https://www.mpu.pl/",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "roleseuns"
+   },
+   {
+    "name": "SARP",
+    "url": "https://www.sarp.pl/",
+    "plan_section": "5",
+    "status": "read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": 0,
+    "note": "no job board on the site",
+    "region": "roleseuns"
+   },
+   {
+    "name": "TUP – Towarzystwo Urbanistów Polskich",
+    "url": "https://tup.org.pl/",
+    "plan_section": "5",
+    "status": "read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": 0,
+    "note": "news and members only, no job listings",
+    "region": "roleseuns"
+   },
+   {
+    "name": "Praca.pl (general board, urbanista)",
+    "url": "https://www.praca.pl/s-urbanista.html",
+    "plan_section": "5",
+    "status": "read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": 1,
+    "note": "1 ad (Urząd Miasta Tychy)",
+    "region": "roleseuns"
+   },
+   {
+    "name": "Pracuj.pl (general board)",
+    "url": "https://www.pracuj.pl/",
+    "plan_section": "5",
+    "status": "blocked",
+    "why": "robots: ClaudeBot disallowed",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "roleseuns"
+   },
+   {
+    "name": "SARP – Konkursy",
+    "url": "https://www.sarp.pl/kat/konkursy_sarp,29",
+    "plan_section": "8",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "roleseuns"
+   }
+  ],
+  "CZ": [
+   {
+    "name": "IPR Praha – Kariéra",
+    "url": "https://iprpraha.cz/kariera",
+    "plan_section": "4",
+    "status": "read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": 2,
+    "note": "2 positions; 1 already in Hire Zones",
+    "region": "roleseuns"
+   },
+   {
+    "name": "Úřad práce – volná místa (MPSV open data)",
+    "url": "https://data.mpsv.cz/od/soubory/volna-mista/volna-mista.json",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": "public open-data JSON (183 MB), no key; not downloaded in this run",
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "roleseuns"
+   },
+   {
+    "name": "ČKA – Česká komora architektů",
+    "url": "https://www.cka.cz/",
+    "plan_section": "5",
+    "status": "blocked",
+    "why": "robots: ClaudeBot disallowed",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "roleseuns"
+   },
+   {
+    "name": "AUÚP – Asociace pro urbanismus a územní plánování",
+    "url": "https://www.urbanismus.cz/",
+    "plan_section": "5",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "not opened",
+    "region": "roleseuns"
+   },
+   {
+    "name": "Jobs.cz (general board, urbanista)",
+    "url": "https://www.jobs.cz/prace/?q%5B%5D=urbanista",
+    "plan_section": "5",
+    "status": "read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": 0,
+    "note": "1 ad, not urbanism",
+    "region": "roleseuns"
+   }
+  ],
+  "GR": [
+   {
+    "name": "Kariera.gr (general board)",
+    "url": "https://www.kariera.gr/",
+    "plan_section": "5",
+    "status": "blocked",
+    "why": "robots: ClaudeBot disallowed",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "roleseuns"
+   }
+  ],
+  "HU": [
+   {
+    "name": "Profession.hu (general board)",
+    "url": "https://www.profession.hu/",
+    "plan_section": "5",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "guessed search URL returned 404",
+    "region": "roleseuns"
+   }
+  ],
+  "RO": [
+   {
+    "name": "eJobs.ro (general board)",
+    "url": "https://www.ejobs.ro/",
+    "plan_section": "5",
+    "status": "blocked",
+    "why": "HTTP 403 to a plain request (bot protection)",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "roleseuns"
+   }
+  ],
+  "GB": [
+   {
+    "name": "Planning Jobs (planningjobs.com)",
+    "url": "https://www.planningjobs.com/town-planning-jobs",
+    "plan_section": "5",
+    "status": "read",
+    "api_or_feed": null,
+    "urbanism_roles_today": 74,
+    "region": "roleseuw"
+   },
+   {
+    "name": "RTPI Jobs",
+    "url": "https://jobs.rtpi.org.uk/vacancies",
+    "plan_section": "5",
+    "status": "blocked",
+    "why": "script-only",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "vacancy list not in the HTML (65 words); listings are mirrored on planningjobs.com",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Urban Design Group – Urban Design Jobs",
+    "url": "https://www.udg.org.uk/careers/urban-design-jobs",
+    "plan_section": "5",
+    "status": "read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "read by the earlier board sweep (in jobs-boards-eu.json); not re-read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Landscape Institute Jobs Board",
+    "url": "https://jobs.landscapeinstitute.org/",
+    "plan_section": "5",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Public Practice Jobs Board",
+    "url": "https://www.publicpractice.org.uk/jobs-board",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Public Practice – Associate Programme",
+    "url": "https://www.publicpractice.org.uk/calendar/associate-programme",
+    "plan_section": "6",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Homes England Careers",
+    "url": "https://www.homesenglandcareers.com/",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Penguin Recruitment – Town Planning",
+    "url": "https://www.penguinrecruitment.co.uk/business-sectors/town-planning/",
+    "plan_section": "6",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Allen & York – Planning and Surveying",
+    "url": "https://www.allen-york.com/disciplines/environment/planning-and-surveying",
+    "plan_section": "6",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Calibre Search – Planning & Architecture",
+    "url": "https://www.calibresearch.co.uk/sectors/planning-architecture/",
+    "plan_section": "6",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Bespoke Careers – Landscape & Urban Design",
+    "url": "https://www.bespokecareers.com/landscape-and-urban-design/",
+    "plan_section": "6",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Planning Officers Society",
+    "url": "https://www.planningofficers.org.uk/",
+    "plan_section": "10",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "LGJobs",
+    "url": "https://www.lgjobs.com/",
+    "plan_section": "4",
+    "status": "blocked",
+    "why": "bot check",
+    "api_or_feed": "none found; LGJobs has no documented public API",
+    "urbanism_roles_today": null,
+    "note": "bot-challenge page before any listing; no public feed found",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Civil Service Jobs",
+    "url": "https://www.civilservicejobs.service.gov.uk/csr/index.cgi",
+    "plan_section": "4",
+    "status": "blocked",
+    "why": "bot check",
+    "api_or_feed": "none public; vacancies also syndicated to GOV.UK Find a Job (not checked)",
+    "urbanism_roles_today": null,
+    "note": "Altcha captcha on the search page",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Jobs Go Public",
+    "url": "https://www.jobsgopublic.com/",
+    "plan_section": "4",
+    "status": "blocked",
+    "why": "bot check",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "bot-challenge page before any listing",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Planning Advisory Service",
+    "url": "https://www.local.gov.uk/pas",
+    "plan_section": "4",
+    "status": "blocked",
+    "why": "bot check",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "403 to scripted request",
+    "region": "roleseuw"
+   },
+   {
+    "name": "GLA careers",
+    "url": "https://www.london.gov.uk/who-we-are/city-hall/working-city-hall",
+    "plan_section": "4",
+    "status": "blocked",
+    "why": "not found",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "404 at the listed URL",
+    "region": "roleseuw"
+   },
+   {
+    "name": "TfL careers",
+    "url": "https://tfl.gov.uk/corporate/careers/",
+    "plan_section": "4",
+    "status": "blocked",
+    "why": "script-only",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page text is near-empty without JavaScript",
+    "region": "roleseuw"
+   },
+   {
+    "name": "RIBA Appointments",
+    "url": "https://www.ribaappointments.com/",
+    "plan_section": "5",
+    "status": "blocked",
+    "why": "not found",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "no connection",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Dezeen Jobs",
+    "url": "https://www.dezeenjobs.com/",
+    "plan_section": "5",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Hays Planning",
+    "url": "https://www.hays.co.uk/",
+    "plan_section": "6",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Sammons",
+    "url": "https://www.sammons.co.uk/",
+    "plan_section": "6",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Pathways to Planning",
+    "url": "https://www.local.gov.uk/pas/pathways-planning",
+    "plan_section": "7",
+    "status": "blocked",
+    "why": "bot check",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "403 to scripted request",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Civil Service Fast Stream",
+    "url": "https://www.faststream.gov.uk/",
+    "plan_section": "7",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "RIBA competitions",
+    "url": "https://www.architecture.com/awards-and-competitions-landing-page/competitions-landing-page",
+    "plan_section": "8",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Contracts Finder",
+    "url": "https://www.contractsfinder.service.gov.uk/Search",
+    "plan_section": "8",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Find a Tender",
+    "url": "https://www.find-tender.service.gov.uk/",
+    "plan_section": "8",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Careers pages of sampled reference firms not in Hire Zones (seed 20261209, drawn from gap-firms-ukie/frbenl/dach)",
+    "url": null,
+    "plan_section": "3",
+    "status": "readable_not_read",
+    "urbanism_roles_today": 7,
+    "note": "firm careers pages are not read by Hire Zones for firms it does not list",
+    "firms": [
+     {
+      "name": "Pell Frischmann",
+      "website": "https://www.pellfrischmann.com",
+      "careers_result": "careers on careers.pellfrischmann.com (script-driven ATS), not read",
+      "urbanism_roles_today": null
+     },
+     {
+      "name": "AMION Consulting",
+      "website": "https://www.amion.co.uk",
+      "careers_result": "careers page read: not actively hiring",
+      "urbanism_roles_today": 0
+     },
+     {
+      "name": "Inner Circle Consulting",
+      "website": "https://www.innercircleconsulting.co.uk",
+      "careers_result": "join-us page lists role families (analysts, consultants), no dated ads",
+      "urbanism_roles_today": 0
+     },
+     {
+      "name": "DLP Planning",
+      "website": "https://dlpconsultants.co.uk",
+      "careers_result": "careers page read: 7 urbanism roles",
+      "urbanism_roles_today": 7
+     },
+     {
+      "name": "Soltys Brewster",
+      "website": "https://www.soltysbrewster.co.uk",
+      "careers_result": "no careers link on home page (scripts reference an ATS, no board URL found)",
+      "urbanism_roles_today": null
+     },
+     {
+      "name": "Integrated Transport Planning (ITP)",
+      "website": "https://www.integratedtransportplanning.com",
+      "careers_result": "now part of Haskoning; careers via Haskoning global job search (not read)",
+      "urbanism_roles_today": null
+     },
+     {
+      "name": "Robert Myers Associates",
+      "website": "https://robertmyers-associates.co.uk",
+      "careers_result": "no careers page in sitemap",
+      "urbanism_roles_today": 0
+     }
+    ],
+    "region": "roleseuw"
+   }
+  ],
+  "IE": [
+   {
+    "name": "publicjobs.ie – job search",
+    "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-4/xf-423dd989250d/candidate/jobboard/vacancy/3/adv/",
+    "plan_section": "4",
+    "status": "blocked",
+    "why": "script-only",
+    "api_or_feed": "keyed REST API (401 Unauthorized); access would have to be requested from publicjobs.ie",
+    "urbanism_roles_today": null,
+    "note": "job board is a TalentLink app; publicjobs.ie/restapi answers 401",
+    "region": "roleseuw"
+   },
+   {
+    "name": "An Coimisiún Pleanála – Careers",
+    "url": "https://www.pleanala.ie/en-ie/careers",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Cork County Council – Careers",
+    "url": "https://www.corkcoco.ie/en/council/careers",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "The Housing Agency – Careers",
+    "url": "https://www.housingagency.ie/careers/",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Land Development Agency – Careers",
+    "url": "https://lda.ie/careers",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Penguin Recruitment – Town Planning",
+    "url": "https://www.penguinrecruitment.co.uk/business-sectors/town-planning/",
+    "plan_section": "6",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Dún Laoghaire-Rathdown County Council – Job Vacancies",
+    "url": "https://www.dlrcoco.ie/careers",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "IPI jobs",
+    "url": "https://ipi.ie/become-a-planner/job-listing/",
+    "plan_section": "5",
+    "status": "read",
+    "api_or_feed": null,
+    "urbanism_roles_today": 9,
+    "region": "roleseuw"
+   },
+   {
+    "name": "LGMA / local authority vacancies",
+    "url": "https://www.lgma.ie/en/",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Brightwater",
+    "url": "https://www.brightwater.ie/",
+    "plan_section": "6",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Irish Jobs (general)",
+    "url": "https://www.irishjobs.ie/jobs/planner",
+    "plan_section": "4",
+    "status": "blocked",
+    "why": "bot check",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "403 to scripted request",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Careers pages of sampled reference firms not in Hire Zones (seed 20261209, drawn from gap-firms-ukie/frbenl/dach)",
+    "url": null,
+    "plan_section": "3",
+    "status": "readable_not_read",
+    "urbanism_roles_today": 0,
+    "note": "firm careers pages are not read by Hire Zones for firms it does not list",
+    "firms": [
+     {
+      "name": "KPMG Future Analytics",
+      "website": "https://kpmg.com/ie/en.html",
+      "careers_result": "KPMG Ireland careers is script-driven, not read; two of its urbanism roles seen on IPI jobs",
+      "urbanism_roles_today": null
+     },
+     {
+      "name": "RML Planning",
+      "website": "https://rmlplanning.ie",
+      "careers_result": "no careers page in sitemap",
+      "urbanism_roles_today": 0
+     },
+     {
+      "name": "DBFL Consulting Engineers",
+      "website": "https://www.dbfl.ie",
+      "careers_result": "careers page read: civil/structural roles and graduate programme, no urbanism role",
+      "urbanism_roles_today": 0
+     },
+     {
+      "name": "Stephen Ward Town Planning & Development Consultants",
+      "website": "https://www.wardconsult.com",
+      "careers_result": "no careers page in sitemap",
+      "urbanism_roles_today": 0
+     }
+    ],
+    "region": "roleseuw"
+   }
+  ],
+  "NL": [
+   {
+    "name": "Werken voor Nederland – \"stedenbouwkundige\" search",
+    "url": "https://www.werkenvoornederland.nl/vacatures?zoekterm=stedenbouwkundige",
+    "plan_section": "4",
+    "status": "blocked",
+    "why": "script-only",
+    "api_or_feed": "none found",
+    "urbanism_roles_today": null,
+    "note": "results load by JavaScript; no feed or JSON endpoint found in page or scripts",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Rijksoverheid traineeships",
+    "url": "https://www.werkenvoornederland.nl/starters/traineeships",
+    "plan_section": "7",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Werken bij Amsterdam",
+    "url": "https://werkenbij.amsterdam.nl/",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Gemeente Amsterdam traineeships",
+    "url": "https://werkenbij.amsterdam.nl/traineeships",
+    "plan_section": "7",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Werken voor Rotterdam – Openbare ruimte & milieu",
+    "url": "https://www.werkenvoorrotterdam.nl/openbare-ruimte-milieu",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Werken voor Den Haag",
+    "url": "https://werkenvoor.denhaag.nl/",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Binnenlands Bestuur vacatures",
+    "url": "https://www.binnenlandsbestuur.nl/vacatures",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "BNSP Vacaturebank",
+    "url": "https://www.bnsp.nl/vacaturebank",
+    "plan_section": "5",
+    "status": "read",
+    "api_or_feed": null,
+    "urbanism_roles_today": 15,
+    "region": "roleseuw"
+   },
+   {
+    "name": "Architectenweb vacatures – \"stedenbouwkundige\"",
+    "url": "https://architectenweb.nl/vacatures/?q=stedenbouwkundige",
+    "plan_section": "5",
+    "status": "read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "read by the earlier board sweep (in jobs-boards-eu.json); not re-read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Stadszaken.nl vacatures",
+    "url": "https://stadszaken.nl/vacatures",
+    "plan_section": "5",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "NVTL vacatures",
+    "url": "https://nvtl.nl/vacatures/",
+    "plan_section": "5",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Rijkswaterstaat werken bij",
+    "url": "https://www.werkenbijrijkswaterstaat.nl/",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Werken voor Utrecht",
+    "url": "https://www.werkenvoorutrecht.nl/",
+    "plan_section": "4",
+    "status": "blocked",
+    "why": "not found",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "no connection",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Nationale Vacaturebank (general)",
+    "url": "https://www.nationalevacaturebank.nl/",
+    "plan_section": "4",
+    "status": "blocked",
+    "why": "bot check",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "403 to scripted request",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Yacht",
+    "url": "https://www.yacht.nl/",
+    "plan_section": "6",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "TenderNed",
+    "url": "https://www.tenderned.nl/",
+    "plan_section": "8",
+    "status": "blocked",
+    "why": "script-only",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "JavaScript app, no content without script",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Careers pages of sampled reference firms not in Hire Zones (seed 20261209, drawn from gap-firms-ukie/frbenl/dach)",
+    "url": null,
+    "plan_section": "3",
+    "status": "readable_not_read",
+    "urbanism_roles_today": 3,
+    "note": "firm careers pages are not read by Hire Zones for firms it does not list",
+    "firms": [
+     {
+      "name": "Laru landschapsarchitecten",
+      "website": "https://laru.nl/",
+      "careers_result": "no careers page found (home page and sitemap)",
+      "urbanism_roles_today": []
+     },
+     {
+      "name": "SAB",
+      "website": "https://www.sab.nl/",
+      "careers_result": "vacancies hosted on werkenbij.rho.nl (Teamtailor): 9 open, 3 urbanism roles for SAB x Rho Amsterdam/Rho",
+      "urbanism_roles_today": 3
+     },
+     {
+      "name": "Konijnenburg Groep",
+      "website": "https://www.konijnenburg-groep.nl/",
+      "careers_result": "no careers link on home page",
+      "urbanism_roles_today": 0
+     },
+     {
+      "name": "HzA stedebouw & landschap bv",
+      "website": "https://www.hzabv.nl/",
+      "careers_result": "site did not answer (redirect without content)",
+      "urbanism_roles_today": null
+     }
+    ],
+    "region": "roleseuw"
+   }
+  ],
+  "BE": [
+   {
+    "name": "Werken voor Vlaanderen – vacatures",
+    "url": "https://www.vlaanderen.be/werken-voor-vlaanderen/vacatures",
+    "plan_section": "4",
+    "status": "blocked",
+    "why": "script-only",
+    "api_or_feed": "widget API at prod.widgets.burgerprofiel.vlaanderen.be (undocumented)",
+    "urbanism_roles_today": null,
+    "note": "vacancy list is a Burgerprofiel widget loaded by JavaScript",
+    "region": "roleseuw"
+   },
+   {
+    "name": "talent.brussels",
+    "url": "https://www.talent.brussels/fr/offres-d-emploi",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "perspective.brussels – jobs",
+    "url": "https://perspective.brussels/fr/qui-sommes-nous/jobs",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Travaillerpour.be (federal)",
+    "url": "https://travaillerpour.be/fr/jobs",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "VRP vacatures",
+    "url": "https://vrp.be/vacatures/",
+    "plan_section": "5",
+    "status": "read",
+    "api_or_feed": null,
+    "urbanism_roles_today": 12,
+    "region": "roleseuw"
+   },
+   {
+    "name": "VRP meeloopstages (job-shadowing)",
+    "url": "https://vrp.be/meeloopstages-2027-zet-de-job-van-gemeentelijk-omgevingsambtenaar-in-de-kijker/",
+    "plan_section": "7",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Vlaams Bouwmeester – Open Oproep",
+    "url": "https://www.vlaamsbouwmeester.be/nl/tools/open-oproep",
+    "plan_section": "8",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Bouwmeester Maître Architecte (BMA) Brussels",
+    "url": "https://bma.brussels/",
+    "plan_section": "8",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Wallonie emploi public",
+    "url": "https://www.wallonie.be/fr/emplois",
+    "plan_section": "4",
+    "status": "blocked",
+    "why": "not found",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "404",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Stad Antwerpen jobs",
+    "url": "https://www.antwerpen.be/werken-bij-stad-antwerpen",
+    "plan_section": "4",
+    "status": "blocked",
+    "why": "bot check",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "403 to scripted request",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Stad Gent vacatures",
+    "url": "https://stad.gent/nl/werken-bij-stad-gent",
+    "plan_section": "4",
+    "status": "blocked",
+    "why": "script-only",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page text is near-empty without JavaScript",
+    "region": "roleseuw"
+   },
+   {
+    "name": "VDAB (general)",
+    "url": "https://www.vdab.be/vindeenjob",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Careers pages of sampled reference firms not in Hire Zones (seed 20261209, drawn from gap-firms-ukie/frbenl/dach)",
+    "url": null,
+    "plan_section": "3",
+    "status": "readable_not_read",
+    "urbanism_roles_today": 0,
+    "note": "firm careers pages are not read by Hire Zones for firms it does not list",
+    "firms": [
+     {
+      "name": "LAMA landscape architects",
+      "website": "https://lamaland.eu/",
+      "careers_result": "site is script-only; no careers link found",
+      "urbanism_roles_today": null
+     }
+    ],
+    "region": "roleseuw"
+   }
+  ],
+  "FR": [
+   {
+    "name": "emploi-territorial.fr – Urbanisme, aménagement et action foncière",
+    "url": "https://www.emploi-territorial.fr/emploi-mobilite/?search-fam-metier=D1",
+    "plan_section": "4",
+    "status": "read",
+    "api_or_feed": null,
+    "urbanism_roles_today": 341,
+    "region": "roleseuw"
+   },
+   {
+    "name": "Choisir le service public – \"urbanisme\"",
+    "url": "https://choisirleservicepublic.gouv.fr/nos-offres/filtres/mot-cles/urbanisme/",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": 40,
+    "note": "not read by Hire Zones so far; read in this gap run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "La Gazette des communes – Emploi",
+    "url": "https://emploi.lagazettedescommunes.com/",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "FNAU – emplois des agences d'urbanisme",
+    "url": "https://fnau.org/fr/emplois/",
+    "plan_section": "5",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "OPQU – offres d'emploi",
+    "url": "https://opqu.org/_offres-demploi",
+    "plan_section": "5",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Urbanistes des Territoires – Espace Emplois",
+    "url": "https://www.urbanistesdesterritoires.com/espace-emplois/",
+    "plan_section": "5",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "CAUE – Emplois et stages",
+    "url": "https://www.fncaue.com/emplois-stages/",
+    "plan_section": "5",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Paris recrute (Ville de Paris)",
+    "url": "https://www.paris.fr/paris-recrute",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Grand Paris Aménagement – offres",
+    "url": "https://www.grandparisamenagement.fr/etablissement/offres",
+    "plan_section": "4",
+    "status": "blocked",
+    "why": "script-only",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "careers app renders by JavaScript",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Concours-Territorial",
+    "url": "https://www.concours-territorial.fr/",
+    "plan_section": "7",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Club Ville Aménagement",
+    "url": "https://club-ville-amenagement.org/",
+    "plan_section": "10",
+    "status": "blocked",
+    "why": "not found",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "no connection",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Les Ateliers de Cergy",
+    "url": "https://www.ateliers.org/en/",
+    "plan_section": "10",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "APEC urbaniste",
+    "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi?motsCles=urbaniste",
+    "plan_section": "5",
+    "status": "blocked",
+    "why": "bot check",
+    "api_or_feed": "APEC offers a partner API on request",
+    "urbanism_roles_today": null,
+    "note": "403 to scripted request",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Le Moniteur emploi",
+    "url": "https://www.lemoniteur.fr/emploi/",
+    "plan_section": "5",
+    "status": "blocked",
+    "why": "bot check",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "403 to scripted request",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Hellowork (general)",
+    "url": "https://www.hellowork.com/fr-fr/emploi/recherche.html?k=urbaniste",
+    "plan_section": "4",
+    "status": "blocked",
+    "why": "robots",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "robots.txt disallows /fr-fr/emploi/recherche.html",
+    "region": "roleseuw"
+   },
+   {
+    "name": "BOAMP",
+    "url": "https://www.boamp.fr/",
+    "plan_section": "8",
+    "status": "blocked",
+    "why": "script-only",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "HTTP 200, 132 words of text without JavaScript",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Careers pages of sampled reference firms not in Hire Zones (seed 20261209, drawn from gap-firms-ukie/frbenl/dach)",
+    "url": null,
+    "plan_section": "3",
+    "status": "readable_not_read",
+    "urbanism_roles_today": 1,
+    "note": "firm careers pages are not read by Hire Zones for firms it does not list",
+    "firms": [
+     {
+      "name": "Egis",
+      "website": "https://www.egis-group.com/",
+      "careers_result": "jobs.egis-group.com: 1,626 jobs, no server-side keyword filter; first page read (1 urbanism role in FR); its UK planning roles also appear on PlanningJobs",
+      "urbanism_roles_today": 1
+     },
+     {
+      "name": "L'Effet Urbain",
+      "website": "https://leffeturbain.com/",
+      "careers_result": "no careers page or recruitment news in sitemap",
+      "urbanism_roles_today": 0
+     },
+     {
+      "name": "Boulogne-sur-Mer Développement Côte d’Opale",
+      "website": "https://www.boulogne-developpement.com/",
+      "careers_result": "one 'l'Agence recrute' post from 2026-07-07 with a PDF, no current role stated",
+      "urbanism_roles_today": 0
+     },
+     {
+      "name": "BEAUR",
+      "website": "https://www.beaur.fr/",
+      "careers_result": "no careers page in sitemap",
+      "urbanism_roles_today": 0
+     }
+    ],
+    "region": "roleseuw"
+   }
+  ],
+  "DE": [
+   {
+    "name": "Berliner Karriereportal – Stellensuche",
+    "url": "https://karriereportal-stellen.berlin.de/",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Arbeitgeberin Hamburg",
+    "url": "https://www.karriere.hamburg/",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Technisches Referendariat Berlin (Städtebau)",
+    "url": "https://www.berlin.de/sen/stadt/service/ausbildung/technisches-referendariat/",
+    "plan_section": "7",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Hamburg – Laufbahnzweig Städtebau (Referendariat)",
+    "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-stadtentwicklung-und-wohnen/karriere/technischer-dienst/laufbahnzweig-staedtebau-master-155970",
+    "plan_section": "7",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Oberprüfungsamt – Ausbildung und Prüfung",
+    "url": "https://www.bmv.de/SharedDocs/DE/Artikel/Z/OPA/ausbildung-pruefung.html",
+    "plan_section": "7",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "competitionline Jobmarkt",
+    "url": "https://www.competitionline.com/de/jobs",
+    "plan_section": "5",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": 8,
+    "note": "not read by Hire Zones so far; read in this gap run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "BauNetz Stellenmarkt",
+    "url": "https://www.baunetz.de/stellenmarkt/",
+    "plan_section": "5",
+    "status": "read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "read by the earlier board sweep (in jobs-boards-eu.json); not re-read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "bdla Jobangebote",
+    "url": "https://www.bdla.de/de/jobs-praktika/jobangebote?view=ccbk",
+    "plan_section": "5",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "SRL Stellenangebote",
+    "url": "https://www.srl.de/service/jobs.html",
+    "plan_section": "5",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Architektenkammer Berlin – Stellenbörse",
+    "url": "https://www.ak-berlin.de/aktuelles/marktplatz/stellenboerse/",
+    "plan_section": "5",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Architektenkammer NRW – Jobbörse",
+    "url": "https://www.aknw.de/berufspraxis/jobboerse",
+    "plan_section": "5",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Architektenkammer Baden-Württemberg – Stellenmarkt",
+    "url": "https://www.akbw.de/angebot/kleinanzeigen",
+    "plan_section": "5",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "ARL – Akademie für Raumentwicklung",
+    "url": "https://www.arl-net.de/",
+    "plan_section": "10",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Urbanophil",
+    "url": "https://urbanophil.net/",
+    "plan_section": "10",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Interamt",
+    "url": "https://interamt.de/koop/app/trefferliste",
+    "plan_section": "4",
+    "status": "blocked",
+    "why": "script-only",
+    "api_or_feed": "none public",
+    "urbanism_roles_today": null,
+    "note": "stateful Wicket app: 10 rows per page, keyword search needs session form posts; 10,167 offers listed, no feed",
+    "region": "roleseuw"
+   },
+   {
+    "name": "service.bund.de Stellenangebote",
+    "url": "https://www.service.bund.de/Content/DE/Stellen/Suche/Formular.html",
+    "plan_section": "4",
+    "status": "blocked",
+    "why": "robots",
+    "api_or_feed": "none public",
+    "urbanism_roles_today": null,
+    "note": "robots.txt disallows /stellenangebote; search form URL gives 404",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Bundesagentur für Arbeit Jobsuche (API)",
+    "url": "https://rest.arbeitsagentur.de/jobboerse/jobsuche-service/pc/v6/jobs",
+    "plan_section": "4",
+    "status": "blocked",
+    "why": "login",
+    "api_or_feed": "Jobsuche API with a client id published by the community docs; an official key would have to be requested from the Bundesagentur",
+    "urbanism_roles_today": null,
+    "note": "needs X-API-Key; the community docs (bund.dev / github bundesAPI) say BA offers no official API, so not used",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Stepstone (general)",
+    "url": "https://www.stepstone.de/jobs/stadtplaner",
+    "plan_section": "4",
+    "status": "blocked",
+    "why": "bot check",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "challenge-validation page",
+    "region": "roleseuw"
+   },
+   {
+    "name": "DASL",
+    "url": "https://www.dasl.de/",
+    "plan_section": "5",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Hays Architektur",
+    "url": "https://www.hays.de/",
+    "plan_section": "6",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Europan Deutschland",
+    "url": "https://www.europan.de/",
+    "plan_section": "7",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Careers pages of sampled reference firms not in Hire Zones (seed 20261209, drawn from gap-firms-ukie/frbenl/dach)",
+    "url": null,
+    "plan_section": "3",
+    "status": "readable_not_read",
+    "urbanism_roles_today": 0,
+    "note": "firm careers pages are not read by Hire Zones for firms it does not list",
+    "firms": [
+     {
+      "name": "gruppe F Landschaftsarchitektur",
+      "website": "https://gruppef.com/",
+      "careers_result": "careers page read: one admin role only",
+      "urbanism_roles_today": 0
+     },
+     {
+      "name": "Mieterberatung Prenzlauer Berg",
+      "website": "https://www.mieterberatungpb.de/",
+      "careers_result": "no careers page in navigation",
+      "urbanism_roles_today": 0
+     },
+     {
+      "name": "INFRASTRUKTUR & UMWELT Professor Böhm und Partner",
+      "website": "https://iu-info.de/",
+      "careers_result": "careers page read: two student/assistant roles, not urbanism",
+      "urbanism_roles_today": 0
+     },
+     {
+      "name": "HHP.raumentwicklung",
+      "website": "https://hhp-raumentwicklung.de/",
+      "careers_result": "careers section read: no vacancy",
+      "urbanism_roles_today": 0
+     },
+     {
+      "name": "Schegk Landschaftsarchitekten Stadtplaner",
+      "website": "https://www.schegk.de/",
+      "careers_result": "no careers page; last ad found is an image from 2023",
+      "urbanism_roles_today": 0
+     },
+     {
+      "name": "planinvent Büro für räumliche Planung",
+      "website": "https://planinvent.de/",
+      "careers_result": "jobs page read: open applications only, ads posted as news",
+      "urbanism_roles_today": 0
+     },
+     {
+      "name": "studio grüngrau",
+      "website": "https://studiogruengrau.de/",
+      "careers_result": "careers read: landscape team-lead (boundary) and drainage planning",
+      "urbanism_roles_today": 0
+     }
+    ],
+    "region": "roleseuw"
+   }
+  ],
+  "AT": [
+   {
+    "name": "Jobs bei der Stadt Wien",
+    "url": "https://jobs.wien.gv.at/",
+    "plan_section": "4",
+    "status": "blocked",
+    "why": "script-only",
+    "api_or_feed": "Lumesse TalentLink feed needs the employer's API key",
+    "urbanism_roles_today": null,
+    "note": "listing is a Lumesse TalentLink widget loaded by JavaScript",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Jobbörse der Republik Österreich",
+    "url": "https://www.jobboerse.gv.at/",
+    "plan_section": "4",
+    "status": "blocked",
+    "why": "robots",
+    "api_or_feed": "none public",
+    "urbanism_roles_today": null,
+    "note": "search is script-driven; robots.txt disallows /statische-jobsuche; WP REST answers 401",
+    "region": "roleseuw"
+   },
+   {
+    "name": "architektur.aktuell Jobbörse",
+    "url": "https://www.architektur-aktuell.at/jobs",
+    "plan_section": "5",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "TU Wien Career Center",
+    "url": "https://www.tucareer.com/",
+    "plan_section": "10",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Land Tirol – Aktuelle Stellenangebote",
+    "url": "https://www.tirol.gv.at/buergerservice/karriereportal/aktuelle-stellenangebote/",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Land Salzburg – Karriere/Jobs",
+    "url": "https://www.salzburg.gv.at/karriere/jobs",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Land Oberösterreich – Karriereportal",
+    "url": "https://www.land-oberoesterreich.gv.at/525548.htm",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Haus Graz – Karriere",
+    "url": "https://www.graz.at/cms/ziel/7764656/DE",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Karriere.at (general)",
+    "url": "https://www.karriere.at/jobs/verkehrsplaner",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": 1,
+    "note": "not read by Hire Zones so far; read in this gap run; robots.txt allows the search pages, site terms not reviewed",
+    "region": "roleseuw"
+   },
+   {
+    "name": "ÖGRR / Raumplanung Österreich",
+    "url": "https://www.oegrr.at/",
+    "plan_section": "10",
+    "status": "blocked",
+    "why": "not found",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "no connection",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Careers pages of sampled reference firms not in Hire Zones (seed 20261209, drawn from gap-firms-ukie/frbenl/dach)",
+    "url": null,
+    "plan_section": "3",
+    "status": "readable_not_read",
+    "urbanism_roles_today": 0,
+    "note": "firm careers pages are not read by Hire Zones for firms it does not list",
+    "firms": [
+     {
+      "name": "SIR Salzburger Institut für Raumordnung und Wohnen",
+      "website": "https://www.sir.at/",
+      "careers_result": "no careers page in sitemap",
+      "urbanism_roles_today": 0
+     }
+    ],
+    "region": "roleseuw"
+   }
+  ],
+  "CH": [
+   {
+    "name": "Stellenportal Bund (jobs.admin.ch)",
+    "url": "https://jobs.admin.ch/?lang=de",
+    "plan_section": "4",
+    "status": "blocked",
+    "why": "script-only",
+    "api_or_feed": "none found",
+    "urbanism_roles_today": null,
+    "note": "single-page app, no listing in HTML; no API path found in the bundle",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Stadt Zürich – Jobs",
+    "url": "https://www.stadt-zuerich.ch/jobs",
+    "plan_section": "4",
+    "status": "blocked",
+    "why": "script-only",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page text is near-empty without JavaScript",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Kanton Zürich – Arbeiten beim Kanton",
+    "url": "https://www.zh.ch/de/arbeiten-beim-kanton.html",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "État de Genève – Postuler",
+    "url": "https://www.ge.ch/postuler-etat-geneve",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "FSU Stellenbörse",
+    "url": "https://www.f-s-u.ch/stellenboerse/jobs/",
+    "plan_section": "5",
+    "status": "read",
+    "api_or_feed": null,
+    "urbanism_roles_today": 23,
+    "region": "roleseuw"
+   },
+   {
+    "name": "FSU Pflichtpraktikum list",
+    "url": "https://www.f-s-u.ch/stellenboerse/pflichtpraktikum/",
+    "plan_section": "7",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "EspaceSuisse Jobbörse",
+    "url": "https://www.espacesuisse.ch/de/jobboerse",
+    "plan_section": "5",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "espazium Stellen",
+    "url": "https://www.espazium.ch/de/stellen",
+    "plan_section": "5",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Konkurado",
+    "url": "https://konkurado.ch/de",
+    "plan_section": "8",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "jobs.ch (general)",
+    "url": "https://www.jobs.ch/de/stellenangebote/?term=raumplaner",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": 8,
+    "note": "not read by Hire Zones so far; read in this gap run; robots.txt allows the search pages, site terms not reviewed",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Stadt Basel jobs",
+    "url": "https://www.bs.ch/jobs",
+    "plan_section": "4",
+    "status": "blocked",
+    "why": "not found",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "404",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Stadt Bern jobs",
+    "url": "https://www.bern.ch/jobs",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered with content today; listings not read in this run",
+    "region": "roleseuw"
+   },
+   {
+    "name": "Careers pages of sampled reference firms not in Hire Zones (seed 20261209, drawn from gap-firms-ukie/frbenl/dach)",
+    "url": null,
+    "plan_section": "3",
+    "status": "readable_not_read",
+    "urbanism_roles_today": 0,
+    "note": "firm careers pages are not read by Hire Zones for firms it does not list",
+    "firms": [
+     {
+      "name": "F. Preisig",
+      "website": "https://www.fpreisig.ch/",
+      "careers_result": "jobeagle board read: 4 civil/infrastructure roles, none urbanism",
+      "urbanism_roles_today": 0
+     },
+     {
+      "name": "Actéon",
+      "website": "https://www.acteon.ch/",
+      "careers_result": "no careers page in sitemap",
+      "urbanism_roles_today": 0
+     }
+    ],
+    "region": "roleseuw"
+   }
+  ],
+  "US": [
+   {
+    "name": "USAJOBS (series 0020 Community Planning + keyword searches)",
+    "url": "https://www.usajobs.gov/Search/Results?j=0020",
+    "plan_section": "4",
+    "status": "read",
+    "why": null,
+    "api_or_feed": "USAJOBS Search API (https://developer.usajobs.gov) needs an API key the user would have to request; data.usajobs.gov robots Disallow: /",
+    "urbanism_roles_today": 8,
+    "note": "Read today via the public search page in a browser (22 ads in 0020; 8 urbanism, 6 already in Hire Zones). Keyword \"transportation planner\" gave 2 ads, \"GIS planning\" 13, no extra urbanism roles.",
+    "region": "rolesus"
+   },
+   {
+    "name": "GovernmentJobs.com (NEOGOV) national search",
+    "url": "https://www.governmentjobs.com/jobs?keyword=urban%20planner",
+    "plan_section": "4",
+    "status": "blocked",
+    "why": "robots.txt of governmentjobs.com disallows non-search-engine agents",
+    "api_or_feed": "no public job-seeker feed; NEOGOV APIs are employer-side and keyed",
+    "urbanism_roles_today": null,
+    "note": "Hire Zones already holds 176 roles from this source (jobs-boards-us.json); that sweep conflicts with robots.txt and should be reviewed.",
+    "region": "rolesus"
+   },
+   {
+    "name": "City of Los Angeles (NEOGOV)",
+    "url": "https://www.governmentjobs.com/careers/lacity",
+    "plan_section": "4",
+    "status": "blocked",
+    "why": "robots.txt of governmentjobs.com disallows non-search-engine agents",
+    "api_or_feed": "no public job-seeker feed; NEOGOV APIs are employer-side and keyed",
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "rolesus"
+   },
+   {
+    "name": "County of Los Angeles (NEOGOV)",
+    "url": "https://www.governmentjobs.com/careers/lacounty",
+    "plan_section": "4",
+    "status": "blocked",
+    "why": "robots.txt of governmentjobs.com disallows non-search-engine agents",
+    "api_or_feed": "no public job-seeker feed; NEOGOV APIs are employer-side and keyed",
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "rolesus"
+   },
+   {
+    "name": "City of Seattle (NEOGOV)",
+    "url": "https://www.governmentjobs.com/careers/seattle",
+    "plan_section": "4",
+    "status": "blocked",
+    "why": "robots.txt of governmentjobs.com disallows non-search-engine agents",
+    "api_or_feed": "no public job-seeker feed; NEOGOV APIs are employer-side and keyed",
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "rolesus"
+   },
+   {
+    "name": "City of Houston (NEOGOV)",
+    "url": "https://www.governmentjobs.com/careers/houston",
+    "plan_section": "4",
+    "status": "blocked",
+    "why": "robots.txt of governmentjobs.com disallows non-search-engine agents",
+    "api_or_feed": "no public job-seeker feed; NEOGOV APIs are employer-side and keyed",
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "rolesus"
+   },
+   {
+    "name": "City of Portland (NEOGOV)",
+    "url": "https://www.governmentjobs.com/careers/portlandor",
+    "plan_section": "4",
+    "status": "blocked",
+    "why": "robots.txt of governmentjobs.com disallows non-search-engine agents",
+    "api_or_feed": "no public job-seeker feed; NEOGOV APIs are employer-side and keyed",
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "rolesus"
+   },
+   {
+    "name": "NYC City Jobs",
+    "url": "https://cityjobs.nyc.gov/",
+    "plan_section": "4",
+    "status": "read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "Hire Zones holds 15 roles; page loads (200) and carries a reCAPTCHA script.",
+    "region": "rolesus"
+   },
+   {
+    "name": "City and County of San Francisco careers (SmartRecruiters)",
+    "url": "https://careers.sf.gov/",
+    "plan_section": "4",
+    "status": "read",
+    "why": null,
+    "api_or_feed": "SmartRecruiters public postings API: https://api.smartrecruiters.com/v1/companies/CityAndCountyOfSanFrancisco1/postings",
+    "urbanism_roles_today": null,
+    "note": "Hire Zones holds 3 roles via SmartRecruiters.",
+    "region": "rolesus"
+   },
+   {
+    "name": "City of Philadelphia jobs",
+    "url": "https://www.phila.gov/jobs/",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "rolesus"
+   },
+   {
+    "name": "City of Chicago employment",
+    "url": "https://www.chicago.gov/city/en/depts/dhr/provdrs/emp.html",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "rolesus"
+   },
+   {
+    "name": "City of Boston Human Resources",
+    "url": "https://www.boston.gov/departments/human-resources",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "rolesus"
+   },
+   {
+    "name": "CalCareers (State of California)",
+    "url": "https://calcareers.ca.gov/",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "rolesus"
+   },
+   {
+    "name": "CalOpps",
+    "url": "https://www.calopps.org/",
+    "plan_section": "4",
+    "status": "blocked",
+    "why": "HTTP 403 to a scripted request (bot protection)",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "rolesus"
+   },
+   {
+    "name": "CMAP careers",
+    "url": "https://cmap.illinois.gov/about/careers/",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "rolesus"
+   },
+   {
+    "name": "SCAG careers",
+    "url": "https://scag.ca.gov/careers",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "rolesus"
+   },
+   {
+    "name": "MTA careers",
+    "url": "https://new.mta.info/careers",
+    "plan_section": "4",
+    "status": "blocked",
+    "why": "HTTP 403 to a scripted request (bot protection)",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "rolesus"
+   },
+   {
+    "name": "LA Metro careers",
+    "url": "https://www.metro.net/about/careers/",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "rolesus"
+   },
+   {
+    "name": "WMATA careers",
+    "url": "https://www.wmata.com/careers/",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page loads (200); carries a reCAPTCHA script",
+    "region": "rolesus"
+   },
+   {
+    "name": "State DOT career portals (50 states)",
+    "url": "https://www.fhwa.dot.gov/about/webstate.cfm",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "category, not checked one by one today",
+    "region": "rolesus"
+   },
+   {
+    "name": "MPO career pages (AMPO member list)",
+    "url": "https://ampo.org/",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "category; many MPOs also post on the AMPO board, which is read",
+    "region": "rolesus"
+   },
+   {
+    "name": "Redevelopment authorities and Main Street programs",
+    "url": "https://www.mainstreet.org/",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "category, not checked today",
+    "region": "rolesus"
+   },
+   {
+    "name": "APA Jobs Online",
+    "url": "https://www.planning.org/jobs/search/",
+    "plan_section": "5",
+    "status": "read",
+    "why": null,
+    "api_or_feed": "no RSS; full list on one public page (74 of 74 ads)",
+    "urbanism_roles_today": 61,
+    "note": "61 urbanism roles today; 42 already in Hire Zones, 12 not picked up by the 2026-12-07 sweep, 7 only countable under the new fields.",
+    "region": "rolesus"
+   },
+   {
+    "name": "Planetizen Jobs",
+    "url": "https://www.planetizen.com/jobs",
+    "plan_section": "5",
+    "status": "blocked",
+    "why": "Cloudflare bot check (\"Just a moment…\") on 2026-12-09; robots.txt also disallows /jobs? query URLs",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "Hire Zones holds 5 roles from an earlier read.",
+    "region": "rolesus"
+   },
+   {
+    "name": "CNU Jobs & RFPs",
+    "url": "https://www.cnu.org/resources/jobs-rfps",
+    "plan_section": "5",
+    "status": "read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": 9,
+    "note": "robots Crawl-delay 10; count is from the listing page titles.",
+    "region": "rolesus"
+   },
+   {
+    "name": "AMPO Job Board",
+    "url": "https://ampo.org/jobs/find-jobs/",
+    "plan_section": "5",
+    "status": "read",
+    "why": null,
+    "api_or_feed": "RSS: https://ampo.org/?feed=job_feed",
+    "urbanism_roles_today": 7,
+    "note": "RSS holds the 10 newest ads; 7 are MPO planning/leadership roles.",
+    "region": "rolesus"
+   },
+   {
+    "name": "Archinect Jobs",
+    "url": "https://archinect.com/jobs",
+    "plan_section": "5",
+    "status": "blocked",
+    "why": "robots.txt disallows ClaudeBot and anthropic-ai",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "rolesus"
+   },
+   {
+    "name": "NADO Job Bank",
+    "url": "https://www.nado.org/jobs/",
+    "plan_section": "5",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "rolesus"
+   },
+   {
+    "name": "ICMA Job Center",
+    "url": "https://icma.org/job-center",
+    "plan_section": "5",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page loads (200); reCAPTCHA script present",
+    "region": "rolesus"
+   },
+   {
+    "name": "ITE Career Center",
+    "url": "https://www.ite.org/professional-and-career-development/career-center/",
+    "plan_section": "5",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page loads (200); reCAPTCHA script present",
+    "region": "rolesus"
+   },
+   {
+    "name": "APA Florida JobMart",
+    "url": "https://floridaplanning.org/careers/jobmart/",
+    "plan_section": "5",
+    "status": "blocked",
+    "why": "robots.txt disallows ClaudeBot",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "Hire Zones holds 3 roles from an earlier read.",
+    "region": "rolesus"
+   },
+   {
+    "name": "Georgia Planning Association job listings",
+    "url": "https://georgiaplanning.org/jobs/",
+    "plan_section": "5",
+    "status": "read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": 7,
+    "note": null,
+    "region": "rolesus"
+   },
+   {
+    "name": "APA Texas job announcements",
+    "url": "https://texas.planning.org/career-center/job-announcements/",
+    "plan_section": "5",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "rolesus"
+   },
+   {
+    "name": "APA Colorado job announcements",
+    "url": "https://colorado.planning.org/career-center/job-announcements/",
+    "plan_section": "5",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "rolesus"
+   },
+   {
+    "name": "Connecticut Chapter APA job postings",
+    "url": "https://ct.planning.org/career-center/job-postings/",
+    "plan_section": "5",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "rolesus"
+   },
+   {
+    "name": "APA National Capital Area chapter jobs",
+    "url": "https://ncac.planning.org/jobs/posts/",
+    "plan_section": "5",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": 2,
+    "note": null,
+    "region": "rolesus"
+   },
+   {
+    "name": "ASLA JobLink",
+    "url": "https://careers.asla.org/",
+    "plan_section": "5",
+    "status": "blocked",
+    "why": "HTTP 403 with bot check",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "rolesus"
+   },
+   {
+    "name": "ULI jobs",
+    "url": "https://jobs.uli.org/",
+    "plan_section": "5",
+    "status": "blocked",
+    "why": "no response (connection failed) on 2026-12-09",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "rolesus"
+   },
+   {
+    "name": "NACTO jobs",
+    "url": "https://nacto.org/about/jobs/",
+    "plan_section": "5",
+    "status": "blocked",
+    "why": "HTTP 403 with bot check",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "rolesus"
+   },
+   {
+    "name": "Idealist",
+    "url": "https://www.idealist.org/en/jobs?q=urban%20planning",
+    "plan_section": "5",
+    "status": "read",
+    "why": null,
+    "api_or_feed": "no public RSS/JSON feed; public search pages allowed by robots.txt",
+    "urbanism_roles_today": 2,
+    "note": "Used as the general board: robots allows /en/jobs and terms do not forbid reading; HigherEdJobs RSS page returned no feed. 36 of 41 results for \"urban planning\" read: 2 urbanism roles (both already in Hire Zones), 3 boundary.",
+    "region": "rolesus"
+   },
+   {
+    "name": "Devex jobs",
+    "url": "https://www.devex.com/jobs/search",
+    "plan_section": "5",
+    "status": "blocked",
+    "why": "HTTP 403 with bot check",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "rolesus"
+   },
+   {
+    "name": "World Bank careers",
+    "url": "https://www.worldbank.org/en/about/careers",
+    "plan_section": "5",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "rolesus"
+   },
+   {
+    "name": "IDB careers",
+    "url": "https://www.iadb.org/en/careers",
+    "plan_section": "5",
+    "status": "blocked",
+    "why": "HTTP 403 with bot check",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "rolesus"
+   },
+   {
+    "name": "University planning job boards (Harvard GSD, Penn, UCLA, Berkeley)",
+    "url": null,
+    "plan_section": "5",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "not checked today",
+    "region": "rolesus"
+   },
+   {
+    "name": "MIT DUSP – DUSPConnect",
+    "url": "https://dusp.mit.edu/duspconnect",
+    "plan_section": "5",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "rolesus"
+   },
+   {
+    "name": "UW–Madison Dept. of Planning and Landscape Architecture",
+    "url": "https://dpla.wisc.edu/",
+    "plan_section": "5",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": 1,
+    "note": null,
+    "region": "rolesus"
+   },
+   {
+    "name": "UNC Carolina Planning – career services",
+    "url": "https://planning.unc.edu/careers/",
+    "plan_section": "5",
+    "status": "blocked",
+    "why": "robots.txt disallows ClaudeBot",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "rolesus"
+   },
+   {
+    "name": "Careers pages / ATS feeds of 30 sampled reference firms not in Hire Zones",
+    "url": "data/raw/gap-firms-us.json",
+    "plan_section": "3",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": "Oracle, iCIMS/Jibe, ADP, UKG, Workday, Lever, Greenhouse, Pinpoint, Paycor, Paylocity, hrsmart feeds",
+    "urbanism_roles_today": 45,
+    "note": "18 firms read in full, 4 by keyword or first page only (Parsons, STV, H2M, AtkinsRéalis), 4 have no careers page, 4 not read (Mott MacDonald SuccessFactors portal, WSB ADP, GFT and 4ward Planning sites unreachable). 45 urbanism roles at 13 firms, none in Hire Zones. Sample: seed 20261209 over 36 gap-firms-us entries that are in_hz false in gap-refs-us.",
+    "region": "rolesus"
+   },
+   {
+    "name": "MGT (formerly GovHR) Career Center",
+    "url": "https://www.govhrusa.com/career-center/",
+    "plan_section": "6",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "rolesus"
+   },
+   {
+    "name": "Koff & Associates",
+    "url": "https://koffassociates.com/opportunities/",
+    "plan_section": "6",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "rolesus"
+   },
+   {
+    "name": "Bespoke Careers",
+    "url": "https://www.bespokecareers.com/jobs/",
+    "plan_section": "6",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "rolesus"
+   },
+   {
+    "name": "DesignGroup Staffing / Kaplan (AEC recruiters)",
+    "url": null,
+    "plan_section": "6",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "named in plan; not checked today",
+    "region": "rolesus"
+   },
+   {
+    "name": "Presidential Management Fellows (PMF)",
+    "url": "https://www.pmf.gov/",
+    "plan_section": "7",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "rolesus"
+   },
+   {
+    "name": "Coro Fellows Program",
+    "url": "https://corofellowship.org/",
+    "plan_section": "7",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "rolesus"
+   },
+   {
+    "name": "CivicSpark Fellowship",
+    "url": "https://civicsparkfellowship.org/",
+    "plan_section": "7",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "rolesus"
+   },
+   {
+    "name": "NYC Urban Fellows Program",
+    "url": "https://www.nyc.gov/site/dcas/employment/urban-fellows.page",
+    "plan_section": "7",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "rolesus"
+   },
+   {
+    "name": "Capital Fellows Programs",
+    "url": "https://www.csus.edu/center/center-california-studies/capital-fellows/",
+    "plan_section": "7",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "rolesus"
+   },
+   {
+    "name": "NOAA Digital Coast Fellowship",
+    "url": "https://coast.noaa.gov/fellowship/",
+    "plan_section": "7",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "rolesus"
+   },
+   {
+    "name": "AmeriCorps VISTA",
+    "url": "https://www.americorps.gov/serve/americorps/americorps-vista",
+    "plan_section": "7",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "rolesus"
+   },
+   {
+    "name": "Loeb Fellowship (Harvard GSD)",
+    "url": "https://www.gsd.harvard.edu/loeb-fellowship/",
+    "plan_section": "7",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "rolesus"
+   },
+   {
+    "name": "City urban design fellowships (NYC DCP, LA)",
+    "url": null,
+    "plan_section": "7",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "rolesus"
+   },
+   {
+    "name": "Enterprise Rose Architectural Fellowship",
+    "url": "https://www.enterprisecommunity.org/about/careers/rose-fellowship",
+    "plan_section": "7",
+    "status": "blocked",
+    "why": "page 404 and robots.txt disallows ClaudeBot",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "rolesus"
+   },
+   {
+    "name": "APA National Planning Awards 2026",
+    "url": "https://www.planning.org/awards/2026/",
+    "plan_section": "8",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "rolesus"
+   },
+   {
+    "name": "CNU Charter Awards",
+    "url": "https://www.cnu.org/what-we-do/charter-awards",
+    "plan_section": "8",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "rolesus"
+   },
+   {
+    "name": "City council award agendas (planning contracts)",
+    "url": null,
+    "plan_section": "8",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "category; not checked",
+    "region": "rolesus"
+   },
+   {
+    "name": "Speculative applications: firm \"open application\" pages",
+    "url": null,
+    "plan_section": "9",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "per-firm flag; not part of this sample",
+    "region": "rolesus"
+   },
+   {
+    "name": "APA chapters directory",
+    "url": "https://www.planning.org/chapters/",
+    "plan_section": "10",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "rolesus"
+   },
+   {
+    "name": "APA Urban Design and Preservation Division",
+    "url": "https://urbandesign.planning.org/",
+    "plan_section": "10",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "rolesus"
+   },
+   {
+    "name": "CivicWell",
+    "url": "https://civicwell.org/",
+    "plan_section": "10",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "rolesus"
+   },
+   {
+    "name": "Young Planners groups (APA chapters)",
+    "url": null,
+    "plan_section": "10",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "not checked today",
+    "region": "rolesus"
+   },
+   {
+    "name": "AMPO job RSS feed",
+    "url": "https://ampo.org/?feed=job_feed",
+    "plan_section": "10",
+    "status": "read",
+    "why": null,
+    "api_or_feed": "RSS",
+    "urbanism_roles_today": 7,
+    "note": "same ads as the AMPO board",
+    "region": "rolesus"
+   },
+   {
+    "name": "NADO Job Bank notifications",
+    "url": "https://www.nado.org/jobs/",
+    "plan_section": "10",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "rolesus"
+   },
+   {
+    "name": "GovernmentJobs.com job alerts",
+    "url": "https://www.governmentjobs.com/jobs?keyword=planner",
+    "plan_section": "10",
+    "status": "blocked",
+    "why": "robots.txt of governmentjobs.com disallows non-search-engine agents",
+    "api_or_feed": "no public job-seeker feed; NEOGOV APIs are employer-side and keyed",
+    "urbanism_roles_today": null,
+    "note": null,
+    "region": "rolesus"
+   }
+  ],
+  "CA": [
+   {
+    "name": "CIP Job Board (Canadian Institute of Planners)",
+    "url": "https://www.cip-icu.ca/jobs/",
+    "plan_section": "5",
+    "status": "read",
+    "why": null,
+    "api_or_feed": "https://www.cip-icu.ca/?feed=job_feed (WP Job Manager RSS)",
+    "urbanism_roles_today": 12,
+    "note": "15 ads; 12 urbanism, 3 boundary; 1 already in Hire Zones",
+    "region": "row"
+   },
+   {
+    "name": "PIBC job postings",
+    "url": "https://www.pibc.bc.ca/all-jobs",
+    "plan_section": "5",
+    "status": "read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": 2,
+    "note": "5 ads, all also on CIP except Park Planning Technician and Sustainability Project Manager (boundary)",
+    "region": "row"
+   },
+   {
+    "name": "APPI Employment Opportunities",
+    "url": "https://www.albertaplanners.com/employment/employment-opportunities-listing",
+    "plan_section": "5",
+    "status": "read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": 8,
+    "note": "8 PDF postings; 6 listed by file name, 2 duplicates of CIP ads",
+    "region": "row"
+   },
+   {
+    "name": "OPPI Job Board",
+    "url": "https://ontarioplanners.ca/job-board/",
+    "plan_section": "5",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": "careercentre.ontarioplanners.ca (YM Careers)",
+    "urbanism_roles_today": null,
+    "note": "link seen on OPPI home page; not opened",
+    "region": "row"
+   },
+   {
+    "name": "Job Bank (Government of Canada)",
+    "url": "https://www.jobbank.gc.ca/jobsearch/jobsearch?searchstring=urban+planner",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered HTTP 200 today and robots.txt names no AI crawler; listings not read in this light pass",
+    "region": "row"
+   }
+  ],
+  "AU": [
+   {
+    "name": "PIA Employment Directory",
+    "url": "https://www.planning.org.au/jobs",
+    "plan_section": "5",
+    "status": "blocked",
+    "why": "listings load from an iMIS API that needs the site's request token; page showed no ads in a browser",
+    "api_or_feed": "iMIS /api/query (token)",
+    "urbanism_roles_today": null,
+    "region": "row"
+   },
+   {
+    "name": "APSJobs",
+    "url": "https://www.apsjobs.gov.au/",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "redirects (301); robots.txt names no AI crawler; not read",
+    "region": "row"
+   },
+   {
+    "name": "I Work for NSW",
+    "url": "https://iworkfor.nsw.gov.au/",
+    "plan_section": "4",
+    "status": "blocked",
+    "why": "robots.txt disallows ClaudeBot / anthropic-ai",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "region": "row"
+   },
+   {
+    "name": "AILA jobs",
+    "url": "https://www.aila.org.au/jobs",
+    "plan_section": "5",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "link seen on AILA home page; not opened",
+    "region": "row"
+   }
+  ],
+  "NZ": [
+   {
+    "name": "NZPI Jobs Board",
+    "url": "https://planning.org.nz/education-and-careers/jobs-board",
+    "plan_section": "5",
+    "status": "read",
+    "why": null,
+    "api_or_feed": "https://planning.org.nz/DataFilter?Action=AjaxList&DataFilter_id=1000006&Page=0 (AJAX list used by the page)",
+    "urbanism_roles_today": 4,
+    "note": "read in a browser; robots Crawl-delay 10",
+    "region": "row"
+   },
+   {
+    "name": "jobs.govt.nz (public service)",
+    "url": "https://www.jobs.govt.nz/",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "redirects (301); not read",
+    "region": "row"
+   },
+   {
+    "name": "LG Jobs (local government)",
+    "url": "https://www.lgjobs.co.nz/",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "redirects (301); not read",
+    "region": "row"
+   }
+  ],
+  "ZA": [
+   {
+    "name": "SAACPP Vacancies & Posts",
+    "url": "https://saacpp.org.za/?page_id=10257",
+    "plan_section": "5",
+    "status": "read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": 0,
+    "note": "page says no current position available",
+    "region": "row"
+   },
+   {
+    "name": "DPSA Public Service Vacancy Circulars",
+    "url": "https://www.dpsa.gov.za/newsroom/psvc/",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered HTTP 200 today and robots.txt names no AI crawler; listings not read in this light pass",
+    "region": "row"
+   }
+  ],
+  "SG": [
+   {
+    "name": "Careers@Gov",
+    "url": "https://www.careers.gov.sg/",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered HTTP 200 today and robots.txt names no AI crawler; listings not read in this light pass",
+    "region": "row"
+   },
+   {
+    "name": "Singapore Institute of Planners",
+    "url": "https://www.sip.org.sg/",
+    "plan_section": "5",
+    "status": "blocked",
+    "why": "site did not answer today",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "region": "row"
+   }
+  ],
+  "CL": [
+   {
+    "name": "Empleos Públicos",
+    "url": "https://www.empleospublicos.cl/",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered HTTP 200 today and robots.txt names no AI crawler; listings not read in this light pass",
+    "region": "row"
+   }
+  ],
+  "CO": [
+   {
+    "name": "SIMO (CNSC)",
+    "url": "https://simo.cnsc.gov.co/",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered HTTP 200 today and robots.txt names no AI crawler; listings not read in this light pass",
+    "region": "row"
+   }
+  ],
+  "MX": [
+   {
+    "name": "Trabajaen",
+    "url": "https://www.trabajaen.gob.mx/",
+    "plan_section": "4",
+    "status": "blocked",
+    "why": "site did not answer today",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "region": "row"
+   }
+  ],
+  "BR": [
+   {
+    "name": "PCI Concursos (public exams aggregator)",
+    "url": "https://www.pciconcursos.com.br/",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered HTTP 200 today and robots.txt names no AI crawler; listings not read in this light pass",
+    "region": "row"
+   }
+  ],
+  "IN": [
+   {
+    "name": "ITPI (Institute of Town Planners, India)",
+    "url": "https://www.itpi.org.in/",
+    "plan_section": "5",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered HTTP 200 today and robots.txt names no AI crawler; listings not read in this light pass",
+    "region": "row"
+   }
+  ],
+  "KE": [
+   {
+    "name": "PSC Kenya jobs portal",
+    "url": "https://www.psckjobs.go.ke/",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered HTTP 200 today and robots.txt names no AI crawler; listings not read in this light pass",
+    "region": "row"
+   }
+  ],
+  "KR": [
+   {
+    "name": "나라일터 gojobs (public jobs)",
+    "url": "https://www.gojobs.go.kr/",
+    "plan_section": "4",
+    "status": "readable_not_read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "page answered HTTP 200 today and robots.txt names no AI crawler; listings not read in this light pass",
+    "region": "row"
+   }
+  ],
+  "AE": [
+   {
+    "name": "UAE federal jobs portal",
+    "url": "https://www.jobs.gov.ae/",
+    "plan_section": "4",
+    "status": "blocked",
+    "why": "site did not answer today",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "region": "row"
+   }
+  ],
+  "SA": [
+   {
+    "name": "Jadarat (national jobs platform)",
+    "url": "https://jadarat.sa/",
+    "plan_section": "4",
+    "status": "blocked",
+    "why": "HTTP 403 to a script today",
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "region": "row"
+   }
+  ],
+  "JP": [
+   {
+    "name": "都市計画コンサルタント協会 (member firm list as a route to employers)",
+    "url": "https://www.toshicon.or.jp/meibo",
+    "plan_section": "7",
+    "status": "read",
+    "why": null,
+    "api_or_feed": null,
+    "urbanism_roles_today": null,
+    "note": "member list with official-site links; no job board",
+    "region": "row"
+   }
+  ]
+ }
+}

@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "firm",
+  "name": "Pleydell Smithyman",
+  "employer": null,
+  "url": "https://www.pleydellsmithyman.co.uk/services",
+  "country": "GB",
+  "why": "Masterplanning mainly for garden centres, farm shops and rural retail sites, not towns or cities."
+ },
+ {
+  "kind": "firm",
+  "name": "Smeeden Foreman",
+  "employer": null,
+  "url": "https://www.smeedenforeman.co.uk/",
+  "country": "GB",
+  "why": "Landscape and visual assessment, ecology and arboriculture; no urban design or masterplanning seen."
+ },
+ {
+  "kind": "firm",
+  "name": "Urban Intelligence",
+  "employer": null,
+  "url": "https://www.urbanintelligence.co.uk/",
+  "country": "GB",
+  "why": "Software vendor (PlaceMaker) for digital local plans; a product company, not a consultancy."
+ },
+ {
+  "kind": "firm",
+  "name": "Podaris",
+  "employer": null,
+  "url": "https://www.podaris.com/",
+  "country": "GB",
+  "why": "Transport planning software vendor."
+ },
+ {
+  "kind": "firm",
+  "name": "Commonplace (now Zencity UK)",
+  "employer": null,
+  "url": "https://zencity.io/uk",
+  "country": "GB",
+  "why": "Community engagement software used in planning consultations; the site now redirects to Zencity."
+ },
+ {
+  "kind": "firm",
+  "name": "Esri UK / Esri Ireland",
+  "employer": null,
+  "url": "https://www.esri-ireland.ie/en-ie/home",
+  "country": "IE",
+  "why": "GIS software vendor; runs a regional spatial planning hub, but clients span every sector."
+ },
+ {
+  "kind": "firm",
+  "name": "Compass Informatics",
+  "employer": null,
+  "url": "https://compass.ie/",
+  "country": "IE",
+  "why": "GIS and data analytics consultancy with mixed clients (utilities, environment, government)."
+ },
+ {
+  "kind": "firm",
+  "name": "Weston Williamson + Partners (WW+P)",
+  "employer": null,
+  "url": "https://www.wwparchitects.com/",
+  "country": "GB",
+  "why": "Transport architecture practice with some linewide public realm work; mostly stations and buildings."
+ },
+ {
+  "kind": "firm",
+  "name": "Urbà (URBA Consulting)",
+  "employer": null,
+  "url": "https://www.theurba.com/",
+  "country": "GB",
+  "why": "Property consultancy for development viability and Section 106 with some masterplanning feasibility."
+ },
+ {
+  "kind": "firm",
+  "name": "Dixon Searle Partnership",
+  "employer": null,
+  "url": "https://www.dixonsearle.co.uk/",
+  "country": "GB",
+  "why": "Viability consultants for local plans and CIL; real-estate economics rather than planning or design."
+ },
+ {
+  "kind": "firm",
+  "name": "Roughan & O'Donovan",
+  "employer": null,
+  "url": "https://www.rod.ie/",
+  "country": "IE",
+  "why": "Civil and structural engineers; urban regeneration and active-travel schemes appear, but the work is mainly engineering design."
+ },
+ {
+  "kind": "firm",
+  "name": "Wardell Armstrong",
+  "employer": null,
+  "url": "https://www.slrconsulting.com/eur/news/slr-acquires-wardell-armstrong",
+  "country": "GB",
+  "why": "Acquired by SLR Consulting, which Hire Zones already lists; would be a duplicate."
+ },
+ {
+  "kind": "firm",
+  "name": "Steedman Planning",
+  "employer": null,
+  "url": "https://www.steedmanplanning.com/",
+  "country": "JE",
+  "why": "Planning consultancy in Jersey (Crown Dependency), outside GB and IE; on the UDG list."
+ },
+ {
+  "kind": "firm",
+  "name": "Opinion Research Services",
+  "employer": null,
+  "url": "https://www.contractsfinder.service.gov.uk/",
+  "country": "GB",
+  "why": "Social research firm winning housing-need assessment contracts; research supplier, not a planning practice (site not opened)."
+ },
+ {
+  "kind": "firm",
+  "name": "Steer",
+  "employer": null,
+  "url": "https://www.steergroup.com/",
+  "country": "GB",
+  "why": "Large transport planning consultancy in the Contracts Finder list, not in Hire Zones; its site returned a bot check, so it could not be verified."
+ },
+ {
+  "kind": "firm",
+  "name": "CBRE (UK and Ireland planning teams)",
+  "employer": null,
+  "url": "https://www.cbre.co.uk/services/planning",
+  "country": "GB",
+  "why": "Planning team named in Contracts Finder and IPI lists; its site returned a bot check, so it could not be verified."
+ },
+ {
+  "kind": "firm",
+  "name": "Vail Williams",
+  "employer": null,
+  "url": "https://www.vailwilliams.com/",
+  "country": "GB",
+  "why": "Property consultancy with a planning team (Contracts Finder award); site returned Access Denied."
+ },
+ {
+  "kind": "firm",
+  "name": "Tetra Tech (Europe)",
+  "employer": null,
+  "url": "https://www.tetratech.com/regions/europe/",
+  "country": "GB",
+  "why": "Named on four lists (it owns RPS, recorded separately); its Europe page shows no urbanism service, so it was not verified."
+ }
+]

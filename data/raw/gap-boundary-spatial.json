@@ -1,0 +1,674 @@
+[
+ {
+  "kind": "firm",
+  "name": "Esri",
+  "employer": null,
+  "url": "https://www.esri.com/en-us/arcgis/products/arcgis-urban/overview",
+  "country": "US",
+  "why": "ArcGIS Urban is a planning product, but Esri's GIS clients are mostly mixed (utilities, defence, business); count per role."
+ },
+ {
+  "kind": "firm",
+  "name": "Esri UK",
+  "employer": null,
+  "url": "https://www.esriuk.com",
+  "country": "GB",
+  "why": "GIS software vendor with mixed clients; in UK Digital Planning Directory."
+ },
+ {
+  "kind": "firm",
+  "name": "CARTO",
+  "employer": null,
+  "url": "https://carto.com/industries/cities-government/",
+  "country": "ES",
+  "why": "Has a Cities & Government page but sells spatial analytics to finance, insurance, retail too."
+ },
+ {
+  "kind": "firm",
+  "name": "Placer.ai",
+  "employer": null,
+  "url": "https://www.placer.ai/industries/government",
+  "country": "US",
+  "why": "Footfall analytics mainly for retail/real estate; a Civic solution for economic development."
+ },
+ {
+  "kind": "firm",
+  "name": "Hexagon (Smart City)",
+  "employer": null,
+  "url": "https://hexagon.com/industries/smart-cities",
+  "country": "SE",
+  "why": "Site blocked (403); large mixed geospatial/industrial group, not verified."
+ },
+ {
+  "kind": "firm",
+  "name": "Remix by Via",
+  "employer": null,
+  "url": "https://ridewithvia.com/products/remix",
+  "country": "US",
+  "why": "Remix is transit-planning software, but Via's main business is transit operations tech; Greenhouse feed read (179 roles)."
+ },
+ {
+  "kind": "firm",
+  "name": "Cyclomedia",
+  "employer": null,
+  "url": "https://www.cyclomedia.com",
+  "country": "NL",
+  "why": "Street-level imagery and LiDAR for asset management, permitting and urban planning; mixed clients."
+ },
+ {
+  "kind": "firm",
+  "name": "Geodan (now Sogelink)",
+  "employer": null,
+  "url": "https://www.sogelink.com/nl-nl/",
+  "country": "NL",
+  "why": "Location intelligence now under Sogelink, focused on cables and pipelines."
+ },
+ {
+  "kind": "firm",
+  "name": "Nelen & Schuurmans",
+  "employer": null,
+  "url": "https://nelen-schuurmans.nl",
+  "country": "NL",
+  "why": "Water management consultancy and IT; climate/water rather than urban planning."
+ },
+ {
+  "kind": "firm",
+  "name": "Element 84",
+  "employer": null,
+  "url": "https://element84.com",
+  "country": "US",
+  "why": "Generic geospatial data-processing pipelines."
+ },
+ {
+  "kind": "firm",
+  "name": "Blue Raster",
+  "employer": null,
+  "url": "https://blueraster.com",
+  "country": "US",
+  "why": "Generic GIS consulting and mapping apps."
+ },
+ {
+  "kind": "firm",
+  "name": "Urban SDK",
+  "employer": null,
+  "url": "https://www.urbansdk.com",
+  "country": "US",
+  "why": "Geospatial AI mainly for public safety and law enforcement, some city transport."
+ },
+ {
+  "kind": "firm",
+  "name": "Zencity (incl. Commonplace UK)",
+  "employer": null,
+  "url": "https://zencity.io",
+  "country": "US",
+  "why": "Community engagement and resident-sentiment platform for cities and police; Commonplace now redirects to Zencity UK."
+ },
+ {
+  "kind": "firm",
+  "name": "Citylitics",
+  "employer": null,
+  "url": "https://citylitics.com",
+  "country": "CA",
+  "why": "Sales intelligence on public infrastructure projects for vendors."
+ },
+ {
+  "kind": "firm",
+  "name": "TestFit",
+  "employer": null,
+  "url": "https://www.testfit.io",
+  "country": "US",
+  "why": "Real-estate site feasibility for developers; lists city planners as one user group."
+ },
+ {
+  "kind": "firm",
+  "name": "Archistar",
+  "employer": null,
+  "url": "https://www.archistar.ai",
+  "country": "AU",
+  "why": "Site feasibility for developers plus AI plan review for governments; mixed."
+ },
+ {
+  "kind": "firm",
+  "name": "Open Point (ex Social Pinpoint)",
+  "employer": null,
+  "url": "https://www.openpoint.com",
+  "country": "AU",
+  "why": "Generic community engagement and stakeholder platform."
+ },
+ {
+  "kind": "firm",
+  "name": "LandTech",
+  "employer": null,
+  "url": "https://land.tech",
+  "country": "GB",
+  "why": "Land sourcing platform for developers using planning data."
+ },
+ {
+  "kind": "firm",
+  "name": "Searchland",
+  "employer": null,
+  "url": "https://searchland.co.uk",
+  "country": "GB",
+  "why": "Off-market site sourcing and planning data for developers, agents and energy firms."
+ },
+ {
+  "kind": "firm",
+  "name": "Domus",
+  "employer": null,
+  "url": "https://www.domusgroups.com",
+  "country": "GB",
+  "why": "Planning intelligence and appraisal for developers."
+ },
+ {
+  "kind": "firm",
+  "name": "Landstack (Thovex)",
+  "employer": null,
+  "url": "https://www.landstack.co.uk",
+  "country": "GB",
+  "why": "Land data platform for developers."
+ },
+ {
+  "kind": "firm",
+  "name": "Landcycle (Land Software)",
+  "employer": null,
+  "url": "https://www.landcycle.com",
+  "country": "GB",
+  "why": "Land sourcing tool for developers and agents."
+ },
+ {
+  "kind": "firm",
+  "name": "Addland / TYTL",
+  "employer": null,
+  "url": "https://tytl.com",
+  "country": "GB",
+  "why": "Property and title data."
+ },
+ {
+  "kind": "firm",
+  "name": "Chimnie",
+  "employer": null,
+  "url": "https://www.chimnie.com",
+  "country": "GB",
+  "why": "Property data API."
+ },
+ {
+  "kind": "firm",
+  "name": "Gpeto Planning AI",
+  "employer": null,
+  "url": "https://gpetoplanning.ai",
+  "country": "GB",
+  "why": "AI for applicants seeking planning approval (developer side)."
+ },
+ {
+  "kind": "firm",
+  "name": "Planda",
+  "employer": null,
+  "url": "https://plandaportal.co.uk",
+  "country": "GB",
+  "why": "Planning application submission/validation for applicants."
+ },
+ {
+  "kind": "firm",
+  "name": "UK Planning Gateway",
+  "employer": null,
+  "url": "https://planninggateway.co.uk",
+  "country": "GB",
+  "why": "Planning applications service for architects."
+ },
+ {
+  "kind": "firm",
+  "name": "Planning Appeals",
+  "employer": null,
+  "url": "https://planningappeals.co.uk",
+  "country": "GB",
+  "why": "Appeal-decision intelligence; planning-law research tool."
+ },
+ {
+  "kind": "firm",
+  "name": "Appeal Finder (Howie Associates)",
+  "employer": null,
+  "url": "https://appealfinder.co.uk",
+  "country": "GB",
+  "why": "Search tool for planning appeal decisions."
+ },
+ {
+  "kind": "firm",
+  "name": "PlanningHub",
+  "employer": null,
+  "url": "https://planning-hub.com",
+  "country": "GB",
+  "why": "AI planning insights for LPAs, estate agents and developers; mixed."
+ },
+ {
+  "kind": "firm",
+  "name": "SchemeFlow",
+  "employer": null,
+  "url": "https://www.schemeflow.com",
+  "country": "GB",
+  "why": "AI for engineering reports (infrastructure), not planning itself."
+ },
+ {
+  "kind": "firm",
+  "name": "Hello Lamp Post",
+  "employer": null,
+  "url": "https://www.hlp.city",
+  "country": "GB",
+  "why": "AI assistants for public engagement, generic."
+ },
+ {
+  "kind": "firm",
+  "name": "Idox",
+  "employer": null,
+  "url": "https://www.idoxgroup.com",
+  "country": "GB",
+  "why": "Government software incl. planning case management; mixed sectors."
+ },
+ {
+  "kind": "firm",
+  "name": "Infoshare+ (DEF Software)",
+  "employer": null,
+  "url": "https://www.def.co.uk",
+  "country": "GB",
+  "why": "Planning/building-control case software for councils; back-office IT."
+ },
+ {
+  "kind": "firm",
+  "name": "Arcus Global",
+  "employer": null,
+  "url": "https://www.arcusglobal.com",
+  "country": "GB",
+  "why": "Council planning software; site did not load."
+ },
+ {
+  "kind": "firm",
+  "name": "IEG4",
+  "employer": null,
+  "url": "https://www.ieg4.com",
+  "country": "GB",
+  "why": "Digital solutions for local government and healthcare."
+ },
+ {
+  "kind": "firm",
+  "name": "Objective Corporation",
+  "employer": null,
+  "url": "https://www.objective.co.uk",
+  "country": "GB",
+  "why": "Government document/consultation software (Keyplan); mixed."
+ },
+ {
+  "kind": "firm",
+  "name": "Granicus",
+  "employer": null,
+  "url": "https://granicus.com",
+  "country": "US",
+  "why": "Citizen experience platform for governments; engagement incl. planning."
+ },
+ {
+  "kind": "firm",
+  "name": "Go Vocal",
+  "employer": null,
+  "url": "https://www.govocal.com",
+  "country": "BE",
+  "why": "Online community engagement platform for governments."
+ },
+ {
+  "kind": "firm",
+  "name": "OCSI",
+  "employer": null,
+  "url": "https://ocsi.uk",
+  "country": "GB",
+  "why": "Neighbourhood-level social data and research; social policy rather than planning."
+ },
+ {
+  "kind": "firm",
+  "name": "SimAnalytica",
+  "employer": null,
+  "url": "https://simanalytica.com",
+  "country": "GB",
+  "why": "Spatial intelligence for infrastructure, energy, planning and transport; mixed."
+ },
+ {
+  "kind": "firm",
+  "name": "City Science",
+  "employer": null,
+  "url": "https://cityscience.com",
+  "country": "GB",
+  "why": "Carbon-first engineering for transport operators, developers and smart cities; Recruitee feed read (0 roles)."
+ },
+ {
+  "kind": "firm",
+  "name": "Informed Solutions",
+  "employer": null,
+  "url": "https://www.informed.com",
+  "country": "GB",
+  "why": "Digital/data/AI consultancy; geospatial and planning-decision products among many."
+ },
+ {
+  "kind": "firm",
+  "name": "Landmark Information Group",
+  "employer": null,
+  "url": "https://www.landmark.co.uk",
+  "country": "GB",
+  "why": "Property and land data for transactions."
+ },
+ {
+  "kind": "firm",
+  "name": "TerraQuest",
+  "employer": null,
+  "url": "https://www.terraquest.co.uk",
+  "country": "GB",
+  "why": "Land and data solutions (Planning Portal operator); mixed."
+ },
+ {
+  "kind": "firm",
+  "name": "Bluesky International",
+  "employer": null,
+  "url": "https://bluesky-world.com",
+  "country": "GB",
+  "why": "Aerial survey and mapping (survey, out)."
+ },
+ {
+  "kind": "firm",
+  "name": "StatMap",
+  "employer": null,
+  "url": "https://evo.statmap.co.uk",
+  "country": "GB",
+  "why": "GIS, gazetteers and case management for local authorities (address/land data)."
+ },
+ {
+  "kind": "firm",
+  "name": "Geoxphere",
+  "employer": null,
+  "url": "https://geoxphere.com",
+  "country": "GB",
+  "why": "Cloud GIS services for government and business."
+ },
+ {
+  "kind": "firm",
+  "name": "Fluctuo",
+  "employer": null,
+  "url": "https://fluctuo.com",
+  "country": "FR",
+  "why": "Mobility market data mainly for operators; cities are one user group."
+ },
+ {
+  "kind": "firm",
+  "name": "Siradel",
+  "employer": null,
+  "url": "https://siradel.com/fr/",
+  "country": "FR",
+  "why": "Radio simulation and geo-intelligence, mainly telecom networks."
+ },
+ {
+  "kind": "firm",
+  "name": "namR",
+  "employer": null,
+  "url": "https://namr.com",
+  "country": "FR",
+  "why": "Building data; site did not load (TED award winner)."
+ },
+ {
+  "kind": "firm",
+  "name": "Nommon",
+  "employer": null,
+  "url": "https://www.nommon.es",
+  "country": "ES",
+  "why": "Big-data analytics for transport, aviation, tourism, retail; mixed."
+ },
+ {
+  "kind": "firm",
+  "name": "Nexus Geographics",
+  "employer": null,
+  "url": "https://www.nexusgeographics.com",
+  "country": "ES",
+  "why": "Geographic intelligence, smart mobility, smart cities; mixed clients."
+ },
+ {
+  "kind": "firm",
+  "name": "Latitudo 40",
+  "employer": null,
+  "url": "https://www.latitudo40.com",
+  "country": "IT",
+  "why": "Satellite insights for urban planning and climate, but also agritech and insurtech."
+ },
+ {
+  "kind": "firm",
+  "name": "Planetek Italia",
+  "employer": null,
+  "url": "https://www.planetek.it",
+  "country": "IT",
+  "why": "Geoinformatics and space systems; mixed."
+ },
+ {
+  "kind": "firm",
+  "name": "Norkart",
+  "employer": null,
+  "url": "https://www.norkart.no",
+  "country": "NO",
+  "why": "Geographic IT for municipalities and business; cadastre/registry heavy."
+ },
+ {
+  "kind": "firm",
+  "name": "Gispo",
+  "employer": null,
+  "url": "https://www.gispo.fi",
+  "country": "FI",
+  "why": "Open-source GIS consulting, generic."
+ },
+ {
+  "kind": "firm",
+  "name": "infas 360",
+  "employer": null,
+  "url": "https://www.infas360.de",
+  "country": "DE",
+  "why": "Geo data science for business and research; mixed."
+ },
+ {
+  "kind": "firm",
+  "name": "Fahrländer Partner (FPRE)",
+  "employer": null,
+  "url": "https://fpre.ch",
+  "country": "CH",
+  "why": "Real-estate and spatial economics; site showed placeholder page."
+ },
+ {
+  "kind": "firm",
+  "name": "Senozon",
+  "employer": null,
+  "url": "https://senozon.com",
+  "country": "CH",
+  "why": "Mobility simulation used for retail, out-of-home advertising and transport providers."
+ },
+ {
+  "kind": "firm",
+  "name": "Habidatum",
+  "employer": null,
+  "url": "https://habidatum.com",
+  "country": "US",
+  "why": "Predictive location metrics for real-estate investors and urban planners."
+ },
+ {
+  "kind": "firm",
+  "name": "Regrid",
+  "employer": null,
+  "url": "https://regrid.com",
+  "country": "US",
+  "why": "Parcel data (cadastre-like) for many sectors."
+ },
+ {
+  "kind": "firm",
+  "name": "Eco-Counter",
+  "employer": null,
+  "url": "https://www.eco-counter.com",
+  "country": "FR",
+  "why": "Bike/pedestrian counters for urban and natural areas; data product."
+ },
+ {
+  "kind": "firm",
+  "name": "Miovision",
+  "employer": null,
+  "url": "https://miovision.com",
+  "country": "CA",
+  "why": "Traffic signal/ITS hardware and data; Ashby feed read (16 roles, 0 in scope)."
+ },
+ {
+  "kind": "firm",
+  "name": "Optibus",
+  "employer": null,
+  "url": "https://optibus.com",
+  "country": "IL",
+  "why": "Transit scheduling/operations platform for agencies and operators."
+ },
+ {
+  "kind": "firm",
+  "name": "Swiftly",
+  "employer": null,
+  "url": "https://www.goswift.ly",
+  "country": "US",
+  "why": "Real-time transit data for agencies (operations)."
+ },
+ {
+  "kind": "firm",
+  "name": "CitySwift",
+  "employer": null,
+  "url": "https://www.cityswift.com",
+  "country": "IE",
+  "why": "Bus performance optimisation for operators."
+ },
+ {
+  "kind": "firm",
+  "name": "Neighborland",
+  "employer": null,
+  "url": "https://neighborland.com",
+  "country": "US",
+  "why": "Generic public engagement software."
+ },
+ {
+  "kind": "firm",
+  "name": "Geolytix",
+  "employer": null,
+  "url": "https://geolytix.com",
+  "country": "GB",
+  "why": "Retail location planning."
+ },
+ {
+  "kind": "firm",
+  "name": "Huwise (ex OpenDataSoft)",
+  "employer": null,
+  "url": "https://www.huwise.com/en/",
+  "country": "FR",
+  "why": "Data marketplace software; smart city is one use case."
+ },
+ {
+  "kind": "firm",
+  "name": "Geonovum",
+  "employer": null,
+  "url": "https://www.geonovum.nl",
+  "country": "NL",
+  "why": "Dutch foundation for government geo-information standards; not planning work itself."
+ },
+ {
+  "kind": "firm",
+  "name": "AiDash / BNG.ai",
+  "employer": null,
+  "url": "https://www.bng.ai",
+  "country": "GB",
+  "why": "Biodiversity net gain assessments for developers, planners, ecologists."
+ },
+ {
+  "kind": "firm",
+  "name": "Unacast",
+  "employer": null,
+  "url": "https://www.unacast.com",
+  "country": "NO",
+  "why": "Generic location data."
+ },
+ {
+  "kind": "firm",
+  "name": "Ecopia AI",
+  "employer": null,
+  "url": "https://www.ecopiatech.com",
+  "country": "CA",
+  "why": "AI map feature extraction, generic."
+ },
+ {
+  "kind": "firm",
+  "name": "AIT Austrian Institute of Technology",
+  "employer": null,
+  "url": "https://www.ait.ac.at",
+  "country": "AT",
+  "why": "Large RTO with an Integrated Digital Urban Planning unit; most work outside urbanism."
+ },
+ {
+  "kind": "firm",
+  "name": "Fraunhofer IAO",
+  "employer": null,
+  "url": "https://www.iao.fraunhofer.de",
+  "country": "DE",
+  "why": "Research institute on work and organisation with a Smart Cities team; mostly other topics."
+ },
+ {
+  "kind": "firm",
+  "name": "IAAC",
+  "employer": null,
+  "url": "https://iaac.net",
+  "country": "ES",
+  "why": "School of advanced architecture with urban-tech courses; education, not research employer focus verified."
+ },
+ {
+  "kind": "firm",
+  "name": "UChicago Urban Labs",
+  "employer": null,
+  "url": "https://urbanlabs.uchicago.edu",
+  "country": "US",
+  "why": "Science for cities, but crime, health, education rather than planning."
+ },
+ {
+  "kind": "firm",
+  "name": "Habitat for Humanity",
+  "employer": null,
+  "url": "https://www.habitat.org/about",
+  "country": "US",
+  "why": "Housing NGO; mostly construction and fundraising roles."
+ },
+ {
+  "kind": "firm",
+  "name": "Waag Futurelab",
+  "employer": null,
+  "url": "https://waag.org",
+  "country": "NL",
+  "why": "Science-technology-art lab; homepage shows no urban focus (Homerun feed: 1 internship)."
+ },
+ {
+  "kind": "firm",
+  "name": "Digital Urban (blog)",
+  "employer": null,
+  "url": "https://digitalurban.org",
+  "country": "GB",
+  "why": "Personal research blog, not an employer."
+ },
+ {
+  "kind": "firm",
+  "name": "Mineta Transportation Institute",
+  "employer": null,
+  "url": "https://transweb.sjsu.edu",
+  "country": "US",
+  "why": "Transportation policy research institute; mobility rather than city planning."
+ },
+ {
+  "kind": "firm",
+  "name": "CityFi",
+  "employer": null,
+  "url": "https://www.cityfi.co",
+  "country": "US",
+  "why": "Innovation consultancy for cities; homepage too vague to confirm planning work."
+ },
+ {
+  "kind": "role",
+  "title": "Transit & Mobility Consulting Practice Leader",
+  "employer": "Via (Remix)",
+  "url": "https://job-boards.greenhouse.io/via/jobs/8969878002",
+  "country": "US",
+  "why": "Transit consulting lead at Via (boundary firm); likely includes transit network planning."
+ }
+]

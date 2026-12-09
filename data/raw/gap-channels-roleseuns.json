@@ -1,0 +1,1131 @@
+{
+ "DK": [
+  {
+   "name": "Arkitektforeningen Jobbørs",
+   "url": "https://arkitektforeningen.dk/jobbors/",
+   "plan_section": "5",
+   "status": "read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": 1,
+   "note": "9 ads, 1 urbanism (Hørsholm byplanlægger, already in Hire Zones via Jobindex)"
+  },
+  {
+   "name": "Akademikernes Jobbank",
+   "url": "https://www.jobbank.dk/job/?q=byplanl%C3%A6gger",
+   "plan_section": "5",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "robots allow /job/; the q parameter did not filter the plain-HTML list, so the search needs the site form"
+  },
+  {
+   "name": "Jobindex (kommuner and all employers)",
+   "url": "https://www.jobindex.dk/jobsoegning?q=byplanl%C3%A6gger",
+   "plan_section": "4",
+   "status": "read",
+   "why": null,
+   "api_or_feed": "RSS link on result pages; robots disallow page=, so only page 1 per query",
+   "urbanism_roles_today": 14,
+   "note": "12 one-word queries (planning, landscape, GIS, mobility, climate, heritage terms); 3 of 14 roles already in Hire Zones"
+  },
+  {
+   "name": "Jobnet",
+   "url": "https://jobnet.dk/",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "JavaScript app, not opened"
+  },
+  {
+   "name": "Københavns Kommune – Job",
+   "url": "https://www.kk.dk/om-kommunen/job",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "Aarhus Kommune – Job",
+   "url": "https://aarhus.dk/job",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "Dansk Byplanlaboratorium Jobbørs",
+   "url": "https://byplanlab.dk/da/jobboers",
+   "plan_section": "5",
+   "status": "read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": 0,
+   "note": "no ads listed today"
+  },
+  {
+   "name": "Danske Arkitektvirksomheder – Ledige stillinger",
+   "url": "https://www.danskeark.dk/search?type%5Bjob_page%5D=job_page",
+   "plan_section": "5",
+   "status": "read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": 1,
+   "note": "2 ads, 1 urbanism (ZoffmannHolm landscape: klimatilpasning, byrum)"
+  },
+  {
+   "name": "Dansk Byplanlaboratorium (network)",
+   "url": "https://byplanlab.dk/da",
+   "plan_section": "10",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  }
+ ],
+ "SE": [
+  {
+   "name": "Platsbanken via JobTech JobSearch API",
+   "url": "https://jobsearch.api.jobtechdev.se/search?q=planarkitekt",
+   "plan_section": "4",
+   "status": "read",
+   "why": null,
+   "api_or_feed": "https://jobsearch.api.jobtechdev.se (public, no key)",
+   "urbanism_roles_today": 22,
+   "note": "25 queries, 199 distinct ads; 22 urbanism, 6 already in Hire Zones"
+  },
+  {
+   "name": "Offentliga Jobb",
+   "url": "https://www.offentligajobb.se/",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "search URL guessed returned 404; no feed found"
+  },
+  {
+   "name": "Malmö stad – Jobb",
+   "url": "https://malmo.se/jobb",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "Göteborgs Stad – Jobba hos oss",
+   "url": "https://goteborg.se/wps/portal/start/jobba-i-goteborgs-stad",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "Göteborg ads also appear in Platsbanken"
+  },
+  {
+   "name": "Uppsala kommun – Jobba hos oss",
+   "url": "https://www.uppsala.se/jobb/",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "Sveriges Arkitekter – Lediga jobb (now Arkitekten platsannonser)",
+   "url": "https://arkitekten.se/platsannonser/",
+   "plan_section": "5",
+   "status": "blocked",
+   "why": "robots: arkitekten.se disallows ClaudeBot; the arkitekt.se page only links there",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "Föreningen för Samhällsplanering",
+   "url": "https://www.planering.org/",
+   "plan_section": "10",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "Sveriges Arkitekters tävlingar",
+   "url": "https://www.arkitekt.se/tavlingar/",
+   "plan_section": "8",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  }
+ ],
+ "NO": [
+  {
+   "name": "arbeidsplassen.nav.no (NAV)",
+   "url": "https://arbeidsplassen.nav.no/stillinger?q=arealplanlegger",
+   "plan_section": "4",
+   "status": "read",
+   "why": null,
+   "api_or_feed": "search page embeds JSON; NAV also has pam-stilling-feed (token-based public feed)",
+   "urbanism_roles_today": 20,
+   "note": "19 queries; 20 urbanism, 11 already in Hire Zones"
+  },
+  {
+   "name": "FINN Jobb",
+   "url": "https://www.finn.no/job/search?q=arealplanlegger",
+   "plan_section": "5",
+   "status": "blocked",
+   "why": "robots: /job/ disallowed for ClaudeBot",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "Jobbnorge",
+   "url": "https://www.jobbnorge.no/search?keyword=arealplanlegger",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "search is rendered by JavaScript; no public feed found"
+  },
+  {
+   "name": "Oslo kommune – Jobb",
+   "url": "https://www.oslo.kommune.no/jobb-i-oslo-kommune/",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "Stavanger kommune – Jobb",
+   "url": "https://www.stavanger.kommune.no/jobb/",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "Statens vegvesen – Jobb",
+   "url": "https://www.vegvesen.no/om-oss/jobb/",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "Arkitektur.no – Ledige stillinger (NAL)",
+   "url": "https://www.arkitektur.no/ledige-stillinger/",
+   "plan_section": "5",
+   "status": "read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": 1,
+   "note": "3 ads, 1 urbanism (PV arkitekter arealplanlegger)"
+  },
+  {
+   "name": "Arkitektnytt – stillinger",
+   "url": "https://www.arkitektnytt.no/stillinger",
+   "plan_section": "5",
+   "status": "blocked",
+   "why": "not found (no connection to host today)",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "Norske arkitekters landsforbund",
+   "url": "https://www.arkitektforbundet.no/",
+   "plan_section": "10",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  }
+ ],
+ "FI": [
+  {
+   "name": "Kuntarekry",
+   "url": "https://kuntarekry.fi/fi/tyopaikat/?keyword=kaavoittaja",
+   "plan_section": "4",
+   "status": "blocked",
+   "why": "script-only: ads load by JavaScript, none in HTML",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "Työmarkkinatori",
+   "url": "https://tyomarkkinatori.fi/henkiloasiakkaat/avoimet-tyopaikat?q=kaavoittaja",
+   "plan_section": "4",
+   "status": "blocked",
+   "why": "robots disallow /api/ and the page is script-only",
+   "api_or_feed": "KEHA-keskus open job-ad interface would need to be requested",
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "Valtiolle.fi",
+   "url": "https://valtiolle.fi/",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "Helsingin kaupunki – Avoimet työpaikat",
+   "url": "https://www.hel.fi/fi/avoimet-tyopaikat",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "Tampereen kaupunki – Avoimet työpaikat",
+   "url": "https://www.tampere.fi/tyo-ja-yrittaminen/meille-toihin/avoimet-tyopaikat",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "SAFA – Työpaikat",
+   "url": "https://www.safa.fi/koulutus-ja-ura/tyopaikat/",
+   "plan_section": "5",
+   "status": "read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": 0,
+   "note": "no ads in the page HTML today"
+  },
+  {
+   "name": "Arkkitehtiuutiset",
+   "url": "https://www.arkkitehtiuutiset.fi/",
+   "plan_section": "5",
+   "status": "blocked",
+   "why": "not found (no connection to host today)",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "Duunitori (general board)",
+   "url": "https://duunitori.fi/",
+   "plan_section": "5",
+   "status": "blocked",
+   "why": "robots: User-agent * Disallow /",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "Yhdyskuntasuunnittelun seura (YSS)",
+   "url": "https://www.yss.fi/",
+   "plan_section": "10",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "SAFA – Arkkitehtuurikilpailut",
+   "url": "https://www.safa.fi/kilpailut/",
+   "plan_section": "8",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  }
+ ],
+ "ES": [
+  {
+   "name": "Punto de Acceso General – Empleo público",
+   "url": "https://administracion.gob.es/empleopublico",
+   "plan_section": "4",
+   "status": "blocked",
+   "why": "robots disallow /buscador (the search); landing page only",
+   "api_or_feed": "weekly bulletin https://administracion.gob.es/empleopublico/boletin (not read)",
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "BOE – oposiciones (open-data API)",
+   "url": "https://www.boe.es/datosabiertos/api/boe/sumario/20261209",
+   "plan_section": "4",
+   "status": "read",
+   "why": null,
+   "api_or_feed": "https://www.boe.es/datosabiertos/api/boe/sumario/YYYYMMDD (public JSON)",
+   "urbanism_roles_today": 0,
+   "note": "7 daily summaries 2–9 Dec; 92 local-government notices opened; 0 urbanism, 8 municipal architect notices in boundary"
+  },
+  {
+   "name": "Comunidad de Madrid – Empleo público",
+   "url": "https://www.comunidad.madrid/empleo/empleo-publico",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "COAM – Empleo y becas nacional",
+   "url": "https://www.coam.org/servicios/servicios/empleo/empleo-y-becas-nacional/",
+   "plan_section": "5",
+   "status": "blocked",
+   "why": "login: the job portal is for members; the public page carries employment news only",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "AETU",
+   "url": "https://aetu.es/",
+   "plan_section": "5",
+   "status": "read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": 0,
+   "note": "no job listings on the site"
+  },
+  {
+   "name": "InfoJobs (urbanista search)",
+   "url": "https://www.infojobs.net/",
+   "plan_section": "5",
+   "status": "blocked",
+   "why": "robots disallow the listing pages",
+   "api_or_feed": "InfoJobs developer API (developer.infojobs.net) needs a key the user would request",
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "COAM – Concursos",
+   "url": "https://www.coam.org/concursos-coam/concursos/",
+   "plan_section": "8",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "COAC – Concursos",
+   "url": "https://www.arquitectes.cat/ca/concursos",
+   "plan_section": "8",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  }
+ ],
+ "IT": [
+  {
+   "name": "inPA – Portale del reclutamento",
+   "url": "https://www.inpa.gov.it/",
+   "plan_section": "4",
+   "status": "blocked",
+   "why": "script-only: bandi load by JavaScript, none in HTML; local concorsi now publish here rather than in the Gazzetta",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "Gazzetta Ufficiale – 4ª serie concorsi (30 giorni)",
+   "url": "https://www.gazzettaufficiale.it/30giorni/concorsi",
+   "plan_section": "4",
+   "status": "read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": 0,
+   "note": "4 issues (24 Nov–4 Dec), about 311 notices; only one local-authority notice; 0 urbanism"
+  },
+  {
+   "name": "Concorsi.it",
+   "url": "https://www.concorsi.it/",
+   "plan_section": "4",
+   "status": "blocked",
+   "why": "robots: ClaudeBot disallowed",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "Città di Torino – Lavorare in Comune",
+   "url": "https://www.comune.torino.it/argomenti/comune/lavorare-comune",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "Ordine Architetti Milano – job ads",
+   "url": "https://ordinearchitetti.mi.it/en/professione/cerco-offro/annunci-pubblicati?page=1",
+   "plan_section": "5",
+   "status": "read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": 0,
+   "note": "page 1 only; architecture, BIM and interiors ads, no urbanism"
+  },
+  {
+   "name": "INU – Istituto Nazionale di Urbanistica",
+   "url": "https://inu.it/",
+   "plan_section": "5",
+   "status": "read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": 0,
+   "note": "news only, no job listings"
+  },
+  {
+   "name": "Archiportale",
+   "url": "https://www.archiportale.com/",
+   "plan_section": "5",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "no job section opened"
+  },
+  {
+   "name": "InfoJobs Italia (general board)",
+   "url": "https://www.infojobs.it/",
+   "plan_section": "5",
+   "status": "blocked",
+   "why": "not found: the site shows a closing page (\"Grazie Italia\")",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "CNAPPC – Concorsi piattaforma",
+   "url": "https://www.awn.it/servizi/concorsi-piattaforma",
+   "plan_section": "8",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "CAN – Competition Architecture Network",
+   "url": "https://competitionarchitecturenetwork.it/",
+   "plan_section": "8",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  }
+ ],
+ "PT": [
+  {
+   "name": "BEP – Bolsa de Emprego Público",
+   "url": "https://www.bep.gov.pt/pages/oferta/oferta_pesquisa.aspx",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "results need an ASP.NET form post; no feed"
+  },
+  {
+   "name": "IEFP – EURES",
+   "url": "https://www.iefp.pt/in/eures",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "Câmara Municipal do Porto – Recursos Humanos",
+   "url": "https://www.cm-porto.pt/recursos-humanos",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "Ordem dos Arquitectos – Bolsa de Emprego",
+   "url": "https://www.ordemdosarquitectos.org/bolsa_emprego",
+   "plan_section": "5",
+   "status": "blocked",
+   "why": "robots: ClaudeBot disallowed",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "APU – Associação Portuguesa de Urbanistas",
+   "url": "https://apu.pt/",
+   "plan_section": "10",
+   "status": "read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": 0,
+   "note": "no job listings"
+  },
+  {
+   "name": "Net-Empregos (general board)",
+   "url": "https://www.net-empregos.com/",
+   "plan_section": "5",
+   "status": "blocked",
+   "why": "bot check (JavaScript challenge page)",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  }
+ ],
+ "PL": [
+  {
+   "name": "Praca w służbie cywilnej (nabory.kprm.gov.pl)",
+   "url": "https://nabory.kprm.gov.pl/",
+   "plan_section": "4",
+   "status": "read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": 0,
+   "note": "since 6 Nov 2026 new ads appear only on rekrutacje.gov.pl"
+  },
+  {
+   "name": "rekrutacje.gov.pl",
+   "url": "https://rekrutacje.gov.pl/",
+   "plan_section": "4",
+   "status": "blocked",
+   "why": "script-only app with reCAPTCHA",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "Warszawa ETO – Praca",
+   "url": "https://eto.um.warszawa.pl/category/93",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "Gdańsk – Praca w urzędzie",
+   "url": "https://www.gdansk.pl/urzad-miejski/praca",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "MBPR – Oferty pracy",
+   "url": "https://mbpr.pl/kategoria/oferty-pracy/",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "BPPM Gdynia – Oferty pracy",
+   "url": "https://bppmg.pl/index.php/praca/",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "BPPM Szczecin – Oferty pracy",
+   "url": "https://bppm.szczecin.pl/komunikaty/oferty-pracy",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "Biuro Rozwoju Gdańska – Praca",
+   "url": "https://www.brg.gda.pl/praca-w-brg-i-wyniki-naborow",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "IRMiR – Aktualne oferty pracy",
+   "url": "https://irmir.pl/o-irmir/aktualne-oferty-pracy/",
+   "plan_section": "7",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "Miejska Pracownia Urbanistyczna w Poznaniu",
+   "url": "https://www.mpu.pl/",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "SARP",
+   "url": "https://www.sarp.pl/",
+   "plan_section": "5",
+   "status": "read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": 0,
+   "note": "no job board on the site"
+  },
+  {
+   "name": "TUP – Towarzystwo Urbanistów Polskich",
+   "url": "https://tup.org.pl/",
+   "plan_section": "5",
+   "status": "read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": 0,
+   "note": "news and members only, no job listings"
+  },
+  {
+   "name": "Praca.pl (general board, urbanista)",
+   "url": "https://www.praca.pl/s-urbanista.html",
+   "plan_section": "5",
+   "status": "read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": 1,
+   "note": "1 ad (Urząd Miasta Tychy)"
+  },
+  {
+   "name": "Pracuj.pl (general board)",
+   "url": "https://www.pracuj.pl/",
+   "plan_section": "5",
+   "status": "blocked",
+   "why": "robots: ClaudeBot disallowed",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "SARP – Konkursy",
+   "url": "https://www.sarp.pl/kat/konkursy_sarp,29",
+   "plan_section": "8",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  }
+ ],
+ "CZ": [
+  {
+   "name": "IPR Praha – Kariéra",
+   "url": "https://iprpraha.cz/kariera",
+   "plan_section": "4",
+   "status": "read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": 2,
+   "note": "2 positions; 1 already in Hire Zones"
+  },
+  {
+   "name": "Úřad práce – volná místa (MPSV open data)",
+   "url": "https://data.mpsv.cz/od/soubory/volna-mista/volna-mista.json",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": "public open-data JSON (183 MB), no key; not downloaded in this run",
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "ČKA – Česká komora architektů",
+   "url": "https://www.cka.cz/",
+   "plan_section": "5",
+   "status": "blocked",
+   "why": "robots: ClaudeBot disallowed",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "AUÚP – Asociace pro urbanismus a územní plánování",
+   "url": "https://www.urbanismus.cz/",
+   "plan_section": "5",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "not opened"
+  },
+  {
+   "name": "Jobs.cz (general board, urbanista)",
+   "url": "https://www.jobs.cz/prace/?q%5B%5D=urbanista",
+   "plan_section": "5",
+   "status": "read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": 0,
+   "note": "1 ad, not urbanism"
+  }
+ ],
+ "GR": [
+  {
+   "name": "Kariera.gr (general board)",
+   "url": "https://www.kariera.gr/",
+   "plan_section": "5",
+   "status": "blocked",
+   "why": "robots: ClaudeBot disallowed",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  }
+ ],
+ "HU": [
+  {
+   "name": "Profession.hu (general board)",
+   "url": "https://www.profession.hu/",
+   "plan_section": "5",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "guessed search URL returned 404"
+  }
+ ],
+ "RO": [
+  {
+   "name": "eJobs.ro (general board)",
+   "url": "https://www.ejobs.ro/",
+   "plan_section": "5",
+   "status": "blocked",
+   "why": "HTTP 403 to a plain request (bot protection)",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  }
+ ],
+ "_firm_sample": {
+  "method": "30 firms drawn with random.Random(20261209): 18 from in_hz:false entries of gap-refs-nordic.json that are also in gap-firms-nordic.json (40 such), 12 from in_hz:false entries with a website in the ES/IT/PT/GR TED-award lists of gap-refs-southeu.json (no gap-firms-southeu/ceeu file and no gap-refs-ceeu file existed). Not an ISO2 key.",
+  "firms": [
+   {
+    "name": "Landskapsgruppen",
+    "country": "SE",
+    "website": "https://landskapsgruppen.se/",
+    "status": "read",
+    "careers_url": "https://landskapsgruppen.se/jobba-hos-oss/",
+    "urbanism_roles_today": 0,
+    "note": "1 ad: VD (boundary)"
+   },
+   {
+    "name": "Multiconsult",
+    "country": "NO",
+    "website": "https://www.multiconsult.no/",
+    "status": "not_read",
+    "careers_url": "https://www.multiconsult.no/jobbhososs/",
+    "urbanism_roles_today": 0,
+    "note": "listing link leads to an external system not identified; its NAV ads are road planning (boundary)"
+   },
+   {
+    "name": "Norkart",
+    "country": "NO",
+    "website": "https://www.norkart.no/",
+    "status": "not_read",
+    "careers_url": "https://www.norkart.no/karriere",
+    "urbanism_roles_today": 0,
+    "note": "listing rendered by JavaScript"
+   },
+   {
+    "name": "Vann Arkkitehdit",
+    "country": "FI",
+    "website": "https://www.vann.fi/wp/",
+    "status": "no_careers_page",
+    "careers_url": null,
+    "urbanism_roles_today": 0,
+    "note": "no careers link on homepage and common paths (jobb, karriar, ledige-stillinger, careers, rekry, ura, kontakt) gave no ads"
+   },
+   {
+    "name": "Keingart",
+    "country": "DK",
+    "website": "http://www.keingart.com",
+    "status": "read",
+    "careers_url": "https://keingart.com/kontakt/",
+    "urbanism_roles_today": 0,
+    "note": "no vacancies listed; mentions interns"
+   },
+   {
+    "name": "Lusparken Arkitekter",
+    "country": "NO",
+    "website": "https://lusparken.no",
+    "status": "read",
+    "careers_url": "https://lusparken.no/kontakt/",
+    "urbanism_roles_today": 0,
+    "note": "states no vacancies"
+   },
+   {
+    "name": "Agraff Arkitektur",
+    "country": "NO",
+    "website": "https://agraff.no",
+    "status": "no_careers_page",
+    "careers_url": null,
+    "urbanism_roles_today": 0,
+    "note": "no careers link on homepage and common paths (jobb, karriar, ledige-stillinger, careers, rekry, ura, kontakt) gave no ads"
+   },
+   {
+    "name": "Grindaker",
+    "country": "NO",
+    "website": "https://grindaker.no",
+    "status": "read",
+    "careers_url": "https://grindaker.no/kontakt-oss/",
+    "urbanism_roles_today": 0,
+    "note": "open applications by email, no ads"
+   },
+   {
+    "name": "ElinderSten Arkitekter",
+    "country": "SE",
+    "website": "http://www.elindersten.se",
+    "status": "no_careers_page",
+    "careers_url": null,
+    "urbanism_roles_today": 0,
+    "note": "no careers link on homepage and common paths (jobb, karriar, ledige-stillinger, careers, rekry, ura, kontakt) gave no ads"
+   },
+   {
+    "name": "Welado",
+    "country": "FI",
+    "website": "https://welado.fi",
+    "status": "read",
+    "careers_url": "https://careers.welado.fi/jobs.rss",
+    "urbanism_roles_today": 0,
+    "note": "Teamtailor RSS, 10 ads, none urbanism"
+   },
+   {
+    "name": "Bouvier",
+    "country": "SE",
+    "website": "https://bouvier.se",
+    "status": "no_careers_page",
+    "careers_url": null,
+    "urbanism_roles_today": 0,
+    "note": "no careers link on homepage and common paths (jobb, karriar, ledige-stillinger, careers, rekry, ura, kontakt) gave no ads"
+   },
+   {
+    "name": "Building Biodiversity",
+    "country": "DK",
+    "website": "http://buildingbiodiversity.dk",
+    "status": "read",
+    "careers_url": "http://buildingbiodiversity.dk/kontakt/",
+    "urbanism_roles_today": 0,
+    "note": "states no vacancies; welcomes open applications and interns"
+   },
+   {
+    "name": "RAW Mobility",
+    "country": "DK",
+    "website": "https://rawmobility.dk",
+    "status": "blocked_robots",
+    "careers_url": null,
+    "urbanism_roles_today": 0,
+    "note": "robots.txt disallows generic agents or ClaudeBot"
+   },
+   {
+    "name": "Bjerking",
+    "country": "SE",
+    "website": "https://bjerking.se/",
+    "status": "not_read",
+    "careers_url": "https://bjerking.se/karriar/lediga-jobb",
+    "urbanism_roles_today": 0,
+    "note": "listing rendered by JavaScript, no ATS link visible"
+   },
+   {
+    "name": "Børve Borchsenius Arkitekter",
+    "country": "NO",
+    "website": "https://www.bbark.no/",
+    "status": "no_careers_page",
+    "careers_url": null,
+    "urbanism_roles_today": 0,
+    "note": "no careers link on homepage and common paths (jobb, karriar, ledige-stillinger, careers, rekry, ura, kontakt) gave no ads"
+   },
+   {
+    "name": "WIA What if? Architecture",
+    "country": "DK",
+    "website": "http://wia.nu",
+    "status": "read",
+    "careers_url": "https://www.wia.nu/kontakt",
+    "urbanism_roles_today": 0,
+    "note": "internship contact only"
+   },
+   {
+    "name": "Sporstøl Arkitekter",
+    "country": "NO",
+    "website": "https://www.sporstol.no/",
+    "status": "no_careers_page",
+    "careers_url": null,
+    "urbanism_roles_today": 0,
+    "note": "no careers link on homepage and common paths (jobb, karriar, ledige-stillinger, careers, rekry, ura, kontakt) gave no ads"
+   },
+   {
+    "name": "Enerhaugen Arkitektkontor",
+    "country": "NO",
+    "website": "https://enerhaugen.com/",
+    "status": "no_careers_page",
+    "careers_url": null,
+    "urbanism_roles_today": 0,
+    "note": "staff page only"
+   },
+   {
+    "name": "OPTIMYZER – OPTIMIZAÇÃO E REVISÃO DE SOLUÇÕES DE ENGENHARIA, LDA",
+    "country": "PT",
+    "website": "http://www.optimyzer.pt",
+    "status": "no_careers_page",
+    "careers_url": null,
+    "urbanism_roles_today": 0,
+    "note": "no careers link on homepage and common paths (jobb, karriar, ledige-stillinger, careers, rekry, ura, kontakt) gave no ads"
+   },
+   {
+    "name": "RTI ZAHA HADID LIMITED (Mandataria), MAURO SMITH ARCHITETTO – (mandante), Interprogetti s.r.l (mandante)",
+    "country": "IT",
+    "website": "https://www.zaha-hadid.com/",
+    "status": "blocked_robots",
+    "careers_url": null,
+    "urbanism_roles_today": 0,
+    "note": "robots.txt disallows generic agents or ClaudeBot"
+   },
+   {
+    "name": "SIEMENS MOBILITY, UNIPESSOAL, LDA",
+    "country": "PT",
+    "website": "https://www.mobility.siemens.com/pt/pt.html",
+    "status": "no_careers_page",
+    "careers_url": null,
+    "urbanism_roles_today": 0,
+    "note": "no careers link on homepage and common paths (jobb, karriar, ledige-stillinger, careers, rekry, ura, kontakt) gave no ads"
+   },
+   {
+    "name": "Imprensa Nacional-Casa da Moeda, S. A. (INCM)",
+    "country": "PT",
+    "website": "https://diariodarepublica.pt",
+    "status": "no_careers_page",
+    "careers_url": null,
+    "urbanism_roles_today": 0,
+    "note": "no careers link on homepage and common paths (jobb, karriar, ledige-stillinger, careers, rekry, ura, kontakt) gave no ads"
+   },
+   {
+    "name": "Prof. Edgar Cardoso - Engenharia e Laboratório de Estruturas, Lda",
+    "country": "PT",
+    "website": "http://www.edgarcardoso.pt",
+    "status": "no_careers_page",
+    "careers_url": null,
+    "urbanism_roles_today": 0,
+    "note": "no careers link on homepage and common paths (jobb, karriar, ledige-stillinger, careers, rekry, ura, kontakt) gave no ads"
+   },
+   {
+    "name": "ALTEVIE SRL - SOCIETA' DI INGEGNERIA",
+    "country": "IT",
+    "website": "https://WWW.ALTEVIE.EU",
+    "status": "no_careers_page",
+    "careers_url": null,
+    "urbanism_roles_today": 0,
+    "note": "no careers link on homepage and common paths (jobb, karriar, ledige-stillinger, careers, rekry, ura, kontakt) gave no ads"
+   },
+   {
+    "name": "Riportico - Engenharia Lda",
+    "country": "PT",
+    "website": "http://www.riportico.com",
+    "status": "no_careers_page",
+    "careers_url": null,
+    "urbanism_roles_today": 0,
+    "note": "no careers link on homepage and common paths (jobb, karriar, ledige-stillinger, careers, rekry, ura, kontakt) gave no ads"
+   },
+   {
+    "name": "CPS INFRAESTRUCTURAS MOVILIDAD Y MEDIO AMBIENTE SL",
+    "country": "ES",
+    "website": "https://cps.es/",
+    "status": "not_read",
+    "careers_url": "https://cps.es/ofertas-de-empleo/",
+    "urbanism_roles_today": 0,
+    "note": "page invites applications; vacancy list not in HTML"
+   },
+   {
+    "name": "SOCARTO – Sociedade de levantamentos topo cartográficos, Lda",
+    "country": "PT",
+    "website": "http://www.socarto.pt",
+    "status": "blocked_robots",
+    "careers_url": null,
+    "urbanism_roles_today": 0,
+    "note": "robots.txt disallows generic agents or ClaudeBot"
+   },
+   {
+    "name": "Ένωση οικονομικών φορέων HYDROMENT ΣΥΜΒΟΥΛΟΙ ΜΗΧΑΝΙΚΟΙ Α.Ε και STRUCTURES & GEOTECHNICS Ι.Κ.Ε.",
+    "country": "GR",
+    "website": "https://www.aepp-procurement.gr/",
+    "status": "no_careers_page",
+    "careers_url": null,
+    "urbanism_roles_today": 0,
+    "note": "no careers link on homepage and common paths (jobb, karriar, ledige-stillinger, careers, rekry, ura, kontakt) gave no ads"
+   },
+   {
+    "name": "CORE CONCEPT, LDA",
+    "country": "PT",
+    "website": "https://www.coreconcept.pt",
+    "status": "no_careers_page",
+    "careers_url": null,
+    "urbanism_roles_today": 0,
+    "note": "no careers link on homepage and common paths (jobb, karriar, ledige-stillinger, careers, rekry, ura, kontakt) gave no ads"
+   },
+   {
+    "name": "STADLER RAIL VALENCIA S.A.U",
+    "country": "ES",
+    "website": "https://www.stadlerrail.com",
+    "status": "not_read",
+    "careers_url": "https://www.stadlerrail.com/careers",
+    "urbanism_roles_today": 0,
+    "note": "out of scope (rolling stock); listing JS"
+   }
+  ]
+ }
+}

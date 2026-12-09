@@ -1,0 +1,1432 @@
+{
+ "GB": [
+  {
+   "name": "Planning Jobs (planningjobs.com)",
+   "url": "https://www.planningjobs.com/town-planning-jobs",
+   "plan_section": "5",
+   "status": "read",
+   "api_or_feed": null,
+   "urbanism_roles_today": 74
+  },
+  {
+   "name": "RTPI Jobs",
+   "url": "https://jobs.rtpi.org.uk/vacancies",
+   "plan_section": "5",
+   "status": "blocked",
+   "why": "script-only",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "vacancy list not in the HTML (65 words); listings are mirrored on planningjobs.com"
+  },
+  {
+   "name": "Urban Design Group – Urban Design Jobs",
+   "url": "https://www.udg.org.uk/careers/urban-design-jobs",
+   "plan_section": "5",
+   "status": "read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "read by the earlier board sweep (in jobs-boards-eu.json); not re-read in this run"
+  },
+  {
+   "name": "Landscape Institute Jobs Board",
+   "url": "https://jobs.landscapeinstitute.org/",
+   "plan_section": "5",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "Public Practice Jobs Board",
+   "url": "https://www.publicpractice.org.uk/jobs-board",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "Public Practice – Associate Programme",
+   "url": "https://www.publicpractice.org.uk/calendar/associate-programme",
+   "plan_section": "6",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "Homes England Careers",
+   "url": "https://www.homesenglandcareers.com/",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "Penguin Recruitment – Town Planning",
+   "url": "https://www.penguinrecruitment.co.uk/business-sectors/town-planning/",
+   "plan_section": "6",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "Allen & York – Planning and Surveying",
+   "url": "https://www.allen-york.com/disciplines/environment/planning-and-surveying",
+   "plan_section": "6",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "Calibre Search – Planning & Architecture",
+   "url": "https://www.calibresearch.co.uk/sectors/planning-architecture/",
+   "plan_section": "6",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "Bespoke Careers – Landscape & Urban Design",
+   "url": "https://www.bespokecareers.com/landscape-and-urban-design/",
+   "plan_section": "6",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "Planning Officers Society",
+   "url": "https://www.planningofficers.org.uk/",
+   "plan_section": "10",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "LGJobs",
+   "url": "https://www.lgjobs.com/",
+   "plan_section": "4",
+   "status": "blocked",
+   "why": "bot check",
+   "api_or_feed": "none found; LGJobs has no documented public API",
+   "urbanism_roles_today": null,
+   "note": "bot-challenge page before any listing; no public feed found"
+  },
+  {
+   "name": "Civil Service Jobs",
+   "url": "https://www.civilservicejobs.service.gov.uk/csr/index.cgi",
+   "plan_section": "4",
+   "status": "blocked",
+   "why": "bot check",
+   "api_or_feed": "none public; vacancies also syndicated to GOV.UK Find a Job (not checked)",
+   "urbanism_roles_today": null,
+   "note": "Altcha captcha on the search page"
+  },
+  {
+   "name": "Jobs Go Public",
+   "url": "https://www.jobsgopublic.com/",
+   "plan_section": "4",
+   "status": "blocked",
+   "why": "bot check",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "bot-challenge page before any listing"
+  },
+  {
+   "name": "Planning Advisory Service",
+   "url": "https://www.local.gov.uk/pas",
+   "plan_section": "4",
+   "status": "blocked",
+   "why": "bot check",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "403 to scripted request"
+  },
+  {
+   "name": "GLA careers",
+   "url": "https://www.london.gov.uk/who-we-are/city-hall/working-city-hall",
+   "plan_section": "4",
+   "status": "blocked",
+   "why": "not found",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "404 at the listed URL"
+  },
+  {
+   "name": "TfL careers",
+   "url": "https://tfl.gov.uk/corporate/careers/",
+   "plan_section": "4",
+   "status": "blocked",
+   "why": "script-only",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page text is near-empty without JavaScript"
+  },
+  {
+   "name": "RIBA Appointments",
+   "url": "https://www.ribaappointments.com/",
+   "plan_section": "5",
+   "status": "blocked",
+   "why": "not found",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "no connection"
+  },
+  {
+   "name": "Dezeen Jobs",
+   "url": "https://www.dezeenjobs.com/",
+   "plan_section": "5",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "Hays Planning",
+   "url": "https://www.hays.co.uk/",
+   "plan_section": "6",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "Sammons",
+   "url": "https://www.sammons.co.uk/",
+   "plan_section": "6",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "Pathways to Planning",
+   "url": "https://www.local.gov.uk/pas/pathways-planning",
+   "plan_section": "7",
+   "status": "blocked",
+   "why": "bot check",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "403 to scripted request"
+  },
+  {
+   "name": "Civil Service Fast Stream",
+   "url": "https://www.faststream.gov.uk/",
+   "plan_section": "7",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "RIBA competitions",
+   "url": "https://www.architecture.com/awards-and-competitions-landing-page/competitions-landing-page",
+   "plan_section": "8",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "Contracts Finder",
+   "url": "https://www.contractsfinder.service.gov.uk/Search",
+   "plan_section": "8",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "Find a Tender",
+   "url": "https://www.find-tender.service.gov.uk/",
+   "plan_section": "8",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "Careers pages of sampled reference firms not in Hire Zones (seed 20261209, drawn from gap-firms-ukie/frbenl/dach)",
+   "url": null,
+   "plan_section": "3",
+   "status": "readable_not_read",
+   "urbanism_roles_today": 7,
+   "note": "firm careers pages are not read by Hire Zones for firms it does not list",
+   "firms": [
+    {
+     "name": "Pell Frischmann",
+     "website": "https://www.pellfrischmann.com",
+     "careers_result": "careers on careers.pellfrischmann.com (script-driven ATS), not read",
+     "urbanism_roles_today": null
+    },
+    {
+     "name": "AMION Consulting",
+     "website": "https://www.amion.co.uk",
+     "careers_result": "careers page read: not actively hiring",
+     "urbanism_roles_today": 0
+    },
+    {
+     "name": "Inner Circle Consulting",
+     "website": "https://www.innercircleconsulting.co.uk",
+     "careers_result": "join-us page lists role families (analysts, consultants), no dated ads",
+     "urbanism_roles_today": 0
+    },
+    {
+     "name": "DLP Planning",
+     "website": "https://dlpconsultants.co.uk",
+     "careers_result": "careers page read: 7 urbanism roles",
+     "urbanism_roles_today": 7
+    },
+    {
+     "name": "Soltys Brewster",
+     "website": "https://www.soltysbrewster.co.uk",
+     "careers_result": "no careers link on home page (scripts reference an ATS, no board URL found)",
+     "urbanism_roles_today": null
+    },
+    {
+     "name": "Integrated Transport Planning (ITP)",
+     "website": "https://www.integratedtransportplanning.com",
+     "careers_result": "now part of Haskoning; careers via Haskoning global job search (not read)",
+     "urbanism_roles_today": null
+    },
+    {
+     "name": "Robert Myers Associates",
+     "website": "https://robertmyers-associates.co.uk",
+     "careers_result": "no careers page in sitemap",
+     "urbanism_roles_today": 0
+    }
+   ]
+  }
+ ],
+ "IE": [
+  {
+   "name": "publicjobs.ie – job search",
+   "url": "https://publicjobs.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-4/xf-423dd989250d/candidate/jobboard/vacancy/3/adv/",
+   "plan_section": "4",
+   "status": "blocked",
+   "why": "script-only",
+   "api_or_feed": "keyed REST API (401 Unauthorized); access would have to be requested from publicjobs.ie",
+   "urbanism_roles_today": null,
+   "note": "job board is a TalentLink app; publicjobs.ie/restapi answers 401"
+  },
+  {
+   "name": "An Coimisiún Pleanála – Careers",
+   "url": "https://www.pleanala.ie/en-ie/careers",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "Cork County Council – Careers",
+   "url": "https://www.corkcoco.ie/en/council/careers",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "The Housing Agency – Careers",
+   "url": "https://www.housingagency.ie/careers/",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "Land Development Agency – Careers",
+   "url": "https://lda.ie/careers",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "Penguin Recruitment – Town Planning",
+   "url": "https://www.penguinrecruitment.co.uk/business-sectors/town-planning/",
+   "plan_section": "6",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "Dún Laoghaire-Rathdown County Council – Job Vacancies",
+   "url": "https://www.dlrcoco.ie/careers",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "IPI jobs",
+   "url": "https://ipi.ie/become-a-planner/job-listing/",
+   "plan_section": "5",
+   "status": "read",
+   "api_or_feed": null,
+   "urbanism_roles_today": 9
+  },
+  {
+   "name": "LGMA / local authority vacancies",
+   "url": "https://www.lgma.ie/en/",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "Brightwater",
+   "url": "https://www.brightwater.ie/",
+   "plan_section": "6",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "Irish Jobs (general)",
+   "url": "https://www.irishjobs.ie/jobs/planner",
+   "plan_section": "4",
+   "status": "blocked",
+   "why": "bot check",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "403 to scripted request"
+  },
+  {
+   "name": "Careers pages of sampled reference firms not in Hire Zones (seed 20261209, drawn from gap-firms-ukie/frbenl/dach)",
+   "url": null,
+   "plan_section": "3",
+   "status": "readable_not_read",
+   "urbanism_roles_today": 0,
+   "note": "firm careers pages are not read by Hire Zones for firms it does not list",
+   "firms": [
+    {
+     "name": "KPMG Future Analytics",
+     "website": "https://kpmg.com/ie/en.html",
+     "careers_result": "KPMG Ireland careers is script-driven, not read; two of its urbanism roles seen on IPI jobs",
+     "urbanism_roles_today": null
+    },
+    {
+     "name": "RML Planning",
+     "website": "https://rmlplanning.ie",
+     "careers_result": "no careers page in sitemap",
+     "urbanism_roles_today": 0
+    },
+    {
+     "name": "DBFL Consulting Engineers",
+     "website": "https://www.dbfl.ie",
+     "careers_result": "careers page read: civil/structural roles and graduate programme, no urbanism role",
+     "urbanism_roles_today": 0
+    },
+    {
+     "name": "Stephen Ward Town Planning & Development Consultants",
+     "website": "https://www.wardconsult.com",
+     "careers_result": "no careers page in sitemap",
+     "urbanism_roles_today": 0
+    }
+   ]
+  }
+ ],
+ "NL": [
+  {
+   "name": "Werken voor Nederland – \"stedenbouwkundige\" search",
+   "url": "https://www.werkenvoornederland.nl/vacatures?zoekterm=stedenbouwkundige",
+   "plan_section": "4",
+   "status": "blocked",
+   "why": "script-only",
+   "api_or_feed": "none found",
+   "urbanism_roles_today": null,
+   "note": "results load by JavaScript; no feed or JSON endpoint found in page or scripts"
+  },
+  {
+   "name": "Rijksoverheid traineeships",
+   "url": "https://www.werkenvoornederland.nl/starters/traineeships",
+   "plan_section": "7",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "Werken bij Amsterdam",
+   "url": "https://werkenbij.amsterdam.nl/",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "Gemeente Amsterdam traineeships",
+   "url": "https://werkenbij.amsterdam.nl/traineeships",
+   "plan_section": "7",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "Werken voor Rotterdam – Openbare ruimte & milieu",
+   "url": "https://www.werkenvoorrotterdam.nl/openbare-ruimte-milieu",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "Werken voor Den Haag",
+   "url": "https://werkenvoor.denhaag.nl/",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "Binnenlands Bestuur vacatures",
+   "url": "https://www.binnenlandsbestuur.nl/vacatures",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "BNSP Vacaturebank",
+   "url": "https://www.bnsp.nl/vacaturebank",
+   "plan_section": "5",
+   "status": "read",
+   "api_or_feed": null,
+   "urbanism_roles_today": 15
+  },
+  {
+   "name": "Architectenweb vacatures – \"stedenbouwkundige\"",
+   "url": "https://architectenweb.nl/vacatures/?q=stedenbouwkundige",
+   "plan_section": "5",
+   "status": "read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "read by the earlier board sweep (in jobs-boards-eu.json); not re-read in this run"
+  },
+  {
+   "name": "Stadszaken.nl vacatures",
+   "url": "https://stadszaken.nl/vacatures",
+   "plan_section": "5",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "NVTL vacatures",
+   "url": "https://nvtl.nl/vacatures/",
+   "plan_section": "5",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "Rijkswaterstaat werken bij",
+   "url": "https://www.werkenbijrijkswaterstaat.nl/",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "Werken voor Utrecht",
+   "url": "https://www.werkenvoorutrecht.nl/",
+   "plan_section": "4",
+   "status": "blocked",
+   "why": "not found",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "no connection"
+  },
+  {
+   "name": "Nationale Vacaturebank (general)",
+   "url": "https://www.nationalevacaturebank.nl/",
+   "plan_section": "4",
+   "status": "blocked",
+   "why": "bot check",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "403 to scripted request"
+  },
+  {
+   "name": "Yacht",
+   "url": "https://www.yacht.nl/",
+   "plan_section": "6",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "TenderNed",
+   "url": "https://www.tenderned.nl/",
+   "plan_section": "8",
+   "status": "blocked",
+   "why": "script-only",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "JavaScript app, no content without script"
+  },
+  {
+   "name": "Careers pages of sampled reference firms not in Hire Zones (seed 20261209, drawn from gap-firms-ukie/frbenl/dach)",
+   "url": null,
+   "plan_section": "3",
+   "status": "readable_not_read",
+   "urbanism_roles_today": 3,
+   "note": "firm careers pages are not read by Hire Zones for firms it does not list",
+   "firms": [
+    {
+     "name": "Laru landschapsarchitecten",
+     "website": "https://laru.nl/",
+     "careers_result": "no careers page found (home page and sitemap)",
+     "urbanism_roles_today": []
+    },
+    {
+     "name": "SAB",
+     "website": "https://www.sab.nl/",
+     "careers_result": "vacancies hosted on werkenbij.rho.nl (Teamtailor): 9 open, 3 urbanism roles for SAB x Rho Amsterdam/Rho",
+     "urbanism_roles_today": 3
+    },
+    {
+     "name": "Konijnenburg Groep",
+     "website": "https://www.konijnenburg-groep.nl/",
+     "careers_result": "no careers link on home page",
+     "urbanism_roles_today": 0
+    },
+    {
+     "name": "HzA stedebouw & landschap bv",
+     "website": "https://www.hzabv.nl/",
+     "careers_result": "site did not answer (redirect without content)",
+     "urbanism_roles_today": null
+    }
+   ]
+  }
+ ],
+ "BE": [
+  {
+   "name": "Werken voor Vlaanderen – vacatures",
+   "url": "https://www.vlaanderen.be/werken-voor-vlaanderen/vacatures",
+   "plan_section": "4",
+   "status": "blocked",
+   "why": "script-only",
+   "api_or_feed": "widget API at prod.widgets.burgerprofiel.vlaanderen.be (undocumented)",
+   "urbanism_roles_today": null,
+   "note": "vacancy list is a Burgerprofiel widget loaded by JavaScript"
+  },
+  {
+   "name": "talent.brussels",
+   "url": "https://www.talent.brussels/fr/offres-d-emploi",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "perspective.brussels – jobs",
+   "url": "https://perspective.brussels/fr/qui-sommes-nous/jobs",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "Travaillerpour.be (federal)",
+   "url": "https://travaillerpour.be/fr/jobs",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "VRP vacatures",
+   "url": "https://vrp.be/vacatures/",
+   "plan_section": "5",
+   "status": "read",
+   "api_or_feed": null,
+   "urbanism_roles_today": 12
+  },
+  {
+   "name": "VRP meeloopstages (job-shadowing)",
+   "url": "https://vrp.be/meeloopstages-2027-zet-de-job-van-gemeentelijk-omgevingsambtenaar-in-de-kijker/",
+   "plan_section": "7",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "Vlaams Bouwmeester – Open Oproep",
+   "url": "https://www.vlaamsbouwmeester.be/nl/tools/open-oproep",
+   "plan_section": "8",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "Bouwmeester Maître Architecte (BMA) Brussels",
+   "url": "https://bma.brussels/",
+   "plan_section": "8",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "Wallonie emploi public",
+   "url": "https://www.wallonie.be/fr/emplois",
+   "plan_section": "4",
+   "status": "blocked",
+   "why": "not found",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "404"
+  },
+  {
+   "name": "Stad Antwerpen jobs",
+   "url": "https://www.antwerpen.be/werken-bij-stad-antwerpen",
+   "plan_section": "4",
+   "status": "blocked",
+   "why": "bot check",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "403 to scripted request"
+  },
+  {
+   "name": "Stad Gent vacatures",
+   "url": "https://stad.gent/nl/werken-bij-stad-gent",
+   "plan_section": "4",
+   "status": "blocked",
+   "why": "script-only",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page text is near-empty without JavaScript"
+  },
+  {
+   "name": "VDAB (general)",
+   "url": "https://www.vdab.be/vindeenjob",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "Careers pages of sampled reference firms not in Hire Zones (seed 20261209, drawn from gap-firms-ukie/frbenl/dach)",
+   "url": null,
+   "plan_section": "3",
+   "status": "readable_not_read",
+   "urbanism_roles_today": 0,
+   "note": "firm careers pages are not read by Hire Zones for firms it does not list",
+   "firms": [
+    {
+     "name": "LAMA landscape architects",
+     "website": "https://lamaland.eu/",
+     "careers_result": "site is script-only; no careers link found",
+     "urbanism_roles_today": null
+    }
+   ]
+  }
+ ],
+ "FR": [
+  {
+   "name": "emploi-territorial.fr – Urbanisme, aménagement et action foncière",
+   "url": "https://www.emploi-territorial.fr/emploi-mobilite/?search-fam-metier=D1",
+   "plan_section": "4",
+   "status": "read",
+   "api_or_feed": null,
+   "urbanism_roles_today": 341
+  },
+  {
+   "name": "Choisir le service public – \"urbanisme\"",
+   "url": "https://choisirleservicepublic.gouv.fr/nos-offres/filtres/mot-cles/urbanisme/",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": 40,
+   "note": "not read by Hire Zones so far; read in this gap run"
+  },
+  {
+   "name": "La Gazette des communes – Emploi",
+   "url": "https://emploi.lagazettedescommunes.com/",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "FNAU – emplois des agences d'urbanisme",
+   "url": "https://fnau.org/fr/emplois/",
+   "plan_section": "5",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "OPQU – offres d'emploi",
+   "url": "https://opqu.org/_offres-demploi",
+   "plan_section": "5",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "Urbanistes des Territoires – Espace Emplois",
+   "url": "https://www.urbanistesdesterritoires.com/espace-emplois/",
+   "plan_section": "5",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "CAUE – Emplois et stages",
+   "url": "https://www.fncaue.com/emplois-stages/",
+   "plan_section": "5",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "Paris recrute (Ville de Paris)",
+   "url": "https://www.paris.fr/paris-recrute",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "Grand Paris Aménagement – offres",
+   "url": "https://www.grandparisamenagement.fr/etablissement/offres",
+   "plan_section": "4",
+   "status": "blocked",
+   "why": "script-only",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "careers app renders by JavaScript"
+  },
+  {
+   "name": "Concours-Territorial",
+   "url": "https://www.concours-territorial.fr/",
+   "plan_section": "7",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "Club Ville Aménagement",
+   "url": "https://club-ville-amenagement.org/",
+   "plan_section": "10",
+   "status": "blocked",
+   "why": "not found",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "no connection"
+  },
+  {
+   "name": "Les Ateliers de Cergy",
+   "url": "https://www.ateliers.org/en/",
+   "plan_section": "10",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "APEC urbaniste",
+   "url": "https://www.apec.fr/candidat/recherche-emploi.html/emploi?motsCles=urbaniste",
+   "plan_section": "5",
+   "status": "blocked",
+   "why": "bot check",
+   "api_or_feed": "APEC offers a partner API on request",
+   "urbanism_roles_today": null,
+   "note": "403 to scripted request"
+  },
+  {
+   "name": "Le Moniteur emploi",
+   "url": "https://www.lemoniteur.fr/emploi/",
+   "plan_section": "5",
+   "status": "blocked",
+   "why": "bot check",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "403 to scripted request"
+  },
+  {
+   "name": "Hellowork (general)",
+   "url": "https://www.hellowork.com/fr-fr/emploi/recherche.html?k=urbaniste",
+   "plan_section": "4",
+   "status": "blocked",
+   "why": "robots",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "robots.txt disallows /fr-fr/emploi/recherche.html"
+  },
+  {
+   "name": "BOAMP",
+   "url": "https://www.boamp.fr/",
+   "plan_section": "8",
+   "status": "blocked",
+   "why": "script-only",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "HTTP 200, 132 words of text without JavaScript"
+  },
+  {
+   "name": "Careers pages of sampled reference firms not in Hire Zones (seed 20261209, drawn from gap-firms-ukie/frbenl/dach)",
+   "url": null,
+   "plan_section": "3",
+   "status": "readable_not_read",
+   "urbanism_roles_today": 1,
+   "note": "firm careers pages are not read by Hire Zones for firms it does not list",
+   "firms": [
+    {
+     "name": "Egis",
+     "website": "https://www.egis-group.com/",
+     "careers_result": "jobs.egis-group.com: 1,626 jobs, no server-side keyword filter; first page read (1 urbanism role in FR); its UK planning roles also appear on PlanningJobs",
+     "urbanism_roles_today": 1
+    },
+    {
+     "name": "L'Effet Urbain",
+     "website": "https://leffeturbain.com/",
+     "careers_result": "no careers page or recruitment news in sitemap",
+     "urbanism_roles_today": 0
+    },
+    {
+     "name": "Boulogne-sur-Mer Développement Côte d’Opale",
+     "website": "https://www.boulogne-developpement.com/",
+     "careers_result": "one 'l'Agence recrute' post from 2026-07-07 with a PDF, no current role stated",
+     "urbanism_roles_today": 0
+    },
+    {
+     "name": "BEAUR",
+     "website": "https://www.beaur.fr/",
+     "careers_result": "no careers page in sitemap",
+     "urbanism_roles_today": 0
+    }
+   ]
+  }
+ ],
+ "DE": [
+  {
+   "name": "Berliner Karriereportal – Stellensuche",
+   "url": "https://karriereportal-stellen.berlin.de/",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "Arbeitgeberin Hamburg",
+   "url": "https://www.karriere.hamburg/",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "Technisches Referendariat Berlin (Städtebau)",
+   "url": "https://www.berlin.de/sen/stadt/service/ausbildung/technisches-referendariat/",
+   "plan_section": "7",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "Hamburg – Laufbahnzweig Städtebau (Referendariat)",
+   "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-stadtentwicklung-und-wohnen/karriere/technischer-dienst/laufbahnzweig-staedtebau-master-155970",
+   "plan_section": "7",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "Oberprüfungsamt – Ausbildung und Prüfung",
+   "url": "https://www.bmv.de/SharedDocs/DE/Artikel/Z/OPA/ausbildung-pruefung.html",
+   "plan_section": "7",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "competitionline Jobmarkt",
+   "url": "https://www.competitionline.com/de/jobs",
+   "plan_section": "5",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": 8,
+   "note": "not read by Hire Zones so far; read in this gap run"
+  },
+  {
+   "name": "BauNetz Stellenmarkt",
+   "url": "https://www.baunetz.de/stellenmarkt/",
+   "plan_section": "5",
+   "status": "read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "read by the earlier board sweep (in jobs-boards-eu.json); not re-read in this run"
+  },
+  {
+   "name": "bdla Jobangebote",
+   "url": "https://www.bdla.de/de/jobs-praktika/jobangebote?view=ccbk",
+   "plan_section": "5",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "SRL Stellenangebote",
+   "url": "https://www.srl.de/service/jobs.html",
+   "plan_section": "5",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "Architektenkammer Berlin – Stellenbörse",
+   "url": "https://www.ak-berlin.de/aktuelles/marktplatz/stellenboerse/",
+   "plan_section": "5",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "Architektenkammer NRW – Jobbörse",
+   "url": "https://www.aknw.de/berufspraxis/jobboerse",
+   "plan_section": "5",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "Architektenkammer Baden-Württemberg – Stellenmarkt",
+   "url": "https://www.akbw.de/angebot/kleinanzeigen",
+   "plan_section": "5",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "ARL – Akademie für Raumentwicklung",
+   "url": "https://www.arl-net.de/",
+   "plan_section": "10",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "Urbanophil",
+   "url": "https://urbanophil.net/",
+   "plan_section": "10",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "Interamt",
+   "url": "https://interamt.de/koop/app/trefferliste",
+   "plan_section": "4",
+   "status": "blocked",
+   "why": "script-only",
+   "api_or_feed": "none public",
+   "urbanism_roles_today": null,
+   "note": "stateful Wicket app: 10 rows per page, keyword search needs session form posts; 10,167 offers listed, no feed"
+  },
+  {
+   "name": "service.bund.de Stellenangebote",
+   "url": "https://www.service.bund.de/Content/DE/Stellen/Suche/Formular.html",
+   "plan_section": "4",
+   "status": "blocked",
+   "why": "robots",
+   "api_or_feed": "none public",
+   "urbanism_roles_today": null,
+   "note": "robots.txt disallows /stellenangebote; search form URL gives 404"
+  },
+  {
+   "name": "Bundesagentur für Arbeit Jobsuche (API)",
+   "url": "https://rest.arbeitsagentur.de/jobboerse/jobsuche-service/pc/v6/jobs",
+   "plan_section": "4",
+   "status": "blocked",
+   "why": "login",
+   "api_or_feed": "Jobsuche API with a client id published by the community docs; an official key would have to be requested from the Bundesagentur",
+   "urbanism_roles_today": null,
+   "note": "needs X-API-Key; the community docs (bund.dev / github bundesAPI) say BA offers no official API, so not used"
+  },
+  {
+   "name": "Stepstone (general)",
+   "url": "https://www.stepstone.de/jobs/stadtplaner",
+   "plan_section": "4",
+   "status": "blocked",
+   "why": "bot check",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "challenge-validation page"
+  },
+  {
+   "name": "DASL",
+   "url": "https://www.dasl.de/",
+   "plan_section": "5",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "Hays Architektur",
+   "url": "https://www.hays.de/",
+   "plan_section": "6",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "Europan Deutschland",
+   "url": "https://www.europan.de/",
+   "plan_section": "7",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "Careers pages of sampled reference firms not in Hire Zones (seed 20261209, drawn from gap-firms-ukie/frbenl/dach)",
+   "url": null,
+   "plan_section": "3",
+   "status": "readable_not_read",
+   "urbanism_roles_today": 0,
+   "note": "firm careers pages are not read by Hire Zones for firms it does not list",
+   "firms": [
+    {
+     "name": "gruppe F Landschaftsarchitektur",
+     "website": "https://gruppef.com/",
+     "careers_result": "careers page read: one admin role only",
+     "urbanism_roles_today": 0
+    },
+    {
+     "name": "Mieterberatung Prenzlauer Berg",
+     "website": "https://www.mieterberatungpb.de/",
+     "careers_result": "no careers page in navigation",
+     "urbanism_roles_today": 0
+    },
+    {
+     "name": "INFRASTRUKTUR & UMWELT Professor Böhm und Partner",
+     "website": "https://iu-info.de/",
+     "careers_result": "careers page read: two student/assistant roles, not urbanism",
+     "urbanism_roles_today": 0
+    },
+    {
+     "name": "HHP.raumentwicklung",
+     "website": "https://hhp-raumentwicklung.de/",
+     "careers_result": "careers section read: no vacancy",
+     "urbanism_roles_today": 0
+    },
+    {
+     "name": "Schegk Landschaftsarchitekten Stadtplaner",
+     "website": "https://www.schegk.de/",
+     "careers_result": "no careers page; last ad found is an image from 2023",
+     "urbanism_roles_today": 0
+    },
+    {
+     "name": "planinvent Büro für räumliche Planung",
+     "website": "https://planinvent.de/",
+     "careers_result": "jobs page read: open applications only, ads posted as news",
+     "urbanism_roles_today": 0
+    },
+    {
+     "name": "studio grüngrau",
+     "website": "https://studiogruengrau.de/",
+     "careers_result": "careers read: landscape team-lead (boundary) and drainage planning",
+     "urbanism_roles_today": 0
+    }
+   ]
+  }
+ ],
+ "AT": [
+  {
+   "name": "Jobs bei der Stadt Wien",
+   "url": "https://jobs.wien.gv.at/",
+   "plan_section": "4",
+   "status": "blocked",
+   "why": "script-only",
+   "api_or_feed": "Lumesse TalentLink feed needs the employer's API key",
+   "urbanism_roles_today": null,
+   "note": "listing is a Lumesse TalentLink widget loaded by JavaScript"
+  },
+  {
+   "name": "Jobbörse der Republik Österreich",
+   "url": "https://www.jobboerse.gv.at/",
+   "plan_section": "4",
+   "status": "blocked",
+   "why": "robots",
+   "api_or_feed": "none public",
+   "urbanism_roles_today": null,
+   "note": "search is script-driven; robots.txt disallows /statische-jobsuche; WP REST answers 401"
+  },
+  {
+   "name": "architektur.aktuell Jobbörse",
+   "url": "https://www.architektur-aktuell.at/jobs",
+   "plan_section": "5",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "TU Wien Career Center",
+   "url": "https://www.tucareer.com/",
+   "plan_section": "10",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "Land Tirol – Aktuelle Stellenangebote",
+   "url": "https://www.tirol.gv.at/buergerservice/karriereportal/aktuelle-stellenangebote/",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "Land Salzburg – Karriere/Jobs",
+   "url": "https://www.salzburg.gv.at/karriere/jobs",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "Land Oberösterreich – Karriereportal",
+   "url": "https://www.land-oberoesterreich.gv.at/525548.htm",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "Haus Graz – Karriere",
+   "url": "https://www.graz.at/cms/ziel/7764656/DE",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "Karriere.at (general)",
+   "url": "https://www.karriere.at/jobs/verkehrsplaner",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": 1,
+   "note": "not read by Hire Zones so far; read in this gap run; robots.txt allows the search pages, site terms not reviewed"
+  },
+  {
+   "name": "ÖGRR / Raumplanung Österreich",
+   "url": "https://www.oegrr.at/",
+   "plan_section": "10",
+   "status": "blocked",
+   "why": "not found",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "no connection"
+  },
+  {
+   "name": "Careers pages of sampled reference firms not in Hire Zones (seed 20261209, drawn from gap-firms-ukie/frbenl/dach)",
+   "url": null,
+   "plan_section": "3",
+   "status": "readable_not_read",
+   "urbanism_roles_today": 0,
+   "note": "firm careers pages are not read by Hire Zones for firms it does not list",
+   "firms": [
+    {
+     "name": "SIR Salzburger Institut für Raumordnung und Wohnen",
+     "website": "https://www.sir.at/",
+     "careers_result": "no careers page in sitemap",
+     "urbanism_roles_today": 0
+    }
+   ]
+  }
+ ],
+ "CH": [
+  {
+   "name": "Stellenportal Bund (jobs.admin.ch)",
+   "url": "https://jobs.admin.ch/?lang=de",
+   "plan_section": "4",
+   "status": "blocked",
+   "why": "script-only",
+   "api_or_feed": "none found",
+   "urbanism_roles_today": null,
+   "note": "single-page app, no listing in HTML; no API path found in the bundle"
+  },
+  {
+   "name": "Stadt Zürich – Jobs",
+   "url": "https://www.stadt-zuerich.ch/jobs",
+   "plan_section": "4",
+   "status": "blocked",
+   "why": "script-only",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page text is near-empty without JavaScript"
+  },
+  {
+   "name": "Kanton Zürich – Arbeiten beim Kanton",
+   "url": "https://www.zh.ch/de/arbeiten-beim-kanton.html",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "État de Genève – Postuler",
+   "url": "https://www.ge.ch/postuler-etat-geneve",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "FSU Stellenbörse",
+   "url": "https://www.f-s-u.ch/stellenboerse/jobs/",
+   "plan_section": "5",
+   "status": "read",
+   "api_or_feed": null,
+   "urbanism_roles_today": 23
+  },
+  {
+   "name": "FSU Pflichtpraktikum list",
+   "url": "https://www.f-s-u.ch/stellenboerse/pflichtpraktikum/",
+   "plan_section": "7",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "EspaceSuisse Jobbörse",
+   "url": "https://www.espacesuisse.ch/de/jobboerse",
+   "plan_section": "5",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "espazium Stellen",
+   "url": "https://www.espazium.ch/de/stellen",
+   "plan_section": "5",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "Konkurado",
+   "url": "https://konkurado.ch/de",
+   "plan_section": "8",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "jobs.ch (general)",
+   "url": "https://www.jobs.ch/de/stellenangebote/?term=raumplaner",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": 8,
+   "note": "not read by Hire Zones so far; read in this gap run; robots.txt allows the search pages, site terms not reviewed"
+  },
+  {
+   "name": "Stadt Basel jobs",
+   "url": "https://www.bs.ch/jobs",
+   "plan_section": "4",
+   "status": "blocked",
+   "why": "not found",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "404"
+  },
+  {
+   "name": "Stadt Bern jobs",
+   "url": "https://www.bern.ch/jobs",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered with content today; listings not read in this run"
+  },
+  {
+   "name": "Careers pages of sampled reference firms not in Hire Zones (seed 20261209, drawn from gap-firms-ukie/frbenl/dach)",
+   "url": null,
+   "plan_section": "3",
+   "status": "readable_not_read",
+   "urbanism_roles_today": 0,
+   "note": "firm careers pages are not read by Hire Zones for firms it does not list",
+   "firms": [
+    {
+     "name": "F. Preisig",
+     "website": "https://www.fpreisig.ch/",
+     "careers_result": "jobeagle board read: 4 civil/infrastructure roles, none urbanism",
+     "urbanism_roles_today": 0
+    },
+    {
+     "name": "Actéon",
+     "website": "https://www.acteon.ch/",
+     "careers_result": "no careers page in sitemap",
+     "urbanism_roles_today": 0
+    }
+   ]
+  }
+ ]
+}

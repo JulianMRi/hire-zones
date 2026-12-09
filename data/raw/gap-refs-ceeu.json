@@ -1,0 +1,6064 @@
+{
+ "lists": [
+  {
+   "id": "pl-bzp-planning-awards",
+   "name": "Biuletyn Zamówień Publicznych: award notices for CPV 71410000 (spatial planning services), Oct 2023 to Dec 2026",
+   "url": "https://ezamowienia.gov.pl/mo-board/api/v1/notice?NoticeType=TenderResultNotice&CpvCode=71410000-5",
+   "read": "2026-12-09",
+   "country": "PL",
+   "kind": "tender_awards",
+   "scriptable": true,
+   "complete": true,
+   "size": 462,
+   "note": "2442 below-EU-threshold award notices (mostly the new plany ogólne and local plans); winners parsed from 1411 notices and merged by NIP; PageNumber is ignored by the API so the pull uses date windows under 100 notices.",
+   "entries": [
+    {
+     "name": "Budplan Sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Masterplan Rafał Kozieł",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "JAGABUDEX-PROJEKT",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "MONDRA design Łukasz Woźniak",
+     "website": "https://mondradesign.pl",
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "URBLEX Sp. z o.o.",
+     "website": "https://urblex.pl",
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Pracownia Projektowo- Usługowa GAMA",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "AMS Concept Sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "M&R Biuro Projektów NOVA Sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Krzysztof Grzebyk",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "\"Expanse\" Krzysztof Parszewski",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "KANON Sp. z o. o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "BIURO KOORDYNACJI PRZESTRZENI ARCHITEKT BOŻENA KONIECZNY",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "GARD - Pracownia Urbanistyczno-Architektoniczna",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "KAD ARCHITEKCI sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Biuro Urbanistyczne PPP Sp. z o.o.",
+     "website": "https://ppp.gda.pl",
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "URBANCONSULTING FILIP SOKOŁOWSKI",
+     "website": "https://urbanconsulting.pl",
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Smart Community Sp. z o.o.",
+     "website": "https://smartcommunity.pl",
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "INSTYTUT ROZWOJU MIAST I REGIONÓW",
+     "website": null,
+     "country": "PL",
+     "in_hz": true,
+     "hz_name": "Instytut Rozwoju Miast i Regionów (IRMiR)",
+     "in_scope": true
+    },
+    {
+     "name": "EKOPLAN PRACOWNIA URBANISTYCZNA WOJCIECH KWIATKOWSKI",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Armageddon Biuro Projektowe Robert Barełkowski",
+     "website": "https://armageddon.com.pl",
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "PROJEKT PIN Patrycja Graba",
+     "website": "https://projektpin.pl",
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Gdyńska Grupa Urbanistyczna Mariusz Fudala Tomasz Płocke Spółka Jawna",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "INTEKPROJEKT Gabriel Ferliński",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "PLANAR Pracownia Projektowania Przestrzeni Jacek Rostek",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "XGENERIS sp. z o.o.",
+     "website": "https://xgeneris.pl",
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Dolnośląskie Biuro Projektowania Urbanistycznego sp. z o.o.",
+     "website": "https://dbpu.pl",
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Refunda Maciocha i Wspólnicy sp.k.",
+     "website": "https://refunda.pl/",
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Pracownia Urbanistyczna w Rybniku Sp. z o.o.",
+     "website": "https://pracowniaurbanistyczna.pl",
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "CKK Architekci Sp. z o.o. Sp. k.",
+     "website": "https://www.ckkarchitekci.pl/pl",
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "4GIS SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+     "website": "https://4gis.com.pl/",
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Geofabryka Sp. z o.o.",
+     "website": "https://geofabryka.pl",
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Filip Koczorowski Kancelaria Urbanistyczna",
+     "website": null,
+     "country": "PL",
+     "in_hz": true,
+     "hz_name": "Kancelaria Urbanistyczna",
+     "in_scope": true
+    },
+    {
+     "name": "Wrocławskie Biuro Urbanistyki Sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Michał Krawczyk SOONAR",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Terra analizy doradztwo planowanie Agnieszka Rozenau-Rybowicz",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "1. DOM Biuro Urbanistyczne Kiełb-Stańczuk, Jaszczuk-Skolimowska Sp.j.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Studio O2 Pracownia Architektoniczna Sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Urbanika Aldona Cieśla",
+     "website": "https://urbanika.pl",
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "AMM Investments Sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Paweł Pizło",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "P.A.NOVA S.A.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "LEMITOR Ochrona Środowiska Sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "JSplan Urbanistyka i Środowisko Jakub Szymański",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ARCHIMEDES - Paweł Duś",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Przedsiębiorstwo Gospodarki Gruntami \"TOPOZ\" Maciej Wronka",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "API Sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Tomasz Kuźniar",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ARCHISPLAN STUDIO arch. Izabela Sobierajska",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Przedsiębiorstwo Projektowo-Inwestycyjne Akwadrat Sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Damkar Damian Maleszak",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Małgorzata Krupa UNIPLAN ARCHITEKTURA I URBANISTYKA",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Koncept Pracownia Urbanistyczna Michał Chlebowski",
+     "website": null,
+     "country": "PL",
+     "in_hz": true,
+     "hz_name": "Koncept Pracownia Urbanistyczna",
+     "in_scope": true
+    },
+    {
+     "name": "SOONAR Michał Krawczyk",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Plan B Usługi Urbanistyczne Łukasz Beń",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Biuro Urbanistyczne Jagoda Domagała",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "URBAN DESIGN Emilia Stachowiak",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "EQD Góra PROJEKT Kowalski Góra Sp.J.",
+     "website": null,
+     "country": "PL",
+     "in_hz": true,
+     "hz_name": "EQD Góra Projekt",
+     "in_scope": true
+    },
+    {
+     "name": "JASIŃSKA MALEC ARCHITEKCI AGATA JASIŃSKA-MALEC",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Usługi Planowania Przestrzennego Kamil Skroński",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "REPLIKA SPÓŁKA Z O.O.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Q7 Grupa Projektowa s.c. Wojciech Kotla, Grzegorz Szewczyk",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Pracownia Urbanistyczna ESPRIT Sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Łukasz Nitecki VIVERE",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "MPZPlan Grzegorz Kołosionek",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ARCHiplaneo Karol Skuza",
+     "website": "https://archiplaneo.pl",
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "INNOVA Jarosław Osiadacz",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "GM PROJEKT Grzegorz Malinowski",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "PLANISFERA Biuro Planowania Przestrzennego Łukasz Piskurewicz",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Lider konsorcjum: Tomasz Kuźniar Partner konsorcjum: Piotr Szczepański",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Bogusław Bogacz prowadzący działaność gospodarczą pod nazwą Firma Projektowa \"Bogacz\" mgr inż. arch. Bogusław Bogacz",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Piotr Olejnik",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "EMSystem Miłosz Banasiewicz",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "GOGAPROJEKT Urbanistyka Spółka z o.o.",
+     "website": "https://gogaprojekt.pl",
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Biuro Rozwoju Regionu Sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Pracownia Projektowa Sieć I Paweł Łukowicz",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Pracownia Projektowa UrbaMap Mateusz Majka",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "K-S Projekt sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "KIANI Wiktor Marcinkiewicz",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Biuro Urbanistyczne Ecoland Marek Wiland",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Piotr Ulrich UNIGLOB",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Geoecom Jakub Makarewicz",
+     "website": "https://geoecom.pl",
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "PRO-PLAN Pracownia Urbanistyczna Iwona Czaplińska",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Pracownia Projektowa mgr inż. arch. Marek Perepeczo",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Planowanie Przestrzenne KONTRA Dorota Fryndt-Hałaburdzin",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "PRACOWNIA ARCHITEKTURY, STUDIOPROJEKT JAKUB SIENIAWSKI",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "GISLINE RAFAŁ MUSIAŁEK",
+     "website": "https://gisline.pl",
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Urbanistyka i Architektura Sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Aspectus Sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": true,
+     "hz_name": "Aspectus Pracownia Urbanistyczna",
+     "in_scope": true
+    },
+    {
+     "name": "Piotr Ignaczewski",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Katarzyna Piłatowicz Planowanie",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "GEOPLAN Adrian Luszka",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "SABOO DESIGN SABINA GONTAREWICZ - DZIWIŃSKA",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "PHU MAXI Usługi Urbanistyczne Piotr Czajkowski",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ANNA STANIEWICZ \"ASTAPLAN\" PRACOWNIA URBANISTYCZNO-ARCHITEKTONICZNA",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Arkadiusz Zaleski",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Beata Cichy Pracownia Urbanistyczna",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "DP Complex-bud Dyczewski Przemysław",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Nowator s.c. Aleksandra Woźniak-Janeczek, Zbigniew Woźniak",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Klub Przyrodników",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Jolanta Pelczarska-Mlak Pracownia Urbanistyczna SPATIUM",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Pracownia JAG Joanna Grocholewska",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ARCBUD PROJEKT Krzysztof Zgierski",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "MONDRAdesign Łukasz Woźniak",
+     "website": "https://mondradesign.pl",
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Zbigniew Gałuszka Pacownia Projektowo-Usługowa GAMA",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ARKADA Autorska Pracownia Architektoniczna Przemysław Antonowicz",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Pracownia Studiów Architektonicznych i Planowania Przestrzennego DAG-MAR",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Paweł Oroń",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "PLAN ZABUDOWY Piotr Łuszczek",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Westmor Consulting Urszula Wódkowska",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "TCBC Architekci Tomasz Cegiełka",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "A.B.K.URBANISTYCZNO-ARCHIWALNA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Pracownia Projektowa Osuch Marzena Osuch",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Ekoart Adam Zawadzki",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "JULIUSZ KORZEŃ URBANISTA",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Jacek Banduła Pracownia Projektowa Architektury i Urbanistyki",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "SPATIUM Dariusz Brzozowski",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "GEORES Sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "BIURO ROZWOJU MIASTA \"KATOWICE\" SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Studio Planistyczne Karol Zalewski",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "R&K PROJEKT Sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Zbigniew Bronowicki BROL Systemy Przestrzenne",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Ośrodek Naukowo-Konsultacyjny Piotr Fogel",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Pracownia Urbanistyczna - Plan Szymon Kondracki",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "BIURO URBANISTYCZNE MARIA MODZELEWSKA",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Grupa Ekoformat Tomasz Wojciechowski",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "3P PROJEKT Paweł Pach",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "BIURO PROJEKTOWE PIOTR KOWALSKI",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Pracownia Projektowa Tomasz Furmańczyk",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Karolina Reczulska Pracownia Projektowa",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "E-Projekt Karol Jaworski",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Pracownia projektowa \"PLANIKA\" Joanna Śmiarowska",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "„TOOBIS” Sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Projekt Plansza Adam Sznydel",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "WKstudio urbanista architekt Wojciech Konior",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "J.O.C. GIS Jarosław Cybura",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "PRACOWNIA URBANISTYCZNA EWA MENDEL",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Wojciech Zabawa Pracownia Projektowa",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "G.P.Projekt Paweł Żebrowski",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Biuro Architektoniczno-Urbanistyczne BDK S.C.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Usługi Urbanistyczne Robert Jaworski",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Firma M.W.G. Wojciech Gajdziszewski",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "WANIK MIROSŁAW",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Pracownia Urbanistyczna STUDIUM",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ARCHITEKT STUDIO ILP BUSINESS CONSULTING – BEATA KAŁKA",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Studio-P Paulina Welgryn",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "INNOVA Projekt Sp. zo.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "PPHU MAKSBUD Maksymilian Brodzik",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Katarzyna Krupa Uniplan Architektura i Urbanistyka Katarzyna Krupa",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Pracownia Projektowa PLAN",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Renata Turek T-PROPERTY Geodezja, Wycena Nieruchomości, Urbanistyka",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Open the Box Jakub Jaźwiec",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Bartosz Poniatowski \"Projekt Miasto\"",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Karolina Niciak",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "MPZP Sp. zo.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Michał Mandziuk NEOPOLIS",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "NK Plan Natalia Kulesza",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Przestrzenika Cyprian Radka",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "INTERIOR EMILIA MINIAK",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "MACIEJ CHRZĄSZCZYŃSKI „MACH-BUD”",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "P.H.U.”CHOD-DRÓG” Andrzejewski Przemysław",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "MASTERPLAN Maciej Niżborski",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "STRUKTURA – Planowanie Przestrzenne, GIS Katarzyna Łukowicz",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "EkoPlan Jakub Kitajgrodzki",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Piotr Czajkowski PHU MAXI USŁUGI URBANISTYCZNE",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "GRUNT Paweł Pedrycz",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "WMW-PROJEKT S.C. DANUTA MIROWSKA-WALAS, DARIUSZ WALAS",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Pracownia Planowania Przestrzennego 3p Marcin Kowalski",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ERGOGIS Sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "„KRESKA” Erwin Szatan",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Dorota Zborowska",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Anna Smaś",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Beata Kuźmińska",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Biuro Studiów i Projektów \"KONTAKT\" Bohdan Wrzeszcz",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Natalia Kulesza",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "KKMTECH Spółka z ograniczoną odpowiedzialnością",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Usługi Projektowe Ewa Pieńkowska",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Pracownia Projektowa ARTPLAN Wanda Mrówka",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "AWJ Wojciech Jaworski",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "InterTIM Pietrzak Ludmiła",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Piotr Rugień Rugień Projekt",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Usługi Budowlane Robert Jamroży",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Defro spółka z ograniczoną odpowiedzialnością",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "CAT-COP Paweł Szczepański",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "nazwa firmy: Pracownia Projektowa Magdalena Głowacka",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "PRZEDSIĘBIORSTWO PROJEKTOWANIA, STUDIÓW, USŁUG I REALIZACJI „TERPPLAN” SP. Z O.O",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Q100Sz Sp.z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Monika Kołodziej- Gądek prowadząca działalność pn. UrbanMap Monika Kołodziej-Gądek,",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Sylwia Wróbel Pracownia Projektowo Usługowa",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "PROJEKT Urbanistyka i Architektura Monika Pierożyńska-Semenków",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "POSTAWSKI BOGUMIŁ",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Pracownia EKO-GEO-PLAN Dorota Matuszko",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Anna Maria Lebiedzińska-Łuksza Pracownia Projektowania Architektury i Form Użytkowych",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Spółka Budowlano – Usługowa „BUDEX” Lutomirski i Wspólnicy Sp.J",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "SYMETRIA Pracownia Urbanistyczno-Architektoniczna Tomasz Rudnik",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Kozłowski Marek - Zakład Projektowo-Budowlany Pracownia Projektowo-Studialna „Eko-Plan”",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Fundacja Inicjatyw Menadżerskich",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Pracownia Urbanistyczno- Projektowa ARTPLAN Artur Kozłowski",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Szymon Czyża Karol Szuniewicz Bartosz Kucharczyk Michał Ogrodniczak SKB GIS s.c. 10-698 Olsztyn, ul. Złota 14/ 25 NIP 7393909069",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "URBANISTYKA􀀃I􀀃ARCHITEKTURA􀀃SPÓŁKA􀀃Z􀀃OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "INFO-BIZ Profesjonalna Edukacja Sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Centrum Edukacji Zawodowej Angelika Ćwiertka",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "AgaWa projekt usługi urbanistyczne Agata Watoła",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "SZIKAGO Adam Wiliński",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Justyna Dadej",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Gisline Ilona Musiałek",
+     "website": "https://gisline.pl",
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "GIS-Projekt Jolanta Popielarska",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "OnGeo Sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "MD PROJECT Pracownia Projektowa Dariusz Łaguna",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Michał Kempiński. Pracownia architektoniczna",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Michał Knopik LOCI PROJEKT",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "AZ-Urbi Anna Zamorowska",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "RE: PLAN ARCHITEKTURA I URBANISTYKA dr inż. arch. Anna Sawicka ,",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "For Good Idea Sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Karol Głowa",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "KUNICCY – Paweł Kunicki, Robert Kunicki spółka cywilna",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Projektowanie Urbanistyczne Martynian Szreder",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Biuro Projektowo-Badawcze VANELLUS sp. z.o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Stowarzyszenie Europejski Most",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "KAM-GEO Kamil Maciąg",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "MAGDALENA BUCZEK HiArch, Plac Juliusza Kossaka 2 lok. 16, 31-106, Kraków",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Bike Relations Grzegorz Gampe",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ANI Sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "NEFA ARCHITEKCI SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Ewa Iwaszkiewicz-Beridze",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "T-PROPERTY GEODEZJA, WYCENA NIERUCHOMOŚCI, URBANISTYKA Renata Turek",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Sylwia Hasior-Rams",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Planowanie Przestrzenne Karol Poklękowski",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Iwona Wierzbicka Instytut Planowania Miejskiego Pracowania Architektoniczna",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "NEFA INTERIORS SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "GRAPH31 Joanna Małuj",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "URBANISTYKA Ewa Frankowska",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "EVOLTO Spółka z ograniczoną odpowiedzialnością",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "PRZESTRZEŃ 2K SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Biuro Projektów A+U Joanna Razmuk-Mikołajczak",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Studio Urbanistyczne Ewa Kania",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ARCHITEKTONICZNO-URBANISTYCZNA PRACOWNIA M.A.M",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Gorzowska Inżynierska Firma Konsultingowa InterProjekt Sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "KREATUS sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "PUNKT Katarzyna Grochowska",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Pracownia Urbanistyki i Architektury Krajobrazu Anna Knura",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "MG LOCUS Maciej Groszak",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Grupa NIVA Architekci sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "INDIS Sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "G PLAN Marta Głosek",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Bożena Wróblewska",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "MODO DESIGN GROUP Błażej Marchewka",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Aleksandra Kluczewska",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Przedsiębiorstwo Pdorukcyjno-Handlowe \"RADOS\" Radosław Marcinek",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "INTERHALL SP. Z O.O.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "AKINT Sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "GREEN STREET Malwina Koziestańska",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "DEVIS Igor Sobol",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "SCHWANDER POLSKA Sp. z o.o. Sp. K.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Fundacja Snopowiązałka",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "~ARKADIA~ PRACOWNIA PROJEKTOWA GRAŻYNA MICOREK",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ECO ENERGY POLAND Mariusz Staniek",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "PRACOWNIA PROJEKTOWA URBANISTKA.PL JADWIGA KURIATA",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Adrian Ochowiak",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "JL Spółka z ograniczoną odpowiedzialnością",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Rprojekt Rafał Dzierzgowski",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "FOSS4G'S CLUSTER Sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ekovert Łukasz Szkudlarek",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Impalius Usługi Budowlano Drogowe Sokalski Tomasz",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "BUDYNK Sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Komplexbud Sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ANNA GRUSZKA",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Inter TIM Sp. zo. o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Syntax Biuro Planowania Przestrzennego Małgorzata Łapeta",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Grupa EUROBUDOWA sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Studio Urbanistyczno – Inwestycyjne Justyna Fribel",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Bucher Krzysztof Wycena nieruchomości, planowanie przestrzenne",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "STANISŁAW FRANCZAK BIURO PROJEKTOWE",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "mgr inż. arch. Tomasz Jakowski",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Andrzej Olesiński - Zakład Remontowo-Budowlany",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Jacek Ignacak IG-BUD Usługi Remontowo Budowlane",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "WROCŁAWSKI INSTYTUT ZASTOSOWAŃ INFORMACJI PRZESTRZENNEJ I SZTUCZNEJ INTELIGENCJI SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "BUD-MAT Mateusz Matyja.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Firma Budowlana „GŁÓWCZYK” Piotr Główczyk",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "BUD-MAT Lucyna Matyja",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "KRZYSZTOF BUCHER Wycena nieruchomości, planowanie przestrzenne",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "FIRMA PROJEKTOWA \"BOGACZ\" MGR INŻ. ARCH. BOGUSŁAW BOGACZ",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "EKO-INVEST SP. Z O.O.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Grocholewska Joanna Pracownia JAG",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Justyna Baran-Tatarczak Solid Plan",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Przedsiębiorstwo \"MOLTER\" Sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "DASTORE SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Monumentia Sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "PROPLAN Sp. z.o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "DACH-MUR PIOTR SYCZ",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ALFA-PRO Pracownia Projektowa arch. Urszula Siwińska",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Ewa Mendel Pracownia Urbanistyczna",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "GÓRA-PROJEKT USŁUGI PLANOWANIA PRZESTRZENNEGO PAWEŁ GÓRA",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "InterTIM Sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "PRACOWNIA URBANISTYCZNO-ARCHITEKTONICZNA KNURA S.C.\" JAN KNURA, JANINA KNURA",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "EKOPRZESTRZEŃ Jacek Hoffmann",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "EKO-PLAN Pracownia Projektowa Grzegorz Jaskóła",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Studio 02 Pracownia Architektoniczna Sp. zo.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "CaroGRAF Biuro Projektowe Maciej Lesiczka",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "„AG-COMPLEX” Sp. z o. o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "PRZESTRZEŃ PODKARPACIA DAMIAN DRAGUŁA",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "EuroCompass Sp, z o.o,w Lublinie",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ANDRZEJ ZASTAWNIK ARCHITEKTONICZNO-URBANISTYCZNA PRACOWNIA M.A.M",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Piotr Rugień Pracownia Architektoniczna",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Pracownia Architektura.Krajobraz Paula Zdybiowska-Piec",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Agnieszka Marzena Skoczyńska",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Adrian Rutkowski",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "EL PLAN EWELINA LEŚNIEWSKA",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Biuro Urbanistyczne plan Projekt Sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Przedsiębiorstwo Produkcyjno Handlowo - Usługowe \"Probudim\" Beata Zdybiowska",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "STUDIO ARCHITEKTURY ARTUR OSTAFIJCZUK",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Anna Dyrda",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Zakład Murarski I Usługi Transportowe Tadeusz Wojewoda",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Wojtal Sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Katarzyna Podlaska-Krzywiec",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "FS&P ARCUS Sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Drew-Kos Sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Centrum Gospodarki Przestrzennej Sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Pracownia Architektoniczno-Urbanistyczna ARCHITEC Zofia Cytryna",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Marta Szejnfeld",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "W-IZJA Sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "URBANIKA AGATA MARCINIAK",
+     "website": "https://urbanika.pl",
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "VIP IT Sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "LOCUS Sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Anna Siwik Studio. Anna Siwik - Białous",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Iwona Jakubowska",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Magdalena Ewa Gajek",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "MK STUDIO Krzuszcz, Sosnowski",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ATP KRAKOW Sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "BIURO PROJEKTOWE LINIA JACEK WOLANIN",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "A-PLAN Usługi urbanistyczne Agnieszka Wydra",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Fundacja Wiedza Umiejętność Rozwój",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Ośrodek Kształcenia Zawodowego EDUKATOR",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Architekt Barańczuk Maciej Barańczuk",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "PLAN-PROJEKT-ART Pracownia Planowania Przestrzennego, Architektury i Sztuki, Anna Makowiecka",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Pracownia MJK s.c. Malwina Włodarczyk Jan Knura",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Instal - Bud Janusz Budzyński",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Cpoint Sp.z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Przedsiebiorstwo Handlowo - Usługowe Michał Fribel",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Rafał Kołtyś",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "M-PRO Michał Szatybełko",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Przedsiębiorstwo Produkcyjno- Usługowe „Dr Ząber” Zdzisław Ząber",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Daniel Chilimoniuk",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Pablo Garaż Paweł Staniaszek",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "CONY Sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Mgr inż. Andrzej Starykiewicz",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Narodowa Fundacja Ochrony Środowiska",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Twój DOM Małgorzata Dąbrowska",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Ewelina Pięciak",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "KAiEF ARCHITEKT i URBANISTA KATARZYNA FRĄCZAK",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Sylwia Adamkiewicz AUTO-START",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "MAŁGORZATA MORDAK STUDIO3XM",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "PLAN EXPERT Tomasz Jamielucha",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Pracownia Urbanistyczno–Architektoniczna Knura s.c. Jan Knura Malwina Włodarczyk",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Jacek Mikulak \"STARODRZEW-DOM\"",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "STUDIO DZ Daniel Załuski",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Usługi Transportowe .Remonty Dróg Jan Łaskawiec",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "PLAN ARCHITEKTURA & URBANISTYKA, dr inż. arch. Anna Sawicka",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "mPlan Biuro Planowania Przestrzennego Piotr Łapeta",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "UTILA Sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Katarzyna Krzywiec-Podlaska",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Przedsiębiorstwo Budownictwa Ogólnego \"Kartel\" S.A.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "WROCAL Boryczka Robert",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Karolina Reczulska Pracowania Projektowa",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "MS sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Dariusz Jakacki",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "EKO-TEAM Sebastian Kulikowski",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Urbiteka Planowanie przestrzenne Joanna Dokurno",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Projektowanie Architektoniczne i Urbanistyczne Małgorzata Cymbik",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ROL-KOP USŁUGI KOPARKAMI ANETA GUMIĘŻNA",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Renata Harań-Matus, Harań&Matus",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "RoadWorks Czesław Zdunek Sp. J",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "1) PUCHYR architekci inż. Małgorzata Puchyr",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "DW SPACE SPÓŁK A Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Pracownia 18 Małgorzata Frączkowska",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "INVESTY Kacper Głazaczow",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "CAT-KOP Paweł Szczepański",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "TELMAX E.R. Gliszczyńscy spółka jawna",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "INPLUS ENERGETYKA Sp. z o .o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ROBERT KURYŁO",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "PHU MASKAT Michał Oman",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ARCHIT- STUDIO ŚWIĘCIŃSKI ARCHITEKCI Zbigniew Święciński",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ADAMIETZ SP. Z O.O.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Przedsiębiorstwo Budowlane Mobud sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Ma. MM Studio Projektowe Magdalena Majczak Architekt",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Partner Firma budowlana Sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "SPORTPLUS.PL Sp. z o.o., ul. Juliusza Słowackiego 75A, 32-400, Myślenice",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Przestrzeń Projekt Kamil Filiński",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "\"GLIF\" Sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "GEOMAT Mateusz Nowak",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "JTA JAKUB TOMICZEK ARCHITEKT AUTORSKA PRACOWNIA ARCHITEKTURY",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Lidia Wilniewczyc",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "GIS-PLAN II Sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Tomasz Kuźnia",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "EuroCompass Sp. z o. o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "PHENO HORIZON Sp z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Autorska Pracownia Architektury i Urbanistyki A&U",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Centrum Informatyki \"ZETO\" S.A.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Ekolog sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Seweryn Lecki",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "AMBIENT Marta Więckowska",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Usługi projektowo - urbanistyczne Agnieszka kordalska Kliniuk",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Marcelina Leczek",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Pracownia Urbanistyczna Anna Makarewicz",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Paulina Grenda - Filip",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Biuro Planowania Przestrzennego Andrzej Starykiewicz",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "FILIP ENGLERT URBAN PROJECT",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Praqcownia Projektowa Agnieszka Chmielewska",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "AS PLANOWANIE I PROJEKTOWANIE AGNIESZKA SULEJ",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "USŁUGI URBANISTYCZNE Monika Garnowska",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "PROPLAN Społka z ograniczoną odpowiedzialnością",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "SpatialCraft Marcelin Przesław",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Rafał Owczarek KR Studio - Pracowania Architektoniczna",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Monika Kurianowicz",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ANT-PLAN USŁUGI URBANISTYCZNE DAMIAN KUBAT",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "JPZ.STUDIO Joanna Zambrzycka",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "KAM-TRANS-KOP Kamil Krupa",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Koncept Pracowania Urbanistyczna Michał Chlebowski",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Marcin Englert Pracowania Projektowa Urbiplan",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ARCHIGRAF STUDIO PROJEKTOWE Grzegorz Frączek",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Bacadum Katarzyna Barnowska",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "APU Tomasz Rodkiewicz",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Ekspertis Sp. z o. o. Sp. k",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "DANUTA ZIOBROWSKA PRACOWNIA PROJEKTOWA",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Architektura, Urbanistyka – Andrzej Kalinowski",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "KN. STUDIO Pracownia Architektoniczna ARCHITEKT Kamila Nowak Piątek",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Barbara Brzezińska- Kwaśny AGA- DOR PHPU",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Spatium Studio Monika Szczepanik",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Inżynieria Wschód Paweł Bujnowski i Maciej Bujnowski Spółka Jawna",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "AJ INWEST Jacek Szubart",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ML7 Sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "„SPORTPLUS.PL SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ”",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "TOMASZ FIGLARSKI ARCHITEKT",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Anna Połatyńska",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Jolanta Branowska Pracownia Zagospodarowania Przestrzennego",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "FS PROJEKT SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "PUMPIT Spółka z ograniczoną odpowiedzialnością",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "BITUM Sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "TECHRAMPS Sp. z o.o Sp.k.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Przestrzeń Planowania Inwestycji Iwona Jakubowska",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Małgorzata Dąbrowska-Graj ARCHITEKT",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Andrzej Popowicz",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Zakład Kształtowania Zieleni Gardens Grzegorz Sobolewski",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "NEFA EDU SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Nefa Studio Architektury Spółka z Ograniczoną Odpowiedzialnością",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Jakub Pieczyński",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Renata Swięcicka",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Beata Kałamarz-Tworek",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ZTB Polbau Sp. z o .o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Usługi projektowe Klaudia Krupa",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "HOME ARCHITEKCI ANNA ŁĄCZYŃSKA-BIESZCZAD",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Biuro Urbanistyczne PiAr Artur Pietraszewski",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "SpacoPlan Adrian Zieleniewicz",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "KR STUDIO ARCHITEKCI Sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "MAK-SYSTEM Sp. z o. o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "CZĘSTOBUD Sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Instal Cymorek Sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "PRACOWNIA ARCHITEKTÓW ZEN",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "AK SPORT Andrzej Gniado",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Aluprem Bartosz Szyszka",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "vis - Ar Pracownia Projektowa Szymon Grzegorczyk",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ATELIER ARCHITEKTURY WIESŁAWA STACHOWIAK-POTOK",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Sebastian Nega",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    }
+   ]
+  },
+  {
+   "id": "ted-bg",
+   "name": "TED award notices, BG: CPV 71410000 or urbanism term in title (from CPV 71400000/71410000/71335000/71354000 pull), Oct 2023 to Dec 2026",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "read": "2026-12-09",
+   "country": "BG",
+   "kind": "tender_awards",
+   "scriptable": true,
+   "complete": true,
+   "size": 33,
+   "note": "Winners of notices with CPV 71410000 or a local-language planning term in the title; pure architecture, surveying and (RO) 71354300 cadastre winners left out.",
+   "entries": [
+    {
+     "name": "ГЕОГРАФСКА ИНФОРМАЦИОННА СИСТЕМА - СОФИЯ ЕООД",
+     "website": null,
+     "country": "BG",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ИНФРАКОНСТРУКТ ООД",
+     "website": null,
+     "country": "BG",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ФРИБУЛ ООД",
+     "website": null,
+     "country": "BG",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ЛАЛЕВ-ЛСЛ ЕООД",
+     "website": null,
+     "country": "BG",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ЕСО ПРОЕКТ ЕООД",
+     "website": null,
+     "country": "BG",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "АГОРА 66 ООД",
+     "website": null,
+     "country": "BG",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "НАЦИОНАЛЕН ЦЕНТЪР ЗА ТЕРИТОРИАЛНО РАЗВИТИЕ ЕАД",
+     "website": "http://www.ncrdhp.bg/",
+     "country": "BG",
+     "in_hz": true,
+     "hz_name": "National Centre for Regional Development (NCRD)",
+     "in_scope": true
+    },
+    {
+     "name": "ФОР РАЙС ЕООД",
+     "website": null,
+     "country": "BG",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ГЕОКАД-93 ЕООД",
+     "website": null,
+     "country": "BG",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ВИАРХ и ГЕОКАД",
+     "website": null,
+     "country": "BG",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "УСТРОЙСТВЕНО ПЛАНИРАНЕ САМОКОВ 2024",
+     "website": null,
+     "country": "BG",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ИНВЕСТИЦИОННО ПРОЕКТИРАНЕ ЕООД",
+     "website": null,
+     "country": "BG",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "АБ Инженеринг София ЕООД",
+     "website": null,
+     "country": "BG",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "СПАТО ООД",
+     "website": null,
+     "country": "BG",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "БУЛ СТРОЙ КОНСУЛТ-ВАРНА ЕООД",
+     "website": null,
+     "country": "BG",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ДИЗАЙН ЕКСПЕРТ ПРО ЕООД",
+     "website": null,
+     "country": "BG",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ИНЖКОНСУЛТПРОЕКТ ООД",
+     "website": null,
+     "country": "BG",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ТРАФИК ХОЛДИНГ ЕООД",
+     "website": null,
+     "country": "BG",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ИНТЕР БИЛДИНГ ПРОЕКТ ООД",
+     "website": null,
+     "country": "BG",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "БУЛПЛАН ООД",
+     "website": null,
+     "country": "BG",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ЛЕСС ЕООД",
+     "website": null,
+     "country": "BG",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Булгар Бридж енд Роуд ЕООД ,,ЕИК 207128524, /оферта подадена от DIMITAR GEORGIEV MARKOV/",
+     "website": null,
+     "country": "BG",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ДЗЗД УСТРОЙСТВЕНО ПЛАНИРАНЕ САМОКОВ 2024\"",
+     "website": null,
+     "country": "BG",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ЛЕНДПРОЕКТ ООД",
+     "website": null,
+     "country": "BG",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ИНОВАЦИОННИ СИСТЕМИ - БУРГАС ЕООД",
+     "website": null,
+     "country": "BG",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "АДОРИА КОНСУЛТ ЕООД",
+     "website": null,
+     "country": "BG",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ПРОЕКТИНФРА ЕООД",
+     "website": null,
+     "country": "BG",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Ий Кей Джей България Кънсълтинг Енджиниърс ООД",
+     "website": "https://ekj.bg/",
+     "country": "BG",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "БЛАГОЕВГРАД ПРОЕКТ 2021 ЕООД",
+     "website": null,
+     "country": "BG",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ИНСТИТУТ ЗА УПРАВЛЕНИЕ НА ПРОГРАМИ И ПРОЕКТИ ООД",
+     "website": "https://ippm-bg.org",
+     "country": "BG",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ГЕОАРХ ЕООД",
+     "website": null,
+     "country": "BG",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ДЗЗД ГЕОКОНСУЛТ",
+     "website": null,
+     "country": "BG",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ЕР ТЕ КОНСУЛТ ЕООД",
+     "website": null,
+     "country": "BG",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    }
+   ]
+  },
+  {
+   "id": "ted-cz",
+   "name": "TED award notices, CZ: CPV 71410000 or urbanism term in title (from CPV 71400000/71410000/71335000/71354000 pull), Oct 2023 to Dec 2026",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "read": "2026-12-09",
+   "country": "CZ",
+   "kind": "tender_awards",
+   "scriptable": true,
+   "complete": true,
+   "size": 27,
+   "note": "Winners of notices with CPV 71410000 or a local-language planning term in the title; pure architecture, surveying and (RO) 71354300 cadastre winners left out.",
+   "entries": [
+    {
+     "name": "DaF - PROJEKT s.r.o.",
+     "website": "https://www.daf-projekt.cz/",
+     "country": "CZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "gogolák+grasse s.r.o.",
+     "website": "https://www.architect-plus.cz/top100/ocenene-ateliery/gogolak-grasse/",
+     "country": "CZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Akad. arch. NESLÁDEK PETR",
+     "website": null,
+     "country": "CZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Ing.arch. Koubek Pavel",
+     "website": null,
+     "country": "CZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "DHI a.s.",
+     "website": null,
+     "country": "CZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "re:architekti studio s.r.o.",
+     "website": null,
+     "country": "CZ",
+     "in_hz": true,
+     "hz_name": "re:architekti",
+     "in_scope": true
+    },
+    {
+     "name": "UNIT architekti s.r.o.",
+     "website": null,
+     "country": "CZ",
+     "in_hz": true,
+     "hz_name": "UNIT architekti",
+     "in_scope": true
+    },
+    {
+     "name": "NDCON s.r.o.",
+     "website": null,
+     "country": "CZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "CityTraffic, s.r.o.",
+     "website": "https://citytraffic.cz",
+     "country": "CZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "AND, spol. s r.o.",
+     "website": "https://andarch.cz/",
+     "country": "CZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "knesl kynčl architekti s.r.o.",
+     "website": "https://knesl-kyncl.com/",
+     "country": "CZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Ateliér Cihlář-Svoboda s.r.o.",
+     "website": null,
+     "country": "CZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Atelier T - plan, s.r.o.",
+     "website": null,
+     "country": "CZ",
+     "in_hz": true,
+     "hz_name": "Atelier T-plan",
+     "in_scope": true
+    },
+    {
+     "name": "EKOLA group, spol. s r.o.",
+     "website": null,
+     "country": "CZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Ing. arch. Veronika Šindlerová",
+     "website": null,
+     "country": "CZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Ing. arch. Simona Vondráčková, Ph.D.",
+     "website": null,
+     "country": "CZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Mgr. Ing. Lucie Radilová",
+     "website": null,
+     "country": "CZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Ing. SENDLER ZDENĚK",
+     "website": null,
+     "country": "CZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "AGROPLAN, spol. s r.o.",
+     "website": null,
+     "country": "CZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Institut regionálních informací, s.r.o.",
+     "website": "https://www.iri.cz/",
+     "country": "CZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "ASITIS s.r.o.",
+     "website": "https://asitis.cz",
+     "country": "CZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Atregia s.r.o.",
+     "website": null,
+     "country": "CZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Společnost Ateliér Cihlář-Svoboda s.r.o. – Vondráčková",
+     "website": null,
+     "country": "CZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Ing. arch. Vojtěch Bis + Ing. arch. Ondřej Chudý, Ph.D.",
+     "website": null,
+     "country": "CZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Lucký architects s. r. o.",
+     "website": "https://www.luckyarchitects.com/",
+     "country": "CZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Neuvirt Novotná architekti s.r.o.",
+     "website": null,
+     "country": "CZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Ing. Jana Pyšková",
+     "website": null,
+     "country": "CZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    }
+   ]
+  },
+  {
+   "id": "ted-ee",
+   "name": "TED award notices, EE: CPV 71410000 or urbanism term in title (from CPV 71400000/71410000/71335000/71354000 pull), Oct 2023 to Dec 2026",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "read": "2026-12-09",
+   "country": "EE",
+   "kind": "tender_awards",
+   "scriptable": true,
+   "complete": true,
+   "size": 2,
+   "note": "Winners of notices with CPV 71410000 or a local-language planning term in the title; pure architecture, surveying and (RO) 71354300 cadastre winners left out.",
+   "entries": [
+    {
+     "name": "Leica Geosystems Technology A/S",
+     "website": null,
+     "country": "EE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "OÜ Geodata Arendus",
+     "website": null,
+     "country": "EE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    }
+   ]
+  },
+  {
+   "id": "ted-hr",
+   "name": "TED award notices, HR: CPV 71410000 or urbanism term in title (from CPV 71400000/71410000/71335000/71354000 pull), Oct 2023 to Dec 2026",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "read": "2026-12-09",
+   "country": "HR",
+   "kind": "tender_awards",
+   "scriptable": true,
+   "complete": true,
+   "size": 13,
+   "note": "Winners of notices with CPV 71410000 or a local-language planning term in the title; pure architecture, surveying and (RO) 71354300 cadastre winners left out.",
+   "entries": [
+    {
+     "name": "Akteracija d.o.o.",
+     "website": null,
+     "country": "HR",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "URBANIZAM DUBROVNIK d.o.o.",
+     "website": "https://urbanizam.hr",
+     "country": "HR",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "OMEGA ENGINEERING, d.o.o.",
+     "website": null,
+     "country": "HR",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Arhitektonski fakultet",
+     "website": null,
+     "country": "HR",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ASK ATELIER d.o.o.",
+     "website": null,
+     "country": "HR",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "APE d.o.o.",
+     "website": null,
+     "country": "HR",
+     "in_hz": true,
+     "hz_name": "APE",
+     "in_scope": true
+    },
+    {
+     "name": "Institut za povijest umjetnosti",
+     "website": null,
+     "country": "HR",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "URED OVLAŠTENE ARHITEKTICE JOSIPA RUŽIĆ j.d.o.o.",
+     "website": null,
+     "country": "HR",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "NISKO d.o.o.",
+     "website": null,
+     "country": "HR",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "URED VOJNOVIĆ, d.o.o.",
+     "website": null,
+     "country": "HR",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "URED MARČIĆ d.o.o.",
+     "website": null,
+     "country": "HR",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "URBANEX, d.o.o.",
+     "website": null,
+     "country": "HR",
+     "in_hz": true,
+     "hz_name": "URBANEX",
+     "in_scope": true
+    },
+    {
+     "name": "Halliburton BV",
+     "website": "https://www.halliburton.com",
+     "country": "HR",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    }
+   ]
+  },
+  {
+   "id": "ted-hu",
+   "name": "TED award notices, HU: CPV 71410000 or urbanism term in title (from CPV 71400000/71410000/71335000/71354000 pull), Oct 2023 to Dec 2026",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "read": "2026-12-09",
+   "country": "HU",
+   "kind": "tender_awards",
+   "scriptable": true,
+   "complete": true,
+   "size": 12,
+   "note": "Winners of notices with CPV 71410000 or a local-language planning term in the title; pure architecture, surveying and (RO) 71354300 cadastre winners left out.",
+   "entries": [
+    {
+     "name": "URBAN-LIS STÚDIÓ Településrendezési és Építészeti Korlátolt Felelősségű Társaság",
+     "website": "https://www.urbanlis.hu",
+     "country": "HU",
+     "in_hz": true,
+     "hz_name": "Urban-Lis Stúdió",
+     "in_scope": true
+    },
+    {
+     "name": "Lépték-Terv Tájépítész Iroda Kft.",
+     "website": "https://www.leptek.hu",
+     "country": "HU",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Völgyzugoly Műhely Területfejlesztő és Tervező Kft",
+     "website": null,
+     "country": "HU",
+     "in_hz": true,
+     "hz_name": "Völgyzugoly Műhely",
+     "in_scope": true
+    },
+    {
+     "name": "C.D.C. Településfejlesztési Tervező és Tanácsadó Kft.",
+     "website": "https://cdckft.hu",
+     "country": "HU",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Korényi és Társai Építész Kft.",
+     "website": null,
+     "country": "HU",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Obeliszk Stúdió Tervező és Szolgáltató Kft.",
+     "website": null,
+     "country": "HU",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Spatialist Magyar Területfejlesztési Tervező és Kutató Iroda Kft.",
+     "website": null,
+     "country": "HU",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ITI Magyarország Kft.",
+     "website": "https://itimagyarorszag.hu",
+     "country": "HU",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Értékterv Mérnöki Szolgáltató és Tanácsadó Korlátolt Felelősségű Társaság",
+     "website": "https://ertekterv.hu",
+     "country": "HU",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Minerva Térinformatikai és Várostervező Kft",
+     "website": "https://www.spatialist.hu/",
+     "country": "HU",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "VÁTI Városépítési Tanácsadó és Tervező Iroda Korlátolt Felelősségű Társaság",
+     "website": "https://www.ertekterv.hu",
+     "country": "HU",
+     "in_hz": true,
+     "hz_name": "VÁTI Városépítési Kft.",
+     "in_scope": true
+    },
+    {
+     "name": "VÁROS-TEAMPANNON Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság",
+     "website": "https://teampannon.hu",
+     "country": "HU",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    }
+   ]
+  },
+  {
+   "id": "ted-lt",
+   "name": "TED award notices, LT: CPV 71410000 or urbanism term in title (from CPV 71400000/71410000/71335000/71354000 pull), Oct 2023 to Dec 2026",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "read": "2026-12-09",
+   "country": "LT",
+   "kind": "tender_awards",
+   "scriptable": true,
+   "complete": true,
+   "size": 11,
+   "note": "Winners of notices with CPV 71410000 or a local-language planning term in the title; pure architecture, surveying and (RO) 71354300 cadastre winners left out.",
+   "entries": [
+    {
+     "name": "Kauno savivaldybės įmonė 'Kauno planas'",
+     "website": null,
+     "country": "LT",
+     "in_hz": true,
+     "hz_name": "Kauno planas",
+     "in_scope": true
+    },
+    {
+     "name": "MGGP Aero Sp. zo.o.",
+     "website": null,
+     "country": "LT",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "MB \"Bluma Collective\"",
+     "website": "https://bluma.lt",
+     "country": "LT",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Gamtos paveldo fondas",
+     "website": "www.gpf.lt",
+     "country": "LT",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Poliplan",
+     "website": "www.poliplan.lt",
+     "country": "LT",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Valstybės įmonė Registrų centras",
+     "website": "www.registrucentras.lt",
+     "country": "LT",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "UAB \"Kauno planas\"",
+     "website": "www.kaunoplanas.lt",
+     "country": "LT",
+     "in_hz": true,
+     "hz_name": "Kauno planas",
+     "in_scope": true
+    },
+    {
+     "name": "MB Urboplana",
+     "website": null,
+     "country": "LT",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "UAB Gaučė ir Ko",
+     "website": "https://gauce.lt/",
+     "country": "LT",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "UAB Archinova",
+     "website": "www.archinova.lt",
+     "country": "LT",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Valstybės įmonė Žemės ūkio duomenų centras",
+     "website": null,
+     "country": "LT",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    }
+   ]
+  },
+  {
+   "id": "ted-lv",
+   "name": "TED award notices, LV: CPV 71410000 or urbanism term in title (from CPV 71400000/71410000/71335000/71354000 pull), Oct 2023 to Dec 2026",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "read": "2026-12-09",
+   "country": "LV",
+   "kind": "tender_awards",
+   "scriptable": true,
+   "complete": true,
+   "size": 12,
+   "note": "Winners of notices with CPV 71410000 or a local-language planning term in the title; pure architecture, surveying and (RO) 71354300 cadastre winners left out.",
+   "entries": [
+    {
+     "name": "SIA \"REĢIONĀLIE PROJEKTI\"",
+     "website": null,
+     "country": "LV",
+     "in_hz": true,
+     "hz_name": "Reģionālie projekti",
+     "in_scope": true
+    },
+    {
+     "name": "Sabiedrība ar ierobežotu atbildību \"Grupa93\"",
+     "website": null,
+     "country": "LV",
+     "in_hz": true,
+     "hz_name": "Metrum",
+     "in_scope": true
+    },
+    {
+     "name": "Sabiedrība ar ierobežotu atbildību \"MARK ARHITEKTI\"",
+     "website": null,
+     "country": "LV",
+     "in_hz": true,
+     "hz_name": "Metrum",
+     "in_scope": true
+    },
+    {
+     "name": "Pillar Contractor, SIA",
+     "website": null,
+     "country": "LV",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "SIA \"METRUM\"",
+     "website": null,
+     "country": "LV",
+     "in_hz": true,
+     "hz_name": "Metrum",
+     "in_scope": true
+    },
+    {
+     "name": "SIA \"Grupa93\"",
+     "website": null,
+     "country": "LV",
+     "in_hz": true,
+     "hz_name": "Grupa93",
+     "in_scope": true
+    },
+    {
+     "name": "Sabiedrība ar ierobežotu atbildību \"MADE arhitekti\"",
+     "website": null,
+     "country": "LV",
+     "in_hz": true,
+     "hz_name": "Metrum",
+     "in_scope": true
+    },
+    {
+     "name": "Sabiedrība ar ierobežotu atbildību \"METRUM\"",
+     "website": null,
+     "country": "LV",
+     "in_hz": true,
+     "hz_name": "Metrum",
+     "in_scope": true
+    },
+    {
+     "name": "Sabiedrība ar ierobežotu atbildību \"arhitektu birojs JAUNROMĀNS un ĀBELE\"",
+     "website": null,
+     "country": "LV",
+     "in_hz": true,
+     "hz_name": "Metrum",
+     "in_scope": true
+    },
+    {
+     "name": "SIA \"Ainavas izpētes un plānošanas institūts\"",
+     "website": null,
+     "country": "LV",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "SIA \"RUUME arhitekti\"",
+     "website": null,
+     "country": "LV",
+     "in_hz": true,
+     "hz_name": "RUUME arhitekti",
+     "in_scope": true
+    },
+    {
+     "name": "SIA ĒTER",
+     "website": null,
+     "country": "LV",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    }
+   ]
+  },
+  {
+   "id": "ted-pl",
+   "name": "TED award notices, PL: CPV 71410000 or urbanism term in title (from CPV 71400000/71410000/71335000/71354000 pull), Oct 2023 to Dec 2026",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "read": "2026-12-09",
+   "country": "PL",
+   "kind": "tender_awards",
+   "scriptable": true,
+   "complete": true,
+   "size": 77,
+   "note": "In PL, CPV 71400000 on TED is mostly building design; urbanism contracts sit below the EU threshold (see pl-bzp-planning-awards).",
+   "entries": [
+    {
+     "name": "NM architekci TOMASZ MARCINIEWICZ",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Towarzystwo Przyrodnicze Dubelt",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "EkoExpert Doradztwo Ekologiczne i Gospodarcze Spółka z ograniczoną odpowiedzialnością",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Centrum Ochrony Mokradeł",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Pracownia Architektury i Urbanistyki Rafał Mazur",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "GDA Łukasz Gaj",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "STRABAG Sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Muro Architekci Sp. z o.o., ul. Nawrot 9/11 lok. 7, 90-060 Łódź",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Bureau Babyn Michałowski Biuro Projektów Lewicki Łatak",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Inwest-Serwis Spółka z ograniczoną odpowiedzialnością",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Adamietz Sp. z o.o.",
+     "website": "http://www.adamietz.pl",
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Archigrest sp z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "TOPOSCAPE sp . z.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ARCH-DECO SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Ekocentrum - Wrocławski Ośrodek Usług Ekologicznych Sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Wielobranżowe Przedsiębiorstwo Inwestycyjne WUDIMEKS Sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Michał Michałowski",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Ernest Babyn",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Kazimierz Łatak",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "PORR S.A.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Narodowa Fundacja Ochrony Środowiska",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ELEKTROTIM S.A.",
+     "website": "https://www.elektrotim.pl",
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Natura International Polska",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Firma usługowa ECO-HELP Sabina Klich",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Gobio - Usługi Przyrodnicze Michał Mięsikowski",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Fundacja Snopowiązałka",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ecoTerra Tomasz Furtak",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Sylwia Kowalcze−Magiera Komag Consulting",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Paludella Pracownia Przyrodnicza Katarzyna Kiaszewicz",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Instytut OZE sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Zakład Wykonawstwa Sieci Elektrycznych „MEGA-POL” S.A.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "MURO Architekci Sp. z o. o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "PBW INŻYNIERIA SP. Z O. O.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "K3XMORE Sp. z o.o.",
+     "website": "https://k3xmore.com.pl/",
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Budimex S.A",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Heinle, Wischer und Partner Architekci Sp. z o.o",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "MODULOR SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "PROLOG SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Atelier Tektura Sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ZOA Architekci Sp. z o.o",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "BDM Architekci sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Mostostal Kraków S.A.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "BDR Architekci sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "GM ROADS Polska sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "A2P2 architecture & planning Monika Arczyńska (lider konsorcjum) oraz KCAP B.V. (uczestnik konsorcjum)",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Komag Consulting Sylwia Kowalcze-Magiera",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "SAAW Sp. z o.o.",
+     "website": "https://www.saaw.pl/",
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Klub Przyrodników",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Primost Południe Sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "DROGOPOL Sp. z o. o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "K.Ingarden, J.Ewy Architekci sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Przedsiębiorstwem Budownictwa Energetycznego ELBUD Poznań S.A.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Przedsiębiorstwem Państwowym Biurem Urządzania Lasu i Geodezji Leśnej",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "TRITURUS Usługi przyrodnicze Ewa Jędrzejewska-Domalewska",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "PROLOG sp. z o. o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Landscape Practice Marta Tomasiak",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Piotr Kwiatkowski Usługi Ochrony Środowiska KORONGO",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Gąska Wojcieszak Pracownia Architektoniczna Sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Przemysław Lak",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "TŁO Michał Sikorski Architekt",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "MWM Architekci Sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Pracownia Projektowa „COLOSSEUM” Mirosław Zwolski w spadku",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Jakub Kozaczenko",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "JSK Architekci Sp. z o. o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "MAXBERG SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "JAZ+ ARCHITEKCI SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "SZELEST Pracownia Aleksandra Wiktorko-Rakoczy",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ELEMONT S.A.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Bułat Architekci Spółka z ograniczoną odpowiedzialnością",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Tektonika Architekci Sp. z o.o. Sp. k.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Zygmunt Borawski Architekt",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Jan Przedpełski",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "CH+ ARCHITEKCI",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "UGO Hugon Kowalski",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "MACIEJ SIUDA PRACOWNIA",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "TAXUS UL Spółka z ograniczoną odpowiedzialnością",
+     "website": "https://grupa-taxus.pl/",
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Stelmach i Partnerzy Biuro Architektoniczne Sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    }
+   ]
+  },
+  {
+   "id": "ted-ro",
+   "name": "TED award notices, RO: CPV 71410000 or urbanism term in title (from CPV 71400000/71410000/71335000/71354000 pull), Oct 2023 to Dec 2026",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "read": "2026-12-09",
+   "country": "RO",
+   "kind": "tender_awards",
+   "scriptable": true,
+   "complete": true,
+   "size": 36,
+   "note": "Winners of notices with CPV 71410000 or a local-language planning term in the title; pure architecture, surveying and (RO) 71354300 cadastre winners left out.",
+   "entries": [
+    {
+     "name": "SC AEDILIS PROIECT SRL",
+     "website": "https://www.aedilisproiect.ro",
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "UNIVERSITATEA \"BABES-BOLYAI\" Cluj-Napoca",
+     "website": "https://www.ubbcluj.ro",
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "VEGO CONCEPT ENGINEERING S.R.L.",
+     "website": "https://www.e-licitatie.ro",
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ARIA URBANA",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "GEODATA SERVICES",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "KXL STUDIO",
+     "website": "http://kxlstudio.ro",
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "RAUMPLAN DESIGN",
+     "website": "https://www.raumplandesign.webs.com",
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Agorapolis SRL",
+     "website": "http://agorapolis.ro",
+     "country": "RO",
+     "in_hz": true,
+     "hz_name": "agorapolis",
+     "in_scope": true
+    },
+    {
+     "name": "Total Business Land SRL",
+     "website": "https://totalbusinessland.ro/",
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "SUBCONTROL",
+     "website": "https://www.subcontrol.ro",
+     "country": "RO",
+     "in_hz": true,
+     "hz_name": "Subcontrol",
+     "in_scope": true
+    },
+    {
+     "name": "Daedalus Proiect",
+     "website": "https://www.daedalus-proiect.ro/",
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Universitatea de Arhitectura si Urbanism \"Ion Mincu\"",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "UNIVERSITATEA BABES BOLYAI CHIRII SI CAZARE",
+     "website": "https://www.ubbcluj.ro",
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "PRO ARHITECTURA",
+     "website": "https://www.pro-arhitectura.ro",
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "URBAN ARTGRID",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "FIATEST",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "NANOTERRA",
+     "website": "https://www.nanoterra.ro/",
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "KUB ATELIER S.R.L.",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "MASSTUDIO",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "EYES CONSULT",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "REDV BIROU DE ARHITECTURĂ ŞI URBANISM",
+     "website": "https://redv.ro",
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "FIDA SOLUTIONS",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ARTTEK C.B.",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "CORNEL & CORNEL TOPOEXIM S.R.L",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Western Outdoor",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "AREAL DESIGN",
+     "website": "https://arealdesign.ro",
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "DEA URBISDESIGN",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "URBAN TEAM SRL",
+     "website": "https://www.urbanteam.ro",
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "ARIA 42 STUDIO",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ATELIER DECUMANUS",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "VEGO DESIGN EXPERTISE",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "BLACK LIGHT S.R.L.",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "S.C. STOCAD PROIECT S.R.L.",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "PROMETER M&G SRL",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "STRATEGII URBANE S.R.L.",
+     "website": "https://www.strategiiurbane.ro",
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "ARIAConcept Architecture",
+     "website": "https://www.ariaconcept.ro",
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    }
+   ]
+  },
+  {
+   "id": "ted-sk",
+   "name": "TED award notices, SK: CPV 71410000 or urbanism term in title (from CPV 71400000/71410000/71335000/71354000 pull), Oct 2023 to Dec 2026",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "read": "2026-12-09",
+   "country": "SK",
+   "kind": "tender_awards",
+   "scriptable": true,
+   "complete": true,
+   "size": 1,
+   "note": "Winners of notices with CPV 71410000 or a local-language planning term in the title; pure architecture, surveying and (RO) 71354300 cadastre winners left out.",
+   "entries": [
+    {
+     "name": "ESPRIT spol. s r.o.",
+     "website": null,
+     "country": "SK",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    }
+   ]
+  },
+  {
+   "id": "ted-si",
+   "name": "TED award notices, SI: CPV 71410000 or urbanism term in title (from CPV 71400000/71410000/71335000/71354000 pull), Oct 2023 to Dec 2026",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "read": "2026-12-09",
+   "country": "SI",
+   "kind": "tender_awards",
+   "scriptable": true,
+   "complete": true,
+   "size": 17,
+   "note": "Winners of notices with CPV 71410000 or a local-language planning term in the title; pure architecture, surveying and (RO) 71354300 cadastre winners left out.",
+   "entries": [
+    {
+     "name": "LJUBLJANSKI URBANISTIČNI ZAVOD d.d.",
+     "website": "http://www.luz.si",
+     "country": "SI",
+     "in_hz": true,
+     "hz_name": "LUZ (Ljubljanski urbanistični zavod)",
+     "in_scope": true
+    },
+    {
+     "name": "Z E U družba za načrtovanje in inženiring d.o.o.",
+     "website": "https://zeu.si",
+     "country": "SI",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "LOCUS prostorske informacijske rešitve, d.o.o.",
+     "website": "https://locus.si/",
+     "country": "SI",
+     "in_hz": true,
+     "hz_name": "Locus",
+     "in_scope": true
+    },
+    {
+     "name": "MUPRA, inženirske dejavnosti in tehnično svetovanje d.o.o.",
+     "website": null,
+     "country": "SI",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "INŽENIRING BIRO, družba za inženiring in projektiranje, d.o.o.",
+     "website": null,
+     "country": "SI",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ACER Prostorsko načrtovanje, projektiranje in varstvo okolja, Novo mesto, d.o.o.",
+     "website": null,
+     "country": "SI",
+     "in_hz": true,
+     "hz_name": "Acer Novo mesto",
+     "in_scope": true
+    },
+    {
+     "name": "ZUM urbanizem, planiranje, projektiranje d.o.o.",
+     "website": null,
+     "country": "SI",
+     "in_hz": true,
+     "hz_name": "ZUM urbanizem, planiranje, projektiranje",
+     "in_scope": true
+    },
+    {
+     "name": "ELEKTROINŠTITUT MILAN VIDMAR inštitut za elektrogospodarstvo in elektroindustrijo, Ljubljana, Hajdrihova 2",
+     "website": null,
+     "country": "SI",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "IGEA, Svetovanje in storitve s področja nepremičnin, infrastrukture in prostora, d.o.o.",
+     "website": null,
+     "country": "SI",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "SAPO, studio za arhitekturo, planiranje in oblikovanje, d.o.o.",
+     "website": "https://www.sapo.si/",
+     "country": "SI",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "GEODETSKO PODJETJE SEŽANA, geodetske storitve d.o.o.",
+     "website": null,
+     "country": "SI",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "SAVAPROJEKT družba za razvoj, projektiranje, konzalting, inženiring d.d. Krško",
+     "website": null,
+     "country": "SI",
+     "in_hz": true,
+     "hz_name": "Savaprojekt",
+     "in_scope": true
+    },
+    {
+     "name": "RRD, REGIJSKA RAZVOJNA DRUŽBA d.o.o., družba za sonaravno urejanje prostora, Domžale",
+     "website": null,
+     "country": "SI",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "IBE, d.d., svetovanje, projektiranje in inženiring",
+     "website": "https://www.ibe.si/",
+     "country": "SI",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Razvojni center PLANIRANJE d.o.o. Celje",
+     "website": null,
+     "country": "SI",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "AQUARIUS ekološki inženiring d.o.o. Ljubljana",
+     "website": null,
+     "country": "SI",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "KALIOPA, informacijske rešitve d.o.o.",
+     "website": "https://www.kaliopa.si/",
+     "country": "SI",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    }
+   ]
+  },
+  {
+   "id": "ee-planeerijad",
+   "name": "Eesti Planeerijate Ühing: offices linked to members (Liikmetega seotud bürood)",
+   "url": "https://www.planeerijad.ee/liikmed/",
+   "read": "2026-12-09",
+   "country": "EE",
+   "kind": "professional_body",
+   "scriptable": true,
+   "complete": true,
+   "size": 11,
+   "note": "Association has 110+ individual members; this is its short list of member-linked planning offices.",
+   "entries": [
+    {
+     "name": "OÜ Guru Projekt",
+     "website": "https://www.guruprojekt.ee/",
+     "country": "EE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Arhitektuuribüroo Kuvand OÜ",
+     "website": "https://kuvand.ee",
+     "country": "EE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Terlander OÜ",
+     "website": "https://terlander.ee/",
+     "country": "EE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "RUUM JA MAASTIK OÜ",
+     "website": "https://ruumjamaastik.ee",
+     "country": "EE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Ruum Raamis OÜ",
+     "website": null,
+     "country": "EE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Hendrikson DGE",
+     "website": "https://dge.ee/",
+     "country": "EE",
+     "in_hz": true,
+     "hz_name": "Hendrikson DGE",
+     "in_scope": true
+    },
+    {
+     "name": "Kobras OÜ",
+     "website": "https://kobras.ee/",
+     "country": "EE",
+     "in_hz": true,
+     "hz_name": "Kobras",
+     "in_scope": true
+    },
+    {
+     "name": "AB Artes Terrae OÜ",
+     "website": "https://www.artes.ee/",
+     "country": "EE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "OÜ Entec Eesti",
+     "website": "https://www.entec.ee",
+     "country": "EE",
+     "in_hz": true,
+     "hz_name": "Entec Eesti",
+     "in_scope": true
+    },
+    {
+     "name": "Skepast&Puhkim OÜ",
+     "website": "https://skpk.ee/",
+     "country": "EE",
+     "in_hz": true,
+     "hz_name": "Skepast&Puhkim",
+     "in_scope": true
+    },
+    {
+     "name": "K-Projekt AS",
+     "website": "https://kprojekt.ee/",
+     "country": "EE",
+     "in_hz": true,
+     "hz_name": "K-Projekt",
+     "in_scope": true
+    }
+   ]
+  },
+  {
+   "id": "cz-upr2026",
+   "name": "Urbanistický projekt roku 2026: designers (projektant) of the 12 nominated projects",
+   "url": "https://www.stavbaroku.cz/urbanisticky-projekt-roku-2026/",
+   "read": "2026-12-09",
+   "country": "CZ",
+   "kind": "competition",
+   "scriptable": true,
+   "complete": true,
+   "size": 12,
+   "note": "National urbanism award run with AUÚP; 2024 and 2025 pages no longer list the entries.",
+   "entries": [
+    {
+     "name": "Kuba & Pilař architekti s.r.o.",
+     "website": null,
+     "country": "CZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Autorské sdružení Tomáš Vymetálek Architects s.r.o.",
+     "website": null,
+     "country": "CZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Atelier Gram",
+     "website": "https://www.ateliergram.com/",
+     "country": "CZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Cityförster",
+     "website": null,
+     "country": "CZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Městský ateliér prostorového plánování a architektury (MAPPA)",
+     "website": null,
+     "country": "CZ",
+     "in_hz": true,
+     "hz_name": "MAPPA Ostrava",
+     "in_scope": true
+    },
+    {
+     "name": "A8000 s.r.o.",
+     "website": null,
+     "country": "CZ",
+     "in_hz": true,
+     "hz_name": "A8000",
+     "in_scope": true
+    },
+    {
+     "name": "2T engineering s.r.o.",
+     "website": null,
+     "country": "CZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "TOP CON SERVIS s.r.o.",
+     "website": null,
+     "country": "CZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "SUDOP PRAHA a.s.",
+     "website": "https://www.sudop.cz/",
+     "country": "CZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Ateliér k světu",
+     "website": "https://www.atelierksvetu.cz/",
+     "country": "CZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Kamil Mrva Architects, s.r.o.",
+     "website": null,
+     "country": "CZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "CASUA s.r.o.",
+     "website": "https://www.casua.cz/",
+     "country": "CZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    }
+   ]
+  }
+ ],
+ "unreadable": [
+  {
+   "name": "Registrul Urbaniștilor din România (RUR): Tabloul Național al Urbaniștilor",
+   "url": "https://www.rur.ro/tabloul-urbanistilor",
+   "why": "not found",
+   "api_or_feed": "PDF register (https://www.rur.ro/download/9483) lists only individual urbanists with signing rights, no firms"
+  },
+  {
+   "name": "ČKA register of authorised architects (A.2 územní plánování)",
+   "url": "https://www.cka.cz",
+   "why": "script-only",
+   "api_or_feed": null
+  },
+  {
+   "name": "AUÚP (Asociace pro urbanismus a územní plánování) members",
+   "url": "http://www.urbanismus.cz/clenstvi",
+   "why": "not found",
+   "api_or_feed": "Member list names about 245 individuals only, no firms"
+  },
+  {
+   "name": "EÚPČ Evidence územně plánovací činnosti (plans and their makers)",
+   "url": "https://eupc.uur.cz/dokumentaceakcesestava",
+   "why": "script-only",
+   "api_or_feed": "Angular app; export function exists but not read"
+  },
+  {
+   "name": "ISVZ / VVZ Czech public procurement open data",
+   "url": "https://isvz.nipez.cz/opendata/nova",
+   "why": "script-only",
+   "api_or_feed": "JSON open data documented at isvz.nipez.cz (bulk files), not pulled in this run"
+  },
+  {
+   "name": "Magyar Építész Kamara névjegyzék (TT településtervező)",
+   "url": "https://eugyintezes.mekon.hu/index.php?u=nevjegyzek",
+   "why": "script-only",
+   "api_or_feed": null
+  },
+  {
+   "name": "Magyar Urbanisztikai Társaság",
+   "url": "https://mut.hu/",
+   "why": "not found",
+   "api_or_feed": "No member or firm list on the site"
+  },
+  {
+   "name": "TED award notices, Serbia",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "why": "not found",
+   "api_or_feed": "0 award notices for these CPVs since Oct 2023 (Serbia uses its own portal)"
+  },
+  {
+   "name": "TED award notices 2019 to Sep 2023 (pre-eForms)",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "why": "not found",
+   "api_or_feed": "Old-format notices carry no winner-name field in the search API"
+  }
+ ]
+}

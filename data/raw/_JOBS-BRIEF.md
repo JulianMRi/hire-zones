@@ -4,7 +4,17 @@ The site "Figure Ground" is a globe + directory of firms that do urban design / 
 
 ## Hard rules
 - Only facts you saw today on a real page. Never invent a role, URL, date, employer or office. If unsure, leave it out.
-- A role counts only if its title is an urbanism role: urban designer, urban planner, town planner, masterplanner, planning consultant, planning officer, stedenbouwkundige, planoloog, Stadtplaner/in, Städtebauer/in, urbaniste, chargé(e) d'études urbanisme, urbanista, byplanlægger, planarkitekt, landscape architect ONLY when the ad names urban design / public space / masterplanning work, GIS/planning analyst in a planning team, intern/trainee/graduate in one of these. Not: pure building architect, interior, BIM modeller, admin, sales.
+- A role counts only if its subject is cities, towns, regions or land use and it falls in one of these fields (since 2026-12-09; tag each role with `field`). Interns, trainees and graduates in any of them count too.
+  - `urban_design`: urban designer, masterplanner, Städtebauer/in, stedenbouwkundige, urbaniste, urbanista, public space designer
+  - `planning`: urban / town / regional / strategic / statutory / policy planner, planning officer, planning consultant, development planner, Stadtplaner/in, Raumplaner/in, planoloog, chargé(e) d'études urbanisme, byplanlægger, planarkitekt, fysisk planerare, kaavoittaja
+  - `spatial_analysis`: GIS analyst or specialist in planning, spatial / geospatial analyst, urban data analyst or scientist, urban analytics, location intelligence for cities, land-use or urban remote sensing, 3D city / digital-twin modeller, planning research or demographic analyst, analyste SIG urbanisme, GIS-specialist ruimtelijke ordening, Geoinformatiker/in Stadtplanung
+  - `mobility`: transport and mobility planner, transport modeller, active-travel planner, transit planner, Verkehrsplaner/in, verkeerskundige, traffic planner when the work is network or street planning
+  - `housing_regeneration`: housing and community development planner, regeneration / neighbourhood manager, Quartiersmanager/in, real-estate development planner at a public or non-profit body
+  - `climate_environment`: climate adaptation / resilience planner for cities, environmental or green-infrastructure planner, urban heat or flood-risk planner
+  - `landscape_public_space`: landscape architect ONLY when the ad names public space, urban design or masterplanning
+  - `heritage`: conservation or heritage planner, townscape officer, Denkmalpfleger/in in a planning department
+  - `research_policy`: urban researcher or policy analyst at a think tank, university lab, NGO or international organisation
+- Not: pure building architect, interior, BIM modeller, civil or road design without planning, GIS for utilities / telecoms / oil / mining / defence, generic data science, real-estate brokerage, land surveying and cadastre, admin, sales. Boundary cases go into a separate `boundary` list with one line on why.
 - Every role needs: title (as written), city, country (ISO2), url (the ad itself, or the listing page if ads have no own URL), source, and posted date if the page shows one.
 - Today is 2026-12-07.
 

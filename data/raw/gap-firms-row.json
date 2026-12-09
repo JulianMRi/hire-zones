@@ -1,0 +1,2277 @@
+[
+ {
+  "name": "McElhanney",
+  "website": "https://www.mcelhanney.com",
+  "careers_url": "https://www.mcelhanney.com/careers/",
+  "evidence_url": "https://www.mcelhanney.com/services/planning/",
+  "evidence": "https://www.mcelhanney.com/services/planning/",
+  "hq": {
+   "city": null,
+   "country": "CA"
+  },
+  "offices": [
+   {
+    "city": "Campbell River",
+    "country": "CA",
+    "lat": 50.03,
+    "lng": -125.24
+   },
+   {
+    "city": "Courtenay",
+    "country": "CA",
+    "lat": 49.69,
+    "lng": -124.99
+   },
+   {
+    "city": "Cranbrook",
+    "country": "CA",
+    "lat": 49.51,
+    "lng": -115.77
+   },
+   {
+    "city": "Duncan",
+    "country": "CA",
+    "lat": 48.78,
+    "lng": -123.71
+   },
+   {
+    "city": "Fernie",
+    "country": "CA",
+    "lat": 49.5,
+    "lng": -115.06
+   },
+   {
+    "city": "Fort St. John",
+    "country": "CA",
+    "lat": 56.25,
+    "lng": -120.85
+   },
+   {
+    "city": "Kamloops",
+    "country": "CA",
+    "lat": 50.67,
+    "lng": -120.33
+   },
+   {
+    "city": "Kelowna",
+    "country": "CA",
+    "lat": 49.89,
+    "lng": -119.5
+   },
+   {
+    "city": "Langley",
+    "country": "CA",
+    "lat": 49.1,
+    "lng": -122.66
+   },
+   {
+    "city": "Nanaimo",
+    "country": "CA",
+    "lat": 49.17,
+    "lng": -123.94
+   },
+   {
+    "city": "Penticton",
+    "country": "CA",
+    "lat": 49.49,
+    "lng": -119.59
+   },
+   {
+    "city": "Prince George",
+    "country": "CA",
+    "lat": 53.92,
+    "lng": -122.75
+   },
+   {
+    "city": "Salmon Arm",
+    "country": "CA",
+    "lat": 50.7,
+    "lng": -119.27
+   },
+   {
+    "city": "Smithers",
+    "country": "CA",
+    "lat": 54.78,
+    "lng": -127.17
+   },
+   {
+    "city": "Surrey",
+    "country": "CA",
+    "lat": 49.19,
+    "lng": -122.85
+   },
+   {
+    "city": "Terrace",
+    "country": "CA",
+    "lat": 54.52,
+    "lng": -128.6
+   },
+   {
+    "city": "Vancouver",
+    "country": "CA",
+    "lat": 49.28,
+    "lng": -123.12
+   },
+   {
+    "city": "Vernon",
+    "country": "CA",
+    "lat": 50.27,
+    "lng": -119.27
+   },
+   {
+    "city": "Victoria",
+    "country": "CA",
+    "lat": 48.43,
+    "lng": -123.37
+   },
+   {
+    "city": "Calgary",
+    "country": "CA",
+    "lat": 51.05,
+    "lng": -114.07
+   },
+   {
+    "city": "Canmore",
+    "country": "CA",
+    "lat": 51.09,
+    "lng": -115.36
+   },
+   {
+    "city": "Edmonton",
+    "country": "CA",
+    "lat": 53.55,
+    "lng": -113.49
+   },
+   {
+    "city": "Grande Prairie",
+    "country": "CA",
+    "lat": 55.17,
+    "lng": -118.8
+   },
+   {
+    "city": "Lloydminster",
+    "country": "CA",
+    "lat": 53.28,
+    "lng": -110.01
+   },
+   {
+    "city": "Red Deer",
+    "country": "CA",
+    "lat": 52.27,
+    "lng": -113.81
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Western Canadian engineering, surveying and planning firm with a planning practice for community plans, zoning bylaws and urban design.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "ca-appi-consultants"
+  ],
+  "staff": null,
+  "country": "CA",
+  "note": "offices = cities named on the firm's contact or locations page today; hq left null where the page lists several offices"
+ },
+ {
+  "name": "ISL Engineering and Land Services",
+  "website": "https://islengineering.com",
+  "careers_url": null,
+  "evidence_url": "https://islengineering.com/areas-of-practice/community/",
+  "evidence": "https://islengineering.com/areas-of-practice/community/",
+  "hq": {
+   "city": null,
+   "country": "CA"
+  },
+  "offices": [
+   {
+    "city": "Edmonton",
+    "country": "CA",
+    "lat": 53.55,
+    "lng": -113.49
+   },
+   {
+    "city": "Calgary",
+    "country": "CA",
+    "lat": 51.05,
+    "lng": -114.07
+   },
+   {
+    "city": "Canmore",
+    "country": "CA",
+    "lat": 51.09,
+    "lng": -115.36
+   },
+   {
+    "city": "Grande Prairie",
+    "country": "CA",
+    "lat": 55.17,
+    "lng": -118.8
+   },
+   {
+    "city": "Lethbridge",
+    "country": "CA",
+    "lat": 49.69,
+    "lng": -112.84
+   },
+   {
+    "city": "Saskatoon",
+    "country": "CA",
+    "lat": 52.13,
+    "lng": -106.67
+   },
+   {
+    "city": "Burnaby",
+    "country": "CA",
+    "lat": 49.25,
+    "lng": -122.98
+   },
+   {
+    "city": "Langley",
+    "country": "CA",
+    "lat": 49.1,
+    "lng": -122.66
+   },
+   {
+    "city": "Squamish",
+    "country": "CA",
+    "lat": 49.7,
+    "lng": -123.16
+   },
+   {
+    "city": "Vancouver",
+    "country": "CA",
+    "lat": 49.28,
+    "lng": -123.12
+   },
+   {
+    "city": "Nanaimo",
+    "country": "CA",
+    "lat": 49.17,
+    "lng": -123.94
+   },
+   {
+    "city": "Whitehorse",
+    "country": "CA",
+    "lat": 60.72,
+    "lng": -135.06
+   },
+   {
+    "city": "Courtenay",
+    "country": "CA",
+    "lat": 49.69,
+    "lng": -124.99
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Western Canadian engineering and land services firm whose community practice covers community planning and urban design.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "ca-appi-consultants"
+  ],
+  "staff": null,
+  "country": "CA",
+  "note": "offices = cities named on the firm's contact or locations page today; hq left null where the page lists several offices"
+ },
+ {
+  "name": "V3 Companies of Canada",
+  "website": "https://www.v3co.com",
+  "careers_url": "https://www.v3co.com/career/",
+  "evidence_url": "https://www.v3co.com/services/planning/",
+  "evidence": "https://www.v3co.com/services/planning/",
+  "hq": {
+   "city": "Sherwood Park",
+   "country": "CA"
+  },
+  "offices": [
+   {
+    "city": "Sherwood Park",
+    "country": "CA",
+    "lat": 53.54,
+    "lng": -113.32
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "new_districts",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Canadian arm of V3 Companies offering land use, community and statutory planning plus master-planned community design.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "ca-appi-consultants"
+  ],
+  "staff": null,
+  "country": "CA",
+  "note": "offices = cities named on the firm's contact or locations page today; hq left null where the page lists several offices"
+ },
+ {
+  "name": "Township Planning + Design",
+  "website": "https://twpplanning.com",
+  "careers_url": null,
+  "evidence_url": "https://twpplanning.com/",
+  "evidence": "https://twpplanning.com/",
+  "hq": {
+   "city": "Calgary",
+   "country": "CA"
+  },
+  "offices": [
+   {
+    "city": "Calgary",
+    "country": "CA",
+    "lat": 51.05,
+    "lng": -114.07
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Calgary planning and design consultancy preparing statutory plans, subdivisions, rezoning and urban design work.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "ca-appi-consultants"
+  ],
+  "staff": null,
+  "country": "CA",
+  "note": "offices = cities named on the firm's contact or locations page today; hq left null where the page lists several offices"
+ },
+ {
+  "name": "Pillon Abbs Inc.",
+  "website": "https://pillonabbs.ca",
+  "careers_url": null,
+  "evidence_url": "https://pillonabbs.ca/",
+  "evidence": "https://pillonabbs.ca/",
+  "hq": {
+   "city": "Chatham",
+   "country": "CA"
+  },
+  "offices": [
+   {
+    "city": "Chatham",
+    "country": "CA",
+    "lat": 42.4,
+    "lng": -82.19
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Southwestern Ontario land use planning consultancy for official plan, zoning and subdivision applications.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "ca-oppi-consultants"
+  ],
+  "staff": null,
+  "country": "CA",
+  "note": "offices = cities named on the firm's contact or locations page today; hq left null where the page lists several offices"
+ },
+ {
+  "name": "Origin Sustainable Design + Planning",
+  "website": "https://www.originplanning.com",
+  "careers_url": null,
+  "evidence_url": "https://www.originplanning.com/",
+  "evidence": "https://www.originplanning.com/",
+  "hq": {
+   "city": null,
+   "country": "CA"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "BC planning studio for land use, regional and master planning with a sustainability focus.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "ca-pibc-consultants"
+  ],
+  "staff": null,
+  "country": "CA",
+  "note": "offices = cities named on the firm's contact or locations page today; hq left null where the page lists several offices"
+ },
+ {
+  "name": "Aubin Consulting",
+  "website": "https://www.aubinconsulting.com",
+  "careers_url": "https://www.aubinconsulting.com/careers",
+  "evidence_url": "https://www.aubinconsulting.com/our-services",
+  "evidence": "https://www.aubinconsulting.com/our-services",
+  "hq": {
+   "city": "Calgary",
+   "country": "CA"
+  },
+  "offices": [
+   {
+    "city": "Calgary",
+    "country": "CA",
+    "lat": 51.05,
+    "lng": -114.07
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Calgary planning consultancy for land use planning, rezoning and strategic planning work.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "ca-appi-consultants",
+   "ca-cip-jobs"
+  ],
+  "staff": null,
+  "country": "CA",
+  "note": "offices = cities named on the firm's contact or locations page today; hq left null where the page lists several offices"
+ },
+ {
+  "name": "Capacity Urban",
+  "website": "https://www.capacityurban.com",
+  "careers_url": null,
+  "evidence_url": "https://www.capacityurban.com/",
+  "evidence": "https://www.capacityurban.com/",
+  "hq": {
+   "city": null,
+   "country": "CA"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "development_planning",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Ontario land planning and development consultancy for official plan, zoning and subdivision approvals.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "ca-oppi-consultants"
+  ],
+  "staff": null,
+  "country": "CA",
+  "note": "offices = cities named on the firm's contact or locations page today; hq left null where the page lists several offices"
+ },
+ {
+  "name": "MORGAN Planning & Development",
+  "website": "https://www.morganplanning.ca",
+  "careers_url": null,
+  "evidence_url": "https://www.morganplanning.ca/",
+  "evidence": "https://www.morganplanning.ca/",
+  "hq": {
+   "city": null,
+   "country": "CA"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "development_planning",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Orillia-based land use planning consultancy serving Simcoe County and Muskoka municipalities and owners.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "ca-oppi-consultants"
+  ],
+  "staff": null,
+  "country": "CA",
+  "note": "offices = cities named on the firm's contact or locations page today; hq left null where the page lists several offices"
+ },
+ {
+  "name": "Compass Rose Planning Services",
+  "website": "https://compassroseplanning.ca",
+  "careers_url": null,
+  "evidence_url": "https://compassroseplanning.ca/",
+  "evidence": "https://compassroseplanning.ca/",
+  "hq": {
+   "city": null,
+   "country": "CA"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "BC and Alberta planning consultancy offering community planning and zoning services.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "ca-pibc-consultants"
+  ],
+  "staff": null,
+  "country": "CA",
+  "note": "offices = cities named on the firm's contact or locations page today; hq left null where the page lists several offices"
+ },
+ {
+  "name": "Abraham Community Planning (Jessie Abraham Planning & Development)",
+  "website": "https://www.abrahamplanning.com",
+  "careers_url": null,
+  "evidence_url": "https://www.abrahamplanning.com/about",
+  "evidence": "https://www.abrahamplanning.com/about",
+  "hq": {
+   "city": "Squamish",
+   "country": "CA"
+  },
+  "offices": [
+   {
+    "city": "Squamish",
+    "country": "CA",
+    "lat": 49.7,
+    "lng": -123.16
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "housing_neighbourhoods",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Squamish community planning practice focused on housing policy, needs assessments and local government plans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "housing_regeneration",
+  "found_in": [
+   "ca-pibc-consultants"
+  ],
+  "staff": null,
+  "country": "CA",
+  "note": "offices = cities named on the firm's contact or locations page today; hq left null where the page lists several offices"
+ },
+ {
+  "name": "JRTW Planning Services",
+  "website": "https://jrtw.ca",
+  "careers_url": null,
+  "evidence_url": "https://jrtw.ca/services",
+  "evidence": "https://jrtw.ca/services",
+  "hq": {
+   "city": null,
+   "country": "CA"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "BC planning consultancy for community, strategic and subdivision planning for local governments.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "ca-pibc-consultants"
+  ],
+  "staff": null,
+  "country": "CA",
+  "note": "offices = cities named on the firm's contact or locations page today; hq left null where the page lists several offices"
+ },
+ {
+  "name": "Bayshore Planning Services",
+  "website": "https://bayshoreplanning.com",
+  "careers_url": null,
+  "evidence_url": "https://bayshoreplanning.com/",
+  "evidence": "https://bayshoreplanning.com/",
+  "hq": {
+   "city": null,
+   "country": "CA"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "development_planning",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Vancouver Island land use planning consultancy for rezoning, subdivision and development approvals.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "ca-pibc-consultants"
+  ],
+  "staff": null,
+  "country": "CA",
+  "note": "offices = cities named on the firm's contact or locations page today; hq left null where the page lists several offices"
+ },
+ {
+  "name": "Dagneault Planning Consultants",
+  "website": "https://dagneaultplanning.com",
+  "careers_url": null,
+  "evidence_url": "https://dagneaultplanning.com/",
+  "evidence": "https://dagneaultplanning.com/",
+  "hq": {
+   "city": null,
+   "country": "CA"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "BC planning consultancy led by a registered planner, doing community and master planning work.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "ca-pibc-consultants"
+  ],
+  "staff": null,
+  "country": "CA",
+  "note": "offices = cities named on the firm's contact or locations page today; hq left null where the page lists several offices"
+ },
+ {
+  "name": "Bluerock Planning",
+  "website": "https://bluerockplanning.ca",
+  "careers_url": null,
+  "evidence_url": "https://bluerockplanning.ca/",
+  "evidence": "https://bluerockplanning.ca/",
+  "hq": {
+   "city": "Okotoks",
+   "country": "CA"
+  },
+  "offices": [
+   {
+    "city": "Okotoks",
+    "country": "CA",
+    "lat": 50.73,
+    "lng": -113.98
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Alberta town and rural planning consultancy for municipalities and landowners.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "ca-pibc-consultants"
+  ],
+  "staff": null,
+  "country": "CA",
+  "note": "offices = cities named on the firm's contact or locations page today; hq left null where the page lists several offices"
+ },
+ {
+  "name": "SGS Economics & Planning",
+  "website": "https://sgsep.com.au",
+  "careers_url": "https://sgsep.com.au/careers",
+  "evidence_url": "https://sgsep.com.au/services",
+  "evidence": "https://sgsep.com.au/services",
+  "hq": {
+   "city": null,
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Canberra",
+    "country": "AU",
+    "lat": -35.28,
+    "lng": 149.13
+   },
+   {
+    "city": "Sydney",
+    "country": "AU",
+    "lat": -33.87,
+    "lng": 151.21
+   },
+   {
+    "city": "Melbourne",
+    "country": "AU",
+    "lat": -37.81,
+    "lng": 144.96
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "strategy_research",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Australian consultancy combining urban economics, land use planning and policy advice for cities and regions.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "found_in": [
+   "au-pia-awards-2026"
+  ],
+  "staff": null,
+  "country": "AU",
+  "note": "offices = cities named on the firm's contact or locations page today; hq left null where the page lists several offices"
+ },
+ {
+  "name": "GHD",
+  "website": "https://www.ghd.com",
+  "careers_url": "https://www.ghd.com/en/careers",
+  "evidence_url": "https://www.ghd.com/en/expertise/built-environment",
+  "evidence": "https://www.ghd.com/en/expertise/built-environment",
+  "hq": {
+   "city": null,
+   "country": "AU"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "urban_design",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Global engineering and advisory firm whose built-environment practice includes urban planning and urban design.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "nz-nzpi-consultants",
+   "nz-nzpi-supporters",
+   "xx-multinationals"
+  ],
+  "staff": null,
+  "country": "AU",
+  "note": "offices = cities named on the firm's contact or locations page today; hq left null where the page lists several offices"
+ },
+ {
+  "name": "Pracsys Economics",
+  "website": "https://pracsys.com.au",
+  "careers_url": null,
+  "evidence_url": "https://pracsys.com.au/expertise/",
+  "evidence": "https://pracsys.com.au/expertise/",
+  "hq": {
+   "city": null,
+   "country": "AU"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Perth-based economics consultancy advising on urban planning, activity centres and regional development.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "found_in": [
+   "au-pia-awards-2026"
+  ],
+  "staff": null,
+  "country": "AU",
+  "note": "offices = cities named on the firm's contact or locations page today; hq left null where the page lists several offices"
+ },
+ {
+  "name": "Public Realm Lab",
+  "website": "https://www.publicrealmlab.com",
+  "careers_url": null,
+  "evidence_url": "https://www.publicrealmlab.com/services",
+  "evidence": "https://www.publicrealmlab.com/services",
+  "hq": {
+   "city": null,
+   "country": "AU"
+  },
+  "offices": [],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "public_space",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Australian urban design studio for public realm, placemaking and masterplanning projects.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "found_in": [
+   "au-pia-awards-2026"
+  ],
+  "staff": null,
+  "country": "AU",
+  "note": "offices = cities named on the firm's contact or locations page today; hq left null where the page lists several offices"
+ },
+ {
+  "name": "Form Planning + Projects",
+  "website": "https://www.formplanning.com.au",
+  "careers_url": null,
+  "evidence_url": "https://www.formplanning.com.au/about-us",
+  "evidence": "https://www.formplanning.com.au/about-us",
+  "hq": {
+   "city": "Hobart",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Hobart",
+    "country": "AU",
+    "lat": -42.88,
+    "lng": 147.33
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Tasmanian town planning consultancy for statutory, strategic planning and master planning.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "au-pia-awards-2026"
+  ],
+  "staff": null,
+  "country": "AU",
+  "note": "offices = cities named on the firm's contact or locations page today; hq left null where the page lists several offices"
+ },
+ {
+  "name": "Mosaic Insights",
+  "website": "https://mosaicinsights.com.au",
+  "careers_url": "https://mosaicinsights.com.au/careers/",
+  "evidence_url": "https://mosaicinsights.com.au/projects/priority-urban-greening-analysis/",
+  "evidence": "https://mosaicinsights.com.au/projects/priority-urban-greening-analysis/",
+  "hq": {
+   "city": null,
+   "country": "AU"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "climate_resilience",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Australian strategy and design consultancy doing urban greening, climate risk and community planning analysis.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "climate_environment",
+  "found_in": [
+   "au-pia-awards-2026"
+  ],
+  "staff": null,
+  "country": "AU",
+  "note": "offices = cities named on the firm's contact or locations page today; hq left null where the page lists several offices"
+ },
+ {
+  "name": "Marcon Consultancy",
+  "website": "https://marconconsultancy.com.au",
+  "careers_url": null,
+  "evidence_url": "https://marconconsultancy.com.au/",
+  "evidence": "https://marconconsultancy.com.au/",
+  "hq": {
+   "city": "Brisbane",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Brisbane",
+    "country": "AU",
+    "lat": -27.47,
+    "lng": 153.03
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Australian town planning consultancy whose work includes masterplanning; named in the PIA NSW 2026 awards.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "au-pia-awards-2026"
+  ],
+  "staff": null,
+  "country": "AU",
+  "note": "offices = cities named on the firm's contact or locations page today; hq left null where the page lists several offices"
+ },
+ {
+  "name": "Macroplan",
+  "website": "https://macroplan.com.au",
+  "careers_url": null,
+  "evidence_url": "https://macroplan.com.au/",
+  "evidence": "https://macroplan.com.au/",
+  "hq": {
+   "city": null,
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Melbourne",
+    "country": "AU",
+    "lat": -37.81,
+    "lng": 144.96
+   },
+   {
+    "city": "Sydney",
+    "country": "AU",
+    "lat": -33.87,
+    "lng": 151.21
+   },
+   {
+    "city": "Brisbane",
+    "country": "AU",
+    "lat": -27.47,
+    "lng": 153.03
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "strategy_research",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Australian property and urban economics advisory working on town planning, growth and place strategies.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "found_in": [
+   "au-known-practices"
+  ],
+  "staff": null,
+  "country": "AU",
+  "note": "offices = cities named on the firm's contact or locations page today; hq left null where the page lists several offices"
+ },
+ {
+  "name": "Keylan",
+  "website": "https://www.keylan.com.au",
+  "careers_url": null,
+  "evidence_url": "https://www.keylan.com.au/services",
+  "evidence": "https://www.keylan.com.au/services",
+  "hq": {
+   "city": null,
+   "country": "AU"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Sydney town planning consultancy for strategic planning, rezoning and urban renewal projects.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "au-known-practices"
+  ],
+  "staff": null,
+  "country": "AU",
+  "note": "offices = cities named on the firm's contact or locations page today; hq left null where the page lists several offices"
+ },
+ {
+  "name": "Echelon Planning",
+  "website": "https://www.echelonplanning.com.au",
+  "careers_url": null,
+  "evidence_url": "https://www.echelonplanning.com.au/",
+  "evidence": "https://www.echelonplanning.com.au/",
+  "hq": {
+   "city": "Melbourne",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Melbourne",
+    "country": "AU",
+    "lat": -37.81,
+    "lng": 144.96
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Melbourne urban planning consultancy for statutory and strategic planning.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "au-known-practices"
+  ],
+  "staff": null,
+  "country": "AU",
+  "note": "offices = cities named on the firm's contact or locations page today; hq left null where the page lists several offices"
+ },
+ {
+  "name": "Urban Enterprise",
+  "website": "https://www.urbanenterprise.com.au",
+  "careers_url": null,
+  "evidence_url": "https://www.urbanenterprise.com.au/",
+  "evidence": "https://www.urbanenterprise.com.au/",
+  "hq": {
+   "city": null,
+   "country": "AU"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Australian consultancy for land use planning, strategic planning and masterplans, with an economic focus.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "au-known-practices"
+  ],
+  "staff": null,
+  "country": "AU",
+  "note": "offices = cities named on the firm's contact or locations page today; hq left null where the page lists several offices"
+ },
+ {
+  "name": "Geografia",
+  "website": "https://www.geografia.com.au",
+  "careers_url": null,
+  "evidence_url": "https://www.geografia.com.au/work/urban-monitoring-greater-sydney/",
+  "evidence": "https://www.geografia.com.au/work/urban-monitoring-greater-sydney/",
+  "hq": {
+   "city": "Melbourne",
+   "country": "AU"
+  },
+  "offices": [
+   {
+    "city": "Melbourne",
+    "country": "AU",
+    "lat": -37.81,
+    "lng": 144.96
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Melbourne spatial analytics and planning consultancy producing growth plans and urban monitoring for cities and regions.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "spatial_analysis",
+  "found_in": [
+   "au-known-practices"
+  ],
+  "staff": null,
+  "country": "AU",
+  "note": "offices = cities named on the firm's contact or locations page today; hq left null where the page lists several offices"
+ },
+ {
+  "name": "Tonkin + Taylor",
+  "website": "https://www.tonkintaylor.com/nz/",
+  "careers_url": "https://www.tonkintaylor.com/nz/careers/",
+  "evidence_url": "https://www.tonkintaylor.com/nz/expertise/sustainable-communities/planning/",
+  "evidence": "https://www.tonkintaylor.com/nz/expertise/sustainable-communities/planning/",
+  "hq": {
+   "city": null,
+   "country": "NZ"
+  },
+  "offices": [
+   {
+    "city": "Auckland",
+    "country": "NZ",
+    "lat": -36.85,
+    "lng": 174.76
+   },
+   {
+    "city": "Christchurch",
+    "country": "NZ",
+    "lat": -43.53,
+    "lng": 172.64
+   },
+   {
+    "city": "Hamilton",
+    "country": "NZ",
+    "lat": -37.79,
+    "lng": 175.28
+   },
+   {
+    "city": "Nelson",
+    "country": "NZ",
+    "lat": -41.27,
+    "lng": 173.28
+   },
+   {
+    "city": "Tauranga",
+    "country": "NZ",
+    "lat": -37.69,
+    "lng": 176.17
+   },
+   {
+    "city": "Wellington",
+    "country": "NZ",
+    "lat": -41.29,
+    "lng": 174.78
+   },
+   {
+    "city": "Rotorua",
+    "country": "NZ",
+    "lat": -38.14,
+    "lng": 176.25
+   },
+   {
+    "city": "Napier",
+    "country": "NZ",
+    "lat": -39.49,
+    "lng": 176.91
+   },
+   {
+    "city": "Whangarei",
+    "country": "NZ",
+    "lat": -35.73,
+    "lng": 174.32
+   },
+   {
+    "city": "New Plymouth",
+    "country": "NZ",
+    "lat": -39.06,
+    "lng": 174.08
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "New Zealand environmental and engineering consultancy with a planning team for resource consents, strategy and masterplanning.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "nz-nzpi-consultants",
+   "nz-nzpi-supporters"
+  ],
+  "staff": null,
+  "country": "NZ",
+  "note": "offices = cities named on the firm's contact or locations page today; hq left null where the page lists several offices"
+ },
+ {
+  "name": "Bloxam Burnett & Olliver (BBO)",
+  "website": "https://bbo.co.nz",
+  "careers_url": "https://bbo.co.nz/careers",
+  "evidence_url": "https://bbo.co.nz/services/planning",
+  "evidence": "https://bbo.co.nz/services/planning",
+  "hq": {
+   "city": null,
+   "country": "NZ"
+  },
+  "offices": [
+   {
+    "city": "Hamilton",
+    "country": "NZ",
+    "lat": -37.79,
+    "lng": 175.28
+   },
+   {
+    "city": "Tauranga",
+    "country": "NZ",
+    "lat": -37.69,
+    "lng": 176.17
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Waikato and Bay of Plenty consultancy with planning, urban design and engineering services.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "nz-nzpi-consultants",
+   "nz-nzpi-supporters"
+  ],
+  "staff": null,
+  "country": "NZ",
+  "note": "offices = cities named on the firm's contact or locations page today; hq left null where the page lists several offices"
+ },
+ {
+  "name": "Cheal Consultants",
+  "website": "https://www.cheal.co.nz",
+  "careers_url": "https://www.cheal.co.nz/careers/",
+  "evidence_url": "https://www.cheal.co.nz/services/planning/",
+  "evidence": "https://www.cheal.co.nz/services/planning/",
+  "hq": {
+   "city": null,
+   "country": "NZ"
+  },
+  "offices": [
+   {
+    "city": "Taupo",
+    "country": "NZ",
+    "lat": -38.69,
+    "lng": 176.07
+   },
+   {
+    "city": "Palmerston North",
+    "country": "NZ",
+    "lat": -40.35,
+    "lng": 175.61
+   },
+   {
+    "city": "Napier",
+    "country": "NZ",
+    "lat": -39.49,
+    "lng": 176.91
+   },
+   {
+    "city": "Hamilton",
+    "country": "NZ",
+    "lat": -37.79,
+    "lng": 175.28
+   },
+   {
+    "city": "Rotorua",
+    "country": "NZ",
+    "lat": -38.14,
+    "lng": 176.25
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "North Island surveying, engineering and planning consultancy handling resource consents and subdivisions.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "nz-nzpi-consultants",
+   "nz-nzpi-supporters"
+  ],
+  "staff": null,
+  "country": "NZ",
+  "note": "offices = cities named on the firm's contact or locations page today; hq left null where the page lists several offices"
+ },
+ {
+  "name": "Campbell Brown Planning",
+  "website": "https://campbellbrown.co.nz",
+  "careers_url": "https://campbellbrown.co.nz/careers/",
+  "evidence_url": "https://campbellbrown.co.nz/our-services/plan-changes/",
+  "evidence": "https://campbellbrown.co.nz/our-services/plan-changes/",
+  "hq": {
+   "city": "Auckland",
+   "country": "NZ"
+  },
+  "offices": [
+   {
+    "city": "Auckland",
+    "country": "NZ",
+    "lat": -36.85,
+    "lng": 174.76
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Auckland resource management planning consultancy for plan changes and resource consents.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "nz-nzpi-consultants",
+   "nz-nzpi-supporters"
+  ],
+  "staff": null,
+  "country": "NZ",
+  "note": "offices = cities named on the firm's contact or locations page today; hq left null where the page lists several offices"
+ },
+ {
+  "name": "CKL",
+  "website": "https://www.ckl.co.nz",
+  "careers_url": "https://www.ckl.co.nz/careers",
+  "evidence_url": "https://www.ckl.co.nz/land-and-development-planning",
+  "evidence": "https://www.ckl.co.nz/land-and-development-planning",
+  "hq": {
+   "city": null,
+   "country": "NZ"
+  },
+  "offices": [
+   {
+    "city": "Auckland",
+    "country": "NZ",
+    "lat": -36.85,
+    "lng": 174.76
+   },
+   {
+    "city": "Hamilton",
+    "country": "NZ",
+    "lat": -37.79,
+    "lng": 175.28
+   },
+   {
+    "city": "Te Awamutu",
+    "country": "NZ",
+    "lat": -38.01,
+    "lng": 175.32
+   },
+   {
+    "city": "Tauranga",
+    "country": "NZ",
+    "lat": -37.69,
+    "lng": 176.17
+   },
+   {
+    "city": "Gisborne",
+    "country": "NZ",
+    "lat": -38.66,
+    "lng": 178.02
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "development_planning",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "North Island surveying, planning and engineering consultancy for land development planning, master plans and urban design.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "nz-nzpi-consultants",
+   "nz-nzpi-supporters"
+  ],
+  "staff": null,
+  "country": "NZ",
+  "note": "offices = cities named on the firm's contact or locations page today; hq left null where the page lists several offices"
+ },
+ {
+  "name": "Align Limited",
+  "website": "https://align.net.nz",
+  "careers_url": "https://align.net.nz/careers",
+  "evidence_url": "https://align.net.nz/environmental-urban-planning",
+  "evidence": "https://align.net.nz/environmental-urban-planning",
+  "hq": {
+   "city": null,
+   "country": "NZ"
+  },
+  "offices": [
+   {
+    "city": "Auckland",
+    "country": "NZ",
+    "lat": -36.85,
+    "lng": 174.76
+   },
+   {
+    "city": "Hamilton",
+    "country": "NZ",
+    "lat": -37.79,
+    "lng": 175.28
+   },
+   {
+    "city": "Tauranga",
+    "country": "NZ",
+    "lat": -37.69,
+    "lng": 176.17
+   },
+   {
+    "city": "New Plymouth",
+    "country": "NZ",
+    "lat": -39.06,
+    "lng": 174.08
+   },
+   {
+    "city": "Palmerston North",
+    "country": "NZ",
+    "lat": -40.35,
+    "lng": 175.61
+   },
+   {
+    "city": "Lower Hutt",
+    "country": "NZ",
+    "lat": -41.21,
+    "lng": 174.91
+   },
+   {
+    "city": "Christchurch",
+    "country": "NZ",
+    "lat": -43.53,
+    "lng": 172.64
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "New Zealand consultancy with environmental and urban planning and spatial planning services.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "nz-nzpi-consultants",
+   "nz-nzpi-supporters"
+  ],
+  "staff": null,
+  "country": "NZ",
+  "note": "offices = cities named on the firm's contact or locations page today; hq left null where the page lists several offices"
+ },
+ {
+  "name": "BCD Group",
+  "website": "https://bcdgroup.nz",
+  "careers_url": null,
+  "evidence_url": "https://bcdgroup.nz/planning-resource-management",
+  "evidence": "https://bcdgroup.nz/planning-resource-management",
+  "hq": {
+   "city": null,
+   "country": "NZ"
+  },
+  "offices": [
+   {
+    "city": "Hamilton",
+    "country": "NZ",
+    "lat": -37.79,
+    "lng": 175.28
+   },
+   {
+    "city": "Auckland",
+    "country": "NZ",
+    "lat": -36.85,
+    "lng": 174.76
+   },
+   {
+    "city": "New Plymouth",
+    "country": "NZ",
+    "lat": -39.06,
+    "lng": 174.08
+   },
+   {
+    "city": "Napier",
+    "country": "NZ",
+    "lat": -39.49,
+    "lng": 176.91
+   },
+   {
+    "city": "Christchurch",
+    "country": "NZ",
+    "lat": -43.53,
+    "lng": 172.64
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "New Zealand engineering, planning and surveying group with a planning and resource management team.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "nz-nzpi-consultants",
+   "nz-nzpi-supporters"
+  ],
+  "staff": null,
+  "country": "NZ",
+  "note": "offices = cities named on the firm's contact or locations page today; hq left null where the page lists several offices"
+ },
+ {
+  "name": "CivilPlan Consultants",
+  "website": "https://www.civilplan.co.nz",
+  "careers_url": null,
+  "evidence_url": "https://www.civilplan.co.nz/",
+  "evidence": "https://www.civilplan.co.nz/",
+  "hq": {
+   "city": null,
+   "country": "NZ"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "New Zealand land development and property advisory consultancy including urban planning and resource consents.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "nz-nzpi-consultants",
+   "nz-nzpi-supporters"
+  ],
+  "staff": null,
+  "country": "NZ",
+  "note": "offices = cities named on the firm's contact or locations page today; hq left null where the page lists several offices"
+ },
+ {
+  "name": "CoLab Planning",
+  "website": "https://www.colabplanning.co.nz",
+  "careers_url": null,
+  "evidence_url": "https://www.colabplanning.co.nz/",
+  "evidence": "https://www.colabplanning.co.nz/",
+  "hq": {
+   "city": null,
+   "country": "NZ"
+  },
+  "offices": [
+   {
+    "city": "Auckland",
+    "country": "NZ",
+    "lat": -36.85,
+    "lng": 174.76
+   },
+   {
+    "city": "Christchurch",
+    "country": "NZ",
+    "lat": -43.53,
+    "lng": 172.64
+   },
+   {
+    "city": "Tauranga",
+    "country": "NZ",
+    "lat": -37.69,
+    "lng": 176.17
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Resource management planning consultancy with offices in Auckland, Christchurch and Tauranga.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "nz-nzpi-consultants",
+   "nz-nzpi-supporters"
+  ],
+  "staff": null,
+  "country": "NZ",
+  "note": "offices = cities named on the firm's contact or locations page today; hq left null where the page lists several offices"
+ },
+ {
+  "name": "Perspective Consulting",
+  "website": "https://perspective.net.nz",
+  "careers_url": null,
+  "evidence_url": "https://perspective.net.nz/spatial-planning/",
+  "evidence": "https://perspective.net.nz/spatial-planning/",
+  "hq": {
+   "city": null,
+   "country": "NZ"
+  },
+  "offices": [
+   {
+    "city": "Timaru",
+    "country": "NZ",
+    "lat": -44.4,
+    "lng": 171.25
+   },
+   {
+    "city": "Christchurch",
+    "country": "NZ",
+    "lat": -43.53,
+    "lng": 172.64
+   },
+   {
+    "city": "Wanaka",
+    "country": "NZ",
+    "lat": -44.7,
+    "lng": 169.13
+   },
+   {
+    "city": "Dunedin",
+    "country": "NZ",
+    "lat": -45.87,
+    "lng": 170.5
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "South Island planning consultancy for spatial planning, district plans and resource consents.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "nz-nzpi-consultants",
+   "nz-nzpi-supporters"
+  ],
+  "staff": null,
+  "country": "NZ",
+  "note": "offices = cities named on the firm's contact or locations page today; hq left null where the page lists several offices"
+ },
+ {
+  "name": "Planning Plus",
+  "website": "https://www.planningplus.co.nz",
+  "careers_url": null,
+  "evidence_url": "https://www.planningplus.co.nz/",
+  "evidence": "https://www.planningplus.co.nz/",
+  "hq": {
+   "city": null,
+   "country": "NZ"
+  },
+  "offices": [
+   {
+    "city": "Auckland",
+    "country": "NZ",
+    "lat": -36.85,
+    "lng": 174.76
+   },
+   {
+    "city": "Orewa",
+    "country": "NZ",
+    "lat": -36.59,
+    "lng": 174.69
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Auckland planning consultancy specialising in resource consents and subdivision planning.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "nz-nzpi-consultants",
+   "nz-nzpi-supporters"
+  ],
+  "staff": null,
+  "country": "NZ",
+  "note": "offices = cities named on the firm's contact or locations page today; hq left null where the page lists several offices"
+ },
+ {
+  "name": "The Property Group",
+  "website": "https://www.propertygroup.co.nz",
+  "careers_url": "https://www.propertygroup.co.nz/tpg-careers/",
+  "evidence_url": "https://www.propertygroup.co.nz/services/urban-regeneration/",
+  "evidence": "https://www.propertygroup.co.nz/services/urban-regeneration/",
+  "hq": {
+   "city": null,
+   "country": "NZ"
+  },
+  "offices": [
+   {
+    "city": "Auckland",
+    "country": "NZ",
+    "lat": -36.85,
+    "lng": 174.76
+   },
+   {
+    "city": "Whangarei",
+    "country": "NZ",
+    "lat": -35.73,
+    "lng": 174.32
+   },
+   {
+    "city": "Hamilton",
+    "country": "NZ",
+    "lat": -37.79,
+    "lng": 175.28
+   },
+   {
+    "city": "Tauranga",
+    "country": "NZ",
+    "lat": -37.69,
+    "lng": 176.17
+   },
+   {
+    "city": "New Plymouth",
+    "country": "NZ",
+    "lat": -39.06,
+    "lng": 174.08
+   },
+   {
+    "city": "Napier",
+    "country": "NZ",
+    "lat": -39.49,
+    "lng": 176.91
+   },
+   {
+    "city": "Palmerston North",
+    "country": "NZ",
+    "lat": -40.35,
+    "lng": 175.61
+   },
+   {
+    "city": "Wellington",
+    "country": "NZ",
+    "lat": -41.29,
+    "lng": 174.78
+   },
+   {
+    "city": "Nelson",
+    "country": "NZ",
+    "lat": -41.27,
+    "lng": 173.28
+   },
+   {
+    "city": "Christchurch",
+    "country": "NZ",
+    "lat": -43.53,
+    "lng": 172.64
+   },
+   {
+    "city": "Queenstown",
+    "country": "NZ",
+    "lat": -45.03,
+    "lng": 168.66
+   },
+   {
+    "city": "Dunedin",
+    "country": "NZ",
+    "lat": -45.87,
+    "lng": 170.5
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "New Zealand property and planning consultancy with RMA planning, spatial planning and urban regeneration services.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "nz-nzpi-consultants",
+   "nz-nzpi-supporters"
+  ],
+  "staff": null,
+  "country": "NZ",
+  "note": "offices = cities named on the firm's contact or locations page today; hq left null where the page lists several offices"
+ },
+ {
+  "name": "The Planning Collective",
+  "website": "https://www.thepc.co.nz",
+  "careers_url": null,
+  "evidence_url": "https://www.thepc.co.nz/town-planning-services",
+  "evidence": "https://www.thepc.co.nz/town-planning-services",
+  "hq": {
+   "city": "Silverdale",
+   "country": "NZ"
+  },
+  "offices": [
+   {
+    "city": "Silverdale",
+    "country": "NZ",
+    "lat": -36.62,
+    "lng": 174.68
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Auckland town planning and resource management consultancy.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "nz-nzpi-consultants",
+   "nz-nzpi-supporters"
+  ],
+  "staff": null,
+  "country": "NZ",
+  "note": "offices = cities named on the firm's contact or locations page today; hq left null where the page lists several offices"
+ },
+ {
+  "name": "Mitchell Daysh",
+  "website": "https://www.mitchelldaysh.co.nz",
+  "careers_url": "https://www.mitchelldaysh.co.nz/careers/",
+  "evidence_url": "https://www.mitchelldaysh.co.nz/expertise/",
+  "evidence": "https://www.mitchelldaysh.co.nz/expertise/",
+  "hq": {
+   "city": null,
+   "country": "NZ"
+  },
+  "offices": [
+   {
+    "city": "Auckland",
+    "country": "NZ",
+    "lat": -36.85,
+    "lng": 174.76
+   },
+   {
+    "city": "Hamilton",
+    "country": "NZ",
+    "lat": -37.79,
+    "lng": 175.28
+   },
+   {
+    "city": "Napier",
+    "country": "NZ",
+    "lat": -39.49,
+    "lng": 176.91
+   },
+   {
+    "city": "New Plymouth",
+    "country": "NZ",
+    "lat": -39.06,
+    "lng": 174.08
+   },
+   {
+    "city": "Nelson",
+    "country": "NZ",
+    "lat": -41.27,
+    "lng": 173.28
+   },
+   {
+    "city": "Dunedin",
+    "country": "NZ",
+    "lat": -45.87,
+    "lng": 170.5
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "New Zealand resource management and planning consultancy covering land use planning, strategy and urban design.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "nz-nzpi-consultants"
+  ],
+  "staff": null,
+  "country": "NZ",
+  "note": "offices = cities named on the firm's contact or locations page today; hq left null where the page lists several offices"
+ },
+ {
+  "name": "Baseline Group",
+  "website": "https://blg.nz",
+  "careers_url": "https://blg.nz/careers",
+  "evidence_url": "https://blg.nz/services/landscape-design-master-planning",
+  "evidence": "https://blg.nz/services/landscape-design-master-planning",
+  "hq": {
+   "city": null,
+   "country": "NZ"
+  },
+  "offices": [
+   {
+    "city": "Christchurch",
+    "country": "NZ",
+    "lat": -43.53,
+    "lng": 172.64
+   },
+   {
+    "city": "Blenheim",
+    "country": "NZ",
+    "lat": -41.51,
+    "lng": 173.96
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "development_planning",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Canterbury land development consultancy offering master planning, subdivision and resource consent services.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "nz-nzpi-consultants"
+  ],
+  "staff": null,
+  "country": "NZ",
+  "note": "offices = cities named on the firm's contact or locations page today; hq left null where the page lists several offices"
+ },
+ {
+  "name": "Urban Planning Consultants",
+  "website": "https://www.urbanplan.co.nz",
+  "careers_url": null,
+  "evidence_url": "https://www.urbanplan.co.nz/",
+  "evidence": "https://www.urbanplan.co.nz/",
+  "hq": {
+   "city": "Auckland",
+   "country": "NZ"
+  },
+  "offices": [
+   {
+    "city": "Auckland",
+    "country": "NZ",
+    "lat": -36.85,
+    "lng": 174.76
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "development_planning",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Auckland town planning consultancy for resource consents, strategic planning and urban design.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "nz-nzpi-consultants"
+  ],
+  "staff": null,
+  "country": "NZ",
+  "note": "offices = cities named on the firm's contact or locations page today; hq left null where the page lists several offices"
+ },
+ {
+  "name": "Civix",
+  "website": "https://civix.co.nz",
+  "careers_url": null,
+  "evidence_url": "https://civix.co.nz/services/planning-2",
+  "evidence": "https://civix.co.nz/services/planning-2",
+  "hq": {
+   "city": null,
+   "country": "NZ"
+  },
+  "offices": [
+   {
+    "city": "Auckland",
+    "country": "NZ",
+    "lat": -36.85,
+    "lng": 174.76
+   },
+   {
+    "city": "Christchurch",
+    "country": "NZ",
+    "lat": -43.53,
+    "lng": 172.64
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "New Zealand land development consultancy with a planning team for resource consents and subdivisions.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "nz-nzpi-supporters"
+  ],
+  "staff": null,
+  "country": "NZ",
+  "note": "offices = cities named on the firm's contact or locations page today; hq left null where the page lists several offices"
+ },
+ {
+  "name": "Taylor Planning",
+  "website": "https://www.taylorplanning.co.nz",
+  "careers_url": null,
+  "evidence_url": "https://www.taylorplanning.co.nz/",
+  "evidence": "https://www.taylorplanning.co.nz/",
+  "hq": {
+   "city": null,
+   "country": "NZ"
+  },
+  "offices": [
+   {
+    "city": "Timaru",
+    "country": "NZ",
+    "lat": -44.4,
+    "lng": 171.25
+   },
+   {
+    "city": "Dunedin",
+    "country": "NZ",
+    "lat": -45.87,
+    "lng": 170.5
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "South Island planning consultancy for resource consents and strategic planning.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "nz-nzpi-consultants"
+  ],
+  "staff": null,
+  "country": "NZ",
+  "note": "offices = cities named on the firm's contact or locations page today; hq left null where the page lists several offices"
+ },
+ {
+  "name": "株式会社 都市計画設計研究所 (Toshiken)",
+  "website": "http://www.toshiken.co.jp",
+  "careers_url": null,
+  "evidence_url": "http://www.toshiken.co.jp/about/outline.html",
+  "evidence": "http://www.toshiken.co.jp/about/outline.html",
+  "hq": {
+   "city": null,
+   "country": "JP"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "ja"
+  ],
+  "summary": "Tokyo urban planning consultancy (Toshiken) working on city planning, district plans and land readjustment.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "jp-toshicon-members"
+  ],
+  "staff": null,
+  "country": "JP",
+  "note": "offices = cities named on the firm's contact or locations page today; hq left null where the page lists several offices"
+ },
+ {
+  "name": "株式会社 都市・計画・設計研究所",
+  "website": "http://www.ur-ipd.co.jp",
+  "careers_url": null,
+  "evidence_url": "http://www.ur-ipd.co.jp/info/contact.html",
+  "evidence": "http://www.ur-ipd.co.jp/info/contact.html",
+  "hq": {
+   "city": null,
+   "country": "JP"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "ja"
+  ],
+  "summary": "Japanese urban planning and design consultancy, member of the Planning Consultants Association of Japan.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "jp-toshicon-members"
+  ],
+  "staff": null,
+  "country": "JP",
+  "note": "offices = cities named on the firm's contact or locations page today; hq left null where the page lists several offices"
+ },
+ {
+  "name": "株式会社 地域総合計画研究所",
+  "website": "http://www.chiikisogo.co.jp",
+  "careers_url": null,
+  "evidence_url": "http://www.chiikisogo.co.jp/",
+  "evidence": "http://www.chiikisogo.co.jp/",
+  "hq": {
+   "city": "Tokyo",
+   "country": "JP"
+  },
+  "offices": [
+   {
+    "city": "Tokyo",
+    "country": "JP",
+    "lat": 35.68,
+    "lng": 139.69
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "ja"
+  ],
+  "summary": "Japanese regional planning consultancy founded 1973 for urban policy, community planning and machizukuri support.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "jp-toshicon-members"
+  ],
+  "staff": null,
+  "country": "JP",
+  "note": "offices = cities named on the firm's contact or locations page today; hq left null where the page lists several offices"
+ }
+]

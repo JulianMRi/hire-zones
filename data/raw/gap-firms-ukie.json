@@ -1,0 +1,3177 @@
+[
+ {
+  "name": "AtkinsRéalis",
+  "website": "https://www.atkinsrealis.com",
+  "careers_url": null,
+  "evidence_url": "https://www.atkinsrealis.com/en/markets-and-services/markets/buildings-and-places",
+  "evidence": "https://www.atkinsrealis.com/en/markets-and-services/markets/buildings-and-places",
+  "hq": {
+   "city": null,
+   "country": "GB"
+  },
+  "offices": [
+   {
+    "city": "London",
+    "country": "GB",
+    "lat": 51.51,
+    "lng": -0.13
+   },
+   {
+    "city": "Manchester",
+    "country": "GB",
+    "lat": 53.48,
+    "lng": -2.24
+   },
+   {
+    "city": "Birmingham",
+    "country": "GB",
+    "lat": 52.49,
+    "lng": -1.89
+   },
+   {
+    "city": "Edinburgh",
+    "country": "GB",
+    "lat": 55.95,
+    "lng": -3.19
+   },
+   {
+    "city": "Cardiff",
+    "country": "GB",
+    "lat": 51.48,
+    "lng": -3.18
+   },
+   {
+    "city": "Liverpool",
+    "country": "GB",
+    "lat": 53.41,
+    "lng": -2.98
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "masterplanning",
+   "new_districts",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Engineering and advisory group whose buildings-and-places practice does masterplanning, placemaking and new-town work in the UK.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "found_in": [
+   "gb-udg-practices",
+   "gb-contractsfinder-planning-awards",
+   "gb-li-registered-practices",
+   "ie-ted-planning-awards"
+  ],
+  "staff": 40000
+ },
+ {
+  "name": "Jacobs",
+  "website": "https://www.jacobs.com",
+  "careers_url": null,
+  "evidence_url": "https://www.jacobs.com/solutions/transportation-planning",
+  "evidence": "https://www.jacobs.com/solutions/transportation-planning",
+  "hq": {
+   "city": null,
+   "country": "GB"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "mobility",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Global engineering and consulting firm with a transportation planning practice working on city mobility strategies.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "found_in": [
+   "gb-udg-practices",
+   "gb-contractsfinder-planning-awards",
+   "ie-ipi-consultants",
+   "ie-ted-planning-awards"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Mott MacDonald",
+  "website": "https://www.mottmac.com",
+  "careers_url": null,
+  "evidence_url": "https://www.mottmac.com/",
+  "evidence": "https://www.mottmac.com/",
+  "hq": {
+   "city": null,
+   "country": "GB"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "mobility",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Engineering, development and management consultancy whose services include transport planning and urban development.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "found_in": [
+   "gb-contractsfinder-planning-awards",
+   "gb-li-registered-practices",
+   "ie-ted-planning-awards"
+  ],
+  "staff": null
+ },
+ {
+  "name": "RPS (a Tetra Tech company)",
+  "website": "https://www.rpsgroup.com",
+  "careers_url": null,
+  "evidence_url": "https://www.rpsgroup.com/",
+  "evidence": "https://www.rpsgroup.com/",
+  "hq": {
+   "city": null,
+   "country": "GB"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Consultancy offering planning consultancy, landscape architecture and urban design for buildings, infrastructure and cities.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "gb-contractsfinder-planning-awards",
+   "gb-li-registered-practices",
+   "ie-ted-planning-awards"
+  ],
+  "staff": null
+ },
+ {
+  "name": "SYSTRA (UK & Ireland)",
+  "website": "https://www.systra.com/uk/",
+  "careers_url": null,
+  "evidence_url": "https://www.systra.com/uk/",
+  "evidence": "https://www.systra.com/uk/",
+  "hq": {
+   "city": "London",
+   "country": "GB"
+  },
+  "offices": [
+   {
+    "city": "London",
+    "country": "GB",
+    "lat": 51.51,
+    "lng": -0.13
+   },
+   {
+    "city": "Leeds",
+    "country": "GB",
+    "lat": 53.8,
+    "lng": -1.55
+   },
+   {
+    "city": "Glasgow",
+    "country": "GB",
+    "lat": 55.86,
+    "lng": -4.25
+   },
+   {
+    "city": "Dublin",
+    "country": "IE",
+    "lat": 53.35,
+    "lng": -6.26
+   },
+   {
+    "city": "Cork",
+    "country": "IE",
+    "lat": 51.9,
+    "lng": -8.47
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "mobility",
+   "public_space",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Transport consultancy covering cities and urban mobility, local transport plans, active travel and streets and placemaking.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "found_in": [
+   "gb-contractsfinder-planning-awards",
+   "ie-ted-planning-awards"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Pell Frischmann",
+  "website": "https://www.pellfrischmann.com",
+  "careers_url": null,
+  "evidence_url": "https://www.pellfrischmann.com/",
+  "evidence": "https://www.pellfrischmann.com/",
+  "hq": {
+   "city": "London",
+   "country": "GB"
+  },
+  "offices": [
+   {
+    "city": "London",
+    "country": "GB",
+    "lat": 51.51,
+    "lng": -0.13
+   },
+   {
+    "city": "Birmingham",
+    "country": "GB",
+    "lat": 52.49,
+    "lng": -1.89
+   },
+   {
+    "city": "Manchester",
+    "country": "GB",
+    "lat": 53.48,
+    "lng": -2.24
+   },
+   {
+    "city": "Wakefield",
+    "country": "GB",
+    "lat": 53.68,
+    "lng": -1.5
+   },
+   {
+    "city": "Cambridge",
+    "country": "GB",
+    "lat": 52.21,
+    "lng": 0.12
+   },
+   {
+    "city": "Exeter",
+    "country": "GB",
+    "lat": 50.72,
+    "lng": -3.53
+   },
+   {
+    "city": "Edinburgh",
+    "country": "GB",
+    "lat": 55.95,
+    "lng": -3.19
+   },
+   {
+    "city": "Croydon",
+    "country": "GB",
+    "lat": 51.37,
+    "lng": -0.1
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "mobility",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Engineering consultancy with a transport planning specialism and regeneration projects such as Morris Regeneration in London.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "found_in": [
+   "gb-contractsfinder-planning-awards",
+   "gb-li-registered-practices"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Ridge and Partners",
+  "website": "https://www.ridge.co.uk",
+  "careers_url": null,
+  "evidence_url": "https://ridge.co.uk/service/planning/",
+  "evidence": "https://ridge.co.uk/service/planning/",
+  "hq": {
+   "city": null,
+   "country": "GB"
+  },
+  "offices": [
+   {
+    "city": "London",
+    "country": "GB",
+    "lat": 51.51,
+    "lng": -0.13
+   },
+   {
+    "city": "Oxford",
+    "country": "GB",
+    "lat": 51.75,
+    "lng": -1.26
+   },
+   {
+    "city": "Manchester",
+    "country": "GB",
+    "lat": 53.48,
+    "lng": -2.24
+   },
+   {
+    "city": "Birmingham",
+    "country": "GB",
+    "lat": 52.49,
+    "lng": -1.89
+   },
+   {
+    "city": "Cardiff",
+    "country": "GB",
+    "lat": 51.48,
+    "lng": -3.18
+   },
+   {
+    "city": "Wakefield",
+    "country": "GB",
+    "lat": 53.68,
+    "lng": -1.5
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "development_planning",
+   "masterplanning",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Built-environment consultancy with a planning team covering applications, masterplanning, neighbourhood plans and conservation areas.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "gb-udg-practices",
+   "gb-contractsfinder-planning-awards"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Avison Young",
+  "website": "https://www.avisonyoung.co.uk",
+  "careers_url": null,
+  "evidence_url": "https://www.avisonyoung.co.uk/",
+  "evidence": "https://www.avisonyoung.co.uk/",
+  "hq": {
+   "city": null,
+   "country": "GB"
+  },
+  "offices": [
+   {
+    "city": "London",
+    "country": "GB",
+    "lat": 51.51,
+    "lng": -0.13
+   },
+   {
+    "city": "Leeds",
+    "country": "GB",
+    "lat": 53.8,
+    "lng": -1.55
+   },
+   {
+    "city": "Manchester",
+    "country": "GB",
+    "lat": 53.48,
+    "lng": -2.24
+   },
+   {
+    "city": "Birmingham",
+    "country": "GB",
+    "lat": 52.49,
+    "lng": -1.89
+   },
+   {
+    "city": "Bristol",
+    "country": "GB",
+    "lat": 51.45,
+    "lng": -2.59
+   },
+   {
+    "city": "Edinburgh",
+    "country": "GB",
+    "lat": 55.95,
+    "lng": -3.19
+   },
+   {
+    "city": "Dublin",
+    "country": "IE",
+    "lat": 53.35,
+    "lng": -6.26
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "development_planning",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Real-estate adviser with a large town planning and regeneration consultancy practice in the UK and Ireland.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "gb-contractsfinder-planning-awards",
+   "ie-ipi-consultants"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Lambert Smith Hampton",
+  "website": "https://www.lsh.co.uk",
+  "careers_url": null,
+  "evidence_url": "https://www.lsh.co.uk/",
+  "evidence": "https://www.lsh.co.uk/",
+  "hq": {
+   "city": null,
+   "country": "GB"
+  },
+  "offices": [
+   {
+    "city": "London",
+    "country": "GB",
+    "lat": 51.51,
+    "lng": -0.13
+   },
+   {
+    "city": "Milton Keynes",
+    "country": "GB",
+    "lat": 52.04,
+    "lng": -0.76
+   },
+   {
+    "city": "Leeds",
+    "country": "GB",
+    "lat": 53.8,
+    "lng": -1.55
+   },
+   {
+    "city": "Belfast",
+    "country": "GB",
+    "lat": 54.6,
+    "lng": -5.93
+   },
+   {
+    "city": "Manchester",
+    "country": "GB",
+    "lat": 53.48,
+    "lng": -2.24
+   },
+   {
+    "city": "Birmingham",
+    "country": "GB",
+    "lat": 52.49,
+    "lng": -1.89
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "development_planning",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Property consultancy with a Planning, Regeneration and Infrastructure division advising public and private clients.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "gb-contractsfinder-planning-awards"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Newmark Gerald Eve",
+  "website": "https://www.nmrk.com/en-gb",
+  "careers_url": null,
+  "evidence_url": "https://www.nmrk.com/en-gb/services/investor-solutions/planning-development",
+  "evidence": "https://www.nmrk.com/en-gb/services/investor-solutions/planning-development",
+  "hq": {
+   "city": "London",
+   "country": "GB"
+  },
+  "offices": [
+   {
+    "city": "London",
+    "country": "GB",
+    "lat": 51.51,
+    "lng": -0.13
+   },
+   {
+    "city": "Manchester",
+    "country": "GB",
+    "lat": 53.48,
+    "lng": -2.24
+   },
+   {
+    "city": "Birmingham",
+    "country": "GB",
+    "lat": 52.49,
+    "lng": -1.89
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "development_planning",
+   "planning_policy",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Real-estate adviser whose planning and development team of over 120 handles planning strategy, policy, masterplans and regeneration.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "gb-contractsfinder-planning-awards"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Montagu Evans",
+  "website": "https://www.montagu-evans.co.uk",
+  "careers_url": null,
+  "evidence_url": "https://www.montagu-evans.co.uk/",
+  "evidence": "https://www.montagu-evans.co.uk/",
+  "hq": {
+   "city": "London",
+   "country": "GB"
+  },
+  "offices": [
+   {
+    "city": "London",
+    "country": "GB",
+    "lat": 51.51,
+    "lng": -0.13
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "development_planning",
+   "heritage",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Property consultancy with a Planning and Historic Environment department including townscape and housing and land teams.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "gb-contractsfinder-planning-awards"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Knight Frank",
+  "website": "https://www.knightfrank.co.uk",
+  "careers_url": null,
+  "evidence_url": "https://www.knightfrank.co.uk/commercial/services/planning",
+  "evidence": "https://www.knightfrank.co.uk/commercial/services/planning",
+  "hq": {
+   "city": null,
+   "country": "GB"
+  },
+  "offices": [
+   {
+    "city": "London",
+    "country": "GB",
+    "lat": 51.51,
+    "lng": -0.13
+   },
+   {
+    "city": "Birmingham",
+    "country": "GB",
+    "lat": 52.49,
+    "lng": -1.89
+   },
+   {
+    "city": "Manchester",
+    "country": "GB",
+    "lat": 53.48,
+    "lng": -2.24
+   },
+   {
+    "city": "Leeds",
+    "country": "GB",
+    "lat": 53.8,
+    "lng": -1.55
+   },
+   {
+    "city": "Bristol",
+    "country": "GB",
+    "lat": 51.45,
+    "lng": -2.59
+   },
+   {
+    "city": "Edinburgh",
+    "country": "GB",
+    "lat": 55.95,
+    "lng": -3.19
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "development_planning",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Property consultancy with a town planning team handling applications, local plan promotion and planning policy.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [],
+  "staff": null
+ },
+ {
+  "name": "Colliers",
+  "website": "https://www.colliers.com/en-gb",
+  "careers_url": null,
+  "evidence_url": "https://www.colliers.com/en-gb/services/planning",
+  "evidence": "https://www.colliers.com/en-gb/services/planning",
+  "hq": {
+   "city": null,
+   "country": "GB"
+  },
+  "offices": [
+   {
+    "city": "Edinburgh",
+    "country": "GB",
+    "lat": 55.95,
+    "lng": -3.19
+   },
+   {
+    "city": "London",
+    "country": "GB",
+    "lat": 51.51,
+    "lng": -0.13
+   },
+   {
+    "city": "Liverpool",
+    "country": "GB",
+    "lat": 53.41,
+    "lng": -2.98
+   },
+   {
+    "city": "Manchester",
+    "country": "GB",
+    "lat": 53.48,
+    "lng": -2.24
+   },
+   {
+    "city": "Birmingham",
+    "country": "GB",
+    "lat": 52.49,
+    "lng": -1.89
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "development_planning",
+   "masterplanning",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Real-estate adviser with a UK planning team covering strategic planning, local plans, masterplanning and regeneration.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [],
+  "staff": null
+ },
+ {
+  "name": "Bruton Knowles",
+  "website": "https://www.brutonknowles.co.uk",
+  "careers_url": null,
+  "evidence_url": "https://www.brutonknowles.co.uk/national-teams-services/planning/",
+  "evidence": "https://www.brutonknowles.co.uk/national-teams-services/planning/",
+  "hq": {
+   "city": null,
+   "country": "GB"
+  },
+  "offices": [
+   {
+    "city": "London",
+    "country": "GB",
+    "lat": 51.51,
+    "lng": -0.13
+   },
+   {
+    "city": "Durham",
+    "country": "GB",
+    "lat": 54.78,
+    "lng": -1.57
+   },
+   {
+    "city": "Bristol",
+    "country": "GB",
+    "lat": 51.45,
+    "lng": -2.59
+   },
+   {
+    "city": "Cardiff",
+    "country": "GB",
+    "lat": 51.48,
+    "lng": -3.18
+   },
+   {
+    "city": "Manchester",
+    "country": "GB",
+    "lat": 53.48,
+    "lng": -2.24
+   },
+   {
+    "city": "Swansea",
+    "country": "GB",
+    "lat": 51.62,
+    "lng": -3.94
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "development_planning",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Property consultancy with a national planning team for applications, local plan promotion and urban regeneration.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "gb-contractsfinder-planning-awards"
+  ],
+  "staff": null
+ },
+ {
+  "name": "AspinallVerdi",
+  "website": "https://aspinallverdi.co.uk",
+  "careers_url": null,
+  "evidence_url": "https://aspinallverdi.co.uk/services/",
+  "evidence": "https://aspinallverdi.co.uk/services/",
+  "hq": {
+   "city": null,
+   "country": "GB"
+  },
+  "offices": [
+   {
+    "city": "Birmingham",
+    "country": "GB",
+    "lat": 52.49,
+    "lng": -1.89
+   },
+   {
+    "city": "Newcastle upon Tyne",
+    "country": "GB",
+    "lat": 54.98,
+    "lng": -1.61
+   },
+   {
+    "city": "London",
+    "country": "GB",
+    "lat": 51.51,
+    "lng": -0.13
+   },
+   {
+    "city": "Manchester",
+    "country": "GB",
+    "lat": 53.48,
+    "lng": -2.24
+   },
+   {
+    "city": "Leeds",
+    "country": "GB",
+    "lat": 53.8,
+    "lng": -1.55
+   },
+   {
+    "city": "Liverpool",
+    "country": "GB",
+    "lat": 53.41,
+    "lng": -2.98
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "regeneration_waterfront",
+   "development_planning",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Property regeneration consultancy offering integrated planning, economics and local plan viability services.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "housing_regeneration",
+  "found_in": [
+   "gb-contractsfinder-planning-awards"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Three Dragons",
+  "website": "https://www.three-dragons.co.uk",
+  "careers_url": null,
+  "evidence_url": "https://www.three-dragons.co.uk/",
+  "evidence": "https://www.three-dragons.co.uk/",
+  "hq": {
+   "city": null,
+   "country": "GB"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "housing_neighbourhoods",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Independent consultancy on housing policy, mixed communities and local plan viability for public bodies.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "housing_regeneration",
+  "found_in": [
+   "gb-contractsfinder-planning-awards"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Inner Circle Consulting",
+  "website": "https://www.innercircleconsulting.co.uk",
+  "careers_url": null,
+  "evidence_url": "https://www.innercircleconsulting.co.uk/",
+  "evidence": "https://www.innercircleconsulting.co.uk/",
+  "hq": {
+   "city": "London",
+   "country": "GB"
+  },
+  "offices": [
+   {
+    "city": "London",
+    "country": "GB",
+    "lat": 51.51,
+    "lng": -0.13
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "regeneration_waterfront",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Consultancy delivering regeneration and place programmes for councils such as Cornwall.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "housing_regeneration",
+  "found_in": [
+   "gb-contractsfinder-planning-awards"
+  ],
+  "staff": null
+ },
+ {
+  "name": "AMION Consulting",
+  "website": "https://www.amion.co.uk",
+  "careers_url": null,
+  "evidence_url": "https://www.amion.co.uk/",
+  "evidence": "https://www.amion.co.uk/",
+  "hq": {
+   "city": "Liverpool",
+   "country": "GB"
+  },
+  "offices": [
+   {
+    "city": "Liverpool",
+    "country": "GB",
+    "lat": 53.41,
+    "lng": -2.98
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "regeneration_waterfront",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Economics consultancy specialising in economic development and regeneration across the UK.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "housing_regeneration",
+  "found_in": [
+   "gb-contractsfinder-planning-awards"
+  ],
+  "staff": 20
+ },
+ {
+  "name": "genecon",
+  "website": "https://www.genecon.co.uk",
+  "careers_url": null,
+  "evidence_url": "https://www.genecon.co.uk/",
+  "evidence": "https://www.genecon.co.uk/",
+  "hq": {
+   "city": null,
+   "country": "GB"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "regeneration_waterfront",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Regeneration and placemaking economics consultancy working on town and place programmes.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "housing_regeneration",
+  "found_in": [
+   "gb-contractsfinder-planning-awards"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Lepus Consulting",
+  "website": "https://www.lepusconsulting.com",
+  "careers_url": null,
+  "evidence_url": "https://www.lepusconsulting.com/",
+  "evidence": "https://www.lepusconsulting.com/",
+  "hq": {
+   "city": "Cheltenham",
+   "country": "GB"
+  },
+  "offices": [
+   {
+    "city": "Cheltenham",
+    "country": "GB",
+    "lat": 51.9,
+    "lng": -2.08
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Sustainability appraisal, strategic environmental assessment and green infrastructure planning for local plans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "climate_environment",
+  "found_in": [
+   "gb-contractsfinder-planning-awards"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Bioregional",
+  "website": "https://www.bioregional.com",
+  "careers_url": null,
+  "evidence_url": "https://www.bioregional.com/",
+  "evidence": "https://www.bioregional.com/",
+  "hq": {
+   "city": "London",
+   "country": "GB"
+  },
+  "offices": [
+   {
+    "city": "London",
+    "country": "GB",
+    "lat": 51.51,
+    "lng": -0.13
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "climate_resilience",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Sustainability charity and consultancy offering net-zero spatial planning support to local authorities.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "climate_environment",
+  "found_in": [
+   "gb-contractsfinder-planning-awards"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Integrated Transport Planning (ITP)",
+  "website": "https://www.integratedtransportplanning.com",
+  "careers_url": null,
+  "evidence_url": "https://www.integratedtransportplanning.com/",
+  "evidence": "https://www.integratedtransportplanning.com/",
+  "hq": {
+   "city": null,
+   "country": "GB"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Transport planning consultancy working on active travel, public transport and placemaking.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "found_in": [
+   "gb-contractsfinder-planning-awards"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Velocity Transport Planning",
+  "website": "https://www.velocity-tp.com",
+  "careers_url": null,
+  "evidence_url": "https://www.velocity-tp.com/",
+  "evidence": "https://www.velocity-tp.com/",
+  "hq": {
+   "city": null,
+   "country": "GB"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Specialist transport planning consultancy.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "found_in": [
+   "gb-contractsfinder-planning-awards"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Markides Associates",
+  "website": "https://markidesassociates.co.uk",
+  "careers_url": null,
+  "evidence_url": "https://markidesassociates.co.uk/",
+  "evidence": "https://markidesassociates.co.uk/",
+  "hq": {
+   "city": "London",
+   "country": "GB"
+  },
+  "offices": [
+   {
+    "city": "London",
+    "country": "GB",
+    "lat": 51.51,
+    "lng": -0.13
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "mobility",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Integrated transport planning and infrastructure design consultancy working on masterplans and local plans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "found_in": [
+   "gb-contractsfinder-planning-awards"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Fairhurst",
+  "website": "https://www.fairhurst.co.uk",
+  "careers_url": null,
+  "evidence_url": "https://www.fairhurst.co.uk/",
+  "evidence": "https://www.fairhurst.co.uk/",
+  "hq": {
+   "city": null,
+   "country": "GB"
+  },
+  "offices": [
+   {
+    "city": "London",
+    "country": "GB",
+    "lat": 51.51,
+    "lng": -0.13
+   },
+   {
+    "city": "Edinburgh",
+    "country": "GB",
+    "lat": 55.95,
+    "lng": -3.19
+   },
+   {
+    "city": "Gloucester",
+    "country": "GB",
+    "lat": 51.86,
+    "lng": -2.24
+   },
+   {
+    "city": "Warrington",
+    "country": "GB",
+    "lat": 53.39,
+    "lng": -2.59
+   },
+   {
+    "city": "Leeds",
+    "country": "GB",
+    "lat": 53.8,
+    "lng": -1.55
+   },
+   {
+    "city": "Bristol",
+    "country": "GB",
+    "lat": 51.45,
+    "lng": -2.59
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "mobility",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Engineering consultancy whose services include transport planning and urban design.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "found_in": [
+   "gb-li-registered-practices"
+  ],
+  "staff": 400
+ },
+ {
+  "name": "Walk Wheel Cycle Trust (formerly Sustrans)",
+  "website": "https://www.walkwheelcycletrust.org.uk",
+  "careers_url": null,
+  "evidence_url": "https://www.walkwheelcycletrust.org.uk/our-services/",
+  "evidence": "https://www.walkwheelcycletrust.org.uk/our-services/",
+  "hq": {
+   "city": "Bristol",
+   "country": "GB"
+  },
+  "offices": [
+   {
+    "city": "Bristol",
+    "country": "GB",
+    "lat": 51.45,
+    "lng": -2.59
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "mobility",
+   "urban_design",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Walking and cycling charity offering infrastructure, urban design and planning services to councils.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "found_in": [
+   "gb-contractsfinder-planning-awards"
+  ],
+  "staff": null
+ },
+ {
+  "name": "tor&co",
+  "website": "https://www.torandco.com",
+  "careers_url": null,
+  "evidence_url": "https://www.torandco.com/",
+  "evidence": "https://www.torandco.com/",
+  "hq": {
+   "city": null,
+   "country": "GB"
+  },
+  "offices": [
+   {
+    "city": "London",
+    "country": "GB",
+    "lat": 51.51,
+    "lng": -0.13
+   },
+   {
+    "city": "Bristol",
+    "country": "GB",
+    "lat": 51.45,
+    "lng": -2.59
+   },
+   {
+    "city": "Birmingham",
+    "country": "GB",
+    "lat": 52.49,
+    "lng": -1.89
+   },
+   {
+    "city": "Bournemouth",
+    "country": "GB",
+    "lat": 50.72,
+    "lng": -1.88
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "new_districts",
+   "planning_policy",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Planning, design and environment practice working on garden villages, town extensions and regeneration.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "gb-udg-practices"
+  ],
+  "staff": null
+ },
+ {
+  "name": "DLP Planning",
+  "website": "https://dlpconsultants.co.uk",
+  "careers_url": null,
+  "evidence_url": "https://dlpconsultants.co.uk/",
+  "evidence": "https://dlpconsultants.co.uk/",
+  "hq": {
+   "city": null,
+   "country": "GB"
+  },
+  "offices": [
+   {
+    "city": "Sheffield",
+    "country": "GB",
+    "lat": 53.38,
+    "lng": -1.47
+   },
+   {
+    "city": "Bolton",
+    "country": "GB",
+    "lat": 53.58,
+    "lng": -2.43
+   },
+   {
+    "city": "Birmingham",
+    "country": "GB",
+    "lat": 52.49,
+    "lng": -1.89
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "development_planning",
+   "planning_policy",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Planning and development consultancy covering local plans, strategic planning, masterplanning and regeneration.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "gb-contractsfinder-planning-awards"
+  ],
+  "staff": null
+ },
+ {
+  "name": "The Planning Lab",
+  "website": "https://www.theplanninglab.co.uk",
+  "careers_url": null,
+  "evidence_url": "https://www.theplanninglab.co.uk/",
+  "evidence": "https://www.theplanninglab.co.uk/",
+  "hq": {
+   "city": "London",
+   "country": "GB"
+  },
+  "offices": [
+   {
+    "city": "London",
+    "country": "GB",
+    "lat": 51.51,
+    "lng": -0.13
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "development_planning",
+   "heritage"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Town planning advice for the cultural, heritage and creative sectors.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "gb-contractsfinder-planning-awards"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Sphere25",
+  "website": "https://www.sphere25.co.uk",
+  "careers_url": null,
+  "evidence_url": "https://www.sphere25.co.uk/",
+  "evidence": "https://www.sphere25.co.uk/",
+  "hq": {
+   "city": null,
+   "country": "GB"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "development_planning",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Planning consultancy offering strategic planning, applications and regeneration advice.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "gb-contractsfinder-planning-awards"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Intelligent Plans and Examinations (IPE)",
+  "website": "https://www.intelligentplans.co.uk",
+  "careers_url": null,
+  "evidence_url": "https://www.intelligentplans.co.uk/",
+  "evidence": "https://www.intelligentplans.co.uk/",
+  "hq": {
+   "city": null,
+   "country": "GB"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Independent examiners of neighbourhood plans and local plan support.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "gb-contractsfinder-planning-awards"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Locality",
+  "website": "https://locality.org.uk",
+  "careers_url": null,
+  "evidence_url": "https://neighbourhoodplanning.org/",
+  "evidence": "https://neighbourhoodplanning.org/",
+  "hq": {
+   "city": "London",
+   "country": "GB"
+  },
+  "offices": [
+   {
+    "city": "London",
+    "country": "GB",
+    "lat": 51.51,
+    "lng": -0.13
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Community-organisation network running the national neighbourhood planning support programme and a consultancy.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "gb-contractsfinder-planning-awards"
+  ],
+  "staff": null
+ },
+ {
+  "name": "David Jarvis Associates",
+  "website": "https://davidjarvis.biz",
+  "careers_url": null,
+  "evidence_url": "https://davidjarvis.biz/",
+  "evidence": "https://davidjarvis.biz/",
+  "hq": {
+   "city": "Swindon",
+   "country": "GB"
+  },
+  "offices": [
+   {
+    "city": "Swindon",
+    "country": "GB",
+    "lat": 51.56,
+    "lng": -1.78
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "development_planning",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Chartered town planners and landscape architects offering landscape and urban design and minerals planning.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "gb-li-registered-practices"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Canavan Associates",
+  "website": "https://canavanassociates.com",
+  "careers_url": null,
+  "evidence_url": "https://canavanassociates.com/",
+  "evidence": "https://canavanassociates.com/",
+  "hq": {
+   "city": "Derry",
+   "country": "GB"
+  },
+  "offices": [
+   {
+    "city": "Derry",
+    "country": "GB",
+    "lat": 55.0,
+    "lng": -7.32
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Architecture, town planning and landscape and visual assessment consultancy.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "ie-ipi-consultants"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Braniff Associates",
+  "website": "https://www.braniffassociates.com",
+  "careers_url": null,
+  "evidence_url": "https://www.braniffassociates.com/",
+  "evidence": "https://www.braniffassociates.com/",
+  "hq": {
+   "city": "Belfast",
+   "country": "GB"
+  },
+  "offices": [
+   {
+    "city": "Belfast",
+    "country": "GB",
+    "lat": 54.6,
+    "lng": -5.93
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "development_planning",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Town planning consultancy whose expertise includes public realm work.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "ie-ipi-consultants"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Neaves Urbanism",
+  "website": "https://www.neavesurbanism.co.uk",
+  "careers_url": null,
+  "evidence_url": "https://www.neavesurbanism.co.uk/",
+  "evidence": "https://www.neavesurbanism.co.uk/",
+  "hq": {
+   "city": "Teddington",
+   "country": "GB"
+  },
+  "offices": [
+   {
+    "city": "Teddington",
+    "country": "GB",
+    "lat": 51.42,
+    "lng": -0.33
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "heritage"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Small urban design and townscape practice.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "found_in": [
+   "gb-udg-practices",
+   "gb-li-registered-practices"
+  ],
+  "staff": null
+ },
+ {
+  "name": "group 19 Architecture and Urban Design",
+  "website": "https://www.group19.co.uk",
+  "careers_url": null,
+  "evidence_url": "https://www.group19.co.uk/",
+  "evidence": "https://www.group19.co.uk/",
+  "hq": {
+   "city": "London",
+   "country": "GB"
+  },
+  "offices": [
+   {
+    "city": "London",
+    "country": "GB",
+    "lat": 51.51,
+    "lng": -0.13
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "public_space",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Ealing practice working from products and homes to public realm, urban design and masterplans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "found_in": [
+   "gb-contractsfinder-planning-awards"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Purcell",
+  "website": "https://purcellarchitecture.com",
+  "careers_url": null,
+  "evidence_url": "https://purcellarchitecture.com/",
+  "evidence": "https://purcellarchitecture.com/",
+  "hq": {
+   "city": null,
+   "country": "GB"
+  },
+  "offices": [],
+  "type": "architecture_urbanism",
+  "focus": [
+   "heritage",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Conservation architects, masterplanners and heritage consultants.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "heritage",
+  "found_in": [
+   "gb-contractsfinder-planning-awards"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Tapestry",
+  "website": "https://www.tapestry.studio",
+  "careers_url": null,
+  "evidence_url": "https://www.tapestry.studio/",
+  "evidence": "https://www.tapestry.studio/",
+  "hq": {
+   "city": "London",
+   "country": "GB"
+  },
+  "offices": [
+   {
+    "city": "London",
+    "country": "GB",
+    "lat": 51.51,
+    "lng": -0.13
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "East London landscape and urbanism studio.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "found_in": [
+   "gb-udg-practices",
+   "gb-li-registered-practices",
+   "gb-contractsfinder-planning-awards"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Hankinson Duckett Associates",
+  "website": "https://hda-enviro.co.uk",
+  "careers_url": null,
+  "evidence_url": "https://hda-enviro.co.uk/",
+  "evidence": "https://hda-enviro.co.uk/",
+  "hq": {
+   "city": "Wallingford",
+   "country": "GB"
+  },
+  "offices": [
+   {
+    "city": "Wallingford",
+    "country": "GB",
+    "lat": 51.6,
+    "lng": -1.13
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "masterplanning",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Landscape, masterplanning and ecology practice working on design codes and local plan sites.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "found_in": [
+   "gb-contractsfinder-planning-awards",
+   "gb-li-registered-practices"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Nicholas Pearson Associates",
+  "website": "https://npaconsult.co.uk",
+  "careers_url": null,
+  "evidence_url": "https://npaconsult.co.uk/services/",
+  "evidence": "https://npaconsult.co.uk/services/",
+  "hq": {
+   "city": "Bath",
+   "country": "GB"
+  },
+  "offices": [
+   {
+    "city": "Bath",
+    "country": "GB",
+    "lat": 51.38,
+    "lng": -2.36
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space",
+   "masterplanning",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Landscape and environment practice covering urban landscapes, public realm, urban design and masterplanning.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "found_in": [
+   "gb-udg-practices",
+   "gb-li-registered-practices"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Arc Landscape Design and Planning",
+  "website": "https://www.arcldp.co.uk",
+  "careers_url": null,
+  "evidence_url": "https://www.arcldp.co.uk/about-arc",
+  "evidence": "https://www.arcldp.co.uk/about-arc",
+  "hq": {
+   "city": "Teddington",
+   "country": "GB"
+  },
+  "offices": [
+   {
+    "city": "Teddington",
+    "country": "GB",
+    "lat": 51.42,
+    "lng": -0.33
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Landscape and public realm design with townscape assessment and green infrastructure strategy.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "found_in": [
+   "gb-udg-practices",
+   "gb-li-registered-practices"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Influence Landscape Planning and Design",
+  "website": "https://www.influence.co.uk",
+  "careers_url": null,
+  "evidence_url": "https://www.influence.co.uk/",
+  "evidence": "https://www.influence.co.uk/",
+  "hq": {
+   "city": "Newark-on-Trent",
+   "country": "GB"
+  },
+  "offices": [
+   {
+    "city": "Newark-on-Trent",
+    "country": "GB",
+    "lat": 53.08,
+    "lng": -0.81
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Landscape planning and design practice with heritage and public realm work.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "found_in": [
+   "gb-contractsfinder-planning-awards",
+   "gb-li-registered-practices"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Sheils Flynn",
+  "website": "https://www.sheilsflynn.com",
+  "careers_url": null,
+  "evidence_url": "http://www.sheilsflynn.com/",
+  "evidence": "http://www.sheilsflynn.com/",
+  "hq": {
+   "city": "King's Lynn",
+   "country": "GB"
+  },
+  "offices": [
+   {
+    "city": "King's Lynn",
+    "country": "GB",
+    "lat": 52.75,
+    "lng": 0.4
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Landscape and urban design practice working on town centre squares, masterplans and green infrastructure.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "found_in": [
+   "gb-udg-practices",
+   "gb-li-registered-practices"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Grant Associates",
+  "website": "https://grant-associates.uk.com",
+  "careers_url": null,
+  "evidence_url": "https://grant-associates.uk.com/",
+  "evidence": "https://grant-associates.uk.com/",
+  "hq": {
+   "city": "Bath",
+   "country": "GB"
+  },
+  "offices": [
+   {
+    "city": "Bath",
+    "country": "GB",
+    "lat": 51.38,
+    "lng": -2.36
+   },
+   {
+    "city": "London",
+    "country": "GB",
+    "lat": 51.51,
+    "lng": -0.13
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space",
+   "masterplanning",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Landscape architects behind large public realm and masterplan projects in the UK and Asia.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "found_in": [
+   "gb-li-registered-practices"
+  ],
+  "staff": null
+ },
+ {
+  "name": "James Blake Associates",
+  "website": "https://www.jba-landmarc.com",
+  "careers_url": null,
+  "evidence_url": "https://www.jba-landmarc.com/",
+  "evidence": "https://www.jba-landmarc.com/",
+  "hq": {
+   "city": "Bury St Edmunds",
+   "country": "GB"
+  },
+  "offices": [
+   {
+    "city": "Bury St Edmunds",
+    "country": "GB",
+    "lat": 52.25,
+    "lng": 0.71
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Landscape architecture, planning and ecology practice offering urban design.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "found_in": [
+   "gb-li-registered-practices"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Lloyd Bore",
+  "website": "https://www.lloydbore.co.uk",
+  "careers_url": null,
+  "evidence_url": "https://www.lloydbore.co.uk/",
+  "evidence": "https://www.lloydbore.co.uk/",
+  "hq": {
+   "city": "Canterbury",
+   "country": "GB"
+  },
+  "offices": [
+   {
+    "city": "Canterbury",
+    "country": "GB",
+    "lat": 51.28,
+    "lng": 1.08
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "masterplanning",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Landscape architecture and ecology consultancy doing landscape masterplanning and visual assessment.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "found_in": [
+   "gb-li-registered-practices"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Allen Scott",
+  "website": "https://www.allenscott.co.uk",
+  "careers_url": null,
+  "evidence_url": "https://www.allenscott.co.uk/",
+  "evidence": "https://www.allenscott.co.uk/",
+  "hq": {
+   "city": "Tunbridge Wells",
+   "country": "GB"
+  },
+  "offices": [
+   {
+    "city": "Tunbridge Wells",
+    "country": "GB",
+    "lat": 51.13,
+    "lng": 0.26
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "urban_design",
+   "public_space",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Landscape architecture, urban design and environmental planning practice.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "found_in": [
+   "gb-contractsfinder-planning-awards",
+   "gb-li-registered-practices"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Camlins",
+  "website": "https://camlins.com",
+  "careers_url": null,
+  "evidence_url": "https://camlins.com/",
+  "evidence": "https://camlins.com/",
+  "hq": {
+   "city": "Shrewsbury",
+   "country": "GB"
+  },
+  "offices": [
+   {
+    "city": "Shrewsbury",
+    "country": "GB",
+    "lat": 52.71,
+    "lng": -2.75
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space",
+   "regeneration_waterfront",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Landscape architects working on regeneration, public realm and masterplans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "found_in": [
+   "gb-li-registered-practices"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Livingston Eyre Associates",
+  "website": "https://www.livingstoneyre.co.uk",
+  "careers_url": null,
+  "evidence_url": "https://www.livingstoneyre.co.uk/",
+  "evidence": "https://www.livingstoneyre.co.uk/",
+  "hq": {
+   "city": "London",
+   "country": "GB"
+  },
+  "offices": [
+   {
+    "city": "London",
+    "country": "GB",
+    "lat": 51.51,
+    "lng": -0.13
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space",
+   "urban_design",
+   "heritage"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "London practice of landscape architects and urban designers.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "found_in": [
+   "gb-li-registered-practices"
+  ],
+  "staff": null
+ },
+ {
+  "name": "ONE Environments",
+  "website": "https://www.one-environments.co.uk",
+  "careers_url": null,
+  "evidence_url": "https://www.one-environments.co.uk/",
+  "evidence": "https://www.one-environments.co.uk/",
+  "hq": {
+   "city": "Newcastle upon Tyne",
+   "country": "GB"
+  },
+  "offices": [
+   {
+    "city": "Newcastle upon Tyne",
+    "country": "GB",
+    "lat": 54.98,
+    "lng": -1.61
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "urban_design",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Landscape architecture and urban design practice.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "found_in": [
+   "gb-li-registered-practices"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Robert Myers Associates",
+  "website": "https://robertmyers-associates.co.uk",
+  "careers_url": null,
+  "evidence_url": "https://robertmyers-associates.co.uk/",
+  "evidence": "https://robertmyers-associates.co.uk/",
+  "hq": {
+   "city": "Tenbury Wells",
+   "country": "GB"
+  },
+  "offices": [
+   {
+    "city": "Tenbury Wells",
+    "country": "GB",
+    "lat": 52.31,
+    "lng": -2.59
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Landscape architecture practice focused on placemaking.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "found_in": [
+   "gb-li-registered-practices"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Soltys Brewster",
+  "website": "https://www.soltysbrewster.co.uk",
+  "careers_url": null,
+  "evidence_url": "https://www.soltysbrewster.co.uk/",
+  "evidence": "https://www.soltysbrewster.co.uk/",
+  "hq": {
+   "city": "Cardiff",
+   "country": "GB"
+  },
+  "offices": [
+   {
+    "city": "Cardiff",
+    "country": "GB",
+    "lat": 51.48,
+    "lng": -3.18
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space",
+   "regeneration_waterfront",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Landscape architects and ecologists working on public realm, green infrastructure and regeneration.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "found_in": [
+   "gb-li-registered-practices"
+  ],
+  "staff": null
+ },
+ {
+  "name": "MRG Studio",
+  "website": "https://www.mrgstudio.co.uk",
+  "careers_url": null,
+  "evidence_url": "https://www.mrgstudio.co.uk/",
+  "evidence": "https://www.mrgstudio.co.uk/",
+  "hq": {
+   "city": "London",
+   "country": "GB"
+  },
+  "offices": [
+   {
+    "city": "London",
+    "country": "GB",
+    "lat": 51.51,
+    "lng": -0.13
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Landscape practice behind public spaces and strategic masterplans in London and other UK cities.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "found_in": [
+   "gb-li-registered-practices"
+  ],
+  "staff": null
+ },
+ {
+  "name": "AREA Landscape Architects",
+  "website": "https://www.area-la.com",
+  "careers_url": null,
+  "evidence_url": "https://www.area-la.com/",
+  "evidence": "https://www.area-la.com/",
+  "hq": {
+   "city": null,
+   "country": "GB"
+  },
+  "offices": [],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space",
+   "urban_design",
+   "heritage"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Landscape practice working on urban and neighbourhood design, public realm, parks and heritage.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "found_in": [
+   "gb-udg-practices"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Countryscape",
+  "website": "https://countryscape.org",
+  "careers_url": null,
+  "evidence_url": "https://countryscape.org/",
+  "evidence": "https://countryscape.org/",
+  "hq": {
+   "city": "Manchester",
+   "country": "GB"
+  },
+  "offices": [
+   {
+    "city": "Manchester",
+    "country": "GB",
+    "lat": 53.48,
+    "lng": -2.24
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Landscape and placemaking consultancy that also gives GIS support for spatial planning.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "found_in": [
+   "gb-contractsfinder-planning-awards"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Fehily Timoney",
+  "website": "https://www.fehilytimoney.ie",
+  "careers_url": null,
+  "evidence_url": "https://www.fehilytimoney.ie/",
+  "evidence": "https://www.fehilytimoney.ie/",
+  "hq": {
+   "city": "Cork",
+   "country": "IE"
+  },
+  "offices": [
+   {
+    "city": "Cork",
+    "country": "IE",
+    "lat": 51.9,
+    "lng": -8.47
+   },
+   {
+    "city": "Dublin",
+    "country": "IE",
+    "lat": 53.35,
+    "lng": -6.26
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "development_planning",
+   "public_space",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Environmental and engineering consultancy with planning and urban development and public realm services.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "ie-ipi-consultants",
+   "ie-ted-planning-awards"
+  ],
+  "staff": null
+ },
+ {
+  "name": "CAAS",
+  "website": "https://www.caas.ie",
+  "careers_url": null,
+  "evidence_url": "https://www.caas.ie/",
+  "evidence": "https://www.caas.ie/",
+  "hq": {
+   "city": "Dublin",
+   "country": "IE"
+  },
+  "offices": [
+   {
+    "city": "Dublin",
+    "country": "IE",
+    "lat": 53.35,
+    "lng": -6.26
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Planning and environmental consultancy; its AOS Planning arm provides planning consultancy.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "ie-ipi-consultants",
+   "ie-ted-planning-awards"
+  ],
+  "staff": null
+ },
+ {
+  "name": "AOS Planning",
+  "website": "https://aosplanning.ie",
+  "careers_url": null,
+  "evidence_url": "https://www.caas.ie/",
+  "evidence": "https://www.caas.ie/",
+  "hq": {
+   "city": "Dublin",
+   "country": "IE"
+  },
+  "offices": [
+   {
+    "city": "Dublin",
+    "country": "IE",
+    "lat": 53.35,
+    "lng": -6.26
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Specialised planning consultancy linked to CAAS, focused on planning applications.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "ie-ipi-consultants"
+  ],
+  "staff": null
+ },
+ {
+  "name": "KPMG Future Analytics",
+  "website": "https://kpmg.com/ie/en.html",
+  "careers_url": null,
+  "evidence_url": "https://kpmg.com/ie/en/services/deal-advisory/infrastructure-advisory/planning-advisory-services.html",
+  "evidence": "https://kpmg.com/ie/en/services/deal-advisory/infrastructure-advisory/planning-advisory-services.html",
+  "hq": {
+   "city": "Dublin",
+   "country": "IE"
+  },
+  "offices": [
+   {
+    "city": "Dublin",
+    "country": "IE",
+    "lat": 53.35,
+    "lng": -6.26
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "KPMG Ireland team delivering evidence-led regional and urban planning advisory services.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "ie-ipi-consultants",
+   "ie-ted-planning-awards"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Armstrong Fenton Associates",
+  "website": "https://www.armstrongfenton.com",
+  "careers_url": null,
+  "evidence_url": "https://www.armstrongfenton.com/",
+  "evidence": "https://www.armstrongfenton.com/",
+  "hq": {
+   "city": "Dublin",
+   "country": "IE"
+  },
+  "offices": [
+   {
+    "city": "Dublin",
+    "country": "IE",
+    "lat": 53.35,
+    "lng": -6.26
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Dublin town planning consultancy.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "ie-ipi-consultants"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Stephen Ward Town Planning & Development Consultants",
+  "website": "https://www.wardconsult.com",
+  "careers_url": null,
+  "evidence_url": "https://www.wardconsult.com/",
+  "evidence": "https://www.wardconsult.com/",
+  "hq": {
+   "city": "Dundalk",
+   "country": "IE"
+  },
+  "offices": [
+   {
+    "city": "Dundalk",
+    "country": "IE",
+    "lat": 54.0,
+    "lng": -6.4
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "development_planning",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Town planning and development consultancy doing applications and masterplans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "ie-ipi-consultants"
+  ],
+  "staff": null
+ },
+ {
+  "name": "HRA Planning",
+  "website": "https://www.hraplanning.ie",
+  "careers_url": null,
+  "evidence_url": "https://www.hraplanning.ie/",
+  "evidence": "https://www.hraplanning.ie/",
+  "hq": {
+   "city": "Limerick",
+   "country": "IE"
+  },
+  "offices": [
+   {
+    "city": "Limerick",
+    "country": "IE",
+    "lat": 52.66,
+    "lng": -8.63
+   },
+   {
+    "city": "Dublin",
+    "country": "IE",
+    "lat": 53.35,
+    "lng": -6.26
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "development_planning",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Chartered town planning consultancy covering feasibility, planning policy and frameworks, applications and appeals.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "ie-ipi-consultants"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Corr & Associates Spatial Planning",
+  "website": "https://corr.ie",
+  "careers_url": null,
+  "evidence_url": "https://corr.ie/",
+  "evidence": "https://corr.ie/",
+  "hq": {
+   "city": "Swords",
+   "country": "IE"
+  },
+  "offices": [
+   {
+    "city": "Swords",
+    "country": "IE",
+    "lat": 53.46,
+    "lng": -6.22
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Spatial and town planning consultancy.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "ie-ipi-consultants"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Tony Bamford Planning",
+  "website": "https://tonybamfordplanning.ie",
+  "careers_url": null,
+  "evidence_url": "https://tonybamfordplanning.ie/",
+  "evidence": "https://tonybamfordplanning.ie/",
+  "hq": {
+   "city": "Dublin",
+   "country": "IE"
+  },
+  "offices": [
+   {
+    "city": "Dublin",
+    "country": "IE",
+    "lat": 53.35,
+    "lng": -6.26
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Dublin planning consultancy giving strategic planning advice.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "ie-ipi-consultants"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Vantage Planning",
+  "website": "https://www.vantageplanning.ie",
+  "careers_url": null,
+  "evidence_url": "https://www.vantageplanning.ie/",
+  "evidence": "https://www.vantageplanning.ie/",
+  "hq": {
+   "city": "Dublin",
+   "country": "IE"
+  },
+  "offices": [
+   {
+    "city": "Dublin",
+    "country": "IE",
+    "lat": 53.35,
+    "lng": -6.26
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Planning consultancy founded in 2025 with a focus on infrastructure schemes.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "ie-ipi-consultants"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Whyte Planning Consultants",
+  "website": "https://www.derekwhyte.ie",
+  "careers_url": null,
+  "evidence_url": "https://www.derekwhyte.ie/",
+  "evidence": "https://www.derekwhyte.ie/",
+  "hq": {
+   "city": "Newbridge",
+   "country": "IE"
+  },
+  "offices": [
+   {
+    "city": "Newbridge",
+    "country": "IE",
+    "lat": 53.18,
+    "lng": -6.8
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Small planning consultancy handling planning permission applications.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "ie-ipi-consultants"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Manahan Planners",
+  "website": "https://www.manahanplanners.com",
+  "careers_url": null,
+  "evidence_url": "https://www.manahanplanners.com/",
+  "evidence": "https://www.manahanplanners.com/",
+  "hq": {
+   "city": "Dublin",
+   "country": "IE"
+  },
+  "offices": [
+   {
+    "city": "Dublin",
+    "country": "IE",
+    "lat": 53.35,
+    "lng": -6.26
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "development_planning",
+   "planning_policy",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Dublin planning consultancy covering applications, local plans, masterplans and urban design.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "ie-ipi-consultants"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Ireland Planning",
+  "website": "https://irelandplanning.ie",
+  "careers_url": null,
+  "evidence_url": "https://irelandplanning.ie/",
+  "evidence": "https://irelandplanning.ie/",
+  "hq": {
+   "city": "Dublin",
+   "country": "IE"
+  },
+  "offices": [
+   {
+    "city": "Dublin",
+    "country": "IE",
+    "lat": 53.35,
+    "lng": -6.26
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Planning consultancy for planning permission and local plan advice across Ireland.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "ie-ipi-consultants"
+  ],
+  "staff": null
+ },
+ {
+  "name": "AK Planning & Development",
+  "website": "https://akplanning.ie",
+  "careers_url": null,
+  "evidence_url": "https://akplanning.ie/",
+  "evidence": "https://akplanning.ie/",
+  "hq": {
+   "city": "Limerick",
+   "country": "IE"
+  },
+  "offices": [
+   {
+    "city": "Limerick",
+    "country": "IE",
+    "lat": 52.66,
+    "lng": -8.63
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "development_planning",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Chartered town planning consultancy in Limerick.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "ie-ipi-consultants"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Andrew Hersey Planning",
+  "website": "https://www.andrewherseyplanning.com",
+  "careers_url": null,
+  "evidence_url": "https://www.andrewherseyplanning.com/",
+  "evidence": "https://www.andrewherseyplanning.com/",
+  "hq": {
+   "city": "Clarecastle",
+   "country": "IE"
+  },
+  "offices": [
+   {
+    "city": "Clarecastle",
+    "country": "IE",
+    "lat": 52.81,
+    "lng": -8.96
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Nationwide planning consultancy services.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "ie-ipi-consultants"
+  ],
+  "staff": null
+ },
+ {
+  "name": "David Mulcahy Planning Consultants",
+  "website": "https://www.planningconsultant.ie",
+  "careers_url": null,
+  "evidence_url": "https://www.planningconsultant.ie/",
+  "evidence": "https://www.planningconsultant.ie/",
+  "hq": {
+   "city": "Newbridge",
+   "country": "IE"
+  },
+  "offices": [
+   {
+    "city": "Newbridge",
+    "country": "IE",
+    "lat": 53.18,
+    "lng": -6.8
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "development_planning",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Planning consultancy handling applications, masterplans and urban design.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "ie-ipi-consultants"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Brendan McGrath and Associates",
+  "website": "https://bmcgrathplanning.ie",
+  "careers_url": null,
+  "evidence_url": "https://bmcgrathplanning.ie/",
+  "evidence": "https://bmcgrathplanning.ie/",
+  "hq": {
+   "city": "Corofin",
+   "country": "IE"
+  },
+  "offices": [
+   {
+    "city": "Corofin",
+    "country": "IE",
+    "lat": 52.94,
+    "lng": -9.06
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Planning consultancy offering advocacy, feasibility studies, urban and rural planning.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "ie-ipi-consultants"
+  ],
+  "staff": null
+ },
+ {
+  "name": "RML Planning",
+  "website": "https://rmlplanning.ie",
+  "careers_url": null,
+  "evidence_url": "https://rmlplanning.ie/",
+  "evidence": "https://rmlplanning.ie/",
+  "hq": {
+   "city": "Dublin",
+   "country": "IE"
+  },
+  "offices": [
+   {
+    "city": "Dublin",
+    "country": "IE",
+    "lat": 53.35,
+    "lng": -6.26
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Small Dublin practice for planning applications, site appraisals and appeals.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "ie-ipi-consultants"
+  ],
+  "staff": null
+ },
+ {
+  "name": "SCA Planning & Development Consultants",
+  "website": "https://www.scaplanning.ie",
+  "careers_url": null,
+  "evidence_url": "https://www.scaplanning.ie/",
+  "evidence": "https://www.scaplanning.ie/",
+  "hq": {
+   "city": "Dublin",
+   "country": "IE"
+  },
+  "offices": [
+   {
+    "city": "Dublin",
+    "country": "IE",
+    "lat": 53.35,
+    "lng": -6.26
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Dublin strategic planning and development consultancy.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "ie-ipi-consultants"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Town & Country Resources",
+  "website": "https://www.tcr.ie",
+  "careers_url": null,
+  "evidence_url": "https://www.tcr.ie/",
+  "evidence": "https://www.tcr.ie/",
+  "hq": {
+   "city": "Limerick",
+   "country": "IE"
+  },
+  "offices": [
+   {
+    "city": "Limerick",
+    "country": "IE",
+    "lat": 52.66,
+    "lng": -8.63
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "development_planning",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Chartered town planning consultancy.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "ie-ipi-consultants"
+  ],
+  "staff": null
+ },
+ {
+  "name": "DBFL Consulting Engineers",
+  "website": "https://www.dbfl.ie",
+  "careers_url": null,
+  "evidence_url": "https://www.dbfl.ie/",
+  "evidence": "https://www.dbfl.ie/",
+  "hq": {
+   "city": "Dublin",
+   "country": "IE"
+  },
+  "offices": [
+   {
+    "city": "Dublin",
+    "country": "IE",
+    "lat": 53.35,
+    "lng": -6.26
+   },
+   {
+    "city": "Cork",
+    "country": "IE",
+    "lat": 51.9,
+    "lng": -8.47
+   },
+   {
+    "city": "Galway",
+    "country": "IE",
+    "lat": 53.27,
+    "lng": -9.05
+   },
+   {
+    "city": "Waterford",
+    "country": "IE",
+    "lat": 52.26,
+    "lng": -7.11
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Engineering consultancy with transport and active travel projects such as Craddockstown Active Travel.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "found_in": [
+   "ie-ted-planning-awards"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Nicholas de Jong Associates",
+  "website": "https://www.dejong.uk.com",
+  "careers_url": null,
+  "evidence_url": "https://www.dejong.uk.com/about",
+  "evidence": "https://www.dejong.uk.com/about",
+  "hq": {
+   "city": "Limerick",
+   "country": "IE"
+  },
+  "offices": [
+   {
+    "city": "Limerick",
+    "country": "IE",
+    "lat": 52.66,
+    "lng": -8.63
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "public_space",
+   "heritage"
+  ],
+  "size": null,
+  "languages": [
+   "English"
+  ],
+  "summary": "Urban design practice working on public realm, townscape heritage and masterplans in Ireland and England.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "found_in": [
+   "gb-li-registered-practices",
+   "ie-ted-planning-awards"
+  ],
+  "staff": null
+ }
+]

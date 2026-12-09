@@ -1,0 +1,5462 @@
+{
+ "lists": [
+  {
+   "id": "gb-digital-planning-directory",
+   "name": "Digital Planning Directory (UK, MHCLG-backed) – providers",
+   "url": "https://digitalplanningdirectory.org/providers/",
+   "read": "2026-12-09",
+   "country": "GB",
+   "kind": "partner_directory",
+   "scriptable": true,
+   "complete": true,
+   "size": 97,
+   "note": "Planning-tech and consultancy providers to English councils; read via the site's WordPress REST endpoint /wp-json/wp/v2/Listings (website taken from each profile page).",
+   "entries": [
+    {
+     "name": "1Spatial Group Limited",
+     "website": "https://1spatial.com",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "IEG4 Agile Applications",
+     "website": "https://www.ieg4.com",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "AICHITECT",
+     "website": "https://AICHITECT.xyz",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "AiDash",
+     "website": "https://www.bng.ai",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Howie Associates Ltd",
+     "website": "https://appealfinder.co.uk",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Arcus Global Limited",
+     "website": "https://www.arcusglobal.com",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "AtkinsRealis",
+     "website": "https://atkinsrealis.com",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Blue Fox Technology Ltd",
+     "website": "https://www.opusmap.co.uk",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Bluesky International Ltd, a Woolpert company",
+     "website": "https://www.bluesky-world.com",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "UKRI British Geological Survey",
+     "website": "https://www.bgs.ac.uk",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Building Atlas",
+     "website": "https://www.buildingatlas.io",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Cadcorp",
+     "website": "https://www.cadcorp.com",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Capita Place Services",
+     "website": "https://www.capita.com",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Cavendish Consulting",
+     "website": "https://cavendishconsulting.com",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "cdpsoft Ltd",
+     "website": "https://www.cdpsoft.com",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Chimnie.com",
+     "website": "https://www.chimnie.com",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Cadence",
+     "website": "https://cadence.cityscience.com",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Commonplace",
+     "website": "https://www.commonplace.is",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Coplug D&T Ltd",
+     "website": "https://coplug.co.uk",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Cross Works Ltd",
+     "website": "https://cross-works.com",
+     "country": "GB",
+     "in_hz": true,
+     "hz_name": "Cross Works",
+     "in_scope": true
+    },
+    {
+     "name": "Dalcour Maclaren",
+     "website": "https://dalcourmaclaren.com",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "David Lock Associates",
+     "website": "https://www.davidlock.com",
+     "country": "GB",
+     "in_hz": true,
+     "hz_name": "David Lock Associates",
+     "in_scope": true
+    },
+    {
+     "name": "DEF Software Limited",
+     "website": "https://www.def.co.uk",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Digital Urban",
+     "website": "https://digitalurban.place",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Domus",
+     "website": "https://domusgroups.com",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "The Dextrous Web Ltd (trading as dxw)",
+     "website": "https://dxw.com",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "ESRI (UK) Ltd",
+     "website": "https://www.esriuk.com",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Garsdale Design Limited / GD3D",
+     "website": "https://gd3d.co.uk",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Genie AI",
+     "website": "https://www.genieai.co",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Geoxphere Ltd",
+     "website": "https://www.geoxphere.com",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Go Vocal",
+     "website": "https://www.govocal.com",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "GoCollaborate Limited",
+     "website": "http://www.gocollaborate.co.uk",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Gpeto AI Limited",
+     "website": "https://gpetoplanning.ai",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Granicus",
+     "website": "https://granicus.com",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Greater London Authority",
+     "website": "https://www.london.gov.uk",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Hello Lamp Post",
+     "website": "https://www.hlp.city",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Idox",
+     "website": "https://www.idoxgroup.com",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Immense simulations",
+     "website": "https://www.immense.ai",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Informed Solutions",
+     "website": "https://www.informed.com",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "INOVEM Ltd",
+     "website": "https://inovem.com",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "JDi Solutions Ltd",
+     "website": "https://www.jdi-solutions.co.uk",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "LANDCLAN",
+     "website": "https://landclan.com",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Land Software Ltd",
+     "website": "https://www.landcycle.com",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Landmark Information Group",
+     "website": "https://www.landmark.co.uk",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Thovex Ltd",
+     "website": "https://www.landstack.co.uk",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "LandTech",
+     "website": "https://land.tech",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "LDA Design Consulting Ltd",
+     "website": "https://www.lda-design.co.uk",
+     "country": "GB",
+     "in_hz": true,
+     "hz_name": "LDA Design",
+     "in_scope": true
+    },
+    {
+     "name": "Lichfields",
+     "website": "https://lichfields.uk",
+     "country": "GB",
+     "in_hz": true,
+     "hz_name": "Lichfields",
+     "in_scope": true
+    },
+    {
+     "name": "LUC",
+     "website": "http://www.landuse.co.uk",
+     "country": "GB",
+     "in_hz": true,
+     "hz_name": "LUC",
+     "in_scope": true
+    },
+    {
+     "name": "Mapscape Limited",
+     "website": "https://www.mapscape.co.uk",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Marvell Consulting",
+     "website": "https://marvell-consulting.com",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Momentum Transport Consultancy",
+     "website": "https://www.momentum-transport.com",
+     "country": "GB",
+     "in_hz": true,
+     "hz_name": "Momentum Transport Consultancy",
+     "in_scope": true
+    },
+    {
+     "name": "Mott MacDonald",
+     "website": "http://www.mottmac.com",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Nature Advisory Services (NAS)",
+     "website": "https://natureadvisoryservices.com",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "NeuroVecta",
+     "website": "https://www.neurovecta.com",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Nexus Planning Limited",
+     "website": "https://www.nexusplanning.co.uk",
+     "country": "GB",
+     "in_hz": true,
+     "hz_name": "Nexus Planning",
+     "in_scope": true
+    },
+    {
+     "name": "Novaya Labs",
+     "website": "https://novaya.co.uk",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Objective Corporation UK Ltd",
+     "website": "https://www.objective.co.uk",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Oxford Consultants for Social Inclusion (OCSI)",
+     "website": "https://ocsi.uk",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Open Systems Lab Ltd",
+     "website": "https://www.opensystemslab.io",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Openplan Software Limited",
+     "website": "https://www.openplansoftware.co.uk",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Ove Arup & Partners Ltd.",
+     "website": "https://www.arup.com",
+     "country": "GB",
+     "in_hz": true,
+     "hz_name": "Arup",
+     "in_scope": true
+    },
+    {
+     "name": "PLACE LOGIC",
+     "website": "https://placelogic.org.uk",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "PlaceChangers",
+     "website": "https://www.placechangers.co.uk",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Planda",
+     "website": "https://plandaportal.co.uk",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Planning Appeals",
+     "website": "https://planningappeals.co.uk",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "PlanningHub UK&EU Ltd",
+     "website": "https://planning-hub.com",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Podaris",
+     "website": "https://podaris.com",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Preoptima",
+     "website": "https://www.preoptima.com",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Prior + Partners Limited",
+     "website": "https://www.priorandpartners.com",
+     "country": "GB",
+     "in_hz": true,
+     "hz_name": "Prior + Partners",
+     "in_scope": true
+    },
+    {
+     "name": "PropEco",
+     "website": "https://www.propeco.io",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Quod",
+     "website": "https://www.quod.com",
+     "country": "GB",
+     "in_hz": true,
+     "hz_name": "Quod",
+     "in_scope": true
+    },
+    {
+     "name": "Red Badger",
+     "website": "https://red-badger.com",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Register Dynamics",
+     "website": "https://www.register-dynamics.co.uk",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "RenKap",
+     "website": "https://renkap.com",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "SchemeFlow",
+     "website": "https://www.schemeflow.com",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Scott Logic",
+     "website": "https://www.scottlogic.com",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Seal on the Beach",
+     "website": "https://sealonthebeach.com",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Searchland",
+     "website": "https://searchland.co.uk",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "SimAnalytica Ltd",
+     "website": "https://simanalytica.com",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Space Syntax",
+     "website": "https://spacesyntax.com",
+     "country": "GB",
+     "in_hz": true,
+     "hz_name": "Space Syntax",
+     "in_scope": true
+    },
+    {
+     "name": "Spatial Design Hub",
+     "website": "https://www.spatialdesignhub.com",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Stack Data Strategy",
+     "website": "https://www.stackdatastrategy.com",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "StatMap Limited",
+     "website": "https://www.evo.statmap.co.uk",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "TerraQuest",
+     "website": "https://www.terraquest.co.uk",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "The Future Fox",
+     "website": null,
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Addland",
+     "website": "https://addland.com",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "UK Planning Gateway",
+     "website": "https://www.planninggateway.co.uk",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Unboxed Consulting Ltd",
+     "website": "https://unboxed.co",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "University of Liverpool",
+     "website": "https://www.liverpool.ac.uk",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Urban Intelligence",
+     "website": "https://www.urbanintelligence.co.uk",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Valon AI",
+     "website": "https://www.valon-ai.com",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "The Geoinformation Group trading as Verisk",
+     "website": "https://www.verisk.com",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Vucity Limited",
+     "website": "https://vu.city",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Water Offsets Ltd",
+     "website": "https://www.wateroffsets.co.uk",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "WSP UK",
+     "website": "https://www.wsp.com",
+     "country": "GB",
+     "in_hz": true,
+     "hz_name": "WSP",
+     "in_scope": true
+    },
+    {
+     "name": "Xylo",
+     "website": "https://www.buildxylo.ai",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    }
+   ]
+  },
+  {
+   "id": "eu-ted-mapping-dataanalysis-awards",
+   "name": "TED award notices, CPV 72316000 (data analysis) and 71354000 (mapping), 2024-01-01 to 2026-12-09, titles with planning/urban/mobility words",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "read": "2026-12-09",
+   "country": "XX",
+   "kind": "tender_awards",
+   "scriptable": true,
+   "complete": true,
+   "size": 331,
+   "note": "2229 award notices; 264 had planning-related title words; winners listed. Dominated by Romanian and Spanish cadastre/topography firms (out of scope); very few urban-tech winners.",
+   "entries": [
+    {
+     "name": "PROMETER M&G SRL",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "KOMORA ENGINEERING S.R.L.",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ACADASTRU ONLINE CONSULT",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "SC GEODETIC SYS SRL",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Asirec SL",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "GEOMATICS INTEGRATED SERVICES",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Cyclomedia Technology",
+     "website": null,
+     "country": "BE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "PricewaterhouseCoopers GmbH Wirtschaftsprüfungsgesellschaft",
+     "website": null,
+     "country": "DE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "AMD TOPOGRAFIE SRL",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "3D CAD SOLUTIONS",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "DTG ALFA SRL",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ATGT GEOMETRE-EXPERT",
+     "website": null,
+     "country": "FR",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "1SPATIAL BELGIUM",
+     "website": null,
+     "country": "BE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Swiss Climate AG",
+     "website": null,
+     "country": "CH",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "CSD Ingénieurs SA",
+     "website": null,
+     "country": "CH",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "CORNEL & CORNEL TOPOEXIM S.R.L",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "SC THEOTOP SRL",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "RMK",
+     "website": null,
+     "country": "DE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "geoGLIS GmbH & Co. KG",
+     "website": null,
+     "country": "DE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "INDRA SOLUCIONES TECNOLOGIAS DE LA INFORMACION, S.L.",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "TEAM TOPOGRAFIC S.R.L. Buzau",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "STARBAST NE",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "CONCRET CAD",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "TOPO H.A.N.S. IMPEX",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "GEOAGRI CADASTRU",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "TOPOEXIM EXPERT",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "A&C TOPO PROIECT",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "BC ADVISOR TEAM S.R.L.",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "MOLBAK PROIECT",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Nextcad Surveying",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "S.C. GEOTOP CADING CONSULT S.R.L.",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "OSINCAD",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "CAR TOP",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "TOPO SERVICE S.A.",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "GEOLAND CONSULTING",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "TOPO TEHNIC 2001",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "MASTERCAD TOPO",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "TOPOGEOTEHNICS",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "TOPODEI",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "PROCAD",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "MEGAGIS SRL",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "CARTOTOP",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "TOPOSURVEY S.R.L.",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "TOPOARCH ENGINEERING",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "CIBERNOS CONSULTING, S.A.",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "UTE Tracasa Global-TCA ÁLAVA 2024",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "TOPO CADASTRALA",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "FUNCIARA Brasov",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Rahmenvereinbarungspartner 1",
+     "website": null,
+     "country": "AT",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Rahmenvereinbarungspartner 2",
+     "website": null,
+     "country": "AT",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "INOVIS Ingenieure GmbH",
+     "website": null,
+     "country": "DE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "enco energie consulting GmbH & Co. KG",
+     "website": null,
+     "country": "DE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "EVTools B.V.",
+     "website": null,
+     "country": "NL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Centro de Observación y Teledetección Espacial, S.A.U.",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "TRABAJOS CATASTRALES,S.A",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Portnoi si Asociatii SPARL",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "SC GAUSS SRL",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Beta R.G. Trust",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "S.C. HOTARNIC S.R.L.",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "SC SAURO CAD SRL",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "SANTOP STAR",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "TOPING COMPANY S.R.L.",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "TOPO SERVICE",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "S.C. ALL@GIS MEHEDINȚI S.R.L.",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "PFA STANESCU BOGDAN ALEXANDRU",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "S.C. KOMORA ENGINEERING S.R.L. S.R.L.",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "M.B.S.PRECISION SRL",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "LARRY & CORY VERMESSUNGEN S.R.L.",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "GEODEZIE CADASTRU MOLDOVA",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "GEOLINK",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "TOPOSILV SRL",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "DANI BUILDING SRL",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Infotop S.R.L.",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "GPS CARTOLAND SRL",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "S.C. DOBRA TRAVERS S.R.L.",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "GENERAL SURVEY CORPORATION",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "AVA PRIME",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "HELMERT",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Total Business Land SRL",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "CADASTRU MIHAILOV",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "INGEO PROIECT",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "SOCIETATE CIVILA DE AVOCATI TEAHA & FUZESI",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "wowiconsult GmbH",
+     "website": null,
+     "country": "DE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "INNOVILAND SOLUTIONS SL",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "DATCAD",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "GEOTER PROIECT",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ESRI ESPAÑA SOLUCIONES GEOESPACIALES SL",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Stichting Wageningen Research",
+     "website": null,
+     "country": "NL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "UAB „Meysso“",
+     "website": null,
+     "country": "LT",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Airborn HydroMapping GmbH",
+     "website": null,
+     "country": "DE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Mondev Real Estate",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "NAMR",
+     "website": null,
+     "country": "FR",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "CADASPLAN SOLUTIONS SRL",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "SÂRBU DENIS CRISTIAN",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "BLACK LIGHT S.R.L.",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "TOPOPREST",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "TOPOMAP EXPERT S.R.L.",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "GEO-TOPO S.R.L.",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "METROPOLITAN CAD",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "MARTRO",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ARTEHNIS",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "LUPU V DANIEL",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "S.C. MS-CAD S.R.L.",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Syscad Solutions",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "MB GROUP IMPEX SRL",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "TOPOGEOTERM",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "SC TRADING 3M SRL",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "REGE CAD SRL",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "CADGIVELI MASTER S.R.L",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "TOPOARCH ENGINEERING SRL",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "CONTROL SURVEY",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "GENERAL TOPO WEST S.R.L.",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Pop Radu Razvan P.F.A.",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Sc Topo Cad Ureche Srl",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ANASOF ENGINEERING",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "SAURO CAD",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "PTV Transport Consult GmbH",
+     "website": null,
+     "country": "DE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "IBRS - International Business and Research Services s.r.o.",
+     "website": null,
+     "country": "CZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "AQUASCOP BIOLOGIE SARL",
+     "website": null,
+     "country": "FR",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ANTEA France",
+     "website": null,
+     "country": "FR",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "SINTEF AS",
+     "website": null,
+     "country": "NO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "UTE COTESA - EDEF CARTOGRAFIA MADRID 24-28",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Systra",
+     "website": null,
+     "country": "FR",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "AS.LAN.D LANDMEETKUNDIG STUDIEBUREEL",
+     "website": null,
+     "country": "BE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "VERHELST-DE STAERCKE",
+     "website": null,
+     "country": "BE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "GLOBEZENIT",
+     "website": null,
+     "country": "BE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "STUDIEBUREAU Patrick CASIER",
+     "website": null,
+     "country": "BE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "TECNICONSULTING URBANA, SLU",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "TEFICAR S.A.",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "CENTRO DE OBSERVACIÓN Y TELEDETECCIÓN ESPACIAL, S.A.U.",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "CONSULTORIA TECNICA NEXUS GEOGRAFICS SL",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Cyclomedia Technology BV",
+     "website": null,
+     "country": "SE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "iNovitas Deutschland GmbH",
+     "website": null,
+     "country": "SE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "SEATERRA Polska Sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "IDASO LTD",
+     "website": null,
+     "country": "IE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "OÜ Geodata Arendus",
+     "website": null,
+     "country": "EE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "CTD TOPO",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "UTE Cotesa- Edef Madrid 24-28",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "TELEFONICA SOLUCIONES DE INFORMATICA Y COMUNICACIONES DE ESPAÑA SAU",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "GEOFIT",
+     "website": null,
+     "country": "FR",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "BE TECH SUD",
+     "website": null,
+     "country": "FR",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Gheorghe Simona Florina",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "MS Dumitrascu si Asociatii",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Tracsis Traffic Data Ltd",
+     "website": null,
+     "country": "IE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "UTE SEYS MEDIOAMBIENTE,S.L. - SOLUCIONES SMART DE TERRITORIO, S.L.",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "R.T.I. DARKWAVE THERMO S.r.l. (mandataria) / DIGISKY S.r.l. (mandante)",
+     "website": null,
+     "country": "IT",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "DESARROLLOS Y SISTEMAS INFORMÁTICOS CANARIOS, S.L.",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "S.C. INTER COMPLEX S.R.L.",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "NEXUS GEOGRAPHICS",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "SGS France",
+     "website": null,
+     "country": "FR",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "AERODATA FRANCE",
+     "website": null,
+     "country": "FR",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Topo-Service & Partners",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "CARACTER CONTROL SL",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "CARTOGRAFIA E MEDICIONS SL",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "EIBISA NORTE S.L.",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ESTUDIOS Y DESARROLLO DE INGENIERÍA S.L.",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "GESTION CATASTRAL Y SERVICIOS,S.L.",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "LAYA GESTION Y SERVICIOS SL",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "OFICINA CATASTRAL ANDALUZA SL",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "SERESCO S.A.",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "TECNICA DE AGRICOLA DE SORIA SA",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "RTI_EAGLEPROJECTS S.P.A._IGR S.R.L.",
+     "website": null,
+     "country": "IT",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Compass Informatics Ltd",
+     "website": null,
+     "country": "IE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "AQUAMBIENTE SERVICIOS PARA EL SECTOR DEL AGUA, S.A.U",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Flycom Technologies, družba za tehnološke storitve, d.o.o.",
+     "website": null,
+     "country": "SI",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "CONCLUSION NEOTALENT ESPAÑA S.A.U.",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "MULTICRITERI-MCRIT AIE",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ATEGE-COTA 23 union Temporal de empresas Ley 18/82",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "D.V. SERVEIS TECNICS SL",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "DRB CARTO S.L.",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "INterland",
+     "website": null,
+     "country": "FR",
+     "in_hz": true,
+     "hz_name": "INterland",
+     "in_scope": true
+    },
+    {
+     "name": "EGIS",
+     "website": null,
+     "country": "FR",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "UAB Inreal Geo",
+     "website": null,
+     "country": "LT",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "TCA CARTOGRAFIA Y GEOMATICA S.A.",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Cristina Molina Molina",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "TECHFRIENDLY S.L.",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ESIX Sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Gruler und Cleve Consulting GmbH",
+     "website": null,
+     "country": "DE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "NTT DATA BUsiness Solutions AG",
+     "website": null,
+     "country": "DE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "AXPE CONSULTING SL",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "S.C. STOCAD PROIECT S.R.L.",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "SAS PARERA",
+     "website": null,
+     "country": "FR",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "L'EUROPE VUE DU CIEL",
+     "website": null,
+     "country": "FR",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Tartu Ülikool",
+     "website": null,
+     "country": "EE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Ramboll South East Europe",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "MEGAGIS",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "PHOTOMAP, s.r.o.",
+     "website": null,
+     "country": "SVK",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "INFRANEO",
+     "website": null,
+     "country": "FR",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "SOGELINK",
+     "website": null,
+     "country": "FR",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "MGGP Aero Sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "AVINEON",
+     "website": null,
+     "country": "FR",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "GEOSAT",
+     "website": null,
+     "country": "FR",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "AYERIA SL",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "TELEFONICA SOLUCIONES DE INFORMATICA Y COMUNICACIONES DE ESPAÑA SA",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "WYG SAVJETOVANJE d.o.o.",
+     "website": null,
+     "country": "HRV",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Geoveta AB",
+     "website": null,
+     "country": "SE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Norconsult Sverige AB",
+     "website": null,
+     "country": "SE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Rejlers Sverige AB",
+     "website": null,
+     "country": "SE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Ramboll Sweden AB",
+     "website": null,
+     "country": "SE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "SWECO Sverige AB",
+     "website": null,
+     "country": "SE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Lektus Sweden AB",
+     "website": null,
+     "country": "SE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "SINTEGRA",
+     "website": null,
+     "country": "FR",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "KERMAP SAS",
+     "website": null,
+     "country": "FR",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "IGO",
+     "website": null,
+     "country": "FR",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "IGO SAS",
+     "website": null,
+     "country": "FR",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Autoaddress_97241",
+     "website": null,
+     "country": "IE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "PARERA",
+     "website": null,
+     "country": "FR",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Significance B.V.",
+     "website": null,
+     "country": "NL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "PR.EL.CART. EUROPE ENGINEERING S.R.L.",
+     "website": null,
+     "country": "IT",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "e-dialog GmbH",
+     "website": null,
+     "country": "AT",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "GeoFly GmbH",
+     "website": null,
+     "country": "BE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "VANSTEELANDT",
+     "website": null,
+     "country": "BE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "PHOTOMAP",
+     "website": null,
+     "country": "BE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Kavel 10 B.V.",
+     "website": null,
+     "country": "BE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Leica Geosystems Technology A/S",
+     "website": null,
+     "country": "BE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "AVT Airborne Sensing GmbH",
+     "website": null,
+     "country": "BE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "BSF Swissphoto GmbH",
+     "website": null,
+     "country": "BE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Miramap Aerial Surveys B.V.",
+     "website": null,
+     "country": "BE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Hansa Luftbild AG",
+     "website": null,
+     "country": "BE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Dimap-Spectral GmbH",
+     "website": null,
+     "country": "BE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Field Geospatial AS",
+     "website": null,
+     "country": "BE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "BSF Swissphoto AG",
+     "website": null,
+     "country": "BE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "DTG ALFA",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "PROCARTO",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "GROUPEMENT SINTEGRA SELAS / GEOFIT",
+     "website": null,
+     "country": "FR",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Przedsiębiorstwo Państwowe Biuro Urządzania Lasu i Geodezji Leśnej",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Schlothauer & Wauer GmbH",
+     "website": null,
+     "country": "DE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Lohmeyer GmbH",
+     "website": null,
+     "country": "DE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Ingenieurbüro Tobias Stüppardt",
+     "website": null,
+     "country": "DE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "AC Planergruppe GmbH",
+     "website": null,
+     "country": "DE",
+     "in_hz": true,
+     "hz_name": "AC Planergruppe",
+     "in_scope": true
+    },
+    {
+     "name": "Möhler & Partner Ingenieure AG",
+     "website": null,
+     "country": "DE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "UmweltPlan GmbH Stralsund",
+     "website": null,
+     "country": "DE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Telespazio Ibérica S.L.U.",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Przedsiębiorstwo Państwowe Biuro Urządzania Lasu i Geodezji Leśnej ul. Leśników 21, 05-090 Sękocin Stary Oddział w Białymstoku ul. Lipowa 51, 15-424 Białystok",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "EMPATIZA CONSULTING S.L.",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "SC PROCAD SRL",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ESRI ESPAÑA SOLUCIONES GEOESPACIALES, S.L",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "INFRAPLAN GEOSPATIAL, SL",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Vermessungsbüro Silke Friedrich",
+     "website": null,
+     "country": "DE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Matthias Noffke, Öffentlich bestellter Vermessungsingenieur",
+     "website": null,
+     "country": "DE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Ingenieurbüro Noffke + Berteit",
+     "website": null,
+     "country": "DE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Vermessungsbüro Fienke & Horst",
+     "website": null,
+     "country": "DE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "NTT DATA SPAIN, S.L.U.",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "VERTIGO VALUATION",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "STEREOGIS PROIECT SRL",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Capricorn Ventis Ltd",
+     "website": null,
+     "country": "IE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Primost Południe Sp. z o.o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "DROGOPOL Sp. z o. o.",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "UTE SHS-GREENAALL-CCONTROL",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "T-Systems International GmbH",
+     "website": null,
+     "country": "DE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "PwC Solutions GmbH",
+     "website": null,
+     "country": "DE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "INNOVACIONES TECNOLÓGICAS DEL SUR, S.L.",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Grazer Energieagentur Ges.m.b.H.",
+     "website": null,
+     "country": "AT",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "AIT Austrian Institute of Technology GmbH",
+     "website": null,
+     "country": "AT",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ESPINA Y DELFIN, S.L.",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Causeway Geotech Ltd",
+     "website": null,
+     "country": "IE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Photogram srl",
+     "website": null,
+     "country": "IT",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "COHS, CONSULTORES CIENCIAS HUMANAS",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Arenal Grupo Consultor S.L.",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "CACTUS. INVESTIGACIÓN CUALITATIVA Y COMUNICACIÓN S.L.",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ADANTIA, S.L.",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ELITTORAL ESTUDIOS DE INGENIERÍA COSTERA Y OCEANOGRÁFICA S.L.N.E.",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Ingenieurgruppe IVV GmbH & Co. KG",
+     "website": null,
+     "country": "DE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "AVANSIG SL",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Typsa Limited",
+     "website": null,
+     "country": "IE",
+     "in_hz": true,
+     "hz_name": "TYPSA",
+     "in_scope": true
+    },
+    {
+     "name": "Brady Shipman Martin",
+     "website": null,
+     "country": "IE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Egis Engineering Ireland Limited (formerly known as JB Barry and Partners Limited)",
+     "website": null,
+     "country": "IE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "AtkinsRéalis_10323",
+     "website": null,
+     "country": "IE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Arup _4744",
+     "website": null,
+     "country": "IE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "AECOM Ireland Ltd_31745",
+     "website": null,
+     "country": "IE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "DC SERVICIOS AMBIENTALES, S.L.",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ATEGE-COTA-23 union Temporal de empresas Ley 18/82",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "AZIMUTAL SL",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Alfanumerics Data S.L.",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Finca Forestal SL",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "IBERCAT Ingeniería s.l.",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "INFORMACIÓN DEL TERRITORIO, S.L.",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Jomaru Ges&Cast",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "SERTECA Ingeniería, SL",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "UTE CADIC, S.A.-INVERGALICIA 2005, S.L.",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "UTE DIGEOCEN 2025",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "UTE DMBCAT 2023",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "UTM CARTOGRAFIA, S.L.",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "RTI IRS ITALIAN REMOTE SENSING S.R.L (mandataria) - R.T.A. GROUP SRL (mandante).",
+     "website": null,
+     "country": "IT",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "CCAT SOLUTION GRUP",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Geo Mapping",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "THEOTOP SUPPORT SERVICES S.R.L.",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "LIHĂNCIANU RICHARD-MĂDĂLIN PERSOANĂ FIZICĂ AUTORIZATĂ",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "TOP PLAN",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "KOMORA",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "GAUSS",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "TOTAL BUSINESS LAND PROIECT S.R.L.",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Map Topomond inc",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "TERASURVEY S.R.L.",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "TEAMCAD MR S.R.L.",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "MAYAKYR SRL",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "GEOSFAST SURVEY",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Valstybės įmonė Registrų centras",
+     "website": null,
+     "country": "LT",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Civitta",
+     "website": null,
+     "country": "LT",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Fafo, Institutt for arbeidslivs- og velferdsforskning as",
+     "website": null,
+     "country": "NO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ANALISTAS FINANCIEROS INTERNACIONALES, S.A.",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "EY TRANSFORMA SERVICIOS DE CONSULTORIA SL",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "KPMG Asesores, S.L.",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "BRAIN TRUST CONSULTING SERVICES, S.L",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "GRUPO EASYSADMIN SL",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "INETUM ESPAÑA, S.A.",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "SC TOPO-HOUSE SRL",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Instytut Chemii Bioorganicznej Polskiej Akademii Nauk, Poznańskie Centrum Superkomputerowo-Sieciowe",
+     "website": null,
+     "country": "PL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "BUREAU VERITAS EXPLOITATION",
+     "website": null,
+     "country": "FR",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Ingenieur-Geometer Michael Walch c/o Ingenieurbüro Frommelt AG",
+     "website": null,
+     "country": "LIE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "FONDA Interaktive Medien und Kommunikation GmbH",
+     "website": null,
+     "country": "AT",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Otago Online Consulting GmbH",
+     "website": null,
+     "country": "AT",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "KOPA Vermessung ZT-GmbH.",
+     "website": null,
+     "country": "AT",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Bogensberger Vermessung ZT GmbH",
+     "website": null,
+     "country": "AT",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Vermessung Fuchs-Stolitzka & Partner ZT GmbH",
+     "website": null,
+     "country": "AT",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Meixner Vermessung ZT GmbH",
+     "website": null,
+     "country": "AT",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Vermessung Schmid ZT GmbH",
+     "website": null,
+     "country": "AT",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "UAB \"GEO 9\"",
+     "website": null,
+     "country": "LT",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "INTEGRA TRADING",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "UNIVERSITATEA ''DUNAREA DE JOS'' DIN GALATI",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ENG GREEN",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ENVIRO ECOSMART",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "MICOTEX PROMOTION ADVERTISING SRL",
+     "website": null,
+     "country": "RO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "PANDOLFI ORLANDO",
+     "website": null,
+     "country": "FR",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "UAB Meysso",
+     "website": null,
+     "country": "LT",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ifeu-Institut für Energie- und Umweltforschung Heidelberg gGmbH",
+     "website": null,
+     "country": "DE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "INTECSA ENGINEERING GROUP, S.A.U.",
+     "website": null,
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "IVB Krause + Partner",
+     "website": null,
+     "country": "DE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "DE_NIS AG",
+     "website": null,
+     "country": "CH",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Kuchem GmbH",
+     "website": null,
+     "country": "DE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Easy Track",
+     "website": null,
+     "country": "IE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    }
+   ]
+  },
+  {
+   "id": "eu-polis-members",
+   "name": "POLIS Network members",
+   "url": "https://www.polisnetwork.eu/members/",
+   "read": "2026-12-09",
+   "country": "XX",
+   "kind": "other",
+   "scriptable": true,
+   "complete": false,
+   "size": null,
+   "note": "Cities, regions and research bodies in transport; only the first page (A–F) is in the static HTML, rest loads by script. Mostly public employers.",
+   "entries": [
+    {
+     "name": "‘s-Hertogenbosch",
+     "website": null,
+     "country": null,
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Aalborg",
+     "website": null,
+     "country": null,
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Aarhus",
+     "website": null,
+     "country": null,
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Akershus County",
+     "website": null,
+     "country": null,
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Amsterdam",
+     "website": null,
+     "country": null,
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Antwerp",
+     "website": null,
+     "country": null,
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Arad",
+     "website": null,
+     "country": null,
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Arnhem Nijmegen",
+     "website": null,
+     "country": null,
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Baden-Württemberg",
+     "website": null,
+     "country": null,
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Barcelona",
+     "website": null,
+     "country": null,
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Berlin",
+     "website": null,
+     "country": null,
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Bilbao",
+     "website": null,
+     "country": null,
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Bologna",
+     "website": null,
+     "country": null,
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Breda University of Applied Sciences",
+     "website": null,
+     "country": null,
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Bruges",
+     "website": null,
+     "country": null,
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Brussels",
+     "website": null,
+     "country": null,
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Budapest",
+     "website": null,
+     "country": null,
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Catalonia",
+     "website": null,
+     "country": null,
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Central Denmark Region",
+     "website": null,
+     "country": null,
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Centre for Research and Technology Hellas – CERTH",
+     "website": null,
+     "country": null,
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Cerema",
+     "website": null,
+     "country": null,
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Cork",
+     "website": null,
+     "country": null,
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "CROW",
+     "website": null,
+     "country": null,
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Czestochowa",
+     "website": null,
+     "country": null,
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "DIIES – Mediterranea University of Reggio Calabria",
+     "website": null,
+     "country": null,
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Dresden",
+     "website": null,
+     "country": null,
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Dublin (NTA)",
+     "website": null,
+     "country": null,
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Eindhoven",
+     "website": null,
+     "country": null,
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Emmen",
+     "website": null,
+     "country": null,
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Faculty of Transport and Traffic Sciences University of Zagreb",
+     "website": null,
+     "country": null,
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Flanders",
+     "website": null,
+     "country": null,
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Forum Virium Helsinki",
+     "website": null,
+     "country": null,
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    }
+   ]
+  },
+  {
+   "id": "spatial-seed",
+   "name": "Agent seed list of urban-tech / spatial-analysis firms (US/EU focus), each checked on its own site",
+   "url": null,
+   "read": "2026-12-09",
+   "country": "XX",
+   "kind": "other",
+   "scriptable": false,
+   "complete": true,
+   "size": 112,
+   "note": "Not a published list: compiled from knowledge of the sector plus Startus/Seedtable search snippets; included so coverage can be measured.",
+   "entries": [
+    {
+     "name": "UrbanFootprint",
+     "website": "https://urbanfootprint.com",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Replica",
+     "website": "https://www.replicahq.com",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Placer.ai",
+     "website": "https://www.placer.ai",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "StreetLight Data",
+     "website": "https://www.streetlightdata.com",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Remix by Via",
+     "website": "https://www.remix.com",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Cityzenith",
+     "website": "https://cityzenith.com",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Gridics",
+     "website": "https://gridics.com",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Envelope",
+     "website": "https://envelope.city",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Ride Report",
+     "website": "https://www.ridereport.com",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Populus",
+     "website": "https://www.populus.ai",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Urban SDK",
+     "website": "https://www.urbansdk.com",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "CityFi",
+     "website": "https://cityfi.co",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Esri",
+     "website": "https://www.esri.com",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "CARTO",
+     "website": "https://carto.com",
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Urban3",
+     "website": "https://www.urban3.com",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Numina",
+     "website": "https://numina.co",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Element 84",
+     "website": "https://www.element84.com",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Zencity",
+     "website": "https://zencity.io",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Citylitics",
+     "website": "https://www.citylitics.com",
+     "country": "CA",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "UrbanLogiq",
+     "website": "https://www.urbanlogiq.com",
+     "country": "CA",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Social Pinpoint",
+     "website": "https://www.socialpinpoint.com",
+     "country": "AU",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "TestFit",
+     "website": "https://www.testfit.io",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Archistar",
+     "website": "https://www.archistar.ai",
+     "country": "AU",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Giraffe",
+     "website": "https://www.giraffe.build",
+     "country": "AU",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Digital Blue Foam",
+     "website": "https://www.digitalbluefoam.com",
+     "country": "SG",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "UrbanistAI",
+     "website": "https://urbanist.ai",
+     "country": "FI",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Modelur",
+     "website": "https://www.modelur.com",
+     "country": "SI",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "VU.CITY",
+     "website": "https://www.vu.city",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "LandTech",
+     "website": "https://land.tech",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Urban Intelligence",
+     "website": "https://www.urbanintelligence.co.uk",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Podaris",
+     "website": "https://www.podaris.com",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Commonplace",
+     "website": "https://www.commonplace.is",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Digital Urban",
+     "website": "https://www.digitalurban.org",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Immense Simulations",
+     "website": "https://immense.ai",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Urban Foresight",
+     "website": "https://urbanforesight.org",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Hello Lamp Post",
+     "website": "https://www.hellolamppost.co.uk",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Searchland",
+     "website": "https://searchland.co.uk",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "SchemeFlow",
+     "website": "https://www.schemeflow.com",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Xylo",
+     "website": "https://www.xylo.digital",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "PlaceChangers",
+     "website": "https://www.placechangers.co.uk",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "OCSI",
+     "website": "https://ocsi.uk",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Open Systems Lab",
+     "website": "https://www.opensystemslab.io",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "CitySwift",
+     "website": "https://www.cityswift.com",
+     "country": "IE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Geodan",
+     "website": "https://www.geodan.nl",
+     "country": "NL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Tygron",
+     "website": "https://www.tygron.com",
+     "country": "NL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Cyclomedia",
+     "website": "https://www.cyclomedia.com",
+     "country": "NL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Nelen & Schuurmans",
+     "website": "https://nelen-schuurmans.nl",
+     "country": "NL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "virtualcitysystems",
+     "website": "https://vc.systems",
+     "country": "DE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Urban Software Institute",
+     "website": "https://www.urban-software.de",
+     "country": "DE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ui! the urban institute",
+     "website": "https://www.ui.city",
+     "country": "DE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "infas 360",
+     "website": "https://www.infas360.de",
+     "country": "DE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Teralytics",
+     "website": "https://www.teralytics.net",
+     "country": "CH",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Spatial Services",
+     "website": "https://www.spatial-services.com",
+     "country": "AT",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Kermap",
+     "website": "https://www.kermap.com",
+     "country": "FR",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "namR",
+     "website": "https://namr.com",
+     "country": "FR",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Vianova",
+     "website": "https://www.vianova.io",
+     "country": "FR",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Fluctuo",
+     "website": "https://www.fluctuo.com",
+     "country": "FR",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Siradel",
+     "website": "https://www.siradel.com",
+     "country": "FR",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Nommon",
+     "website": "https://www.nommon.es",
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Aimsun",
+     "website": "https://www.aimsun.com",
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "MCRIT",
+     "website": "https://www.mcrit.com",
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Nexus Geographics",
+     "website": "https://www.nexusgeographics.com",
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Latitudo 40",
+     "website": "https://www.latitudo40.com",
+     "country": "IT",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Planetek Italia",
+     "website": "https://www.planetek.it",
+     "country": "IT",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Augment City",
+     "website": "https://www.augmentcity.com",
+     "country": "NO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Norkart",
+     "website": "https://www.norkart.no",
+     "country": "NO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Gispo",
+     "website": "https://www.gispo.fi",
+     "country": "FI",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Spacemaker Forma",
+     "website": "https://www.autodesk.com/products/forma",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Fahrländer Partner",
+     "website": "https://www.fpre.ch",
+     "country": "CH",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Urban Systems Lab",
+     "website": "https://www.urbansystemslab.com",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Blue Raster",
+     "website": "https://www.blueraster.com",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Civic Analytics",
+     "website": "https://www.civicanalytics.com",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Mapsted",
+     "website": "https://mapsted.com",
+     "country": "CA",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Sidewalk Labs",
+     "website": "https://www.sidewalklabs.com",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "PTV Group",
+     "website": "https://www.ptvgroup.com",
+     "country": "DE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Hove (Kisio)",
+     "website": "https://www.hove.com",
+     "country": "FR",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Habidatum",
+     "website": "https://habidatum.com",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Regrid",
+     "website": "https://regrid.com",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Eco-Counter",
+     "website": "https://www.eco-counter.com",
+     "country": "FR",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "CyberCity3D",
+     "website": "https://www.cybercity3d.com",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "AccuCities",
+     "website": "https://www.accucities.com",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Agency9",
+     "website": "https://www.agency9.com",
+     "country": "SE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Urbanease",
+     "website": "https://www.urbanease.io",
+     "country": "FR",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "City Science",
+     "website": "https://www.cityscience.com",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "PlanX Open Systems Lab",
+     "website": "https://www.planx.uk",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Envelope NYC",
+     "website": "http://envelope.city",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Urban3 Asheville",
+     "website": "http://urban3.com",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Numina sensors",
+     "website": "http://numina.co",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "MCRIT Barcelona",
+     "website": "http://www.mcrit.com/index.php/en/",
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Spatial Services Salzburg",
+     "website": "http://www.spatial-services.com",
+     "country": "AT",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Immense",
+     "website": "https://www.immense.ai",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Cityzenith SmartWorldOS",
+     "website": "http://www.cityzenith.com",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Ecopia AI",
+     "website": "https://www.ecopiatech.com",
+     "country": "CA",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Unacast",
+     "website": "https://www.unacast.com",
+     "country": "NO",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Miovision",
+     "website": "https://miovision.com",
+     "country": "CA",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "UrbanTide",
+     "website": "https://www.urbantide.com",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null,
+     "note": "site blocked automated fetch (403) or gave no text; not verified"
+    },
+    {
+     "name": "Senozon",
+     "website": "https://senozon.com",
+     "country": "CH",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "simunto",
+     "website": "https://www.simunto.com",
+     "country": "CH",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Plan4Better",
+     "website": "https://plan4better.de",
+     "country": "DE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Conveyal",
+     "website": "https://conveyal.com",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Optibus",
+     "website": "https://optibus.com",
+     "country": "IL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Swiftly",
+     "website": "https://www.goswift.ly",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Neighborland",
+     "website": "https://neighborland.com",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "PublicInput",
+     "website": "https://publicinput.com",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "mySidewalk",
+     "website": "https://mysidewalk.com",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Tolemi",
+     "website": "https://www.tolemi.com",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Ubigu",
+     "website": "https://www.ubigu.se",
+     "country": "SE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "OpenDataSoft",
+     "website": "https://www.opendatasoft.com",
+     "country": "FR",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Geolytix",
+     "website": "https://geolytix.com",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "AppGeo",
+     "website": "https://www.appgeo.com",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Hexagon Smart City",
+     "website": "https://hexagon.com/industries/smart-cities",
+     "country": "SE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Optimal Cities",
+     "website": "https://www.optimalcities.com",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    }
+   ]
+  },
+  {
+   "id": "research-seed",
+   "name": "Agent seed list of urban research/policy employers (think tanks, university labs, international organisations)",
+   "url": null,
+   "read": "2026-12-09",
+   "country": "XX",
+   "kind": "research_intl",
+   "scriptable": false,
+   "complete": true,
+   "size": 93,
+   "note": "Not a published list; compiled from knowledge, each checked on its own site; 403-blocked sites left in_scope null.",
+   "entries": [
+    {
+     "name": "Connected Places Catapult",
+     "website": "https://cp.catapult.org.uk",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Waag Futurelab",
+     "website": "https://waag.org",
+     "country": "NL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Urban Institute",
+     "website": "https://www.urban.org",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null,
+     "note": "site blocked automated fetch (403) or gave no text; not verified"
+    },
+    {
+     "name": "Brookings Institution",
+     "website": "https://www.brookings.edu",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Lincoln Institute of Land Policy",
+     "website": "https://www.lincolninst.edu",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Urban Land Institute",
+     "website": "https://uli.org",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null,
+     "note": "site blocked automated fetch (403) or gave no text; not verified"
+    },
+    {
+     "name": "Regional Plan Association",
+     "website": "https://rpa.org",
+     "country": "US",
+     "in_hz": true,
+     "hz_name": "Regional Plan Association",
+     "in_scope": true
+    },
+    {
+     "name": "NYU Furman Center",
+     "website": "https://furmancenter.org",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null,
+     "note": "site blocked automated fetch (403) or gave no text; not verified"
+    },
+    {
+     "name": "NYU Marron Institute",
+     "website": "https://marroninstitute.nyu.edu",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Harvard Joint Center for Housing Studies",
+     "website": "https://www.jchs.harvard.edu",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null,
+     "note": "site blocked automated fetch (403) or gave no text; not verified"
+    },
+    {
+     "name": "MIT Senseable City Lab",
+     "website": "https://senseable.mit.edu",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Terner Center for Housing Innovation",
+     "website": "https://ternercenter.berkeley.edu",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "UCLA Lewis Center",
+     "website": "https://www.lewis.ucla.edu",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Smart Growth America",
+     "website": "https://smartgrowthamerica.org",
+     "country": "US",
+     "in_hz": true,
+     "hz_name": "Smart Growth America",
+     "in_scope": true
+    },
+    {
+     "name": "Strong Towns",
+     "website": "https://www.strongtowns.org",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "National League of Cities",
+     "website": "https://www.nlc.org",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Bloomberg Center for Cities",
+     "website": "https://cities.harvard.edu",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Urban Design Forum",
+     "website": "https://urbandesignforum.org",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Center for an Urban Future",
+     "website": "https://nycfuture.org",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "WRI Ross Center for Sustainable Cities",
+     "website": "https://www.wri.org/cities",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "ITDP",
+     "website": "https://itdp.org",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "C40 Cities",
+     "website": "https://www.c40.org",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "ICLEI",
+     "website": "https://iclei.org",
+     "country": "DE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Resilient Cities Network",
+     "website": "https://resilientcitiesnetwork.org",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Jacobs Urban Tech Hub",
+     "website": "https://urbantech.cornell.edu",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null,
+     "note": "site blocked automated fetch (403) or gave no text; not verified"
+    },
+    {
+     "name": "NACTO",
+     "website": "https://nacto.org",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null,
+     "note": "site blocked automated fetch (403) or gave no text; not verified"
+    },
+    {
+     "name": "Metropolitan Planning Council",
+     "website": "https://www.metroplanning.org",
+     "country": "US",
+     "in_hz": true,
+     "hz_name": "Metropolitan Planning Council",
+     "in_scope": true
+    },
+    {
+     "name": "SPUR",
+     "website": "https://www.spur.org",
+     "country": "US",
+     "in_hz": true,
+     "hz_name": "SPUR",
+     "in_scope": true
+    },
+    {
+     "name": "Centre for Cities",
+     "website": "https://www.centreforcities.org",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "UCL CASA",
+     "website": "https://www.ucl.ac.uk/bartlett/casa",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null,
+     "note": "site blocked automated fetch (403) or gave no text; not verified"
+    },
+    {
+     "name": "LSE Cities",
+     "website": "https://www.lse.ac.uk/cities",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Centre for London",
+     "website": "https://centreforlondon.org",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Town and Country Planning Association",
+     "website": "https://www.tcpa.org.uk",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Urban Design London",
+     "website": "https://www.urbandesignlondon.com",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null,
+     "note": "site blocked automated fetch (403) or gave no text; not verified"
+    },
+    {
+     "name": "BBSR",
+     "website": "https://www.bbsr.bund.de",
+     "country": "DE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "ILS Dortmund",
+     "website": "https://www.ils-forschung.de",
+     "country": "DE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "IÖR Leibniz Institute of Ecological Urban and Regional Development",
+     "website": "https://www.ioer.de",
+     "country": "DE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "ARL Academy for Territorial Development",
+     "website": "https://www.arl-net.de",
+     "country": "DE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "IRS Leibniz Institute for Research on Society and Space",
+     "website": "https://leibniz-irs.de",
+     "country": "DE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "vhw Bundesverband für Wohnen und Stadtentwicklung",
+     "website": "https://www.vhw.de",
+     "country": "DE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "HCU CityScienceLab",
+     "website": "https://www.hcu-hamburg.de/research/csl",
+     "country": "DE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "PBL Netherlands Environmental Assessment Agency",
+     "website": "https://www.pbl.nl",
+     "country": "NL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "KiM Netherlands Institute for Transport Policy Analysis",
+     "website": "https://www.kimnet.nl",
+     "country": "NL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "AMS Institute",
+     "website": "https://www.ams-institute.org",
+     "country": "NL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Platform31",
+     "website": "https://www.platform31.nl",
+     "country": "NL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Vereniging Deltametropool",
+     "website": "https://deltametropool.nl",
+     "country": "NL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "ETH Future Cities Lab",
+     "website": "https://fcl.ethz.ch",
+     "country": "CH",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "ÖIR Austrian Institute for Regional Studies",
+     "website": "https://www.oir.at",
+     "country": "AT",
+     "in_hz": true,
+     "hz_name": "ÖIR Österreichisches Institut für Raumplanung",
+     "in_scope": true
+    },
+    {
+     "name": "FNAU",
+     "website": "https://www.fnau.org",
+     "country": "FR",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Cerema",
+     "website": "https://www.cerema.fr",
+     "country": "FR",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "La Fabrique de la Cité",
+     "website": "https://www.lafabriquedelacite.com",
+     "country": "FR",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Nordregio",
+     "website": "https://nordregio.org",
+     "country": "SE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "ESPON",
+     "website": "https://www.espon.eu",
+     "country": "LU",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null,
+     "note": "site blocked automated fetch (403) or gave no text; not verified"
+    },
+    {
+     "name": "URBACT",
+     "website": "https://urbact.eu",
+     "country": "FR",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Eurocities",
+     "website": "https://eurocities.eu",
+     "country": "BE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "JRC European Commission",
+     "website": "https://joint-research-centre.ec.europa.eu",
+     "country": "IT",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null,
+     "note": "site blocked automated fetch (403) or gave no text; not verified"
+    },
+    {
+     "name": "OECD Centre for Entrepreneurship SMEs Regions and Cities",
+     "website": "https://www.oecd.org/en/about/directorates/centre-for-entrepreneurship-smes-regions-and-cities.html",
+     "country": "FR",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null,
+     "note": "site blocked automated fetch (403) or gave no text; not verified"
+    },
+    {
+     "name": "World Bank",
+     "website": "https://www.worldbank.org",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "European Investment Bank",
+     "website": "https://www.eib.org",
+     "country": "LU",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "EBRD",
+     "website": "https://www.ebrd.com",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Asian Development Bank",
+     "website": "https://www.adb.org",
+     "country": "PH",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Inter-American Development Bank",
+     "website": "https://www.iadb.org",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null,
+     "note": "site blocked automated fetch (403) or gave no text; not verified"
+    },
+    {
+     "name": "UN-Habitat",
+     "website": "https://unhabitat.org",
+     "country": "KE",
+     "in_hz": true,
+     "hz_name": "UN-Habitat (United Nations Human Settlements Programme)",
+     "in_scope": true
+    },
+    {
+     "name": "Cities Alliance",
+     "website": "https://www.citiesalliance.org",
+     "country": "BE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null,
+     "note": "site blocked automated fetch (403) or gave no text; not verified"
+    },
+    {
+     "name": "ICLEI Europe",
+     "website": "https://iclei-europe.org",
+     "country": "DE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null,
+     "note": "site blocked automated fetch (403) or gave no text; not verified"
+    },
+    {
+     "name": "UNECE",
+     "website": "https://unece.org",
+     "country": "CH",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null,
+     "note": "site blocked automated fetch (403) or gave no text; not verified"
+    },
+    {
+     "name": "Habitat for Humanity",
+     "website": "https://www.habitat.org",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Mineta Transportation Institute",
+     "website": "https://transweb.sjsu.edu",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "MIT Leventhal Center for Advanced Urbanism",
+     "website": "https://lcau.mit.edu",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "TU Delft Urbanism",
+     "website": "https://www.tudelft.nl/bk/over-faculteit/afdelingen/urbanism",
+     "country": "NL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Global Designing Cities Initiative",
+     "website": "https://globaldesigningcities.org",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Fraunhofer IAO",
+     "website": "https://www.iao.fraunhofer.de",
+     "country": "DE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Mobility Data Specification Open Mobility Foundation",
+     "website": "https://www.openmobilityfoundation.org",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Kinder Institute for Urban Research",
+     "website": "https://kinder.rice.edu",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Eno Center for Transportation",
+     "website": "https://enotrans.org",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "TransitCenter",
+     "website": "https://transitcenter.org",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Up for Growth",
+     "website": "https://upforgrowth.org",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Project for Public Spaces",
+     "website": "https://www.pps.org",
+     "country": "US",
+     "in_hz": true,
+     "hz_name": "Project for Public Spaces",
+     "in_scope": true
+    },
+    {
+     "name": "Agora Verkehrswende",
+     "website": "https://www.agora-verkehrswende.de",
+     "country": "DE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null,
+     "note": "site blocked automated fetch (403) or gave no text; not verified"
+    },
+    {
+     "name": "Institut Paris Region",
+     "website": "https://www.institutparisregion.fr",
+     "country": "FR",
+     "in_hz": true,
+     "hz_name": "L'Institut Paris Region",
+     "in_scope": true
+    },
+    {
+     "name": "Metropolis World Association of Major Metropolises",
+     "website": "https://www.metropolis.org",
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "UCLG United Cities and Local Governments",
+     "website": "https://www.uclg.org",
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "EUKN European Urban Knowledge Network",
+     "website": "https://www.eukn.eu",
+     "country": "NL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "POLIS Network",
+     "website": "https://www.polisnetwork.eu",
+     "country": "BE",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "EIT Urban Mobility",
+     "website": "https://www.eiturbanmobility.eu",
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "ISOCARP",
+     "website": "https://isocarp.org",
+     "country": "NL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Urban Design Group",
+     "website": "https://www.udg.org.uk",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "IAAC Institute for Advanced Architecture of Catalonia",
+     "website": "https://iaac.net",
+     "country": "ES",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "AIT Austrian Institute of Technology",
+     "website": "https://www.ait.ac.at",
+     "country": "AT",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Urban Labs University of Chicago",
+     "website": "https://urbanlabs.uchicago.edu",
+     "country": "US",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Institute for Housing and Urban Development Studies IHS",
+     "website": "https://www.ihs.nl",
+     "country": "NL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Urban Land Institute Europe",
+     "website": "https://europe.uli.org",
+     "country": "GB",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null,
+     "note": "site blocked automated fetch (403) or gave no text; not verified"
+    },
+    {
+     "name": "Geonovum",
+     "website": "https://www.geonovum.nl",
+     "country": "NL",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    }
+   ]
+  }
+ ],
+ "unreadable": [
+  {
+   "name": "OGC Member Directory",
+   "url": "https://www.ogc.org/ogc-member-directory/",
+   "why": "script-only",
+   "api_or_feed": "No member post type in /wp-json/wp/v2/types; directory loads by script. robots crawl-delay 10."
+  },
+  {
+   "name": "Digital Twin Consortium members",
+   "url": "https://www.digitaltwinconsortium.org/membership/members/",
+   "why": "bot check",
+   "api_or_feed": null
+  },
+  {
+   "name": "Open & Agile Smart Cities (OASC) members",
+   "url": "https://oascities.org/members/",
+   "why": "not found",
+   "api_or_feed": null
+  },
+  {
+   "name": "EIT Urban Mobility partners",
+   "url": "https://www.eiturbanmobility.eu/partners/",
+   "why": "script-only",
+   "api_or_feed": "Page shows partner logos without names in static HTML."
+  },
+  {
+   "name": "Esri Partner Network directory (find a partner)",
+   "url": "https://www.esri.com/en-us/partners/find-a-partner",
+   "why": "not found",
+   "api_or_feed": "Guessed URL 404; no JSON backend found within budget."
+  },
+  {
+   "name": "ISOCARP corporate members",
+   "url": "https://isocarp.org/",
+   "why": "not found",
+   "api_or_feed": null
+  },
+  {
+   "name": "CB Insights – urban infrastructure planning software",
+   "url": "https://www.cbinsights.com/esp/industrials/construction-tech/urban-infrastructure-planning-software",
+   "why": "paywall",
+   "api_or_feed": null
+  },
+  {
+   "name": "UN-Habitat partners list",
+   "url": "https://unhabitat.org",
+   "why": "not found",
+   "api_or_feed": "Not attempted beyond search; UN-Habitat itself already in Hire Zones."
+  }
+ ]
+}

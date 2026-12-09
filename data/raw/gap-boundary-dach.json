@@ -1,0 +1,154 @@
+[
+ {
+  "kind": "firm",
+  "name": "ILF Ingenieurbüro für Landschaftsplanung und Freiraumgestaltung",
+  "employer": "ILF Ingenieurbüro für Landschaftsplanung und Freiraumgestaltung",
+  "url": "http://ilf-mbh.de/leistungen/landschaftsplanung/",
+  "country": "DE",
+  "why": "Landscape and environmental planning; no urban or public-space design seen on the site."
+ },
+ {
+  "kind": "firm",
+  "name": "VMZ Berlin Betreibergesellschaft",
+  "employer": "VMZ Berlin Betreibergesellschaft",
+  "url": "https://www.vmzberlin.com/kompetenzbereiche/verkehrsplanung/",
+  "country": "DE",
+  "why": "Traffic information and management operator with a transport planning unit; mostly traffic services."
+ },
+ {
+  "kind": "firm",
+  "name": "IFOK",
+  "employer": "IFOK",
+  "url": "https://ifok.de/themen/",
+  "country": "DE",
+  "why": "Participation and stakeholder consultancy; urban development is one theme among many."
+ },
+ {
+  "kind": "firm",
+  "name": "Weber-Ingenieure",
+  "employer": "Weber-Ingenieure",
+  "url": "https://weber-ing.de/",
+  "country": "DE",
+  "why": "Engineering consultancy; only GIS seen, no planning services found on the pages read."
+ },
+ {
+  "kind": "firm",
+  "name": "GDLA Gornik Denkel Landschaftsarchitektur",
+  "employer": "GDLA Gornik Denkel Landschaftsarchitektur",
+  "url": "https://www.gdla.de/",
+  "country": "DE",
+  "why": "Landscape architects winning public tenders, but site shows no explicit public-space or urban design wording."
+ },
+ {
+  "kind": "firm",
+  "name": "Niedersächsische Landgesellschaft (NLG)",
+  "employer": "Niedersächsische Landgesellschaft (NLG)",
+  "url": "https://www.nlg.de",
+  "country": "DE",
+  "why": "State-owned land and development company; development manager roles are on the boundary."
+ },
+ {
+  "kind": "firm",
+  "name": "Nassauische Heimstätte / Wohnstadt",
+  "employer": "Nassauische Heimstätte / Wohnstadt",
+  "url": "https://www.naheimst.de",
+  "country": "DE",
+  "why": "Housing company acting as development and renewal agency; employer is public-sector-owned housing."
+ },
+ {
+  "kind": "firm",
+  "name": "DB Engineering & Consulting",
+  "employer": "DB Engineering & Consulting",
+  "url": "https://db-engineering-consulting.com/de",
+  "country": "DE",
+  "why": "Rail engineering; top winner in TED transport-systems awards, but work is infrastructure not network planning."
+ },
+ {
+  "kind": "firm",
+  "name": "Schüßler-Plan / Obermeyer / Vössing / BPR Dr. Schäpertöns",
+  "employer": "Schüßler-Plan / Obermeyer / Vössing / BPR Dr. Schäpertöns",
+  "url": "https://www.schuessler-plan.de",
+  "country": "DE",
+  "why": "Engineering groups dominating TED transport CPV awards; mobility planning only a small part."
+ },
+ {
+  "kind": "firm",
+  "name": "BSF Swissphoto / Hansa Luftbild / GeoFly / AVT Airborne Sensing",
+  "employer": "BSF Swissphoto / Hansa Luftbild / GeoFly / AVT Airborne Sensing",
+  "url": "http://www.bsf-swissphoto.com/",
+  "country": "DE",
+  "why": "Aerial mapping and surveying (CPV 71354000); cadastre and surveying excluded."
+ },
+ {
+  "kind": "firm",
+  "name": "GFA Consulting Group",
+  "employer": "GFA Consulting Group",
+  "url": "https://www.gfa-group.de",
+  "country": "DE",
+  "why": "Development cooperation consultancy; urban projects abroad are a minority."
+ },
+ {
+  "kind": "firm",
+  "name": "GISquadrat",
+  "employer": "GISquadrat",
+  "url": "https://www.gisquadrat.com/",
+  "country": "AT",
+  "why": "GIS software and services firm; clients include municipalities for spatial planning, but also utilities."
+ },
+ {
+  "kind": "firm",
+  "name": "Albert Wimmer ZT",
+  "employer": "Albert Wimmer ZT",
+  "url": "https://www.awimmer.at/überuns",
+  "country": "AT",
+  "why": "Architecture firm mentioning urban development; mostly buildings."
+ },
+ {
+  "kind": "firm",
+  "name": "proportion.at",
+  "employer": "proportion.at",
+  "url": "https://www.proportion.at/",
+  "country": "AT",
+  "why": "Architects with urban renewal (Stadterneuerung) projects; mainly building architecture."
+ },
+ {
+  "kind": "firm",
+  "name": "PM2 ZT",
+  "employer": "PM2 ZT",
+  "url": "https://www.pm2.at/",
+  "country": "AT",
+  "why": "TED award winner; site shows engineering and project management, no planning wording found."
+ },
+ {
+  "kind": "firm",
+  "name": "Rapp",
+  "employer": "Rapp",
+  "url": "https://www.rapp.ch/de",
+  "country": "CH",
+  "why": "Swiss engineering group; spatial and transport planning not visible on the pages read."
+ },
+ {
+  "kind": "firm",
+  "name": "Paysagestion",
+  "employer": "Paysagestion",
+  "url": "https://paysagestion.ch/",
+  "country": "CH",
+  "why": "Landscape planning and management firm listed by FSU; public-space work not explicit."
+ },
+ {
+  "kind": "firm",
+  "name": "incolab",
+  "employer": "incolab",
+  "url": "https://incolab.ch/",
+  "country": "CH",
+  "why": "Collaborative landscape and space practice listed for FSU internships; services not legible in plain HTML."
+ },
+ {
+  "kind": "firm",
+  "name": "Frank Manfrahs Stadtmarketing & Citymanagement",
+  "employer": "Frank Manfrahs Stadtmarketing & Citymanagement",
+  "url": "http://www.manfrahs.com",
+  "country": "DE",
+  "why": "City marketing and city-centre management (TED urban planning award); not planning."
+ }
+]

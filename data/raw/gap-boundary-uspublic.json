@@ -1,0 +1,34 @@
+[
+ {
+  "kind": "role",
+  "title": "Public Involvement Manager",
+  "employer": "Alamo Area Metropolitan Planning Organization",
+  "url": "https://www.alamoareampo.org/joinourteam/jobs/postings/public-involvement-manager/Public_Involvement_Manager_October2026_final.pdf",
+  "country": "US",
+  "why": "Public engagement for MPO transportation plans; communications role rather than planning, unless participation work counts."
+ },
+ {
+  "kind": "role",
+  "title": "Planning Dept. - Municipal Code Enforcement Officer",
+  "employer": "City of Southaven",
+  "url": "https://southaven.org/jobs.aspx",
+  "country": "US",
+  "why": "Sits in the planning department but is code enforcement, not planning."
+ },
+ {
+  "kind": "firm",
+  "name": "State departments of transportation (51)",
+  "employer": null,
+  "url": "https://www.fhwa.dot.gov/about/webstate.cfm",
+  "country": "US",
+  "why": "Large employers of transportation planners, but most of their staff do highway engineering; count only their planning divisions."
+ },
+ {
+  "kind": "firm",
+  "name": "MPOs staffed by a host government (e.g. Lancaster County MPO, Rogue Valley MPO, Capital Area MPO MO)",
+  "employer": null,
+  "url": "https://lancastercountyplanning.org/",
+  "country": "US",
+  "why": "The MPO is not itself an employer; staff are hired by the host county, city or COG, so the employer record must be the host."
+ }
+]

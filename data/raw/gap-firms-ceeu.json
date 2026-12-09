@@ -1,0 +1,2279 @@
+[
+ {
+  "name": "MONDRAdesign",
+  "website": "https://mondradesign.pl",
+  "careers_url": "https://mondradesign.pl/wspolpraca/",
+  "evidence_url": "https://mondradesign.pl/kategoria/portfolio/",
+  "hq": {
+   "city": "Rzgów",
+   "country": "PL"
+  },
+  "offices": [
+   {
+    "city": "Rzgów",
+    "country": "PL",
+    "lat": 51.66,
+    "lng": 19.49
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "Polish"
+  ],
+  "summary": "Urban planning and architecture studio preparing local plans, urban studies and regeneration work for municipalities.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://mondradesign.pl/kategoria/portfolio/",
+  "found_in": [
+   "pl-bzp-planning-awards"
+  ],
+  "staff": null
+ },
+ {
+  "name": "URBLEX",
+  "website": "https://urblex.pl",
+  "careers_url": null,
+  "evidence_url": "https://urblex.pl/oferta/urbanistyka/analiza-chlonnosci-dzialki/",
+  "hq": {
+   "city": "Dębno",
+   "country": "PL"
+  },
+  "offices": [
+   {
+    "city": "Dębno",
+    "country": "PL",
+    "lat": 52.74,
+    "lng": 14.7
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Polish"
+  ],
+  "summary": "Combines planning law and urban planning; prepares general plans (plany ogólne), local plans and site capacity analyses.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://urblex.pl/oferta/urbanistyka/analiza-chlonnosci-dzialki/",
+  "found_in": [
+   "pl-bzp-planning-awards"
+  ],
+  "staff": null
+ },
+ {
+  "name": "UrbanConsulting Filip Sokołowski",
+  "website": "https://urbanconsulting.pl",
+  "careers_url": null,
+  "evidence_url": "https://urbanconsulting.pl/wycenia-uslug-urbanistycznych/",
+  "hq": {
+   "city": "Gdynia",
+   "country": "PL"
+  },
+  "offices": [
+   {
+    "city": "Gdynia",
+    "country": "PL",
+    "lat": 54.52,
+    "lng": 18.53
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Polish"
+  ],
+  "summary": "Urban planning consultancy drafting spatial plans and planning analyses for municipalities and private clients.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://urbanconsulting.pl/wycenia-uslug-urbanistycznych/",
+  "found_in": [
+   "pl-bzp-planning-awards"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Armageddon Biuro Projektowe (Robert Barełkowski)",
+  "website": "https://armageddon.com.pl",
+  "careers_url": null,
+  "evidence_url": "https://armageddon.com.pl",
+  "hq": {
+   "city": "Poznań",
+   "country": "PL"
+  },
+  "offices": [
+   {
+    "city": "Poznań",
+    "country": "PL",
+    "lat": 52.41,
+    "lng": 16.93
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "Polish"
+  ],
+  "summary": "Design office whose work covers architecture, spatial planning and planning studies for municipalities.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://armageddon.com.pl",
+  "found_in": [
+   "pl-bzp-planning-awards"
+  ],
+  "staff": null
+ },
+ {
+  "name": "PROJEKT PIN",
+  "website": "https://projektpin.pl",
+  "careers_url": null,
+  "evidence_url": "https://projektpin.pl",
+  "hq": {
+   "city": "Zawonia",
+   "country": "PL"
+  },
+  "offices": [
+   {
+    "city": "Zawonia",
+    "country": "PL",
+    "lat": 51.22,
+    "lng": 17.18
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "Polish"
+  ],
+  "summary": "Spatial planning practice preparing municipal planning documents and running urban planning workshops.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://projektpin.pl",
+  "found_in": [
+   "pl-bzp-planning-awards"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Biuro Urbanistyczne PPP",
+  "website": "https://ppp.gda.pl",
+  "careers_url": null,
+  "evidence_url": "https://ppp.gda.pl/projects.html",
+  "hq": {
+   "city": "Gdańsk",
+   "country": "PL"
+  },
+  "offices": [
+   {
+    "city": "Gdańsk",
+    "country": "PL",
+    "lat": 54.35,
+    "lng": 18.65
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Polish"
+  ],
+  "summary": "Gdańsk planning bureau producing local and general plans and other spatial planning documents.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://ppp.gda.pl/projects.html",
+  "found_in": [
+   "pl-bzp-planning-awards"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Smart Community",
+  "website": "https://smartcommunity.pl",
+  "careers_url": null,
+  "evidence_url": "https://smartcommunity.pl/obsluga-gmin",
+  "hq": {
+   "city": "Wrocław",
+   "country": "PL"
+  },
+  "offices": [
+   {
+    "city": "Wrocław",
+    "country": "PL",
+    "lat": 51.11,
+    "lng": 17.03
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "Polish"
+  ],
+  "summary": "Urban planning and GIS firm supporting municipalities with planning documents, spatial data and planning registers.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "spatial_analysis",
+  "evidence": "https://smartcommunity.pl/obsluga-gmin",
+  "found_in": [
+   "pl-bzp-planning-awards"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Pracownia Urbanistyczna w Rybniku",
+  "website": "https://pracowniaurbanistyczna.pl",
+  "careers_url": null,
+  "evidence_url": "https://pracowniaurbanistyczna.pl",
+  "hq": {
+   "city": "Rybnik",
+   "country": "PL"
+  },
+  "offices": [
+   {
+    "city": "Rybnik",
+    "country": "PL",
+    "lat": 50.1,
+    "lng": 18.55
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Polish"
+  ],
+  "summary": "Planning practice preparing local plans, general plans and planning studies for Silesian municipalities.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://pracowniaurbanistyczna.pl",
+  "found_in": [
+   "pl-bzp-planning-awards"
+  ],
+  "staff": null
+ },
+ {
+  "name": "CKK Architekci",
+  "website": "https://www.ckkarchitekci.pl/pl",
+  "careers_url": null,
+  "evidence_url": "https://www.ckkarchitekci.pl/pl/page/urbanistyka.html",
+  "hq": {
+   "city": "Gdynia",
+   "country": "PL"
+  },
+  "offices": [
+   {
+    "city": "Gdynia",
+    "country": "PL",
+    "lat": 54.52,
+    "lng": 18.53
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "public_space",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "Polish"
+  ],
+  "summary": "Architecture practice with an urbanism portfolio including urban design, public space and spatial planning work.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "evidence": "https://www.ckkarchitekci.pl/pl/page/urbanistyka.html",
+  "found_in": [
+   "pl-bzp-planning-awards"
+  ],
+  "staff": null
+ },
+ {
+  "name": "XGENERIS",
+  "website": "https://xgeneris.pl",
+  "careers_url": null,
+  "evidence_url": "https://xgeneris.pl/mpzp/",
+  "hq": {
+   "city": "Ustrzyki Dolne",
+   "country": "PL"
+  },
+  "offices": [
+   {
+    "city": "Ustrzyki Dolne",
+    "country": "PL",
+    "lat": 49.43,
+    "lng": 22.59
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Polish"
+  ],
+  "summary": "Prepares general plans, local plans (MPZP) and planning analyses for municipalities.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://xgeneris.pl/mpzp/",
+  "found_in": [
+   "pl-bzp-planning-awards"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Geofabryka",
+  "website": "https://geofabryka.pl",
+  "careers_url": null,
+  "evidence_url": "https://geofabryka.pl/pog/",
+  "hq": {
+   "city": "Toruń",
+   "country": "PL"
+  },
+  "offices": [
+   {
+    "city": "Toruń",
+    "country": "PL",
+    "lat": 53.01,
+    "lng": 18.6
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "Polish"
+  ],
+  "summary": "GIS and planning firm preparing general plans and spatial data for municipal planning.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "spatial_analysis",
+  "evidence": "https://geofabryka.pl/pog/",
+  "found_in": [
+   "pl-bzp-planning-awards"
+  ],
+  "staff": null
+ },
+ {
+  "name": "4GIS",
+  "website": "https://4gis.com.pl/",
+  "careers_url": null,
+  "evidence_url": "https://4gis.com.pl/realizacje/",
+  "hq": {
+   "city": "Kraków",
+   "country": "PL"
+  },
+  "offices": [
+   {
+    "city": "Kraków",
+    "country": "PL",
+    "lat": 50.06,
+    "lng": 19.94
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "Polish"
+  ],
+  "summary": "Spatial planning and GIS firm producing general plans, planning data sets and planning registers for municipalities.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "spatial_analysis",
+  "evidence": "https://4gis.com.pl/realizacje/",
+  "found_in": [
+   "pl-bzp-planning-awards"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Studio O2 Pracownia Architektoniczna (Rzeszów)",
+  "website": "https://studioo2.pl",
+  "careers_url": null,
+  "evidence_url": "https://studioo2.pl/uslugi/urbanistyka/",
+  "hq": {
+   "city": "Rzeszów",
+   "country": "PL"
+  },
+  "offices": [
+   {
+    "city": "Rzeszów",
+    "country": "PL",
+    "lat": 50.04,
+    "lng": 22.0
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "Polish"
+  ],
+  "summary": "Rzeszów architecture studio offering urban planning services including general and local plans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://studioo2.pl/uslugi/urbanistyka/",
+  "found_in": [],
+  "staff": null
+ },
+ {
+  "name": "Urbanika",
+  "website": "https://urbanika.pl",
+  "careers_url": null,
+  "evidence_url": "https://urbanika.pl/index.php?option=com_content&view=article&id=100",
+  "hq": {
+   "city": "Śrem",
+   "country": "PL"
+  },
+  "offices": [
+   {
+    "city": "Śrem",
+    "country": "PL",
+    "lat": 52.09,
+    "lng": 17.01
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "Polish"
+  ],
+  "summary": "Urban planner's office preparing local plans and municipal planning studies.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://urbanika.pl/index.php?option=com_content&view=article&id=100",
+  "found_in": [
+   "pl-bzp-planning-awards"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Dolnośląskie Biuro Projektowania Urbanistycznego (DBPU)",
+  "website": "https://dbpu.pl",
+  "careers_url": null,
+  "evidence_url": "https://dbpu.pl",
+  "hq": {
+   "city": "Wrocław",
+   "country": "PL"
+  },
+  "offices": [
+   {
+    "city": "Wrocław",
+    "country": "PL",
+    "lat": 51.11,
+    "lng": 17.03
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Polish"
+  ],
+  "summary": "Wrocław urban planning bureau producing spatial planning documents for municipalities in Lower Silesia.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://dbpu.pl",
+  "found_in": [
+   "pl-bzp-planning-awards"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Refunda Maciocha i Wspólnicy",
+  "website": "https://refunda.pl/",
+  "careers_url": "https://refunda.pl/pl/wspolpraca",
+  "evidence_url": "https://refunda.pl/pl/",
+  "hq": {
+   "city": "Wrocław",
+   "country": "PL"
+  },
+  "offices": [
+   {
+    "city": "Wrocław",
+    "country": "PL",
+    "lat": 51.11,
+    "lng": 17.03
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "mobility",
+   "climate_resilience",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "Polish"
+  ],
+  "summary": "Public-sector advisory firm preparing sustainable urban mobility plans and climate adaptation plans for cities.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "evidence": "https://refunda.pl/pl/",
+  "found_in": [
+   "pl-bzp-planning-awards"
+  ],
+  "staff": null
+ },
+ {
+  "name": "GOGAPROJEKT Urbanistyka",
+  "website": "https://gogaprojekt.pl",
+  "careers_url": null,
+  "evidence_url": "https://gogaprojekt.pl",
+  "hq": {
+   "city": "Tarnów",
+   "country": "PL"
+  },
+  "offices": [
+   {
+    "city": "Tarnów",
+    "country": "PL",
+    "lat": 50.01,
+    "lng": 20.99
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "Polish"
+  ],
+  "summary": "Tarnów urban planning company preparing spatial planning documents for municipalities.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://gogaprojekt.pl",
+  "found_in": [
+   "pl-bzp-planning-awards"
+  ],
+  "staff": null
+ },
+ {
+  "name": "ARCHiplaneo",
+  "website": "https://archiplaneo.pl",
+  "careers_url": null,
+  "evidence_url": "https://archiplaneo.pl/poznaj-nas/",
+  "hq": {
+   "city": "Kielce",
+   "country": "PL"
+  },
+  "offices": [
+   {
+    "city": "Kielce",
+    "country": "PL",
+    "lat": 50.87,
+    "lng": 20.63
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "Polish"
+  ],
+  "summary": "Kielce architecture and urban planning studio preparing planning documents and urban studies.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://archiplaneo.pl/poznaj-nas/",
+  "found_in": [
+   "pl-bzp-planning-awards"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Geoecom",
+  "website": "https://geoecom.pl",
+  "careers_url": null,
+  "evidence_url": "https://geoecom.pl",
+  "hq": {
+   "city": "Toruń",
+   "country": "PL"
+  },
+  "offices": [
+   {
+    "city": "Toruń",
+    "country": "PL",
+    "lat": 53.01,
+    "lng": 18.6
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "Polish"
+  ],
+  "summary": "Toruń urban planner preparing general plans and local plans (MPZP).",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://geoecom.pl",
+  "found_in": [
+   "pl-bzp-planning-awards"
+  ],
+  "staff": null
+ },
+ {
+  "name": "GISLine",
+  "website": "https://gisline.pl",
+  "careers_url": null,
+  "evidence_url": "https://gisline.pl/planowanie-przestrzenne/",
+  "hq": {
+   "city": null,
+   "country": "PL"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "Polish"
+  ],
+  "summary": "Spatial planning and GIS practice preparing general and local plans and planning data.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "spatial_analysis",
+  "evidence": "https://gisline.pl/planowanie-przestrzenne/",
+  "found_in": [
+   "pl-bzp-planning-awards"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Institut regionálních informací (IRI)",
+  "website": "https://www.iri.cz/",
+  "careers_url": null,
+  "evidence_url": "https://www.iri.cz/en/",
+  "hq": {
+   "city": "Brno",
+   "country": "CZ"
+  },
+  "offices": [
+   {
+    "city": "Brno",
+    "country": "CZ",
+    "lat": 49.2,
+    "lng": 16.61
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "strategy_research",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "Czech"
+  ],
+  "summary": "Brno consultancy preparing urban and land-use planning documents, territorial studies and housing and regional analyses.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.iri.cz/en/",
+  "found_in": [
+   "ted-cz"
+  ],
+  "staff": null
+ },
+ {
+  "name": "ASITIS",
+  "website": "https://asitis.cz",
+  "careers_url": "https://asitis.cz/kariera/",
+  "evidence_url": "https://asitis.cz/sluzby/uzemni-studie-krajiny/",
+  "hq": {
+   "city": null,
+   "country": "CZ"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "climate_resilience",
+   "planning_policy",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "Czech"
+  ],
+  "summary": "Climate and landscape planning consultancy preparing territorial studies, landscape studies and inputs to spatial plans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "climate_environment",
+  "evidence": "https://asitis.cz/sluzby/uzemni-studie-krajiny/",
+  "found_in": [
+   "ted-cz"
+  ],
+  "staff": null
+ },
+ {
+  "name": "CityTraffic",
+  "website": "https://citytraffic.cz",
+  "careers_url": "https://citytraffic.cz/volna-mista/",
+  "evidence_url": "https://citytraffic.cz",
+  "hq": {
+   "city": null,
+   "country": "CZ"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "mobility",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "Czech"
+  ],
+  "summary": "Transport planning and design firm working across transport planning, urbanism and regional mobility studies.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "evidence": "https://citytraffic.cz",
+  "found_in": [
+   "ted-cz"
+  ],
+  "staff": 35
+ },
+ {
+  "name": "knesl kynčl architekti",
+  "website": "https://knesl-kyncl.com",
+  "careers_url": null,
+  "evidence_url": "https://knesl-kyncl.com/projekty/00121-l",
+  "hq": {
+   "city": "Brno",
+   "country": "CZ"
+  },
+  "offices": [
+   {
+    "city": "Brno",
+    "country": "CZ",
+    "lat": 49.2,
+    "lng": 16.61
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy",
+   "masterplanning",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "Czech"
+  ],
+  "summary": "Architecture practice preparing municipal land-use plans, territorial studies and masterplans alongside buildings.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://knesl-kyncl.com/projekty/00121-l",
+  "found_in": [
+   "ted-cz"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Ateliér M.A.A.T.",
+  "website": "https://www.ateliermaat.cz/",
+  "careers_url": "https://www.ateliermaat.cz/nabidka-prace",
+  "evidence_url": "https://www.ateliermaat.cz/",
+  "hq": {
+   "city": null,
+   "country": "CZ"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "Czech"
+  ],
+  "summary": "Design studio preparing municipal land-use plans (územní plány) and urban studies.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.ateliermaat.cz/",
+  "found_in": [],
+  "staff": null
+ },
+ {
+  "name": "MAAUS",
+  "website": "https://maaus.cz",
+  "careers_url": null,
+  "evidence_url": "https://maaus.cz/about/",
+  "hq": {
+   "city": null,
+   "country": "CZ"
+  },
+  "offices": [],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "Czech"
+  ],
+  "summary": "Urban design and architecture studio producing territorial studies, masterplans and urbanism projects.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "evidence": "https://maaus.cz/about/",
+  "found_in": [],
+  "staff": null
+ },
+ {
+  "name": "Atelier PROMIKA",
+  "website": "https://www.promika.cz/",
+  "careers_url": "https://www.promika.cz/kariera",
+  "evidence_url": "https://www.promika.cz/o-nas",
+  "hq": {
+   "city": null,
+   "country": "CZ"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "mobility",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "Czech"
+  ],
+  "summary": "Transport design office whose work includes traffic solutions within urban studies and land-use plans and square redesigns.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "evidence": "https://www.promika.cz/o-nas",
+  "found_in": [],
+  "staff": null
+ },
+ {
+  "name": "Ateliér k světu",
+  "website": "https://www.atelierksvetu.cz/",
+  "careers_url": "https://www.atelierksvetu.cz/kariera",
+  "evidence_url": "https://www.atelierksvetu.cz/",
+  "hq": {
+   "city": null,
+   "country": "CZ"
+  },
+  "offices": [],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "Czech"
+  ],
+  "summary": "Architecture studio with urbanism and public-space projects such as riverside and embankment redesigns.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "evidence": "https://www.atelierksvetu.cz/",
+  "found_in": [
+   "cz-upr2026"
+  ],
+  "staff": null
+ },
+ {
+  "name": "CASUA",
+  "website": "https://www.casua.cz/",
+  "careers_url": "https://www.casua.cz/kariera",
+  "evidence_url": "https://www.casua.cz/re-start-petynka",
+  "hq": {
+   "city": null,
+   "country": "CZ"
+  },
+  "offices": [],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "Czech"
+  ],
+  "summary": "Architects and engineers delivering urban studies and residential district masterplans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "evidence": "https://www.casua.cz/re-start-petynka",
+  "found_in": [
+   "cz-upr2026"
+  ],
+  "staff": null
+ },
+ {
+  "name": "AGERIS",
+  "website": "https://www.ageris.cz/",
+  "careers_url": null,
+  "evidence_url": "http://www.ageris.cz/category/uzemni-planovani/",
+  "hq": {
+   "city": null,
+   "country": "CZ"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "Czech"
+  ],
+  "summary": "Land consolidation and landscape ecology firm that also prepares land-use planning documents and planning data.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "http://www.ageris.cz/category/uzemni-planovani/",
+  "found_in": [],
+  "staff": null
+ },
+ {
+  "name": "EKOTOXA",
+  "website": "https://www.ekotoxa.cz/",
+  "careers_url": null,
+  "evidence_url": "https://www.ekotoxa.cz/en/about-us/",
+  "hq": {
+   "city": null,
+   "country": "CZ"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "climate_resilience",
+   "planning_policy",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "Czech"
+  ],
+  "summary": "Environmental consultancy working on spatial planning inputs, regional development and environmental assessment.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "climate_environment",
+  "evidence": "https://www.ekotoxa.cz/en/about-us/",
+  "found_in": [],
+  "staff": 40
+ },
+ {
+  "name": "ARCH.DESIGN",
+  "website": "https://www.archdesign.cz/",
+  "careers_url": "https://www.archdesign.cz/kariera/",
+  "evidence_url": "https://www.archdesign.cz/projekty/",
+  "hq": {
+   "city": null,
+   "country": "CZ"
+  },
+  "offices": [],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "Czech"
+  ],
+  "summary": "Practice preparing municipal land-use plans, territorial studies and urban designs alongside architecture.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.archdesign.cz/projekty/",
+  "found_in": [],
+  "staff": null
+ },
+ {
+  "name": "EDIP",
+  "website": "https://www.edip.cz/",
+  "careers_url": null,
+  "evidence_url": "https://www.edip.cz/",
+  "hq": {
+   "city": null,
+   "country": "CZ"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "Czech"
+  ],
+  "summary": "Transport engineering and modelling firm assessing road networks and transport capacity for territorial studies.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "evidence": "https://www.edip.cz/",
+  "found_in": [],
+  "staff": null
+ },
+ {
+  "name": "UDIMO",
+  "website": "https://udimo.cz",
+  "careers_url": null,
+  "evidence_url": "https://udimo.cz",
+  "hq": {
+   "city": null,
+   "country": "CZ"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "mobility",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "Czech"
+  ],
+  "summary": "Transport engineering firm preparing sustainable urban mobility plans and transport planning studies.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "evidence": "https://udimo.cz",
+  "found_in": [],
+  "staff": null
+ },
+ {
+  "name": "PUDIS",
+  "website": "https://www.pudis.cz/",
+  "careers_url": "https://www.pudis.cz/kariera",
+  "evidence_url": "https://www.pudis.cz/sluzby-mestske-inzenyrstvi",
+  "hq": {
+   "city": null,
+   "country": "CZ"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "mobility",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "Czech"
+  ],
+  "summary": "Engineering consultancy with urban engineering services, including transport and infrastructure input to urban studies and land-use plans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "evidence": "https://www.pudis.cz/sluzby-mestske-inzenyrstvi",
+  "found_in": [],
+  "staff": null
+ },
+ {
+  "name": "Hlaváček architekti",
+  "website": "https://hlavacek-architekti.cz",
+  "careers_url": null,
+  "evidence_url": "https://hlavacek-architekti.cz/projekty/",
+  "hq": {
+   "city": null,
+   "country": "CZ"
+  },
+  "offices": [],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "Czech"
+  ],
+  "summary": "Architecture practice with urbanism projects and urban studies.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "evidence": "https://hlavacek-architekti.cz/projekty/",
+  "found_in": [],
+  "staff": null
+ },
+ {
+  "name": "RegioPartner",
+  "website": "https://www.regiopartner.cz/",
+  "careers_url": null,
+  "evidence_url": "https://www.regiopartner.cz/cz/regionalni-socioekonomicke-analyzy.html",
+  "hq": {
+   "city": null,
+   "country": "CZ"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "Czech"
+  ],
+  "summary": "Regional development consultancy producing socio-economic analyses and development strategies for municipalities and regions.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "evidence": "https://www.regiopartner.cz/cz/regionalni-socioekonomicke-analyzy.html",
+  "found_in": [],
+  "staff": null
+ },
+ {
+  "name": "AQE advisors",
+  "website": "https://www.aqe.cz/",
+  "careers_url": null,
+  "evidence_url": "https://www.aqe.cz/",
+  "hq": {
+   "city": null,
+   "country": "CZ"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "strategy_research",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "Czech"
+  ],
+  "summary": "Advisory firm writing development strategies, climate plans and urban policy for cities, regions and the state.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "evidence": "https://www.aqe.cz/",
+  "found_in": [],
+  "staff": null
+ },
+ {
+  "name": "ITI Magyarország",
+  "website": "https://itimagyarorszag.hu",
+  "careers_url": null,
+  "evidence_url": "https://itimagyarorszag.hu/rolunk/",
+  "hq": {
+   "city": null,
+   "country": "HU"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "Hungarian"
+  ],
+  "summary": "Settlement development and settlement planning consultancy for Hungarian municipalities.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://itimagyarorszag.hu/rolunk/",
+  "found_in": [
+   "ted-hu"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Értékterv",
+  "website": "https://ertekterv.hu",
+  "careers_url": null,
+  "evidence_url": "https://ertekterv.hu/telepulestervezes/",
+  "hq": {
+   "city": null,
+   "country": "HU"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "Hungarian"
+  ],
+  "summary": "Prepares settlement development plans and settlement plans for whole municipalities plus impact and feasibility studies.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://ertekterv.hu/telepulestervezes/",
+  "found_in": [
+   "ted-hu"
+  ],
+  "staff": null
+ },
+ {
+  "name": "HÉTFA Kutatóintézet",
+  "website": "https://hetfa.hu",
+  "careers_url": null,
+  "evidence_url": "https://hetfa.hu/referenciaink/",
+  "hq": {
+   "city": "Budapest",
+   "country": "HU"
+  },
+  "offices": [
+   {
+    "city": "Budapest",
+    "country": "HU",
+    "lat": 47.5,
+    "lng": 19.04
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "Hungarian"
+  ],
+  "summary": "Research institute supporting settlement development planning and territorial policy for municipalities and government.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "evidence": "https://hetfa.hu/referenciaink/",
+  "found_in": [],
+  "staff": null
+ },
+ {
+  "name": "Kasib Komplex",
+  "website": "https://kasibkomplex.hu",
+  "careers_url": null,
+  "evidence_url": "https://kasibkomplex.hu/referenciak/",
+  "hq": {
+   "city": null,
+   "country": "HU"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "heritage"
+  ],
+  "size": null,
+  "languages": [
+   "Hungarian"
+  ],
+  "summary": "Settlement planning firm preparing development and settlement plans for villages, towns and Budapest districts.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://kasibkomplex.hu/referenciak/",
+  "found_in": [],
+  "staff": null
+ },
+ {
+  "name": "CZP Architects",
+  "website": "https://www.czparchitects.com",
+  "careers_url": null,
+  "evidence_url": "https://www.czparchitects.com",
+  "hq": {
+   "city": "Budapest",
+   "country": "HU"
+  },
+  "offices": [
+   {
+    "city": "Budapest",
+    "country": "HU",
+    "lat": 47.5,
+    "lng": 19.04
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "Hungarian"
+  ],
+  "summary": "Budapest architecture office that also prepares urban planning concepts and settlement plans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.czparchitects.com",
+  "found_in": [],
+  "staff": null
+ },
+ {
+  "name": "Komplex Menedzsment",
+  "website": "https://www.komplexmenedzsment.hu/",
+  "careers_url": null,
+  "evidence_url": "https://www.komplexmenedzsment.hu/szolgaltatasaink/",
+  "hq": {
+   "city": null,
+   "country": "HU"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "Hungarian"
+  ],
+  "summary": "Prepares settlement development concepts, integrated urban development strategies and settlement plans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.komplexmenedzsment.hu/szolgaltatasaink/",
+  "found_in": [],
+  "staff": null
+ },
+ {
+  "name": "Erbo-Plan",
+  "website": "https://erbo-plan.hu/",
+  "careers_url": null,
+  "evidence_url": "https://erbo-plan.hu/Telepulestervezes-m205",
+  "hq": {
+   "city": null,
+   "country": "HU"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "Hungarian"
+  ],
+  "summary": "Settlement planning practice preparing settlement plans and development concepts.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://erbo-plan.hu/Telepulestervezes-m205",
+  "found_in": [],
+  "staff": null
+ },
+ {
+  "name": "AEDILIS Proiect",
+  "website": "https://www.aedilisproiect.ro/",
+  "careers_url": null,
+  "evidence_url": "https://www.aedilisproiect.ro/",
+  "hq": {
+   "city": null,
+   "country": "RO"
+  },
+  "offices": [],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "Romanian"
+  ],
+  "summary": "Architecture and urbanism office; prepared the general urban plan of Baia Mare.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.aedilisproiect.ro/",
+  "found_in": [
+   "ted-ro"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Daedalus Proiect",
+  "website": "https://www.daedalus-proiect.ro/",
+  "careers_url": null,
+  "evidence_url": "https://www.daedalus-proiect.ro/",
+  "hq": {
+   "city": null,
+   "country": "RO"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "Romanian"
+  ],
+  "summary": "Prepares urban plans (PUG, PUZ) and urbanism documentation, including GIS versions of general plans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.daedalus-proiect.ro/",
+  "found_in": [
+   "ted-ro"
+  ],
+  "staff": null
+ },
+ {
+  "name": "REDV Birou de Arhitectură şi Urbanism",
+  "website": "https://redv.ro",
+  "careers_url": null,
+  "evidence_url": "https://redv.ro",
+  "hq": {
+   "city": null,
+   "country": "RO"
+  },
+  "offices": [],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "Romanian"
+  ],
+  "summary": "Architecture and urbanism office working on urban plans and municipal GIS planning data.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://redv.ro",
+  "found_in": [
+   "ted-ro"
+  ],
+  "staff": null
+ },
+ {
+  "name": "AREAL DESIGN",
+  "website": "https://arealdesign.ro",
+  "careers_url": null,
+  "evidence_url": "https://arealdesign.ro",
+  "hq": {
+   "city": "Târgoviște",
+   "country": "RO"
+  },
+  "offices": [
+   {
+    "city": "Târgoviște",
+    "country": "RO",
+    "lat": 44.93,
+    "lng": 25.46
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "Romanian"
+  ],
+  "summary": "Târgoviște design office preparing urbanism documentation including PUG and PUZ plans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://arealdesign.ro",
+  "found_in": [
+   "ted-ro"
+  ],
+  "staff": null
+ },
+ {
+  "name": "URBAN TEAM",
+  "website": "https://www.urbanteam.ro/",
+  "careers_url": null,
+  "evidence_url": "https://www.urbanteam.ro/plan-urbanistic-general-pug/",
+  "hq": {
+   "city": null,
+   "country": "RO"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "Romanian"
+  ],
+  "summary": "Urbanism and spatial planning studio preparing general and zonal urban plans and territorial studies.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.urbanteam.ro/plan-urbanistic-general-pug/",
+  "found_in": [
+   "ted-ro"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Strategii Urbane",
+  "website": "https://www.strategiiurbane.ro/",
+  "careers_url": null,
+  "evidence_url": "https://www.strategiiurbane.ro/",
+  "hq": {
+   "city": null,
+   "country": "RO"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "Romanian"
+  ],
+  "summary": "Urban planning firm preparing general urban plans (PUG), zonal plans and local urbanism regulations.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.strategiiurbane.ro/",
+  "found_in": [
+   "ted-ro"
+  ],
+  "staff": null
+ },
+ {
+  "name": "GRN Studio Design",
+  "website": "https://grnstudio.ro/",
+  "careers_url": null,
+  "evidence_url": "https://grnstudio.ro/servicii",
+  "hq": {
+   "city": null,
+   "country": "RO"
+  },
+  "offices": [],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "Romanian"
+  ],
+  "summary": "Architecture and urbanism studio preparing PUD, PUZ and PUG documentation and urban concepts.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://grnstudio.ro/servicii",
+  "found_in": [],
+  "staff": null
+ },
+ {
+  "name": "Total Business Land",
+  "website": "https://totalbusinessland.ro/",
+  "careers_url": "https://totalbusinessland.ro/cariere/",
+  "evidence_url": "https://totalbusinessland.ro/proiectare-si-urbanism/",
+  "hq": {
+   "city": null,
+   "country": "RO"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "Romanian"
+  ],
+  "summary": "Cadastre and design firm with an urbanism unit preparing general and zonal urban plans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://totalbusinessland.ro/proiectare-si-urbanism/",
+  "found_in": [
+   "ted-ro"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Poliplan",
+  "website": "https://www.poliplan.lt/",
+  "careers_url": null,
+  "evidence_url": "https://www.poliplan.lt/",
+  "hq": {
+   "city": null,
+   "country": "LT"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Lithuanian"
+  ],
+  "summary": "Territorial planning firm preparing detailed plans and other planning documents.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.poliplan.lt/",
+  "found_in": [
+   "ted-lt"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Gaučė ir Ko",
+  "website": "https://gauce.lt",
+  "careers_url": null,
+  "evidence_url": "https://gauce.lt",
+  "hq": {
+   "city": null,
+   "country": "LT"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "Lithuanian"
+  ],
+  "summary": "Territorial planning firm preparing comprehensive and detailed plans and sustainable urban mobility plans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://gauce.lt",
+  "found_in": [
+   "ted-lt"
+  ],
+  "staff": null
+ },
+ {
+  "name": "BLUMA",
+  "website": "https://bluma.lt",
+  "careers_url": null,
+  "evidence_url": "https://bluma.lt/about/",
+  "hq": {
+   "city": null,
+   "country": "LT"
+  },
+  "offices": [],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "landscape_urbanism",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "Lithuanian"
+  ],
+  "summary": "Urbanism and architecture agency specialising in green infrastructure and city greening plans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "evidence": "https://bluma.lt/about/",
+  "found_in": [
+   "ted-lt"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Guru Projekt",
+  "website": "https://www.guruprojekt.ee/",
+  "careers_url": null,
+  "evidence_url": "https://www.guruprojekt.ee/detailplaneeringud/",
+  "hq": {
+   "city": null,
+   "country": "EE"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Estonian"
+  ],
+  "summary": "Planning office preparing detailed plans and other spatial plans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.guruprojekt.ee/detailplaneeringud/",
+  "found_in": [
+   "ee-planeerijad"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Terlander",
+  "website": "https://terlander.ee",
+  "careers_url": null,
+  "evidence_url": "https://terlander.ee",
+  "hq": {
+   "city": null,
+   "country": "EE"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Estonian"
+  ],
+  "summary": "Planning practice preparing detailed spatial plans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://terlander.ee",
+  "found_in": [
+   "ee-planeerijad"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Arhitektuuribüroo Kuvand",
+  "website": "https://kuvand.ee",
+  "careers_url": null,
+  "evidence_url": "https://kuvand.ee",
+  "hq": {
+   "city": "Pärnu",
+   "country": "EE"
+  },
+  "offices": [
+   {
+    "city": "Pärnu",
+    "country": "EE",
+    "lat": 58.39,
+    "lng": 24.5
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "Estonian"
+  ],
+  "summary": "Pärnu architecture office whose services include detailed spatial planning.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://kuvand.ee",
+  "found_in": [
+   "ee-planeerijad"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Artes Terrae",
+  "website": "https://www.artes.ee",
+  "careers_url": null,
+  "evidence_url": "https://www.artes.ee/about/",
+  "hq": {
+   "city": null,
+   "country": "EE"
+  },
+  "offices": [],
+  "type": "landscape_urbanism",
+  "focus": [
+   "planning_policy",
+   "landscape_urbanism",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "Estonian"
+  ],
+  "summary": "Landscape architecture office that also prepares comprehensive and detailed spatial plans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "evidence": "https://www.artes.ee/about/",
+  "found_in": [
+   "ee-planeerijad"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Alkranel",
+  "website": "https://alkranel.ee",
+  "careers_url": null,
+  "evidence_url": "https://alkranel.ee/service/arengukavad-ja-planeeringud/",
+  "hq": {
+   "city": null,
+   "country": "EE"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "Estonian"
+  ],
+  "summary": "Environmental consultancy preparing development plans, comprehensive and detailed plans and climate resilience analyses.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "climate_environment",
+  "evidence": "https://alkranel.ee/service/arengukavad-ja-planeeringud/",
+  "found_in": [],
+  "staff": null
+ },
+ {
+  "name": "Arhitekt Must",
+  "website": "https://arhitektmust.ee",
+  "careers_url": null,
+  "evidence_url": "https://arhitektmust.ee/meist",
+  "hq": {
+   "city": null,
+   "country": "EE"
+  },
+  "offices": [],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "Estonian"
+  ],
+  "summary": "Architecture office whose competition wins include planning and public-space schemes.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "evidence": "https://arhitektmust.ee/meist",
+  "found_in": [],
+  "staff": null
+ },
+ {
+  "name": "ZEU",
+  "website": "https://zeu.si",
+  "careers_url": null,
+  "evidence_url": "https://zeu.si",
+  "hq": {
+   "city": null,
+   "country": "SI"
+  },
+  "offices": [],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "Slovenian"
+  ],
+  "summary": "Firm combining urbanism, architecture and spatial planning for Slovenian municipalities.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://zeu.si",
+  "found_in": [
+   "ted-si"
+  ],
+  "staff": null
+ },
+ {
+  "name": "SAPO",
+  "website": "https://www.sapo.si/",
+  "careers_url": null,
+  "evidence_url": "https://www.sapo.si/urbanizem/",
+  "hq": {
+   "city": null,
+   "country": "SI"
+  },
+  "offices": [],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "Slovenian"
+  ],
+  "summary": "Studio for architecture and spatial planning preparing municipal spatial plans and urban designs.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.sapo.si/urbanizem/",
+  "found_in": [
+   "ted-si"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Kaliopa",
+  "website": "https://www.kaliopa.si/",
+  "careers_url": null,
+  "evidence_url": "https://www.kaliopa.si/prostorsko-nacrtovanje/najem-urbanista/",
+  "hq": {
+   "city": null,
+   "country": "SI"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "Slovenian"
+  ],
+  "summary": "Surveying, geoinformatics and spatial planning firm preparing municipal spatial plans and offering urbanist services.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "spatial_analysis",
+  "evidence": "https://www.kaliopa.si/prostorsko-nacrtovanje/najem-urbanista/",
+  "found_in": [
+   "ted-si"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Topos",
+  "website": "https://topos.si",
+  "careers_url": null,
+  "evidence_url": "https://topos.si/prostorsko-nacrtovanje.html",
+  "hq": {
+   "city": null,
+   "country": "SI"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "Slovenian"
+  ],
+  "summary": "Design firm with a spatial planning department preparing municipal detailed spatial plans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://topos.si/prostorsko-nacrtovanje.html",
+  "found_in": [],
+  "staff": null
+ },
+ {
+  "name": "Urbanprojekt",
+  "website": "https://urbanprojekt.rs",
+  "careers_url": null,
+  "evidence_url": "https://urbanprojekt.rs/srbija/",
+  "hq": {
+   "city": null,
+   "country": "RS"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "Serbian"
+  ],
+  "summary": "Serbian urbanism firm preparing urban and spatial plans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://urbanprojekt.rs/srbija/",
+  "found_in": [],
+  "staff": null
+ },
+ {
+  "name": "Urbanizam Dubrovnik",
+  "website": "https://urbanizam.hr",
+  "careers_url": null,
+  "evidence_url": "https://www.urbanizam.hr",
+  "hq": {
+   "city": "Dubrovnik",
+   "country": "HR"
+  },
+  "offices": [
+   {
+    "city": "Dubrovnik",
+    "country": "HR",
+    "lat": 42.65,
+    "lng": 18.09
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "Croatian"
+  ],
+  "summary": "Spatial and urban planning company preparing spatial plans, studies and reports.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.urbanizam.hr",
+  "found_in": [
+   "ted-hr"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Winsoft",
+  "website": "https://www.winsoft.me/",
+  "careers_url": null,
+  "evidence_url": "https://www.winsoft.me/",
+  "hq": {
+   "city": null,
+   "country": "ME"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "Montenegrin"
+  ],
+  "summary": "Montenegrin IT and engineering firm that also specialises in spatial planning and urbanism.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.winsoft.me/",
+  "found_in": [],
+  "staff": null
+ },
+ {
+  "name": "MonteCEP",
+  "website": "https://montecep.me",
+  "careers_url": null,
+  "evidence_url": "https://montecep.me",
+  "hq": {
+   "city": null,
+   "country": "ME"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "Montenegrin"
+  ],
+  "summary": "Montenegrin centre for urban development planning preparing spatial and urban plans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://montecep.me",
+  "found_in": [],
+  "staff": 30
+ },
+ {
+  "name": "Atelier Gram",
+  "website": "https://www.ateliergram.com/",
+  "careers_url": null,
+  "evidence_url": "https://www.ateliergram.com/",
+  "hq": {
+   "city": null,
+   "country": "CZ"
+  },
+  "offices": [],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "housing_neighbourhoods",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "Czech"
+  ],
+  "summary": "Architecture studio whose portfolio includes the Nové Dolíky sustainable neighbourhood in Slaný and an urban vision for Kladno.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "evidence": "https://www.ateliergram.com/",
+  "found_in": [
+   "cz-upr2026"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Cívisterv Várostervező és Építész Iroda",
+  "website": "https://civisterv.hu",
+  "careers_url": null,
+  "evidence_url": "https://civisterv.hu",
+  "hq": {
+   "city": null,
+   "country": "HU"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "Hungarian"
+  ],
+  "summary": "Town planning and architecture office with decades of settlement planning and urban regulation work for municipalities.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://civisterv.hu",
+  "found_in": [],
+  "staff": null
+ },
+ {
+  "name": "C.D.C. Településfejlesztési Tervező és Tanácsadó",
+  "website": "https://cdckft.hu",
+  "careers_url": null,
+  "evidence_url": "https://cdckft.hu",
+  "hq": {
+   "city": "Budapest",
+   "country": "HU"
+  },
+  "offices": [
+   {
+    "city": "Budapest",
+    "country": "HU",
+    "lat": 47.5,
+    "lng": 19.04
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "Hungarian"
+  ],
+  "summary": "Budapest settlement development planning and advisory firm; won the Újbuda settlement plan contract.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://cdckft.hu",
+  "found_in": [
+   "ted-hu"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Kino maastikuarhitektid",
+  "website": "https://kinomaastik.ee",
+  "careers_url": null,
+  "evidence_url": "https://kinomaastik.ee/tood/vaksali-valjak/",
+  "hq": {
+   "city": null,
+   "country": "EE"
+  },
+  "offices": [],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "Estonian"
+  ],
+  "summary": "Landscape architects designing squares, parks and walkable public spaces in Estonian towns.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "evidence": "https://kinomaastik.ee/tood/vaksali-valjak/",
+  "found_in": [],
+  "staff": null
+ }
+]

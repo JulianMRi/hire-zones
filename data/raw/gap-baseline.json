@@ -1,0 +1,1026 @@
+{
+ "AE": {
+  "careers_read": 1,
+  "firmfield_landscape_public_space": 1,
+  "firmfield_urban_design": 7,
+  "firms": 8,
+  "offices": 76,
+  "rolefield_other": 1,
+  "rolefield_urban_design": 2,
+  "roles_firmsite": 3
+ },
+ "AL": {
+  "careers_read": 1,
+  "firmfield_planning": 2,
+  "firms": 2,
+  "offices": 6
+ },
+ "AM": {
+  "firmfield_planning": 1,
+  "firmfield_research_policy": 1,
+  "firms": 2,
+  "offices": 2
+ },
+ "AO": {
+  "offices": 2
+ },
+ "AR": {
+  "firmfield_mobility": 1,
+  "firmfield_planning": 5,
+  "firmfield_urban_design": 6,
+  "firms": 12,
+  "offices": 13
+ },
+ "AT": {
+  "careers_read": 11,
+  "firmfield_housing_regeneration": 1,
+  "firmfield_landscape_public_space": 1,
+  "firmfield_mobility": 1,
+  "firmfield_planning": 18,
+  "firmfield_research_policy": 5,
+  "firmfield_urban_design": 9,
+  "firms": 35,
+  "offices": 47,
+  "rolefield_planning": 1,
+  "roles_firmsite": 1
+ },
+ "AU": {
+  "careers_read": 17,
+  "firmfield_heritage": 1,
+  "firmfield_landscape_public_space": 23,
+  "firmfield_planning": 43,
+  "firmfield_urban_design": 55,
+  "firms": 122,
+  "offices": 288,
+  "rolefield_landscape_public_space": 1,
+  "rolefield_planning": 2,
+  "rolefield_urban_design": 2,
+  "roles_firmsite": 5
+ },
+ "AZ": {
+  "firmfield_planning": 1,
+  "firms": 1,
+  "offices": 1
+ },
+ "BA": {
+  "firmfield_planning": 2,
+  "firms": 2,
+  "offices": 3
+ },
+ "BB": {
+  "firmfield_planning": 1,
+  "firms": 1,
+  "offices": 1
+ },
+ "BD": {
+  "firmfield_planning": 1,
+  "firmfield_research_policy": 1,
+  "firmfield_urban_design": 4,
+  "firms": 6,
+  "offices": 8
+ },
+ "BE": {
+  "careers_read": 17,
+  "firmfield_landscape_public_space": 3,
+  "firmfield_planning": 10,
+  "firmfield_research_policy": 1,
+  "firmfield_urban_design": 25,
+  "firms": 39,
+  "offices": 61,
+  "rolefield_other": 6,
+  "rolefield_urban_design": 2,
+  "roles_board": 2,
+  "roles_firmsite": 2,
+  "roles_public": 4
+ },
+ "BG": {
+  "firmfield_landscape_public_space": 1,
+  "firmfield_planning": 3,
+  "firmfield_urban_design": 1,
+  "firms": 5,
+  "offices": 5
+ },
+ "BH": {
+  "firmfield_planning": 1,
+  "firms": 1,
+  "offices": 7
+ },
+ "BJ": {
+  "offices": 1
+ },
+ "BR": {
+  "careers_read": 1,
+  "firmfield_housing_regeneration": 2,
+  "firmfield_landscape_public_space": 3,
+  "firmfield_mobility": 2,
+  "firmfield_planning": 17,
+  "firmfield_research_policy": 2,
+  "firmfield_urban_design": 26,
+  "firms": 52,
+  "offices": 66
+ },
+ "BT": {
+  "firmfield_planning": 1,
+  "firms": 1,
+  "offices": 1
+ },
+ "BW": {
+  "offices": 2
+ },
+ "CA": {
+  "careers_read": 23,
+  "firmfield_heritage": 1,
+  "firmfield_housing_regeneration": 1,
+  "firmfield_landscape_public_space": 4,
+  "firmfield_planning": 59,
+  "firmfield_research_policy": 2,
+  "firmfield_urban_design": 42,
+  "firms": 109,
+  "offices": 261,
+  "rolefield_mobility": 1,
+  "rolefield_planning": 5,
+  "rolefield_urban_design": 2,
+  "roles_firmsite": 8
+ },
+ "CD": {
+  "offices": 1
+ },
+ "CH": {
+  "careers_read": 47,
+  "firmfield_landscape_public_space": 3,
+  "firmfield_mobility": 2,
+  "firmfield_planning": 42,
+  "firmfield_research_policy": 1,
+  "firmfield_urban_design": 21,
+  "firms": 69,
+  "offices": 121,
+  "rolefield_other": 5,
+  "rolefield_planning": 7,
+  "rolefield_urban_design": 5,
+  "roles_firmsite": 13,
+  "roles_public": 4
+ },
+ "CI": {
+  "offices": 1
+ },
+ "CL": {
+  "firmfield_landscape_public_space": 2,
+  "firmfield_planning": 6,
+  "firmfield_research_policy": 2,
+  "firmfield_urban_design": 8,
+  "firms": 18,
+  "offices": 21
+ },
+ "CN": {
+  "careers_read": 5,
+  "firmfield_housing_regeneration": 3,
+  "firmfield_landscape_public_space": 3,
+  "firmfield_planning": 10,
+  "firmfield_urban_design": 24,
+  "firms": 40,
+  "offices": 179,
+  "rolefield_planning": 4,
+  "rolefield_urban_design": 4,
+  "roles_firmsite": 8
+ },
+ "CO": {
+  "careers_read": 1,
+  "firmfield_housing_regeneration": 1,
+  "firmfield_landscape_public_space": 1,
+  "firmfield_mobility": 1,
+  "firmfield_planning": 4,
+  "firmfield_urban_design": 10,
+  "firms": 17,
+  "offices": 21
+ },
+ "CR": {
+  "firmfield_landscape_public_space": 1,
+  "firmfield_urban_design": 1,
+  "firms": 2,
+  "offices": 3
+ },
+ "CY": {
+  "firmfield_urban_design": 1,
+  "firms": 1,
+  "offices": 1
+ },
+ "CZ": {
+  "careers_read": 13,
+  "firmfield_planning": 15,
+  "firmfield_research_policy": 1,
+  "firmfield_urban_design": 15,
+  "firms": 31,
+  "offices": 38,
+  "rolefield_other": 1,
+  "rolefield_urban_design": 1,
+  "roles_firmsite": 2
+ },
+ "DE": {
+  "careers_read": 135,
+  "firmfield_housing_regeneration": 11,
+  "firmfield_landscape_public_space": 12,
+  "firmfield_mobility": 2,
+  "firmfield_planning": 87,
+  "firmfield_research_policy": 19,
+  "firmfield_urban_design": 84,
+  "firms": 215,
+  "offices": 347,
+  "rolefield_landscape_public_space": 6,
+  "rolefield_other": 15,
+  "rolefield_planning": 24,
+  "rolefield_urban_design": 6,
+  "roles_firmsite": 51
+ },
+ "DK": {
+  "careers_read": 18,
+  "firmfield_climate_environment": 1,
+  "firmfield_housing_regeneration": 1,
+  "firmfield_landscape_public_space": 8,
+  "firmfield_mobility": 1,
+  "firmfield_planning": 5,
+  "firmfield_urban_design": 26,
+  "firms": 42,
+  "offices": 74,
+  "rolefield_landscape_public_space": 1,
+  "rolefield_planning": 3,
+  "roles_firmsite": 1,
+  "roles_public": 3
+ },
+ "DO": {
+  "firmfield_housing_regeneration": 1,
+  "firmfield_urban_design": 1,
+  "firms": 2,
+  "offices": 2
+ },
+ "DZ": {
+  "offices": 3
+ },
+ "EC": {
+  "firmfield_climate_environment": 1,
+  "firmfield_planning": 3,
+  "firmfield_urban_design": 1,
+  "firms": 5,
+  "offices": 6
+ },
+ "EE": {
+  "careers_read": 2,
+  "firmfield_planning": 6,
+  "firmfield_research_policy": 1,
+  "firmfield_urban_design": 7,
+  "firms": 14,
+  "offices": 19
+ },
+ "EG": {
+  "careers_read": 4,
+  "firmfield_heritage": 1,
+  "firmfield_landscape_public_space": 1,
+  "firmfield_mobility": 1,
+  "firmfield_planning": 2,
+  "firmfield_research_policy": 1,
+  "firmfield_urban_design": 7,
+  "firms": 13,
+  "offices": 23,
+  "rolefield_urban_design": 7,
+  "roles_firmsite": 7
+ },
+ "ES": {
+  "careers_read": 8,
+  "firmfield_housing_regeneration": 4,
+  "firmfield_landscape_public_space": 8,
+  "firmfield_mobility": 1,
+  "firmfield_planning": 44,
+  "firmfield_research_policy": 4,
+  "firmfield_urban_design": 22,
+  "firms": 83,
+  "offices": 119,
+  "rolefield_landscape_public_space": 2,
+  "rolefield_planning": 1,
+  "rolefield_urban_design": 2,
+  "roles_firmsite": 5
+ },
+ "ET": {
+  "firmfield_urban_design": 2,
+  "firms": 2,
+  "offices": 5
+ },
+ "FI": {
+  "careers_read": 8,
+  "firmfield_housing_regeneration": 1,
+  "firmfield_landscape_public_space": 3,
+  "firmfield_planning": 10,
+  "firmfield_research_policy": 2,
+  "firmfield_urban_design": 17,
+  "firms": 33,
+  "offices": 107
+ },
+ "FJ": {
+  "firmfield_planning": 1,
+  "firms": 1,
+  "offices": 1
+ },
+ "FR": {
+  "careers_read": 51,
+  "firmfield_climate_environment": 2,
+  "firmfield_housing_regeneration": 1,
+  "firmfield_landscape_public_space": 20,
+  "firmfield_mobility": 1,
+  "firmfield_planning": 55,
+  "firmfield_research_policy": 7,
+  "firmfield_urban_design": 70,
+  "firms": 156,
+  "offices": 261,
+  "rolefield_landscape_public_space": 1,
+  "rolefield_mobility": 2,
+  "rolefield_other": 18,
+  "rolefield_planning": 8,
+  "rolefield_spatial_analysis": 2,
+  "rolefield_urban_design": 29,
+  "roles_firmsite": 12,
+  "roles_public": 48
+ },
+ "GB": {
+  "careers_read": 139,
+  "firmfield_climate_environment": 1,
+  "firmfield_housing_regeneration": 13,
+  "firmfield_landscape_public_space": 23,
+  "firmfield_mobility": 5,
+  "firmfield_planning": 52,
+  "firmfield_research_policy": 4,
+  "firmfield_urban_design": 118,
+  "firms": 216,
+  "offices": 568,
+  "rolefield_climate_environment": 2,
+  "rolefield_landscape_public_space": 10,
+  "rolefield_planning": 86,
+  "rolefield_research_policy": 1,
+  "rolefield_urban_design": 9,
+  "roles_board": 23,
+  "roles_firmsite": 61,
+  "roles_public": 24
+ },
+ "GE": {
+  "firmfield_planning": 1,
+  "firmfield_urban_design": 3,
+  "firms": 4,
+  "offices": 4
+ },
+ "GF": {
+  "offices": 1
+ },
+ "GH": {
+  "firmfield_planning": 2,
+  "firms": 2,
+  "offices": 3
+ },
+ "GR": {
+  "careers_read": 3,
+  "firmfield_housing_regeneration": 2,
+  "firmfield_landscape_public_space": 2,
+  "firmfield_planning": 7,
+  "firmfield_urban_design": 8,
+  "firms": 19,
+  "offices": 23,
+  "rolefield_other": 2,
+  "roles_firmsite": 2
+ },
+ "GT": {
+  "firmfield_urban_design": 1,
+  "firms": 1,
+  "offices": 2
+ },
+ "GU": {
+  "offices": 1
+ },
+ "HK": {
+  "careers_read": 4,
+  "firmfield_landscape_public_space": 4,
+  "firmfield_planning": 3,
+  "firmfield_urban_design": 11,
+  "firms": 18,
+  "offices": 36,
+  "rolefield_urban_design": 3,
+  "roles_firmsite": 3
+ },
+ "HR": {
+  "careers_read": 3,
+  "firmfield_planning": 19,
+  "firmfield_research_policy": 1,
+  "firmfield_urban_design": 3,
+  "firms": 23,
+  "offices": 25
+ },
+ "HU": {
+  "careers_read": 5,
+  "firmfield_planning": 9,
+  "firmfield_research_policy": 1,
+  "firmfield_urban_design": 1,
+  "firms": 11,
+  "offices": 12
+ },
+ "ID": {
+  "firmfield_mobility": 1,
+  "firmfield_planning": 5,
+  "firmfield_research_policy": 3,
+  "firmfield_urban_design": 6,
+  "firms": 15,
+  "offices": 24,
+  "rolefield_urban_design": 1,
+  "roles_firmsite": 1
+ },
+ "IE": {
+  "careers_read": 14,
+  "firmfield_landscape_public_space": 2,
+  "firmfield_planning": 15,
+  "firmfield_urban_design": 12,
+  "firms": 29,
+  "offices": 59,
+  "rolefield_landscape_public_space": 1,
+  "rolefield_planning": 17,
+  "roles_board": 3,
+  "roles_firmsite": 15
+ },
+ "IL": {
+  "firmfield_planning": 1,
+  "firmfield_research_policy": 1,
+  "firmfield_urban_design": 7,
+  "firms": 9,
+  "offices": 11
+ },
+ "IN": {
+  "careers_read": 5,
+  "firmfield_heritage": 1,
+  "firmfield_housing_regeneration": 1,
+  "firmfield_landscape_public_space": 1,
+  "firmfield_mobility": 2,
+  "firmfield_planning": 11,
+  "firmfield_research_policy": 9,
+  "firmfield_urban_design": 32,
+  "firms": 57,
+  "offices": 130,
+  "rolefield_planning": 4,
+  "rolefield_urban_design": 4,
+  "roles_firmsite": 8
+ },
+ "IQ": {
+  "offices": 8
+ },
+ "IR": {
+  "firmfield_planning": 3,
+  "firmfield_urban_design": 2,
+  "firms": 5,
+  "offices": 5
+ },
+ "IS": {
+  "careers_read": 2,
+  "firmfield_landscape_public_space": 4,
+  "firmfield_planning": 9,
+  "firmfield_urban_design": 4,
+  "firms": 17,
+  "offices": 20
+ },
+ "IT": {
+  "careers_read": 29,
+  "firmfield_housing_regeneration": 7,
+  "firmfield_landscape_public_space": 9,
+  "firmfield_mobility": 5,
+  "firmfield_planning": 16,
+  "firmfield_research_policy": 1,
+  "firmfield_urban_design": 27,
+  "firms": 65,
+  "offices": 97,
+  "rolefield_other": 1,
+  "rolefield_urban_design": 1,
+  "roles_firmsite": 2
+ },
+ "JM": {
+  "firmfield_urban_design": 2,
+  "firms": 2,
+  "offices": 2
+ },
+ "JO": {
+  "firmfield_housing_regeneration": 1,
+  "firmfield_planning": 1,
+  "firmfield_urban_design": 4,
+  "firms": 6,
+  "offices": 11
+ },
+ "JP": {
+  "careers_read": 1,
+  "firmfield_housing_regeneration": 7,
+  "firmfield_landscape_public_space": 3,
+  "firmfield_mobility": 1,
+  "firmfield_planning": 22,
+  "firmfield_research_policy": 3,
+  "firmfield_urban_design": 14,
+  "firms": 50,
+  "offices": 125
+ },
+ "KE": {
+  "careers_read": 1,
+  "firmfield_housing_regeneration": 1,
+  "firmfield_planning": 4,
+  "firmfield_urban_design": 7,
+  "firms": 12,
+  "offices": 20
+ },
+ "KH": {
+  "firmfield_planning": 1,
+  "firms": 1,
+  "offices": 3
+ },
+ "KR": {
+  "firmfield_housing_regeneration": 4,
+  "firmfield_planning": 14,
+  "firmfield_research_policy": 2,
+  "firmfield_urban_design": 24,
+  "firms": 44,
+  "offices": 55
+ },
+ "KW": {
+  "careers_read": 1,
+  "firmfield_urban_design": 4,
+  "firms": 4,
+  "offices": 9
+ },
+ "KZ": {
+  "firmfield_planning": 2,
+  "firms": 2,
+  "offices": 8
+ },
+ "LA": {
+  "firmfield_planning": 1,
+  "firms": 1,
+  "offices": 1
+ },
+ "LB": {
+  "careers_read": 1,
+  "firmfield_planning": 3,
+  "firmfield_research_policy": 1,
+  "firmfield_urban_design": 2,
+  "firms": 6,
+  "offices": 6
+ },
+ "LK": {
+  "firmfield_planning": 2,
+  "firmfield_urban_design": 1,
+  "firms": 3,
+  "offices": 5
+ },
+ "LT": {
+  "careers_read": 1,
+  "firmfield_planning": 2,
+  "firmfield_urban_design": 6,
+  "firms": 8,
+  "offices": 8,
+  "rolefield_other": 1,
+  "rolefield_planning": 1,
+  "roles_firmsite": 2
+ },
+ "LU": {
+  "careers_read": 9,
+  "firmfield_planning": 3,
+  "firmfield_urban_design": 9,
+  "firms": 12,
+  "offices": 17,
+  "rolefield_climate_environment": 2,
+  "rolefield_urban_design": 1,
+  "roles_firmsite": 3
+ },
+ "LV": {
+  "careers_read": 1,
+  "firmfield_landscape_public_space": 1,
+  "firmfield_planning": 3,
+  "firmfield_urban_design": 2,
+  "firms": 6,
+  "offices": 7
+ },
+ "MA": {
+  "firmfield_housing_regeneration": 1,
+  "firmfield_planning": 10,
+  "firmfield_urban_design": 2,
+  "firms": 13,
+  "offices": 18
+ },
+ "MD": {
+  "firmfield_planning": 1,
+  "firms": 1,
+  "offices": 1
+ },
+ "ME": {
+  "careers_read": 1,
+  "firmfield_planning": 1,
+  "firmfield_urban_design": 1,
+  "firms": 2,
+  "offices": 2
+ },
+ "MK": {
+  "firmfield_planning": 1,
+  "firms": 1,
+  "offices": 1
+ },
+ "MM": {
+  "firmfield_landscape_public_space": 1,
+  "firms": 1,
+  "offices": 4
+ },
+ "MN": {
+  "firmfield_planning": 1,
+  "firms": 1,
+  "offices": 2
+ },
+ "MO": {
+  "offices": 4
+ },
+ "MT": {
+  "careers_read": 2,
+  "firmfield_housing_regeneration": 1,
+  "firmfield_urban_design": 1,
+  "firms": 2,
+  "offices": 2
+ },
+ "MU": {
+  "firmfield_urban_design": 1,
+  "firms": 1,
+  "offices": 2
+ },
+ "MX": {
+  "careers_read": 1,
+  "firmfield_landscape_public_space": 3,
+  "firmfield_mobility": 1,
+  "firmfield_planning": 5,
+  "firmfield_urban_design": 18,
+  "firms": 27,
+  "offices": 36
+ },
+ "MY": {
+  "careers_read": 3,
+  "firmfield_housing_regeneration": 1,
+  "firmfield_planning": 3,
+  "firmfield_urban_design": 11,
+  "firms": 15,
+  "offices": 34,
+  "rolefield_planning": 2,
+  "roles_firmsite": 2
+ },
+ "MZ": {
+  "firmfield_planning": 1,
+  "firms": 1,
+  "offices": 1
+ },
+ "NA": {
+  "firmfield_planning": 3,
+  "firms": 3,
+  "offices": 3
+ },
+ "NG": {
+  "careers_read": 1,
+  "firmfield_planning": 3,
+  "firmfield_urban_design": 8,
+  "firms": 11,
+  "offices": 17
+ },
+ "NL": {
+  "careers_read": 88,
+  "firmfield_climate_environment": 2,
+  "firmfield_housing_regeneration": 1,
+  "firmfield_landscape_public_space": 24,
+  "firmfield_mobility": 1,
+  "firmfield_planning": 26,
+  "firmfield_research_policy": 1,
+  "firmfield_urban_design": 131,
+  "firms": 186,
+  "offices": 260,
+  "rolefield_landscape_public_space": 18,
+  "rolefield_other": 21,
+  "rolefield_planning": 9,
+  "rolefield_urban_design": 19,
+  "roles_firmsite": 60,
+  "roles_public": 7
+ },
+ "NO": {
+  "careers_read": 6,
+  "firmfield_landscape_public_space": 3,
+  "firmfield_planning": 14,
+  "firmfield_research_policy": 2,
+  "firmfield_urban_design": 20,
+  "firms": 39,
+  "offices": 120,
+  "rolefield_planning": 12,
+  "roles_firmsite": 1,
+  "roles_public": 11
+ },
+ "NP": {
+  "firmfield_housing_regeneration": 1,
+  "firmfield_planning": 2,
+  "firms": 3,
+  "offices": 3
+ },
+ "NZ": {
+  "careers_read": 6,
+  "firmfield_landscape_public_space": 5,
+  "firmfield_planning": 8,
+  "firmfield_research_policy": 1,
+  "firmfield_urban_design": 17,
+  "firms": 31,
+  "offices": 103,
+  "rolefield_planning": 6,
+  "roles_firmsite": 6
+ },
+ "OM": {
+  "firmfield_urban_design": 1,
+  "firms": 1,
+  "offices": 10
+ },
+ "PA": {
+  "firmfield_urban_design": 3,
+  "firms": 3,
+  "offices": 5
+ },
+ "PE": {
+  "firmfield_housing_regeneration": 1,
+  "firmfield_landscape_public_space": 1,
+  "firmfield_planning": 4,
+  "firmfield_urban_design": 3,
+  "firms": 9,
+  "offices": 12
+ },
+ "PG": {
+  "firmfield_planning": 1,
+  "firms": 1,
+  "offices": 1
+ },
+ "PH": {
+  "firmfield_planning": 1,
+  "firmfield_urban_design": 3,
+  "firms": 4,
+  "offices": 13
+ },
+ "PK": {
+  "firmfield_planning": 4,
+  "firmfield_research_policy": 1,
+  "firmfield_urban_design": 5,
+  "firms": 10,
+  "offices": 17
+ },
+ "PL": {
+  "careers_read": 5,
+  "firmfield_climate_environment": 1,
+  "firmfield_planning": 25,
+  "firmfield_urban_design": 7,
+  "firms": 33,
+  "offices": 44,
+  "rolefield_urban_design": 1,
+  "roles_firmsite": 1
+ },
+ "PR": {
+  "firmfield_planning": 1,
+  "firmfield_urban_design": 4,
+  "firms": 5,
+  "offices": 7
+ },
+ "PS": {
+  "firmfield_heritage": 1,
+  "firms": 1,
+  "offices": 2
+ },
+ "PT": {
+  "careers_read": 6,
+  "firmfield_landscape_public_space": 4,
+  "firmfield_mobility": 1,
+  "firmfield_planning": 11,
+  "firmfield_urban_design": 7,
+  "firms": 23,
+  "offices": 40
+ },
+ "PY": {
+  "offices": 2
+ },
+ "QA": {
+  "firmfield_urban_design": 3,
+  "firms": 3,
+  "offices": 11
+ },
+ "RE": {
+  "careers_read": 1,
+  "firmfield_planning": 1,
+  "firms": 1,
+  "offices": 1
+ },
+ "RO": {
+  "careers_read": 2,
+  "firmfield_planning": 5,
+  "firmfield_research_policy": 2,
+  "firmfield_urban_design": 6,
+  "firms": 13,
+  "offices": 17
+ },
+ "RS": {
+  "firmfield_planning": 12,
+  "firmfield_research_policy": 1,
+  "firms": 13,
+  "offices": 14
+ },
+ "RW": {
+  "firmfield_urban_design": 1,
+  "firms": 1,
+  "offices": 4
+ },
+ "SA": {
+  "careers_read": 1,
+  "firmfield_planning": 1,
+  "firmfield_urban_design": 4,
+  "firms": 5,
+  "offices": 54,
+  "rolefield_planning": 1,
+  "roles_firmsite": 1
+ },
+ "SD": {
+  "offices": 1
+ },
+ "SE": {
+  "careers_read": 23,
+  "firmfield_landscape_public_space": 7,
+  "firmfield_planning": 7,
+  "firmfield_research_policy": 2,
+  "firmfield_urban_design": 39,
+  "firms": 55,
+  "offices": 155,
+  "rolefield_other": 3,
+  "rolefield_planning": 7,
+  "roles_board": 1,
+  "roles_firmsite": 3,
+  "roles_public": 6
+ },
+ "SG": {
+  "careers_read": 3,
+  "firmfield_landscape_public_space": 5,
+  "firmfield_planning": 2,
+  "firmfield_research_policy": 1,
+  "firmfield_urban_design": 16,
+  "firms": 24,
+  "offices": 54,
+  "rolefield_planning": 2,
+  "rolefield_urban_design": 3,
+  "roles_firmsite": 5
+ },
+ "SI": {
+  "careers_read": 3,
+  "firmfield_landscape_public_space": 1,
+  "firmfield_planning": 9,
+  "firmfield_research_policy": 2,
+  "firmfield_urban_design": 2,
+  "firms": 14,
+  "offices": 17
+ },
+ "SK": {
+  "careers_read": 3,
+  "firmfield_planning": 5,
+  "firmfield_urban_design": 7,
+  "firms": 12,
+  "offices": 16
+ },
+ "SN": {
+  "firmfield_planning": 1,
+  "firms": 1,
+  "offices": 3
+ },
+ "SV": {
+  "firmfield_urban_design": 1,
+  "firms": 1,
+  "offices": 1
+ },
+ "SY": {
+  "offices": 1
+ },
+ "TG": {
+  "firmfield_planning": 1,
+  "firms": 1,
+  "offices": 1
+ },
+ "TH": {
+  "careers_read": 2,
+  "firmfield_housing_regeneration": 1,
+  "firmfield_landscape_public_space": 7,
+  "firmfield_research_policy": 1,
+  "firmfield_urban_design": 5,
+  "firms": 14,
+  "offices": 23
+ },
+ "TN": {
+  "firmfield_housing_regeneration": 1,
+  "firmfield_planning": 3,
+  "firmfield_urban_design": 1,
+  "firms": 5,
+  "offices": 6
+ },
+ "TR": {
+  "careers_read": 6,
+  "firmfield_landscape_public_space": 3,
+  "firmfield_mobility": 1,
+  "firmfield_planning": 3,
+  "firmfield_research_policy": 3,
+  "firmfield_urban_design": 9,
+  "firms": 19,
+  "offices": 26
+ },
+ "TW": {
+  "careers_read": 1,
+  "firmfield_landscape_public_space": 2,
+  "firmfield_planning": 2,
+  "firmfield_urban_design": 2,
+  "firms": 6,
+  "offices": 9,
+  "rolefield_urban_design": 1,
+  "roles_firmsite": 1
+ },
+ "TZ": {
+  "firmfield_urban_design": 1,
+  "firms": 1,
+  "offices": 5
+ },
+ "UA": {
+  "careers_read": 3,
+  "firmfield_planning": 2,
+  "firmfield_research_policy": 3,
+  "firmfield_urban_design": 2,
+  "firms": 7,
+  "offices": 8
+ },
+ "UG": {
+  "firmfield_urban_design": 1,
+  "firms": 1,
+  "offices": 4
+ },
+ "US": {
+  "careers_read": 358,
+  "firmfield_climate_environment": 2,
+  "firmfield_heritage": 3,
+  "firmfield_housing_regeneration": 6,
+  "firmfield_landscape_public_space": 50,
+  "firmfield_mobility": 9,
+  "firmfield_planning": 191,
+  "firmfield_research_policy": 8,
+  "firmfield_urban_design": 255,
+  "firms": 524,
+  "offices": 1339,
+  "rolefield_climate_environment": 14,
+  "rolefield_heritage": 1,
+  "rolefield_housing_regeneration": 5,
+  "rolefield_landscape_public_space": 22,
+  "rolefield_mobility": 51,
+  "rolefield_planning": 299,
+  "rolefield_research_policy": 1,
+  "rolefield_urban_design": 39,
+  "roles_board": 16,
+  "roles_firmsite": 155,
+  "roles_public": 261
+ },
+ "UY": {
+  "firmfield_landscape_public_space": 1,
+  "firmfield_planning": 1,
+  "firmfield_urban_design": 2,
+  "firms": 4,
+  "offices": 4
+ },
+ "UZ": {
+  "offices": 2
+ },
+ "VE": {
+  "firmfield_urban_design": 1,
+  "firms": 1,
+  "offices": 1
+ },
+ "VN": {
+  "careers_read": 1,
+  "firmfield_planning": 2,
+  "firmfield_research_policy": 1,
+  "firmfield_urban_design": 3,
+  "firms": 6,
+  "offices": 30
+ },
+ "XK": {
+  "firmfield_planning": 1,
+  "firms": 1,
+  "offices": 1
+ },
+ "YT": {
+  "offices": 1
+ },
+ "ZA": {
+  "careers_read": 1,
+  "firmfield_housing_regeneration": 3,
+  "firmfield_landscape_public_space": 1,
+  "firmfield_planning": 9,
+  "firmfield_research_policy": 1,
+  "firmfield_urban_design": 19,
+  "firms": 33,
+  "offices": 53,
+  "rolefield_landscape_public_space": 1,
+  "roles_firmsite": 1
+ },
+ "ZW": {
+  "firmfield_urban_design": 1,
+  "firms": 1,
+  "offices": 2
+ }
+}

@@ -1,0 +1,289 @@
+{
+ "CA": [
+  {
+   "name": "CIP Job Board (Canadian Institute of Planners)",
+   "url": "https://www.cip-icu.ca/jobs/",
+   "plan_section": "5",
+   "status": "read",
+   "why": null,
+   "api_or_feed": "https://www.cip-icu.ca/?feed=job_feed (WP Job Manager RSS)",
+   "urbanism_roles_today": 12,
+   "note": "15 ads; 12 urbanism, 3 boundary; 1 already in Hire Zones"
+  },
+  {
+   "name": "PIBC job postings",
+   "url": "https://www.pibc.bc.ca/all-jobs",
+   "plan_section": "5",
+   "status": "read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": 2,
+   "note": "5 ads, all also on CIP except Park Planning Technician and Sustainability Project Manager (boundary)"
+  },
+  {
+   "name": "APPI Employment Opportunities",
+   "url": "https://www.albertaplanners.com/employment/employment-opportunities-listing",
+   "plan_section": "5",
+   "status": "read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": 8,
+   "note": "8 PDF postings; 6 listed by file name, 2 duplicates of CIP ads"
+  },
+  {
+   "name": "OPPI Job Board",
+   "url": "https://ontarioplanners.ca/job-board/",
+   "plan_section": "5",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": "careercentre.ontarioplanners.ca (YM Careers)",
+   "urbanism_roles_today": null,
+   "note": "link seen on OPPI home page; not opened"
+  },
+  {
+   "name": "Job Bank (Government of Canada)",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobsearch?searchstring=urban+planner",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered HTTP 200 today and robots.txt names no AI crawler; listings not read in this light pass"
+  }
+ ],
+ "AU": [
+  {
+   "name": "PIA Employment Directory",
+   "url": "https://www.planning.org.au/jobs",
+   "plan_section": "5",
+   "status": "blocked",
+   "why": "listings load from an iMIS API that needs the site's request token; page showed no ads in a browser",
+   "api_or_feed": "iMIS /api/query (token)",
+   "urbanism_roles_today": null
+  },
+  {
+   "name": "APSJobs",
+   "url": "https://www.apsjobs.gov.au/",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "redirects (301); robots.txt names no AI crawler; not read"
+  },
+  {
+   "name": "I Work for NSW",
+   "url": "https://iworkfor.nsw.gov.au/",
+   "plan_section": "4",
+   "status": "blocked",
+   "why": "robots.txt disallows ClaudeBot / anthropic-ai",
+   "api_or_feed": null,
+   "urbanism_roles_today": null
+  },
+  {
+   "name": "AILA jobs",
+   "url": "https://www.aila.org.au/jobs",
+   "plan_section": "5",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "link seen on AILA home page; not opened"
+  }
+ ],
+ "NZ": [
+  {
+   "name": "NZPI Jobs Board",
+   "url": "https://planning.org.nz/education-and-careers/jobs-board",
+   "plan_section": "5",
+   "status": "read",
+   "why": null,
+   "api_or_feed": "https://planning.org.nz/DataFilter?Action=AjaxList&DataFilter_id=1000006&Page=0 (AJAX list used by the page)",
+   "urbanism_roles_today": 4,
+   "note": "read in a browser; robots Crawl-delay 10"
+  },
+  {
+   "name": "jobs.govt.nz (public service)",
+   "url": "https://www.jobs.govt.nz/",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "redirects (301); not read"
+  },
+  {
+   "name": "LG Jobs (local government)",
+   "url": "https://www.lgjobs.co.nz/",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "redirects (301); not read"
+  }
+ ],
+ "ZA": [
+  {
+   "name": "SAACPP Vacancies & Posts",
+   "url": "https://saacpp.org.za/?page_id=10257",
+   "plan_section": "5",
+   "status": "read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": 0,
+   "note": "page says no current position available"
+  },
+  {
+   "name": "DPSA Public Service Vacancy Circulars",
+   "url": "https://www.dpsa.gov.za/newsroom/psvc/",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered HTTP 200 today and robots.txt names no AI crawler; listings not read in this light pass"
+  }
+ ],
+ "SG": [
+  {
+   "name": "Careers@Gov",
+   "url": "https://www.careers.gov.sg/",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered HTTP 200 today and robots.txt names no AI crawler; listings not read in this light pass"
+  },
+  {
+   "name": "Singapore Institute of Planners",
+   "url": "https://www.sip.org.sg/",
+   "plan_section": "5",
+   "status": "blocked",
+   "why": "site did not answer today",
+   "api_or_feed": null,
+   "urbanism_roles_today": null
+  }
+ ],
+ "CL": [
+  {
+   "name": "Empleos Públicos",
+   "url": "https://www.empleospublicos.cl/",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered HTTP 200 today and robots.txt names no AI crawler; listings not read in this light pass"
+  }
+ ],
+ "CO": [
+  {
+   "name": "SIMO (CNSC)",
+   "url": "https://simo.cnsc.gov.co/",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered HTTP 200 today and robots.txt names no AI crawler; listings not read in this light pass"
+  }
+ ],
+ "MX": [
+  {
+   "name": "Trabajaen",
+   "url": "https://www.trabajaen.gob.mx/",
+   "plan_section": "4",
+   "status": "blocked",
+   "why": "site did not answer today",
+   "api_or_feed": null,
+   "urbanism_roles_today": null
+  }
+ ],
+ "BR": [
+  {
+   "name": "PCI Concursos (public exams aggregator)",
+   "url": "https://www.pciconcursos.com.br/",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered HTTP 200 today and robots.txt names no AI crawler; listings not read in this light pass"
+  }
+ ],
+ "IN": [
+  {
+   "name": "ITPI (Institute of Town Planners, India)",
+   "url": "https://www.itpi.org.in/",
+   "plan_section": "5",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered HTTP 200 today and robots.txt names no AI crawler; listings not read in this light pass"
+  }
+ ],
+ "KE": [
+  {
+   "name": "PSC Kenya jobs portal",
+   "url": "https://www.psckjobs.go.ke/",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered HTTP 200 today and robots.txt names no AI crawler; listings not read in this light pass"
+  }
+ ],
+ "KR": [
+  {
+   "name": "나라일터 gojobs (public jobs)",
+   "url": "https://www.gojobs.go.kr/",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page answered HTTP 200 today and robots.txt names no AI crawler; listings not read in this light pass"
+  }
+ ],
+ "AE": [
+  {
+   "name": "UAE federal jobs portal",
+   "url": "https://www.jobs.gov.ae/",
+   "plan_section": "4",
+   "status": "blocked",
+   "why": "site did not answer today",
+   "api_or_feed": null,
+   "urbanism_roles_today": null
+  }
+ ],
+ "SA": [
+  {
+   "name": "Jadarat (national jobs platform)",
+   "url": "https://jadarat.sa/",
+   "plan_section": "4",
+   "status": "blocked",
+   "why": "HTTP 403 to a script today",
+   "api_or_feed": null,
+   "urbanism_roles_today": null
+  }
+ ],
+ "JP": [
+  {
+   "name": "都市計画コンサルタント協会 (member firm list as a route to employers)",
+   "url": "https://www.toshicon.or.jp/meibo",
+   "plan_section": "7",
+   "status": "read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "member list with official-site links; no job board"
+  }
+ ],
+ "AR": [],
+ "CN": [],
+ "NG": []
+}

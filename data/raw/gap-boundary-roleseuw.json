@@ -1,0 +1,666 @@
+[
+ {
+  "kind": "role",
+  "title": "Archaeological Officer (NSIPs)",
+  "employer": "Cambridgeshire County Council",
+  "url": "https://www.planningjobs.com/archaeological-officer-nsips-cambridgeshire-county-pj20867",
+  "country": "GB",
+  "why": "archaeology officer, not urbanism planning"
+ },
+ {
+  "kind": "role",
+  "title": "Associate level Landscape Planner - Edinburgh Office",
+  "employer": "Pegasus Group",
+  "url": "https://www.planningjobs.com/associate-level-landscape-planner-edinburgh-office-pegasus-group-pj20641",
+  "country": "GB",
+  "why": "landscape planner (LVIA work), ad not checked for public space"
+ },
+ {
+  "kind": "role",
+  "title": "Associate level Landscape Planner - Bristol/Cirencester Office",
+  "employer": "Pegasus Group",
+  "url": "https://www.planningjobs.com/associate-level-landscape-planner-bristolcirencester-office-pegasus-group-pj20640",
+  "country": "GB",
+  "why": "landscape planner (LVIA work), ad not checked for public space"
+ },
+ {
+  "kind": "role",
+  "title": "Consultant Landscape Planner",
+  "employer": "Land Use Consultants",
+  "url": "https://www.planningjobs.com/consultant-landscape-planner-land-use-consultants-pj20625",
+  "country": "GB",
+  "why": "landscape planner (LVIA work), ad not checked for public space"
+ },
+ {
+  "kind": "role",
+  "title": "Senior Real Estate Development Manager – Data Centres",
+  "employer": "Amazon Web Services (AWS)",
+  "url": "https://www.planningjobs.com/senior-real-estate-development-manager-data-centres-amazon-web-services-aws-pj20284",
+  "country": "GB",
+  "why": "developer real-estate manager (data centres)"
+ },
+ {
+  "kind": "role",
+  "title": "Senior/Associate Landscape and Visual Impact Assessment (LVIA) Specialist",
+  "employer": "Model Works",
+  "url": "https://ipi.ie/become-a-planner/job-listing/senior-associate-landscape-and-visual-impact-assessment-lvia-specialist-model-works/",
+  "country": "IE",
+  "why": "landscape and visual impact assessment specialist, not urbanism planning as such"
+ },
+ {
+  "kind": "role",
+  "title": "senior/medior landschapsarchitect",
+  "employer": "HKB stedenbouw & landschap",
+  "url": "https://www.bnsp.nl/vacaturebank/hkb-stedenbouw-amp-landschap-zoekt-een-seniormedior-landschapsarchitect",
+  "country": "NL",
+  "why": "landscape architect ad, not checked for public-space wording"
+ },
+ {
+  "kind": "role",
+  "title": "maatschappelijk assetmanager",
+  "employer": "Trivire",
+  "url": "https://www.bnsp.nl/vacaturebank/trivire-zoekt-maatschappelijk-assetmanager",
+  "country": "NL",
+  "why": "housing association asset manager (social housing portfolio, not planning)"
+ },
+ {
+  "kind": "role",
+  "title": "medior landschapsarchitect",
+  "employer": "Wissing",
+  "url": "https://www.bnsp.nl/vacaturebank/wissing-zoekt-medior-landschapsarchitect",
+  "country": "NL",
+  "why": "landscape architect ad, not checked for public-space wording"
+ },
+ {
+  "kind": "role",
+  "title": "Landschapsarchitect - Amsterdam",
+  "employer": "SAB x Rho Adviseurs",
+  "url": "https://werkenbij.rho.nl/jobs/6875029-landschapsarchitect-amsterdam",
+  "country": "NL",
+  "why": "landscape architect ad, not checked for public-space wording"
+ },
+ {
+  "kind": "role",
+  "title": "Adviseur Milieu – Buitengebied",
+  "employer": "Rho Adviseurs",
+  "url": "https://werkenbij.rho.nl/jobs/7723934-adviseur-milieu-buitengebied",
+  "country": "NL",
+  "why": "environmental permitting/assessment adviser for rural areas, not clearly urban"
+ },
+ {
+  "kind": "role",
+  "title": "Ingenieur openbaar domein",
+  "employer": "Gemeente Tervuren",
+  "url": "https://vrp.be/vacature/ingenieur-openbaar-domein/",
+  "country": "BE",
+  "why": "public-domain engineer (street works), planning share unclear"
+ },
+ {
+  "kind": "role",
+  "title": "Diensthoofd openbare werken en mobiliteit",
+  "employer": "stad Ninove",
+  "url": "https://vrp.be/vacature/diensthoofd-openbare-werken-en-mobiliteit/",
+  "country": "BE",
+  "why": "head of public works and mobility, mainly works management"
+ },
+ {
+  "kind": "role",
+  "title": "CHARGÉ DE MISSION TRANSITIONS ET FONCIER (H/F)",
+  "employer": "COMMUNE DE VALLOIRE Savoie",
+  "url": "https://www.emploi-territorial.fr/offre/o073261208001383-chargE-mission-transitions-foncier",
+  "country": "FR",
+  "why": "land acquisition and land-transaction management (foncier), closer to property/legal work than planning"
+ },
+ {
+  "kind": "role",
+  "title": "Chargé e d’opérations foncières",
+  "employer": "COMMUNAUTE D AGGLOMERATION DU GRAND CAHORS Lot",
+  "url": "https://www.emploi-territorial.fr/offre/o046261208000725-charge-e-operations-foncieres",
+  "country": "FR",
+  "why": "land acquisition and land-transaction management (foncier), closer to property/legal work than planning"
+ },
+ {
+  "kind": "role",
+  "title": "TECHNICIEN ERP ET ESPACES PUBLICS (H/F)",
+  "employer": "COMMUNE D ALBERTVILLE Savoie",
+  "url": "https://www.emploi-territorial.fr/offre/o073261208000663-technicien-erp-espaces-publics",
+  "country": "FR",
+  "why": "public-space works/maintenance management"
+ },
+ {
+  "kind": "role",
+  "title": "Directeur(rice) de l'Aménagement des Espaces Publics",
+  "employer": "COMMUNE D'ARLES Bouches-du-Rhône",
+  "url": "https://www.emploi-territorial.fr/offre/o013261208000413-directeur-rice-amenagement-espaces-publics",
+  "country": "FR",
+  "why": "public-space works/maintenance management"
+ },
+ {
+  "kind": "role",
+  "title": "Directeur adjoint des espaces publics (h/f)",
+  "employer": "Livry-Gargan Seine-Saint-Denis",
+  "url": "https://www.emploi-territorial.fr/offre/o093261207000116-directeur-adjoint-espaces-publics",
+  "country": "FR",
+  "why": "public-space works/maintenance management"
+ },
+ {
+  "kind": "role",
+  "title": "Responsable foncier et gestion locative (h/f)",
+  "employer": "Puteaux Hauts-de-Seine",
+  "url": "https://www.emploi-territorial.fr/offre/o092261204001004-responsable-foncier-gestion-locative",
+  "country": "FR",
+  "why": "land acquisition and land-transaction management (foncier), closer to property/legal work than planning"
+ },
+ {
+  "kind": "role",
+  "title": "Responsable de la Mission Stratégique Immobilière",
+  "employer": "CONSEIL DEPARTEMENTAL DU NORD Nord",
+  "url": "https://www.emploi-territorial.fr/offre/o059260601001019-responsable-mission-strategique-immobiliere",
+  "country": "FR",
+  "why": "economic development / commerce / property role in an urbanism department"
+ },
+ {
+  "kind": "role",
+  "title": "Géomaticien·ne administration du SIG",
+  "employer": "SDEA Bas-Rhin",
+  "url": "https://www.emploi-territorial.fr/offre/o067261203000277-geomaticien-ne-administration-sig",
+  "country": "FR",
+  "why": "GIS for a fire service, water/sanitation or mosquito-control body (utility-type GIS)"
+ },
+ {
+  "kind": "role",
+  "title": "Chargé(e) du foncier",
+  "employer": "VIAS Hérault",
+  "url": "https://www.emploi-territorial.fr/offre/o034261201002205-charge-e-foncier",
+  "country": "FR",
+  "why": "land acquisition and land-transaction management (foncier), closer to property/legal work than planning"
+ },
+ {
+  "kind": "role",
+  "title": "Directeur/trice de la planification territoriale et du foncier",
+  "employer": "COMMUNAUTE D'AGGLO VILLES SOLIDAIRES La Réunion",
+  "url": "https://www.emploi-territorial.fr/offre/o974261201000973-directeur-trice-planification-territoriale-foncier",
+  "country": "FR",
+  "why": "land acquisition and land-transaction management (foncier), closer to property/legal work than planning"
+ },
+ {
+  "kind": "role",
+  "title": "Chef de service Géodata et projets numériques",
+  "employer": "S.M. pour l'Assainissement et la Gestion des Eaux du bassin versant de l'Yerres Essonne",
+  "url": "https://www.emploi-territorial.fr/offre/o091261201000393-chef-service-geodata-projets-numeriques",
+  "country": "FR",
+  "why": "GIS for a fire service, water/sanitation or mosquito-control body (utility-type GIS)"
+ },
+ {
+  "kind": "role",
+  "title": "Chargé(e) des affaires foncières",
+  "employer": "Mairie de Charnay les Mâcon Saône-et-Loire",
+  "url": "https://www.emploi-territorial.fr/offre/o071261130001380-charge-e-affaires-foncieres",
+  "country": "FR",
+  "why": "land acquisition and land-transaction management (foncier), closer to property/legal work than planning"
+ },
+ {
+  "kind": "role",
+  "title": "Chargé d'opérations foncières, immobilières et biens dégradés (h/f)",
+  "employer": "MAIRIE DE ARRAS Pas-de-Calais",
+  "url": "https://www.emploi-territorial.fr/offre/o062261130000040-charge-operations-foncieres-immobilieres-biens-degrades",
+  "country": "FR",
+  "why": "land acquisition and land-transaction management (foncier), closer to property/legal work than planning"
+ },
+ {
+  "kind": "role",
+  "title": "CHARGE DE MISSION IMMOBILIER D'ACTIVITES ET ANIMATIONS ECONOMIQUES (F/H)",
+  "employer": "Communauté d'agglomération Ardenne Métropole Ardennes",
+  "url": "https://www.emploi-territorial.fr/offre/o008261002000324-charge-mission-immobilier-activites-animations-economiques-h",
+  "country": "FR",
+  "why": "economic development / commerce / property role in an urbanism department"
+ },
+ {
+  "kind": "role",
+  "title": "Chargé d'opération immobilière à la Maison de Région de Mulhouse",
+  "employer": "REGION GRAND EST Haut-Rhin",
+  "url": "https://www.emploi-territorial.fr/offre/o067261127001068-charge-operation-immobiliere-maison-region-mulhouse",
+  "country": "FR",
+  "why": "economic development / commerce / property role in an urbanism department"
+ },
+ {
+  "kind": "role",
+  "title": "Directeur Commerce, Artisanat, Services, Professions Libérales",
+  "employer": "MAIRIE DE ARRAS Pas-de-Calais",
+  "url": "https://www.emploi-territorial.fr/offre/o062261127000060-directeur-commerce-artisanat-services-professions-liberales",
+  "country": "FR",
+  "why": "economic development / commerce / property role in an urbanism department"
+ },
+ {
+  "kind": "role",
+  "title": "DIRECTRICE/DIRECTEUR DU COMMERCE (h/f)",
+  "employer": "MAIRIE DE TOURS Indre-et-Loire",
+  "url": "https://www.emploi-territorial.fr/offre/o037261126001958-directrice-directeur-commerce",
+  "country": "FR",
+  "why": "economic development / commerce / property role in an urbanism department"
+ },
+ {
+  "kind": "role",
+  "title": "Chef du Service Foncier (h/f)",
+  "employer": "Tremblay-en-France Seine-Saint-Denis",
+  "url": "https://www.emploi-territorial.fr/offre/o093261126001779-chef-service-foncier",
+  "country": "FR",
+  "why": "land acquisition and land-transaction management (foncier), closer to property/legal work than planning"
+ },
+ {
+  "kind": "role",
+  "title": "Chargé d'Opération Immobilière",
+  "employer": "REGION GRAND EST Moselle",
+  "url": "https://www.emploi-territorial.fr/offre/o067261126001508-charge-operation-immobiliere",
+  "country": "FR",
+  "why": "economic development / commerce / property role in an urbanism department"
+ },
+ {
+  "kind": "role",
+  "title": "CHARGE(E) DE GESTION FONCIERE ET IMMOBILIERE (F/H)",
+  "employer": "MAIRIE DE LA RICHE Indre-et-Loire",
+  "url": "https://www.emploi-territorial.fr/offre/o037261126001354-charge-e-gestion-fonciere-immobiliere-h",
+  "country": "FR",
+  "why": "land acquisition and land-transaction management (foncier), closer to property/legal work than planning"
+ },
+ {
+  "kind": "role",
+  "title": "UN CHARGÉ D’OPÉRATIONS FONCIÈRES (H/F)",
+  "employer": "REGION ILE DE LA REUNION La Réunion",
+  "url": "https://www.emploi-territorial.fr/offre/o974261126000007-chargE-opErations-fonciEres",
+  "country": "FR",
+  "why": "land acquisition and land-transaction management (foncier), closer to property/legal work than planning"
+ },
+ {
+  "kind": "role",
+  "title": "Gestionnaire des affaires foncières et immobilières",
+  "employer": "DEPARTEMENT DU JURA Jura",
+  "url": "https://www.emploi-territorial.fr/offre/o039261124001618-gestionnaire-affaires-foncieres-immobilieres",
+  "country": "FR",
+  "why": "land acquisition and land-transaction management (foncier), closer to property/legal work than planning"
+ },
+ {
+  "kind": "role",
+  "title": "Chargé(e) de la gestion foncière",
+  "employer": "COMMUNE DE SADA Mayotte",
+  "url": "https://www.emploi-territorial.fr/offre/o976261124000899-charge-e-gestion-fonciere",
+  "country": "FR",
+  "why": "land acquisition and land-transaction management (foncier), closer to property/legal work than planning"
+ },
+ {
+  "kind": "role",
+  "title": "Directeur du développement économique (h/f)",
+  "employer": "CTE COM VITRY CHAMPAGNE ET DER Marne",
+  "url": "https://www.emploi-territorial.fr/offre/o051261124000453-directeur-developpement-economique",
+  "country": "FR",
+  "why": "economic development / commerce / property role in an urbanism department"
+ },
+ {
+  "kind": "role",
+  "title": "Opérateur foncier F/H",
+  "employer": "BREST METROPOLE Finistère",
+  "url": "https://www.emploi-territorial.fr/offre/o029261123000868-operateur-foncier-h",
+  "country": "FR",
+  "why": "land acquisition and land-transaction management (foncier), closer to property/legal work than planning"
+ },
+ {
+  "kind": "role",
+  "title": "Responsable des affaires foncières et immobilières",
+  "employer": "MAIRIE DE LE BARCARES - Surcl. 80-150 000 hbts Pyrénées-Orientales",
+  "url": "https://www.emploi-territorial.fr/offre/o066240704001839-responsable-affaires-foncieres-immobilieres",
+  "country": "FR",
+  "why": "land acquisition and land-transaction management (foncier), closer to property/legal work than planning"
+ },
+ {
+  "kind": "role",
+  "title": "Chef de projet Transformation Economique",
+  "employer": "SCOT Mont-Blanc Arve Giffre Haute-Savoie",
+  "url": "https://www.emploi-territorial.fr/offre/o074261120001542-chef-projet-transformation-economique",
+  "country": "FR",
+  "why": "economic development / commerce / property role in an urbanism department"
+ },
+ {
+  "kind": "role",
+  "title": "Responsable attractivité territoriale F/H",
+  "employer": "C.C DES VALS DU DAUPHINE Isère",
+  "url": "https://www.emploi-territorial.fr/offre/o038261119001465-responsable-attractivite-territoriale-h",
+  "country": "FR",
+  "why": "economic development / commerce / property role in an urbanism department"
+ },
+ {
+  "kind": "role",
+  "title": "Négociateur·rice foncier·ère",
+  "employer": "Conseil Départemental du Lot-et-Garonne Lot-et-Garonne",
+  "url": "https://www.emploi-territorial.fr/offre/o047261118000304-negociateur-rice-foncier-ere",
+  "country": "FR",
+  "why": "land acquisition and land-transaction management (foncier), closer to property/legal work than planning"
+ },
+ {
+  "kind": "role",
+  "title": "Responsable des affaires foncières",
+  "employer": "Syndicat mixte pour l'Aménagement de la Plaine de Pierrelaye-Bessancourt Val-d'Oise",
+  "url": "https://www.emploi-territorial.fr/offre/o095261113001180-responsable-affaires-foncieres",
+  "country": "FR",
+  "why": "land acquisition and land-transaction management (foncier), closer to property/legal work than planning"
+ },
+ {
+  "kind": "role",
+  "title": "Chargé de mission Foncier (h/f)",
+  "employer": "Rosny-sous-Bois Seine-Saint-Denis",
+  "url": "https://www.emploi-territorial.fr/offre/o093261113000917-charge-mission-foncier",
+  "country": "FR",
+  "why": "land acquisition and land-transaction management (foncier), closer to property/legal work than planning"
+ },
+ {
+  "kind": "role",
+  "title": "Directeur des espaces publics (h/f)",
+  "employer": "Issy-les-Moulineaux Hauts-de-Seine",
+  "url": "https://www.emploi-territorial.fr/offre/o092261113000267-directeur-espaces-publics",
+  "country": "FR",
+  "why": "public-space works/maintenance management"
+ },
+ {
+  "kind": "role",
+  "title": "CHARGE(E) DE MISSION AFFAIRES FONCIERES ET IMMOBILIERES",
+  "employer": "Communauté de communes Côte d'Emeraude Ille-et-Vilaine",
+  "url": "https://www.emploi-territorial.fr/offre/o035261110001419-charge-e-mission-affaires-foncieres-immobilieres",
+  "country": "FR",
+  "why": "land acquisition and land-transaction management (foncier), closer to property/legal work than planning"
+ },
+ {
+  "kind": "role",
+  "title": "Responsable des Affaires foncières H/F",
+  "employer": "Mairie de MONTGERON Essonne",
+  "url": "https://www.emploi-territorial.fr/offre/o091260605000784-responsable-affaires-foncieres",
+  "country": "FR",
+  "why": "land acquisition and land-transaction management (foncier), closer to property/legal work than planning"
+ },
+ {
+  "kind": "role",
+  "title": "Directeur de l'attractivité",
+  "employer": "Le Mans Métropole - Cté Urbaine Sarthe",
+  "url": "https://www.emploi-territorial.fr/offre/o072261112001366-directeur-attractivite",
+  "country": "FR",
+  "why": "economic development / commerce / property role in an urbanism department"
+ },
+ {
+  "kind": "role",
+  "title": "Chargé de mission SIG",
+  "employer": "SDIS du Val-d'Oise Val-d'Oise",
+  "url": "https://www.emploi-territorial.fr/offre/o095261112000861-charge-mission-sig",
+  "country": "FR",
+  "why": "GIS for a fire service, water/sanitation or mosquito-control body (utility-type GIS)"
+ },
+ {
+  "kind": "role",
+  "title": "Chef de projet SIG",
+  "employer": "SDIS du Val-d'Oise Val-d'Oise",
+  "url": "https://www.emploi-territorial.fr/offre/o095261106000514-chef-projet-sig",
+  "country": "FR",
+  "why": "GIS for a fire service, water/sanitation or mosquito-control body (utility-type GIS)"
+ },
+ {
+  "kind": "role",
+  "title": "Chargé des Affaires Foncières et Immobilières (h/f)",
+  "employer": "Mairie de CASTELSARRASIN Tarn-et-Garonne",
+  "url": "https://www.emploi-territorial.fr/offre/o082261112000663-charge-affaires-foncieres-immobilieres",
+  "country": "FR",
+  "why": "land acquisition and land-transaction management (foncier), closer to property/legal work than planning"
+ },
+ {
+  "kind": "role",
+  "title": "Gestionnaire immobilier H/F",
+  "employer": "MAIRIE DE ROUBAIX Nord",
+  "url": "https://www.emploi-territorial.fr/offre/o059261009001136-gestionnaire-immobilier",
+  "country": "FR",
+  "why": "economic development / commerce / property role in an urbanism department"
+ },
+ {
+  "kind": "role",
+  "title": "Responsable de l'occupation du patrimoine immobilier",
+  "employer": "MAIRIE DE MARCQ-EN-BAROEUL Nord",
+  "url": "https://www.emploi-territorial.fr/offre/o059260410001193-responsable-occupation-patrimoine-immobilier",
+  "country": "FR",
+  "why": "economic development / commerce / property role in an urbanism department"
+ },
+ {
+  "kind": "role",
+  "title": "Chargé d'opérations foncières (h/f)",
+  "employer": "Montreuil Seine-Saint-Denis",
+  "url": "https://www.emploi-territorial.fr/offre/o093261106000115-charge-operations-foncieres",
+  "country": "FR",
+  "why": "land acquisition and land-transaction management (foncier), closer to property/legal work than planning"
+ },
+ {
+  "kind": "role",
+  "title": "Technicien·ne / Chargé·e de projets SIG (géomatique)",
+  "employer": "EID Méditerranée Entente interdépart démoustication du littoral méditerranéen Hérault",
+  "url": "https://www.emploi-territorial.fr/offre/o034261103000186-technicien-ne-charge-e-projets-sig-geomatique",
+  "country": "FR",
+  "why": "GIS for a fire service, water/sanitation or mosquito-control body (utility-type GIS)"
+ },
+ {
+  "kind": "role",
+  "title": "Responsable foncier et gestion locative (h/f)",
+  "employer": "Puteaux Hauts-de-Seine",
+  "url": "https://www.emploi-territorial.fr/offre/o092260903001374-responsable-foncier-gestion-locative",
+  "country": "FR",
+  "why": "land acquisition and land-transaction management (foncier), closer to property/legal work than planning"
+ },
+ {
+  "kind": "role",
+  "title": "Manager Commerce (h/f)",
+  "employer": "Bagneux Hauts-de-Seine",
+  "url": "https://www.emploi-territorial.fr/offre/o092260506001528-manager-commerce",
+  "country": "FR",
+  "why": "economic development / commerce / property role in an urbanism department"
+ },
+ {
+  "kind": "role",
+  "title": "Chargé de mission développement économique - Offre immobilière et foncière (h/f)",
+  "employer": "Grand Paris Sud Est Avenir (T11) Val-de-Marne",
+  "url": "https://www.emploi-territorial.fr/offre/o094261023001299-charge-mission-developpement-economique-offre-immobiliere-fonciere",
+  "country": "FR",
+  "why": "land acquisition and land-transaction management (foncier), closer to property/legal work than planning"
+ },
+ {
+  "kind": "role",
+  "title": "Chargé d'affaires foncières (h/f)",
+  "employer": "Courbevoie Hauts-de-Seine",
+  "url": "https://www.emploi-territorial.fr/offre/o092261019001469-charge-affaires-foncieres",
+  "country": "FR",
+  "why": "land acquisition and land-transaction management (foncier), closer to property/legal work than planning"
+ },
+ {
+  "kind": "role",
+  "title": "Chargé de mission immobilier (h/f)",
+  "employer": "Rosny-sous-Bois Seine-Saint-Denis",
+  "url": "https://www.emploi-territorial.fr/offre/o093261015001067-charge-mission-immobilier",
+  "country": "FR",
+  "why": "economic development / commerce / property role in an urbanism department"
+ },
+ {
+  "kind": "role",
+  "title": "Directeur du développement économique et de l'attractivité (h/f)",
+  "employer": "Grand Paris Grand Est (T9) Seine-Saint-Denis",
+  "url": "https://www.emploi-territorial.fr/offre/o093261015000556-directeur-developpement-economique-attractivite",
+  "country": "FR",
+  "why": "economic development / commerce / property role in an urbanism department"
+ },
+ {
+  "kind": "role",
+  "title": "Manager Commerce (h/f)",
+  "employer": "Bagneux Hauts-de-Seine",
+  "url": "https://www.emploi-territorial.fr/offre/o092261013000073-manager-commerce",
+  "country": "FR",
+  "why": "economic development / commerce / property role in an urbanism department"
+ },
+ {
+  "kind": "role",
+  "title": "Juriste en charge des affaires foncières",
+  "employer": "SDEA Bas-Rhin",
+  "url": "https://www.emploi-territorial.fr/offre/o067261009000422-juriste-charge-affaires-foncieres",
+  "country": "FR",
+  "why": "land acquisition and land-transaction management (foncier), closer to property/legal work than planning"
+ },
+ {
+  "kind": "role",
+  "title": "Responsable des affaires immobilières et foncières (h/f)",
+  "employer": "FECAMP Seine-Maritime",
+  "url": "https://www.emploi-territorial.fr/offre/o076260804000047-responsable-affaires-immobilieres-foncieres",
+  "country": "FR",
+  "why": "land acquisition and land-transaction management (foncier), closer to property/legal work than planning"
+ },
+ {
+  "kind": "role",
+  "title": "Manager aménagement et espaces publics (H/F)",
+  "employer": "LE HAVRE Seine-Maritime",
+  "url": "https://www.emploi-territorial.fr/offre/o076260929000605-manager-amenagement-espaces-publics",
+  "country": "FR",
+  "why": "public-space works/maintenance management"
+ },
+ {
+  "kind": "role",
+  "title": "responsable de l urbanisme du foncier et des affaires juridiques   l isle sur le doubs",
+  "employer": null,
+  "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/responsable-de-l-urbanisme-du-foncier-et-des-affaires-juridiques---l-isle-sur-le-doubs-reference-O025260907000641/",
+  "country": "FR",
+  "why": "legal studies role (planning and environmental law)"
+ },
+ {
+  "kind": "role",
+  "title": "charge d etudes juridiques urbanisme et environnement",
+  "employer": null,
+  "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-d-etudes-juridiques-urbanisme-et-environnement-reference-2026-2395835/",
+  "country": "FR",
+  "why": "legal studies role (planning and environmental law)"
+ },
+ {
+  "kind": "role",
+  "title": "Senior Architekt / Teilprojektleiter Masterplanung & Generalplanung (w/m/d)",
+  "employer": "io-consultants GmbH & Co. KG",
+  "url": "https://www.competitionline.com/de/jobs/422927",
+  "country": "DE",
+  "why": "masterplanning of industrial and corporate sites, not cities"
+ },
+ {
+  "kind": "role",
+  "title": "Erfahrene/r Projektentwickler/in (m/w/d) – Schwerpunkt Wohnungsbau und Themenimmobilien",
+  "employer": "steg Stadterneuerungs- und Stadtentwicklungsgesellschaft Hamburg",
+  "url": "https://www.competitionline.com/de/jobs/422917",
+  "country": "DE",
+  "why": "development manager at an urban-renewal company; developer role"
+ },
+ {
+  "kind": "role",
+  "title": "SENIOR LANDSCHAFTSARCHITEKT*IN WETTBEWERB / ENTWURF (M/W/D)",
+  "employer": "Planorama GmbH",
+  "url": "https://www.competitionline.com/de/jobs/422894",
+  "country": "DE",
+  "why": "landscape architect ad without public-space wording"
+ },
+ {
+  "kind": "role",
+  "title": "SENIOR LANDSCHAFTSARCHITEKT*IN PROJEKTLEITUNG (M/W/D)",
+  "employer": "Planorama GmbH",
+  "url": "https://www.competitionline.com/de/jobs/422893",
+  "country": "DE",
+  "why": "landscape architect ad without public-space wording"
+ },
+ {
+  "kind": "role",
+  "title": "JUNIOR LANDSCHAFTSARCHITEKT*IN PROJEKTBEARBEITUNG LP5-7 (M/W/D)",
+  "employer": "Planorama GmbH",
+  "url": "https://www.competitionline.com/de/jobs/422892",
+  "country": "DE",
+  "why": "landscape architect ad without public-space wording"
+ },
+ {
+  "kind": "role",
+  "title": "JUNIOR LANDSCHAFTSARCHITEKT*IN PROJEKTBEARBEITUNG LP1-5, STELLVERTRETUNG PROJEKTLEITUNG (M/W/D)",
+  "employer": "Planorama GmbH",
+  "url": "https://www.competitionline.com/de/jobs/422891",
+  "country": "DE",
+  "why": "landscape architect ad without public-space wording"
+ },
+ {
+  "kind": "role",
+  "title": "Projektleitung Landschaftsarchitektur",
+  "employer": "Uniola AG",
+  "url": "https://www.competitionline.com/de/jobs/422792",
+  "country": "DE",
+  "why": "landscape architect ad; urbanism words only in company boilerplate"
+ },
+ {
+  "kind": "role",
+  "title": "KLETTERPFLANZE GESUCHT",
+  "employer": "capattistaubach urbane landschaften",
+  "url": "https://www.competitionline.com/de/jobs/422820",
+  "country": "DE",
+  "why": "open-application style ad, role not stated"
+ },
+ {
+  "kind": "role",
+  "title": "Teamleiter:in (m/w/d) in der Objektplanung Landschaftsarchitektur",
+  "employer": "studio grüngrau",
+  "url": "https://studiogruengrau.de/stellenangebot-teamleitung/",
+  "country": "DE",
+  "why": "landscape object-planning lead, ad not checked for public-space wording"
+ },
+ {
+  "kind": "role",
+  "title": "Bereichsleiter/-in Bauamt (80 – 100%) oder Stellvertreter/-in Bereichsleitung Bauamt (80 – 100%)",
+  "employer": "Stadtgemeinde Brig-Glis",
+  "url": "https://www.f-s-u.ch/wp-content/uploads/2026/11/Stellenausschreibung-Bereichsleitung-Bauamt-kombi.pdf",
+  "country": "CH",
+  "why": "head of municipal building office"
+ },
+ {
+  "kind": "role",
+  "title": "Projektleitung Energie und Ressourcen 80–100%",
+  "employer": "Gemeinde Münchenstein",
+  "url": "https://app.jobportal.abaservices.ch/job-advertisement/08d05032-64b9-40d4-81d2-c86e6ce9c4f5/3bf6c646-43c7-b19c-5fe5-d0772dbeac07",
+  "country": "CH",
+  "why": "municipal energy and resources project lead"
+ },
+ {
+  "kind": "role",
+  "title": "Landschaftsplaner (m,w,d)",
+  "employer": "Singenberger AG",
+  "url": "https://www.jobs.ch/de/stellenangebote/detail/5797f2a7-2874-4641-9895-af8d1f3e83ca/",
+  "country": "CH",
+  "why": "landscape planner ad, not checked for public-space wording"
+ },
+ {
+  "kind": "role",
+  "title": "Fachspezialist/-in strategisches Flächenmanagement",
+  "employer": "Baudirektion Kanton Zürich",
+  "url": "https://www.jobs.ch/de/stellenangebote/detail/ff8eedc3-7edd-48d8-b62e-76fc560be900/",
+  "country": "CH",
+  "why": "strategic land/property management at cantonal building directorate"
+ },
+ {
+  "kind": "role",
+  "title": "Koordinator/in Verkehrsprojekte, Schwerpunkt Baustellen",
+  "employer": "Kanton Basel-Stadt: Justiz- und Sicherheitsdepartement",
+  "url": "https://www.jobs.ch/de/stellenangebote/detail/8f70c769-72ed-44c7-b30e-2ec6ea606eca/",
+  "country": "CH",
+  "why": "coordination of traffic for construction sites, not network planning"
+ },
+ {
+  "kind": "role",
+  "title": "Gebietsverantwortliche*r",
+  "employer": "Stadt Zürich – Immobilien Stadt Zürich",
+  "url": "https://www.jobs.ch/de/stellenangebote/detail/2fc6953c-69af-44d9-a9e6-f58b1d21630b/",
+  "country": "CH",
+  "why": "area manager at the city property department"
+ },
+ {
+  "kind": "role",
+  "title": "City Management Zug",
+  "employer": "Vereinigung Pro Zug",
+  "url": "https://www.jobs.ch/de/stellenangebote/detail/33a3a943-3be0-45d9-ae65-98776e113434/",
+  "country": "CH",
+  "why": "town-centre (city) management association"
+ }
+]

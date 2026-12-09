@@ -1,0 +1,130 @@
+[
+ {
+  "kind": "firm",
+  "name": "Lucký architects",
+  "employer": "Lucký architects",
+  "url": "https://www.luckyarchitects.com/",
+  "country": "SK",
+  "why": "Slovak sole architect offering architecture, urbanism and landscape studies; mainly building design and country unclear (TED CZ winner)."
+ },
+ {
+  "kind": "firm",
+  "name": "Paulinyi and Partners (mertek.hu redirects here)",
+  "employer": "Paulinyi and Partners (mertek.hu redirects here)",
+  "url": "https://paulinyiandpartners.com/szolgaltatasaink",
+  "country": "HU",
+  "why": "Building architecture firm; urban planning offered only in support of building projects."
+ },
+ {
+  "kind": "firm",
+  "name": "M-Teampannon",
+  "employer": "M-Teampannon",
+  "url": "https://teampannon.hu",
+  "country": "HU",
+  "why": "Architecture and interior practice; was in a consortium for a settlement plan (TED HU) but site shows no urbanism work."
+ },
+ {
+  "kind": "firm",
+  "name": "Lépték-Terv Tájépítész Iroda",
+  "employer": "Lépték-Terv Tájépítész Iroda",
+  "url": "https://leptek.hu/en/",
+  "country": "HU",
+  "why": "Landscape architecture office (won a town-hall park design via TED); JS site, public-space scope not confirmed."
+ },
+ {
+  "kind": "firm",
+  "name": "Arhitem",
+  "employer": "Arhitem",
+  "url": "https://arhitem.ro/servicii/documentatii-pud-puz",
+  "country": "RO",
+  "why": "Small architecture office preparing PUD/PUZ zonal plans as a permitting step; mainly buildings."
+ },
+ {
+  "kind": "firm",
+  "name": "Nzarh",
+  "employer": "Nzarh",
+  "url": "https://www.nzarh.ro/etape/urbanism-pud-puz",
+  "country": "RO",
+  "why": "Architecture office (houses, interiors) that prepares PUD/PUZ for its own projects."
+ },
+ {
+  "kind": "firm",
+  "name": "NANOTERRA",
+  "employer": "NANOTERRA",
+  "url": "https://www.nanoterra.ro/",
+  "country": "RO",
+  "why": "GIS software and mobile mapping vendor; won GIS conversion of urban plans but is not a planning firm."
+ },
+ {
+  "kind": "firm",
+  "name": "Konsorts",
+  "employer": "Konsorts",
+  "url": "https://www.konsorts.lv/pakalpojumi/",
+  "country": "LV",
+  "why": "Business and EU-funds consultancy; development planning is a minor service."
+ },
+ {
+  "kind": "firm",
+  "name": "NDCON",
+  "employer": "NDCON",
+  "url": "https://ndcon.cz/",
+  "country": "CZ",
+  "why": "Traffic engineering firm (TED winner for assessing planning documents); site behind login, scope unclear."
+ },
+ {
+  "kind": "firm",
+  "name": "T-MAPY",
+  "employer": "T-MAPY",
+  "url": "https://www.tmapy.cz/",
+  "country": "CZ",
+  "why": "GIS software firm for municipalities and utilities (about 90 staff); no planning work visible on homepage."
+ },
+ {
+  "kind": "firm",
+  "name": "SUDOP PRAHA",
+  "employer": "SUDOP PRAHA",
+  "url": "https://www.sudop.cz/sluzby",
+  "country": "CZ",
+  "why": "Large rail and road engineering consultancy; nominated for an urbanism award (VIA Vltava) but services page shows no planning."
+ },
+ {
+  "kind": "firm",
+  "name": "Vilniaus planas",
+  "employer": "Vilniaus planas",
+  "url": "https://vilniausplanas.lt",
+  "country": "LT",
+  "why": "Site is a Vilnius real-estate and city news blog, not a planning firm."
+ },
+ {
+  "kind": "firm",
+  "name": "Wrocławskie Biuro Urbanistyki",
+  "employer": "Wrocławskie Biuro Urbanistyki",
+  "url": "https://wbu.wroc.pl",
+  "country": "PL",
+  "why": "Guessed domain wbu.wroc.pl redirects to Instytut Rozwoju Terytorialnego (already in Hire Zones); firm identity unclear."
+ },
+ {
+  "kind": "firm",
+  "name": "Studio Metropolitana",
+  "employer": "Studio Metropolitana",
+  "url": "https://www.studiometropolitana.hu/",
+  "country": "HU",
+  "why": "Domain now hosts an unrelated lifestyle blog; old urban research firm not verifiable."
+ },
+ {
+  "kind": "firm",
+  "name": "IBE d.d.",
+  "employer": "IBE d.d.",
+  "url": "https://www.ibe.si/",
+  "country": "SI",
+  "why": "Engineering consultancy (170 staff) for energy, infrastructure and buildings; TED SI winner on spatial documentation, no planning service shown."
+ },
+ {
+  "kind": "firm",
+  "name": "Oikos Development Consulting",
+  "employer": "Oikos Development Consulting",
+  "url": "https://oikos.si",
+  "country": "SI",
+  "why": "Business and public-policy advisory; no spatial planning seen."
+ }
+]

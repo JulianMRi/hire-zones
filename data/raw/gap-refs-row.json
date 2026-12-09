@@ -1,0 +1,3546 @@
+{
+ "lists": [
+  {
+   "id": "ca-appi-consultants",
+   "name": "APPI (Alberta Professional Planners Institute) Consultant Directory",
+   "url": "https://www.albertaplanners.com/hire-planner/consultant-directory",
+   "read": "2026-12-09",
+   "country": "CA",
+   "kind": "professional_body",
+   "scriptable": true,
+   "complete": true,
+   "size": 28,
+   "note": "Five static HTML pages (?page=0..4); paid listing of firms with an RPP on staff.",
+   "entries": [
+    {
+     "name": "Al-Terra",
+     "website": "https://al-terra.com/",
+     "country": "CA",
+     "in_hz": true,
+     "hz_name": "Al-Terra Engineering",
+     "in_scope": true
+    },
+    {
+     "name": "Arcadis Professional Services Inc.",
+     "website": "https://www.arcadis.com/",
+     "country": "CA",
+     "in_hz": true,
+     "hz_name": "Arcadis",
+     "in_scope": true
+    },
+    {
+     "name": "Arup Canada Inc.",
+     "website": "https://www.arup.com/",
+     "country": "CA",
+     "in_hz": true,
+     "hz_name": "Arup",
+     "in_scope": true
+    },
+    {
+     "name": "Aubin Consulting",
+     "website": "https://www.aubinconsulting.com/",
+     "country": "CA",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "B&A / CIMA+",
+     "website": "https://bastudios.ca",
+     "country": "CA",
+     "in_hz": true,
+     "hz_name": "B&A Studios",
+     "in_scope": true
+    },
+    {
+     "name": "Carswell Planning Inc.",
+     "website": "https://carswellplanning.ca/",
+     "country": "CA",
+     "in_hz": true,
+     "hz_name": "Carswell Planning",
+     "in_scope": true
+    },
+    {
+     "name": "Clarity Development Advisory",
+     "website": "https://www.claritydevelopment.ca/",
+     "country": "CA",
+     "in_hz": true,
+     "hz_name": "Clarity Development Advisory",
+     "in_scope": true
+    },
+    {
+     "name": "CORE Geomatics",
+     "website": "https://coregeomatics.com/",
+     "country": "CA",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "DIALOG",
+     "website": "https://www.dialogdesign.ca/",
+     "country": "CA",
+     "in_hz": true,
+     "hz_name": "DIALOG",
+     "in_scope": true
+    },
+    {
+     "name": "Dillon Consulting Limited",
+     "website": "https://www.dillon.ca/",
+     "country": "CA",
+     "in_hz": true,
+     "hz_name": "Dillon Consulting",
+     "in_scope": true
+    },
+    {
+     "name": "EDG planning & design",
+     "website": "https://www.edgplanning.com/",
+     "country": "CA",
+     "in_hz": true,
+     "hz_name": "EDG planning & design",
+     "in_scope": true
+    },
+    {
+     "name": "Green Space Alliance",
+     "website": "http://greenspacealliance.com/",
+     "country": "CA",
+     "in_hz": true,
+     "hz_name": "Green Space Alliance",
+     "in_scope": true
+    },
+    {
+     "name": "Invistec Consulting Ltd.",
+     "website": "https://invistec.ca/about/",
+     "country": "CA",
+     "in_hz": true,
+     "hz_name": "Invistec Consulting",
+     "in_scope": true
+    },
+    {
+     "name": "ISL Engineering and Land Services Ltd.",
+     "website": "http://www.islengineering.com",
+     "country": "CA",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Mackenzie Municipal Services Agency",
+     "website": "http://www.mmsa.ca/",
+     "country": "CA",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "McElhanney",
+     "website": "http://www.mcelhanney.com/",
+     "country": "CA",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Municipal Planning Services (Alberta) Ltd.",
+     "website": "http://www.munplan.ab.ca/",
+     "country": "CA",
+     "in_hz": true,
+     "hz_name": "Municipal Planning Services",
+     "in_scope": true
+    },
+    {
+     "name": "O2",
+     "website": "https://www.o2design.com/",
+     "country": "CA",
+     "in_hz": true,
+     "hz_name": "O2 Planning + Design",
+     "in_scope": true
+    },
+    {
+     "name": "Planning Protocol",
+     "website": null,
+     "country": "CA",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Prospect Studio",
+     "website": "https://www.prospectstudio.ca/",
+     "country": "CA",
+     "in_hz": true,
+     "hz_name": "Prospect Studio",
+     "in_scope": true
+    },
+    {
+     "name": "Scheffer Andrew Ltd.",
+     "website": "https://www.schefferandrew.com",
+     "country": "CA",
+     "in_hz": true,
+     "hz_name": "Scheffer Andrew",
+     "in_scope": true
+    },
+    {
+     "name": "Select Engineering Consultants Ltd.",
+     "website": "https://www.selecteng.ca/",
+     "country": "CA",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Stantec",
+     "website": "https://www.stantec.com/en",
+     "country": "CA",
+     "in_hz": true,
+     "hz_name": "Stantec",
+     "in_scope": true
+    },
+    {
+     "name": "Township Planning + Design Inc.",
+     "website": "http://www.twpplanning.com",
+     "country": "CA",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "UPLAND",
+     "website": "https://uplandstudio.ca/",
+     "country": "CA",
+     "in_hz": true,
+     "hz_name": "UPLAND Planning + Design",
+     "in_scope": true
+    },
+    {
+     "name": "Urban Systems Ltd.",
+     "website": "https://urbansystems.ca/",
+     "country": "CA",
+     "in_hz": true,
+     "hz_name": "Urban Systems",
+     "in_scope": true
+    },
+    {
+     "name": "V3 Companies of Canada Ltd.",
+     "website": null,
+     "country": "CA",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "WSP Canada Inc.",
+     "website": "https://www.wsp.com/",
+     "country": "CA",
+     "in_hz": true,
+     "hz_name": "WSP",
+     "in_scope": true
+    }
+   ]
+  },
+  {
+   "id": "ca-pibc-consultants",
+   "name": "PIBC (Planning Institute of BC) Consultant Listings",
+   "url": "https://pibc.bc.ca/consultant-listings",
+   "read": "2026-12-09",
+   "country": "CA",
+   "kind": "professional_body",
+   "scriptable": true,
+   "complete": true,
+   "size": 58,
+   "note": "One HTML page with all listings (firm, website, specialisations); many one-person practices, some with only a LinkedIn profile.",
+   "entries": [
+    {
+     "name": "Jessie Abraham Planning & Development",
+     "website": "https://www.abrahamplanning.com",
+     "country": "CA",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Eric Aderneck",
+     "website": "https://www.industriallands.ca",
+     "country": "CA",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Plassurban Consulting Inc.",
+     "website": "https://www.plassurban.com",
+     "country": "CA",
+     "in_hz": true,
+     "hz_name": "Plassurban Consulting",
+     "in_scope": true
+    },
+    {
+     "name": "JRTW Planning Services, Inc.",
+     "website": "https://jrtw.ca",
+     "country": "CA",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "CitySpaces Consulting",
+     "website": "https://www.cityspaces.ca",
+     "country": "CA",
+     "in_hz": true,
+     "hz_name": "CitySpaces Consulting",
+     "in_scope": true
+    },
+    {
+     "name": "Beasley & Associates, Planning Inc.",
+     "website": "https://larrybeasleyassociates.com",
+     "country": "CA",
+     "in_hz": true,
+     "hz_name": "Beasley & Associates Planning",
+     "in_scope": true
+    },
+    {
+     "name": "Associated Engineering",
+     "website": "https://www.ae.ca/",
+     "country": "CA",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Stantec",
+     "website": "https://stantec.com",
+     "country": "CA",
+     "in_hz": true,
+     "hz_name": "Stantec",
+     "in_scope": true
+    },
+    {
+     "name": "Christine Callihoo",
+     "website": null,
+     "country": "CA",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "LEES+Associates",
+     "website": "https://www.elac.ca",
+     "country": "CA",
+     "in_hz": true,
+     "hz_name": "LEES+Associates",
+     "in_scope": true
+    },
+    {
+     "name": "Carswell Planning Inc.",
+     "website": "https://carswellplanning.ca",
+     "country": "CA",
+     "in_hz": true,
+     "hz_name": "Carswell Planning",
+     "in_scope": true
+    },
+    {
+     "name": "KWC Planning Services",
+     "website": null,
+     "country": "CA",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Dagneault Planning Consultants Ltd.",
+     "website": "https://www.dagneaultplanning.com",
+     "country": "CA",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Urban Options Planning Corp.",
+     "website": "https://www.UrbanOptions.ca",
+     "country": "CA",
+     "in_hz": true,
+     "hz_name": "Urban Options Planning",
+     "in_scope": true
+    },
+    {
+     "name": "Dehnel Planning",
+     "website": "https://www.dehnel.com",
+     "country": "CA",
+     "in_hz": true,
+     "hz_name": "Dehnel Planning",
+     "in_scope": true
+    },
+    {
+     "name": "Perspectives Planning",
+     "website": null,
+     "country": "CA",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Elkplan Design Inc.",
+     "website": "https://www.elkplan.ca",
+     "country": "CA",
+     "in_hz": true,
+     "hz_name": "Elkplan Design",
+     "in_scope": true
+    },
+    {
+     "name": "Cherie Enns Consulting Inc.",
+     "website": "https://www.transformativecommunityplanningandpolicy.ca",
+     "country": "CA",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "PFS STUDIO",
+     "website": "https://www.pfs.bc.ca",
+     "country": "CA",
+     "in_hz": true,
+     "hz_name": "PFS Studio",
+     "in_scope": true
+    },
+    {
+     "name": "Urban Strategies",
+     "website": "https://www.urbanstrategies.com",
+     "country": "CA",
+     "in_hz": true,
+     "hz_name": "Urban Strategies",
+     "in_scope": true
+    },
+    {
+     "name": "Sustainability Makes Cents Consulting",
+     "website": "https://www.sustainabilitymakescents.com",
+     "country": "CA",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Innovate Planning & Co.",
+     "website": "https://innovateplanningandco.ca",
+     "country": "CA",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "SiteMentor Development Consultants",
+     "website": "https://sitementor.ca",
+     "country": "CA",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "MacDonald Gray Consultants",
+     "website": "https://www.macdonaldgray.ca",
+     "country": "CA",
+     "in_hz": true,
+     "hz_name": "MacDonald Gray Consultants",
+     "in_scope": true
+    },
+    {
+     "name": "Brian G. Hart & Company",
+     "website": null,
+     "country": "CA",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Bayshore Planning Services Inc",
+     "website": "https://bayshoreplanning.com",
+     "country": "CA",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Connections Planning Associates",
+     "website": "https://www.connectionsplanning.ca",
+     "country": "CA",
+     "in_hz": true,
+     "hz_name": "Connections Planning Associates",
+     "in_scope": true
+    },
+    {
+     "name": "Pacific Land Group",
+     "website": "https://pacificlandgroup.ca",
+     "country": "CA",
+     "in_hz": true,
+     "hz_name": "Pacific Land Group",
+     "in_scope": true
+    },
+    {
+     "name": "Cornerstone Planning Group",
+     "website": "https://www.cornerplan.com",
+     "country": "CA",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "SLA",
+     "website": "https://slaarchitect.com",
+     "country": "CA",
+     "in_hz": true,
+     "hz_name": "SLA Stephane Laroye Architect",
+     "in_scope": true
+    },
+    {
+     "name": "Meraki Community Planning",
+     "website": "https://merakiplanning.ca",
+     "country": "CA",
+     "in_hz": true,
+     "hz_name": "Meraki Community Planning",
+     "in_scope": true
+    },
+    {
+     "name": "Grounded Planning and Engagement",
+     "website": null,
+     "country": "CA",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "TRUE Consulting",
+     "website": "https://www.true.ca",
+     "country": "CA",
+     "in_hz": true,
+     "hz_name": "TRUE Consulting",
+     "in_scope": true
+    },
+    {
+     "name": "Stephen Mikicich Consulting Ltd.",
+     "website": null,
+     "country": "CA",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Origin Sustainable Design + Planning",
+     "website": "https://www.originplanning.com",
+     "country": "CA",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "M'akola Development Services",
+     "website": "https://www.makoladev.com",
+     "country": "CA",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Stantec - Whitehorse",
+     "website": "https://stantec.com",
+     "country": "CA",
+     "in_hz": true,
+     "hz_name": "Stantec",
+     "in_scope": true
+    },
+    {
+     "name": "Munn CoPlanning",
+     "website": "https://www.munncoplanning.com",
+     "country": "CA",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "B&A Studios",
+     "website": "https://www.bastudios.ca",
+     "country": "CA",
+     "in_hz": true,
+     "hz_name": "B&A Studios",
+     "in_scope": true
+    },
+    {
+     "name": "Stantec Consulting",
+     "website": "https://www.stantec.com",
+     "country": "CA",
+     "in_hz": true,
+     "hz_name": "Stantec",
+     "in_scope": true
+    },
+    {
+     "name": "PlanUrban Land Use Consultants",
+     "website": "https://www.planurban.ca",
+     "country": "CA",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Young Anderson",
+     "website": "https://www.younganderson.ca",
+     "country": "CA",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Petersson Planning Consulting",
+     "website": null,
+     "country": "CA",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Angel Ransom Consulting",
+     "website": null,
+     "country": "CA",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Compass Rose Planning Services",
+     "website": "https://www.compassroseplanning.ca",
+     "country": "CA",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Inukshuk Planning & Development Ltd",
+     "website": "https://www.inukshukplanning.ca",
+     "country": "CA",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Sanderson + Welsh Planning Ltd.",
+     "website": "https://sandersonwelshplanning.com",
+     "country": "CA",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Bluerock Planning",
+     "website": "https://www.bluerockplanning.ca",
+     "country": "CA",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Stantec Consulting Ltd.",
+     "website": "https://www.stantec.com",
+     "country": "CA",
+     "in_hz": true,
+     "hz_name": "Stantec",
+     "in_scope": true
+    },
+    {
+     "name": "Tartaglia Planning Consulting",
+     "website": null,
+     "country": "CA",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Ecollaborate Now Consulting",
+     "website": "https://www.ecollaboratenow.com",
+     "country": "CA",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Ren Thomas Research & Consulting",
+     "website": "https://www.renthomas.ca",
+     "country": "CA",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "EcoPlan International",
+     "website": "https://www.ecoplan.ca",
+     "country": "CA",
+     "in_hz": true,
+     "hz_name": "EcoPlan International",
+     "in_scope": true
+    },
+    {
+     "name": "Vance Consulting Group Inc.",
+     "website": "https://www.vanceconsulting.ca",
+     "country": "CA",
+     "in_hz": true,
+     "hz_name": "Vance Consulting Group",
+     "in_scope": true
+    },
+    {
+     "name": "Vibrant Places Inc",
+     "website": "https://vibrantplacesinc.com",
+     "country": "CA",
+     "in_hz": true,
+     "hz_name": "Vibrant Places Inc.",
+     "in_scope": true
+    },
+    {
+     "name": "MVH Urban Planning & Design Inc.",
+     "website": "https://michaelvonhausen.com",
+     "country": "CA",
+     "in_hz": true,
+     "hz_name": "MVH Urban Planning & Design",
+     "in_scope": true
+    },
+    {
+     "name": "Andrea Winkler Consulting Community Engagement Services",
+     "website": "https://www.andreawinkler.ca",
+     "country": "CA",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Wiser Projects",
+     "website": "https://www.wiserprojects.com",
+     "country": "CA",
+     "in_hz": true,
+     "hz_name": "Wiser Projects",
+     "in_scope": true
+    }
+   ]
+  },
+  {
+   "id": "ca-oppi-consultants",
+   "name": "OPPI (Ontario Professional Planners Institute) Consultants Directory",
+   "url": "https://ontarioplanners.ca/about-planning/find-a-planner/consultants-directory",
+   "read": "2026-12-09",
+   "country": "CA",
+   "kind": "professional_body",
+   "scriptable": true,
+   "complete": true,
+   "size": 13,
+   "note": "Default search shows 13 listings (12 + 1 on page 2); NPG Planning Solutions appears with three offices; websites only on detail pages. robots Crawl-delay 10.",
+   "entries": [
+    {
+     "name": "Anthroplan",
+     "website": null,
+     "country": "CA",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Bousfields Inc.",
+     "website": null,
+     "country": "CA",
+     "in_hz": true,
+     "hz_name": "Bousfields Inc.",
+     "in_scope": true
+    },
+    {
+     "name": "Capacity Urban",
+     "website": null,
+     "country": "CA",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Gagnon Walker Domes Ltd.",
+     "website": null,
+     "country": "CA",
+     "in_hz": true,
+     "hz_name": "Gagnon Walker Domes",
+     "in_scope": true
+    },
+    {
+     "name": "Johnston Litavski Ltd.",
+     "website": null,
+     "country": "CA",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "MORGAN Planning & Development Inc.",
+     "website": null,
+     "country": "CA",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "NPG Planning Solutions Inc.",
+     "website": null,
+     "country": "CA",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Permit.Land",
+     "website": null,
+     "country": "CA",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Pillon Abbs Inc.",
+     "website": null,
+     "country": "CA",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "RJ Planner",
+     "website": null,
+     "country": "CA",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    }
+   ]
+  },
+  {
+   "id": "nz-nzpi-consultants",
+   "name": "NZPI Online Consultants Directory (Browse All)",
+   "url": "https://planningconsultants.org.nz/listings.asp",
+   "read": "2026-12-09",
+   "country": "NZ",
+   "kind": "professional_body",
+   "scriptable": true,
+   "complete": true,
+   "size": 61,
+   "note": "Classic ASP pages; Browse All lists every firm, each detail page (listings.asp?id=N) has the website.",
+   "entries": [
+    {
+     "name": "Align Limited",
+     "website": "http://www.align.net.nz",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Altra Planning",
+     "website": "http://www.altraplanning.co.nz",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Barker & Associates Ltd",
+     "website": "http://www.barker.co.nz",
+     "country": "NZ",
+     "in_hz": true,
+     "hz_name": "Barker & Associates",
+     "in_scope": true
+    },
+    {
+     "name": "Baseline Group",
+     "website": "http://www.blg.nz",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Bay Planning Ltd",
+     "website": "http://www.bayplanning.co.nz",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "BCD Group Limited",
+     "website": "http://bcdgroup.nz",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "BKM Consulting",
+     "website": null,
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Bloxam Burnett & Olliver",
+     "website": "http://www.bbo.co.nz",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Boffa Miskell Ltd",
+     "website": "http://www.boffamiskell.co.nz",
+     "country": "NZ",
+     "in_hz": true,
+     "hz_name": "Boffa Miskell",
+     "in_scope": true
+    },
+    {
+     "name": "Campbell Brown Planning Ltd",
+     "website": "http://www.campbellbrown.co.nz",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Cheal Consultants Ltd",
+     "website": "http://www.cheal.co.nz",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "CivilPlan Consultants Ltd",
+     "website": "http://www.civilplan.co.nz",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Civitas Ltd",
+     "website": "http://www.civitas.co.nz",
+     "country": "NZ",
+     "in_hz": true,
+     "hz_name": "Civitas",
+     "in_scope": true
+    },
+    {
+     "name": "CKL NZ Ltd",
+     "website": "http://www.ckl.co.nz",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "CLC Consulting Group Limited",
+     "website": "http://www.clcgroup.co.nz",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "CoLab Planning",
+     "website": "http://www.colabplanning.co.nz",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Cue Environmental Limited",
+     "website": "http://www.cuee.nz",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Development Nous Limited",
+     "website": "http://www.developmentnous.nz",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Elder Planning Limited",
+     "website": null,
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Eliot Sinclair & Partners Ltd",
+     "website": "http://www.eliotsinclair.co.nz",
+     "country": "NZ",
+     "in_hz": true,
+     "hz_name": "Eliot Sinclair",
+     "in_scope": true
+    },
+    {
+     "name": "Evolve Planning and Landscape Architecture",
+     "website": "http://www.evolveplanning.co.nz",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Feathers Planning",
+     "website": "http://www.feathers.co.nz",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Fergusson Planning Limited",
+     "website": "http://www.fergussonplanning.co.nz",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "GHD Ltd",
+     "website": "http://www.ghd.co.nz",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Harrison Grierson Consultants Ltd",
+     "website": "http://www.harrisongrierson.com",
+     "country": "NZ",
+     "in_hz": true,
+     "hz_name": "Harrison Grierson",
+     "in_scope": true
+    },
+    {
+     "name": "Hayson Knell Ltd",
+     "website": "http://www.haysonknell.co.nz",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Inovo Projects Ltd",
+     "website": "http://www.inovo.nz",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Landpro Limited",
+     "website": "http://www.landpro.co.nz",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Let's Chat",
+     "website": null,
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Lysaght Consultants",
+     "website": "http://www.lysaght.net.nz",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Mitchell Daysh Ltd",
+     "website": "http://www.mitchelldaysh.co.nz",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Nicklin CE - Surveying Planning Engineering",
+     "website": "http://nicklince.co.nz",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Novo Group Ltd",
+     "website": "http://www.novogroup.co.nz",
+     "country": "NZ",
+     "in_hz": true,
+     "hz_name": "Novo Group",
+     "in_scope": true
+    },
+    {
+     "name": "PAI Consulting Group",
+     "website": "http://www.paiconsulting.co.nz",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Perspective Consulting Ltd",
+     "website": "http://www.perspective.net.nz",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Planning Initiatives Ltd",
+     "website": "http://www.planninginit.co.nz",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Planning Plus",
+     "website": "http://www.planningplus.co.nz",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Planning Studio",
+     "website": "http://www.planningstudio.co.nz",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Planorama Consulting Ltd",
+     "website": "http://www.planorama.co.nz",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Plans + Projects Ltd",
+     "website": "http://www.plansprojects.co.nz",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Planscapes NZ Ltd",
+     "website": "http://www.planscapes.co.nz",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Planz Consultants Ltd",
+     "website": "http://www.planzconsultants.co.nz",
+     "country": "NZ",
+     "in_hz": true,
+     "hz_name": "Planz Consultants",
+     "in_scope": true
+    },
+    {
+     "name": "Premier Planning Ltd",
+     "website": "http://www.premierplanning.co.nz",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Resonant Consulting Limited",
+     "website": "http://Resonant.co.nz",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "RMG Planning Ltd",
+     "website": "http://rmgplanning.co.nz",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "RPC - Surveying Planning Engineering",
+     "website": "http://www.rpc.co.nz",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Sentinel Planning Limited",
+     "website": "http://www.sentinelplanning.co.nz",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Sigma Consultants",
+     "website": "http://sigmaconsult.co.nz",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "SLR Consulting",
+     "website": "http://www.slrconsulting.com",
+     "country": "NZ",
+     "in_hz": true,
+     "hz_name": "SLR Consulting (Place team, formerly OPEN Optimised Environments)",
+     "in_scope": true
+    },
+    {
+     "name": "Stantec",
+     "website": "http://www.stantec.com/nz",
+     "country": "NZ",
+     "in_hz": true,
+     "hz_name": "Stantec",
+     "in_scope": true
+    },
+    {
+     "name": "Stratum Consultants",
+     "website": "http://stratum.nz",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Taylor Planning",
+     "website": "http://www.taylorplanning.co.nz",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "The Planning Collective",
+     "website": "http://www.thepc.co.nz",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "The Property Group Limited",
+     "website": "http://www.propertygroup.co.nz",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Tonkin + Taylor",
+     "website": "http://www.tonkintaylor.co.nz",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Town Planning Group",
+     "website": "http://www.townplanning.co.nz",
+     "country": "NZ",
+     "in_hz": true,
+     "hz_name": "Town Planning Group",
+     "in_scope": true
+    },
+    {
+     "name": "Traverse Environmental",
+     "website": "http://www.traverse.co.nz",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Urban Planning Consultants",
+     "website": "http://www.urbanplan.co.nz",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Vivian+Espie Limited",
+     "website": "http://www.vivianespie.co.nz",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Wilson Environmental Ltd",
+     "website": "http://www.wilsonenv.nz",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "WSP",
+     "website": "http://www.wsp.com/nz",
+     "country": "NZ",
+     "in_hz": true,
+     "hz_name": "WSP",
+     "in_scope": true
+    }
+   ]
+  },
+  {
+   "id": "nz-nzpi-supporters",
+   "name": "NZPI Supporters (employers of planners in the Supporter Initiative Programme; logo strip on planning.org.nz)",
+   "url": "https://planning.org.nz/about-nzpi/supporters-and-affiliations",
+   "read": "2026-12-09",
+   "country": "NZ",
+   "kind": "partner_directory",
+   "scriptable": true,
+   "complete": true,
+   "size": 37,
+   "note": "Logos with links only (names taken from the domains); includes four councils and Auckland Transport as public employers.",
+   "entries": [
+    {
+     "name": "barker.co.nz",
+     "website": "https://barker.co.nz/",
+     "country": "NZ",
+     "in_hz": true,
+     "hz_name": "Barker & Associates",
+     "in_scope": true
+    },
+    {
+     "name": "bbo.co.nz",
+     "website": "https://bbo.co.nz/",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "bcdgroup.nz",
+     "website": "https://bcdgroup.nz/",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "campbellbrown.co.nz",
+     "website": "https://campbellbrown.co.nz/",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "cheal.co.nz",
+     "website": "https://cheal.co.nz/",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "civix.co.nz",
+     "website": "https://civix.co.nz/",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "perspective.net.nz",
+     "website": "https://perspective.net.nz/",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "planzconsultants.co.nz",
+     "website": "https://planzconsultants.co.nz/",
+     "country": "NZ",
+     "in_hz": true,
+     "hz_name": "Planz Consultants",
+     "in_scope": true
+    },
+    {
+     "name": "topland.co.nz",
+     "website": "https://topland.co.nz/",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "vurbs.co.nz",
+     "website": "https://vurbs.co.nz/",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "align.net.nz",
+     "website": "https://www.align.net.nz",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "aurecongroup.com",
+     "website": "https://www.aurecongroup.com/",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "babbage.co.nz",
+     "website": "https://www.babbage.co.nz/",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "beca.com",
+     "website": "https://www.beca.com/",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "boffamiskell.co.nz",
+     "website": "https://www.boffamiskell.co.nz/",
+     "country": "NZ",
+     "in_hz": true,
+     "hz_name": "Boffa Miskell",
+     "in_scope": true
+    },
+    {
+     "name": "civilplan.co.nz",
+     "website": "https://www.civilplan.co.nz/",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "ckl.co.nz",
+     "website": "https://www.ckl.co.nz/",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "colabplanning.co.nz",
+     "website": "https://www.colabplanning.co.nz/",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "epsconsulting.co.nz",
+     "website": "https://www.epsconsulting.co.nz/",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ghd.com",
+     "website": "https://www.ghd.com",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "harrisongrierson.com",
+     "website": "https://www.harrisongrierson.com/",
+     "country": "NZ",
+     "in_hz": true,
+     "hz_name": "Harrison Grierson",
+     "in_scope": true
+    },
+    {
+     "name": "kineticenvironmental.co.nz",
+     "website": "https://www.kineticenvironmental.co.nz/",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "planningplus.co.nz",
+     "website": "https://www.planningplus.co.nz/",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "propertygroup.co.nz",
+     "website": "https://www.propertygroup.co.nz/",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "slrconsulting.com",
+     "website": "https://www.slrconsulting.com/",
+     "country": "NZ",
+     "in_hz": true,
+     "hz_name": "SLR Consulting (Place team, formerly OPEN Optimised Environments)",
+     "in_scope": true
+    },
+    {
+     "name": "terragroup.co.nz",
+     "website": "https://www.terragroup.co.nz/",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "thepc.co.nz",
+     "website": "https://www.thepc.co.nz/",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "tonkintaylor.co.nz",
+     "website": "https://www.tonkintaylor.co.nz/",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "townplanning.co.nz",
+     "website": "https://www.townplanning.co.nz/",
+     "country": "NZ",
+     "in_hz": true,
+     "hz_name": "Town Planning Group",
+     "in_scope": true
+    },
+    {
+     "name": "visionurban.co.nz",
+     "website": "https://www.visionurban.co.nz/",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "woods.co.nz",
+     "website": "https://www.woods.co.nz/",
+     "country": "NZ",
+     "in_hz": true,
+     "hz_name": "Woods",
+     "in_scope": true
+    },
+    {
+     "name": "wsp.com",
+     "website": "https://www.wsp.com/en-NZ",
+     "country": "NZ",
+     "in_hz": true,
+     "hz_name": "WSP",
+     "in_scope": true
+    },
+    {
+     "name": "Dunedin City Council",
+     "website": "https://www.dunedin.govt.nz/",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null,
+     "kind": "public_employer"
+    },
+    {
+     "name": "Nelson City Council",
+     "website": "https://www.nelson.govt.nz/",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null,
+     "kind": "public_employer"
+    },
+    {
+     "name": "Waitaki District Council",
+     "website": "https://www.waitaki.govt.nz/",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null,
+     "kind": "public_employer"
+    },
+    {
+     "name": "Invercargill City Council",
+     "website": "https://icc.govt.nz/",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null,
+     "kind": "public_employer"
+    },
+    {
+     "name": "Auckland Transport",
+     "website": "https://at.govt.nz/",
+     "country": "NZ",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null,
+     "kind": "public_employer"
+    }
+   ]
+  },
+  {
+   "id": "au-pia-awards-2026",
+   "name": "PIA state Awards for Planning Excellence 2026 (NSW, VIC, WA, SA, TAS, ACT pages): private firms named as winners or partners",
+   "url": "https://www.planning.org.au/pia/awards/awards-for-planning-excellence-past-winners/nsw.aspx",
+   "read": "2026-12-09",
+   "country": "AU",
+   "kind": "competition",
+   "scriptable": true,
+   "complete": false,
+   "size": 46,
+   "note": "Firms extracted by hand from award texts; councils and state agencies left out; QLD and NT pages did not parse into winner lines.",
+   "entries": [
+    {
+     "name": "Arup",
+     "website": null,
+     "country": "AU",
+     "in_hz": true,
+     "hz_name": "Arup",
+     "in_scope": true,
+     "states": [
+      "nsw"
+     ]
+    },
+    {
+     "name": "Marcon Consultancy",
+     "website": null,
+     "country": "AU",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true,
+     "states": [
+      "nsw"
+     ]
+    },
+    {
+     "name": "Planit Consulting",
+     "website": null,
+     "country": "AU",
+     "in_hz": true,
+     "hz_name": "Planit Consulting",
+     "in_scope": true,
+     "states": [
+      "nsw"
+     ]
+    },
+    {
+     "name": "Maeve Collective",
+     "website": null,
+     "country": "AU",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null,
+     "states": [
+      "nsw"
+     ]
+    },
+    {
+     "name": "CRED Consulting",
+     "website": null,
+     "country": "AU",
+     "in_hz": true,
+     "hz_name": "Cred Consulting",
+     "in_scope": true,
+     "states": [
+      "nsw",
+      "vic"
+     ]
+    },
+    {
+     "name": "Mecone",
+     "website": null,
+     "country": "AU",
+     "in_hz": true,
+     "hz_name": "Mecone",
+     "in_scope": true,
+     "states": [
+      "nsw"
+     ]
+    },
+    {
+     "name": "JLL",
+     "website": null,
+     "country": "AU",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false,
+     "states": [
+      "nsw"
+     ]
+    },
+    {
+     "name": "Prometheus",
+     "website": null,
+     "country": "AU",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null,
+     "states": [
+      "nsw"
+     ]
+    },
+    {
+     "name": "Manly Hydraulics Laboratory",
+     "website": null,
+     "country": "AU",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false,
+     "states": [
+      "nsw"
+     ]
+    },
+    {
+     "name": "Mosaic Insights",
+     "website": null,
+     "country": "AU",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true,
+     "states": [
+      "vic"
+     ]
+    },
+    {
+     "name": "Niche Planning Studio",
+     "website": null,
+     "country": "AU",
+     "in_hz": true,
+     "hz_name": "Niche Planning Studio",
+     "in_scope": true,
+     "states": [
+      "vic"
+     ]
+    },
+    {
+     "name": "WSP Australia",
+     "website": null,
+     "country": "AU",
+     "in_hz": true,
+     "hz_name": "WSP",
+     "in_scope": true,
+     "states": [
+      "vic",
+      "tas"
+     ]
+    },
+    {
+     "name": "Public Realm Lab",
+     "website": null,
+     "country": "AU",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true,
+     "states": [
+      "vic"
+     ]
+    },
+    {
+     "name": "Tract",
+     "website": null,
+     "country": "AU",
+     "in_hz": true,
+     "hz_name": "Tract",
+     "in_scope": true,
+     "states": [
+      "vic"
+     ]
+    },
+    {
+     "name": "Mesh",
+     "website": null,
+     "country": "AU",
+     "in_hz": true,
+     "hz_name": "Mesh Planning",
+     "in_scope": true,
+     "states": [
+      "vic"
+     ]
+    },
+    {
+     "name": "McP",
+     "website": null,
+     "country": "AU",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null,
+     "states": [
+      "vic"
+     ]
+    },
+    {
+     "name": "ASPECT Studios",
+     "website": null,
+     "country": "AU",
+     "in_hz": true,
+     "hz_name": "ASPECT Studios",
+     "in_scope": true,
+     "states": [
+      "vic"
+     ]
+    },
+    {
+     "name": "MGS Architects",
+     "website": null,
+     "country": "AU",
+     "in_hz": true,
+     "hz_name": "MGS Architects",
+     "in_scope": true,
+     "states": [
+      "vic"
+     ]
+    },
+    {
+     "name": "Bridge42",
+     "website": null,
+     "country": "AU",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false,
+     "states": [
+      "vic"
+     ]
+    },
+    {
+     "name": "Urbis",
+     "website": null,
+     "country": "AU",
+     "in_hz": true,
+     "hz_name": "Urbis",
+     "in_scope": true,
+     "states": [
+      "vic"
+     ]
+    },
+    {
+     "name": "Morton & Co",
+     "website": null,
+     "country": "AU",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null,
+     "states": [
+      "vic"
+     ]
+    },
+    {
+     "name": "Beveridge Williams",
+     "website": null,
+     "country": "AU",
+     "in_hz": true,
+     "hz_name": "Beveridge Williams",
+     "in_scope": true,
+     "states": [
+      "vic"
+     ]
+    },
+    {
+     "name": "Draper Noxon Architecture",
+     "website": null,
+     "country": "AU",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false,
+     "states": [
+      "vic"
+     ]
+    },
+    {
+     "name": "Shape Urban",
+     "website": null,
+     "country": "AU",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null,
+     "states": [
+      "wa"
+     ]
+    },
+    {
+     "name": "Water Technology",
+     "website": null,
+     "country": "AU",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false,
+     "states": [
+      "wa"
+     ]
+    },
+    {
+     "name": "Pracsys Economics",
+     "website": null,
+     "country": "AU",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true,
+     "states": [
+      "wa"
+     ]
+    },
+    {
+     "name": "KO&Co. Advocacy and Advisory",
+     "website": null,
+     "country": "AU",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null,
+     "states": [
+      "wa"
+     ]
+    },
+    {
+     "name": "Doing Co",
+     "website": null,
+     "country": "AU",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null,
+     "states": [
+      "wa"
+     ]
+    },
+    {
+     "name": "Altus Planning",
+     "website": null,
+     "country": "AU",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null,
+     "states": [
+      "wa"
+     ]
+    },
+    {
+     "name": "Jensen Plus",
+     "website": null,
+     "country": "AU",
+     "in_hz": true,
+     "hz_name": "Jensen PLUS",
+     "in_scope": true,
+     "states": [
+      "sa"
+     ]
+    },
+    {
+     "name": "Kolabb",
+     "website": null,
+     "country": "AU",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null,
+     "states": [
+      "sa"
+     ]
+    },
+    {
+     "name": "Intermethod",
+     "website": null,
+     "country": "AU",
+     "in_hz": true,
+     "hz_name": "Intermethod",
+     "in_scope": true,
+     "states": [
+      "sa"
+     ]
+    },
+    {
+     "name": "Era Advisory",
+     "website": null,
+     "country": "AU",
+     "in_hz": true,
+     "hz_name": "ERA Advisory",
+     "in_scope": true,
+     "states": [
+      "tas"
+     ]
+    },
+    {
+     "name": "Cumulus Studio",
+     "website": null,
+     "country": "AU",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false,
+     "states": [
+      "tas"
+     ]
+    },
+    {
+     "name": "Holmes Dyer",
+     "website": null,
+     "country": "AU",
+     "in_hz": true,
+     "hz_name": "Holmes Dyer",
+     "in_scope": true,
+     "states": [
+      "tas"
+     ]
+    },
+    {
+     "name": "REALM",
+     "website": null,
+     "country": "AU",
+     "in_hz": true,
+     "hz_name": "REALMstudios",
+     "in_scope": true,
+     "states": [
+      "tas"
+     ]
+    },
+    {
+     "name": "SGS Economics & Planning",
+     "website": null,
+     "country": "AU",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true,
+     "states": [
+      "tas",
+      "act"
+     ]
+    },
+    {
+     "name": "Form Planning",
+     "website": null,
+     "country": "AU",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true,
+     "states": [
+      "tas"
+     ]
+    },
+    {
+     "name": "Sugden & Gee",
+     "website": null,
+     "country": "AU",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null,
+     "states": [
+      "tas"
+     ]
+    },
+    {
+     "name": "Englobo Group",
+     "website": null,
+     "country": "AU",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null,
+     "states": [
+      "act"
+     ]
+    },
+    {
+     "name": "Vaere Social",
+     "website": null,
+     "country": "AU",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null,
+     "states": [
+      "act"
+     ]
+    },
+    {
+     "name": "GYDE Consulting",
+     "website": null,
+     "country": "AU",
+     "in_hz": true,
+     "hz_name": "Gyde Consulting",
+     "in_scope": true,
+     "states": [
+      "act"
+     ]
+    },
+    {
+     "name": "DNA Architects",
+     "website": null,
+     "country": "AU",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false,
+     "states": [
+      "act"
+     ]
+    },
+    {
+     "name": "Judd Studio",
+     "website": null,
+     "country": "AU",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null,
+     "states": [
+      "act"
+     ]
+    },
+    {
+     "name": "Purdon",
+     "website": null,
+     "country": "AU",
+     "in_hz": true,
+     "hz_name": "Purdon Planning",
+     "in_scope": true,
+     "states": [
+      "act"
+     ]
+    },
+    {
+     "name": "The Village Building Co.",
+     "website": null,
+     "country": "AU",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false,
+     "states": [
+      "act"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "au-known-practices",
+   "name": "Agent-compiled list of well-known Australian planning and urban design practices (no public directory found)",
+   "url": null,
+   "read": "2026-12-09",
+   "country": "AU",
+   "kind": "other",
+   "scriptable": false,
+   "complete": true,
+   "size": 21,
+   "note": "Compiled from general knowledge because PIA has no readable consultant directory; Ethos Urban site redirects to Colliers, Element Advisory to SLR, Calibre and Elton to WSP, Premise to Amey; several guessed domains did not answer.",
+   "entries": [
+    {
+     "name": "Ethos Urban",
+     "website": "https://ethosurban.com/",
+     "country": "AU",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "RobertsDay",
+     "website": "https://www.robertsday.com.au/",
+     "country": "AU",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Hames Sharley",
+     "website": "https://www.hamessharley.com.au/",
+     "country": "AU",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Element Advisory",
+     "website": "https://www.elementadvisory.com.au/",
+     "country": "AU",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Calibre Group",
+     "website": "https://www.calibregroup.com/",
+     "country": "AU",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Premise",
+     "website": "https://www.premise.com.au/",
+     "country": "AU",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Elton Consulting",
+     "website": "https://www.elton.com.au/",
+     "country": "AU",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Hatch RobertsDay",
+     "website": "https://robertsday.com.au/",
+     "country": "AU",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Planisphere",
+     "website": "https://www.planisphere.com.au/",
+     "country": "AU",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Macroplan",
+     "website": "https://macroplan.com.au/",
+     "country": "AU",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Hill PDA",
+     "website": "https://www.hillpda.com/",
+     "country": "AU",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Planning Ingenuity",
+     "website": "https://www.ingenuityplanning.com.au/",
+     "country": "AU",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Willowtree Planning",
+     "website": "https://www.willowtp.com.au/",
+     "country": "AU",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Keylan Consulting",
+     "website": "https://www.keylan.com.au/",
+     "country": "AU",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Echelon Planning",
+     "website": "https://www.echelonplanning.com.au/",
+     "country": "AU",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Contour Town Planners",
+     "website": "https://contourplanners.com.au/",
+     "country": "AU",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Urban Enterprise",
+     "website": "https://www.urbanenterprise.com.au/",
+     "country": "AU",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Geografia",
+     "website": "https://www.geografia.com.au/",
+     "country": "AU",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Group GSA",
+     "website": "https://www.groupgsa.com/",
+     "country": "AU",
+     "in_hz": true,
+     "hz_name": "GroupGSA",
+     "in_scope": true
+    },
+    {
+     "name": "Charter Keck Cramer",
+     "website": "https://www.charterkc.com.au/",
+     "country": "AU",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Message Consultants",
+     "website": "https://www.message.net.au/",
+     "country": "AU",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    }
+   ]
+  },
+  {
+   "id": "xx-multinationals",
+   "name": "Multinational engineering/design consultancies with urban planning teams (agent-compiled, per task)",
+   "url": null,
+   "read": "2026-12-09",
+   "country": "XX",
+   "kind": "other",
+   "scriptable": false,
+   "complete": true,
+   "size": 21,
+   "note": "Checked by name against Hire Zones; Arcadis is listed only with NL offices although APPI lists Arcadis Professional Services in Alberta.",
+   "entries": [
+    {
+     "name": "Arup",
+     "website": "https://www.arup.com",
+     "country": "XX",
+     "in_hz": true,
+     "hz_name": "Arup",
+     "in_scope": true
+    },
+    {
+     "name": "AECOM",
+     "website": "https://aecom.com",
+     "country": "XX",
+     "in_hz": true,
+     "hz_name": "AECOM",
+     "in_scope": true
+    },
+    {
+     "name": "WSP",
+     "website": "https://www.wsp.com",
+     "country": "XX",
+     "in_hz": true,
+     "hz_name": "WSP",
+     "in_scope": true
+    },
+    {
+     "name": "Stantec",
+     "website": "https://www.stantec.com",
+     "country": "XX",
+     "in_hz": true,
+     "hz_name": "Stantec",
+     "in_scope": true
+    },
+    {
+     "name": "Jacobs",
+     "website": "https://www.jacobs.com",
+     "country": "XX",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "GHD",
+     "website": "https://www.ghd.com",
+     "country": "XX",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "Aurecon",
+     "website": "https://www.aurecongroup.com",
+     "country": "XX",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "Beca",
+     "website": "https://www.beca.com",
+     "country": "XX",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": false
+    },
+    {
+     "name": "AtkinsRéalis",
+     "website": "https://www.atkinsrealis.com",
+     "country": "XX",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Mott MacDonald",
+     "website": "https://www.mottmac.com",
+     "country": "XX",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Arcadis",
+     "website": "https://www.arcadis.com",
+     "country": "XX",
+     "in_hz": true,
+     "hz_name": "Arcadis",
+     "in_scope": true
+    },
+    {
+     "name": "Ramboll",
+     "website": "https://www.ramboll.com",
+     "country": "XX",
+     "in_hz": true,
+     "hz_name": "Ramboll",
+     "in_scope": true
+    },
+    {
+     "name": "SLR Consulting",
+     "website": "https://www.slrconsulting.com",
+     "country": "XX",
+     "in_hz": true,
+     "hz_name": "SLR Consulting (Place team, formerly OPEN Optimised Environments)",
+     "in_scope": true
+    },
+    {
+     "name": "Tetra Tech",
+     "website": "https://www.tetratech.com",
+     "country": "XX",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Buro Happold",
+     "website": "https://www.burohappold.com",
+     "country": "XX",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Surbana Jurong",
+     "website": "https://www.sjgroup.com",
+     "country": "XX",
+     "in_hz": true,
+     "hz_name": "Surbana Jurong (SJ Group)",
+     "in_scope": true
+    },
+    {
+     "name": "Sweco",
+     "website": "https://www.swecogroup.com",
+     "country": "XX",
+     "in_hz": true,
+     "hz_name": "Sweco",
+     "in_scope": true
+    },
+    {
+     "name": "Systra",
+     "website": "https://www.systra.com",
+     "country": "XX",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Egis",
+     "website": "https://www.egis-group.com",
+     "country": "XX",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Colliers (incl. former Ethos Urban, AU)",
+     "website": "https://www.colliers.com",
+     "country": "XX",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "Hatch (incl. RobertsDay, AU)",
+     "website": "https://www.hatch.com",
+     "country": "XX",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    }
+   ]
+  },
+  {
+   "id": "jp-toshicon-members",
+   "name": "Planning Consultants Association of Japan (都市計画コンサルタント協会) member list",
+   "url": "https://www.toshicon.or.jp/meibo",
+   "read": "2026-12-09",
+   "country": "JP",
+   "kind": "professional_body",
+   "scriptable": true,
+   "complete": true,
+   "size": 118,
+   "note": "One HTML table: full, associate and supporting members with official-site links; matching is by domain only since HZ uses English names, so some matches may be missed.",
+   "entries": [
+    {
+     "name": "株式会社 ア－バンデザインコンサルタント",
+     "website": "http://www.udc-net.co.jp/",
+     "country": "JP",
+     "in_hz": true,
+     "hz_name": "Urban Design Consultants (UDC)",
+     "in_scope": true
+    },
+    {
+     "name": "株式会社 アーバントラフィックエンジニアリング",
+     "website": "http://www.utef.co.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "株式会社 ア－ル・アイ・エ－",
+     "website": "http://www.ria.co.jp/",
+     "country": "JP",
+     "in_hz": true,
+     "hz_name": "RIA",
+     "in_scope": true
+    },
+    {
+     "name": "株式会社 アイテック計画",
+     "website": "https://itec-plan.site/",
+     "country": "JP",
+     "in_hz": true,
+     "hz_name": "Itec Keikaku",
+     "in_scope": true
+    },
+    {
+     "name": "アジア航測 株式会社",
+     "website": "http://www.ajiko.co.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "株式会社 梓設計",
+     "website": "http://www.azusasekkei.co.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "株式会社 アライズコンサルタンツ",
+     "website": "https://araise-c.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "株式会社 アルテップ",
+     "website": "http://www.artep.co.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "株式会社 アルメック",
+     "website": "http://www.almec.co.jp/",
+     "country": "JP",
+     "in_hz": true,
+     "hz_name": "ALMEC Corporation",
+     "in_scope": true
+    },
+    {
+     "name": "株式会社 市浦ハウジング&プランニング",
+     "website": "http://www.ichiura.co.jp",
+     "country": "JP",
+     "in_hz": true,
+     "hz_name": "Ichiura Housing & Planning",
+     "in_scope": true
+    },
+    {
+     "name": "いであ 株式会社",
+     "website": "https://ideacon.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "株式会社 ウエスコ",
+     "website": "http://www.wesco.co.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "エアロトヨタ株式会社（旧 朝日航洋 株式会社）",
+     "website": "https://www.aerotoyota.co.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "エイト技術 株式会社",
+     "website": "http://www.eito-eng.co.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "株式会社 エイト日本技術開発",
+     "website": "http://www.ejec.ej-hds.co.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "株式会社 エックス都市研究所",
+     "website": "http://www.exri.co.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "株式会社 NTTアーバンソリューションズ総合研究所",
+     "website": "https://www.ntt-us.com/usri/",
+     "country": "JP",
+     "in_hz": true,
+     "hz_name": "NTT Urban Solutions Research Institute",
+     "in_scope": true
+    },
+    {
+     "name": "株式会社 NTTファシリティーズ",
+     "website": "http://www.ntt-f.co.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "株式會社 オオバ",
+     "website": "http://www.k-ohba.co.jp/",
+     "country": "JP",
+     "in_hz": true,
+     "hz_name": "Ohba",
+     "in_scope": true
+    },
+    {
+     "name": "株式会社 オリエンタルコンサルタンツ",
+     "website": "https://www.oriconsul.com/",
+     "country": "JP",
+     "in_hz": true,
+     "hz_name": "Oriental Consultants",
+     "in_scope": true
+    },
+    {
+     "name": "株式会社 開発計画研究所",
+     "website": "http://www.kaiken.co.jp/",
+     "country": "JP",
+     "in_hz": true,
+     "hz_name": "Kaihatsu Keikaku Kenkyusho (Kaiken)",
+     "in_scope": true
+    },
+    {
+     "name": "株式会社 片平新日本技研",
+     "website": "http://www.katahira.co.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "株式会社 かんこう",
+     "website": "http://www.kanko.cityis.co.jp/",
+     "country": "JP",
+     "in_hz": true,
+     "hz_name": "Kanko",
+     "in_scope": true
+    },
+    {
+     "name": "株式会社 協和コンサルタンツ",
+     "website": "http://www.kyowa-c.co.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "株式会社 久米設計",
+     "website": "http://www.kumesekkei.co.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "株式会社 計画技術研究所",
+     "website": "http://www.kgk-net.co.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "一般財団法人 計量計画研究所",
+     "website": "http://www.ibs.or.jp",
+     "country": "JP",
+     "in_hz": true,
+     "hz_name": "Institute of Behavioral Sciences (IBS)",
+     "in_scope": true
+    },
+    {
+     "name": "株式会社 建設環境研究所",
+     "website": "http://www.kensetsukankyo.co.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "株式会社 建設技術研究所",
+     "website": "http://www.ctie.co.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "株式会社 国際開発コンサルタンツ",
+     "website": "http://www.idec-inc.co.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "国際航業 株式会社",
+     "website": "https://www.kkc.co.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "株式会社コムテック地域工学研究所",
+     "website": "http://www.comtecj.com/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "株式会社 サポート",
+     "website": "https://support-corp.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "株式会社 サンワコン",
+     "website": "http://www.sanwacon.co.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ジェイアール西日本コンサルタンツ 株式会社",
+     "website": "http://www.jrnc.co.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "JR東日本コンサルタンツ 株式会社",
+     "website": "https://www.jrc.jregroup.ne.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "株式会社 シティコンサルタンツ",
+     "website": "http://www.city-consul.co.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "株式会社 社会空間研究所",
+     "website": "http://www.shaku-ken.co.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "株式会社 住宅・都市問題研究所",
+     "website": "http://www.hup.co.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "株式会社 首都圏総合計画研究所",
+     "website": "http://www.syutoken-lab.com/",
+     "country": "JP",
+     "in_hz": true,
+     "hz_name": "Shutoken Sogo Keikaku Kenkyusho",
+     "in_scope": true
+    },
+    {
+     "name": "昭和 株式会社",
+     "website": "http://www.sho-wa.co.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "昭和設計 株式会社",
+     "website": "http://www.shizuoka-showa.co.jp/",
+     "country": "JP",
+     "in_hz": true,
+     "hz_name": "Shizuoka Showa Sekkei",
+     "in_scope": true
+    },
+    {
+     "name": "セントラルコンサルタント 株式会社",
+     "website": "http://www.central-con.co.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "株式会社 創建",
+     "website": "http://www.soken.co.jp/",
+     "country": "JP",
+     "in_hz": true,
+     "hz_name": "Soken",
+     "in_scope": true
+    },
+    {
+     "name": "株式会社 窓建コンサルタント",
+     "website": "http://www.skcst.co.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "大日コンサルタント 株式会社",
+     "website": "https://dainichi-consul.co.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "大日本ダイヤコンサルタント 株式会社（旧 大日本コンサルタント 株式会社）",
+     "website": "https://www.dd-con.co.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "大和測量 株式会社",
+     "website": "http://www.daiwa-sokuryou.co.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "株式会社 タカハ都市科学研究所",
+     "website": "http://www.udit.co.jp/",
+     "country": "JP",
+     "in_hz": true,
+     "hz_name": "Takaha Urban Science Institute",
+     "in_scope": true
+    },
+    {
+     "name": "株式会社 地域計画建築研究所（アルパック）",
+     "website": "http://www.arpak.co.jp/",
+     "country": "JP",
+     "in_hz": true,
+     "hz_name": "ARPAK (Regional Planning and Architecture Institute)",
+     "in_scope": true
+    },
+    {
+     "name": "株式会社 地域計画連合",
+     "website": "http://rpi-h.jp/",
+     "country": "JP",
+     "in_hz": true,
+     "hz_name": "Chiiki Keikaku Rengo (RPI)",
+     "in_scope": true
+    },
+    {
+     "name": "株式会社 地域総合計画研究所",
+     "website": "http://www.chiikisogo.co.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "中央コンサルタンツ 株式会社",
+     "website": "http://www.chuoh-c.co.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "中電技術コンサルタント 株式会社",
+     "website": "http://www.cecnet.co.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "株式会社 千代田コンサルタント",
+     "website": "http://www.chiyoda-ec.co.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "株式会社 ディーワーク",
+     "website": "http://www.dwork.co.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "株式会社 東急設計コンサルタント",
+     "website": "http://www.tokyu-sekkei.co.jp/",
+     "country": "JP",
+     "in_hz": true,
+     "hz_name": "Tokyu Architects & Engineers",
+     "in_scope": true
+    },
+    {
+     "name": "株式会社 東京建設コンサルタント",
+     "website": "http://www.tokencon.co.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "株式会社 ドーコン",
+     "website": "https://www.docon.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "株式会社 徳岡設計",
+     "website": "http://www.tokuoka-ao.co.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "株式会社 都市・計画・設計研究所",
+     "website": "http://www.ur-ipd.co.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "株式会社 都市環境研究所",
+     "website": "http://www.urdi.co.jp/",
+     "country": "JP",
+     "in_hz": true,
+     "hz_name": "Urban Research & Development Institute (Toshi Kankyo Kenkyusho)",
+     "in_scope": true
+    },
+    {
+     "name": "株式会社 都市計画２１",
+     "website": "http://www.trp21.co.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "株式会社 都市計画設計研究所",
+     "website": "http://www.toshiken.co.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": true
+    },
+    {
+     "name": "株式会社 都市設計連合",
+     "website": "http://udu.co.jp/",
+     "country": "JP",
+     "in_hz": true,
+     "hz_name": "Urban Design Union (Toshi Sekkei Rengo)",
+     "in_scope": true
+    },
+    {
+     "name": "株式会社 都市ぷろ計画事務所",
+     "website": null,
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "株式会社 栃木都市計画センタ－",
+     "website": "http://www.t-upc.com/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "中日本建設コンサルタント 株式会社",
+     "website": "http://www.nakanihon.co.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "NiX JAPAN 株式会社（旧 株式会社 新日本コンサルタント）",
+     "website": "https://nix-japan.co.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "株式会社 日建設計総合研究所",
+     "website": "http://www.nikken-ri.com/",
+     "country": "JP",
+     "in_hz": true,
+     "hz_name": "Nikken Sekkei Research Institute (NSRI)",
+     "in_scope": true
+    },
+    {
+     "name": "株式会社 日本海コンサルタント",
+     "website": "http://www.nihonkai.co.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "日本工営 株式会社",
+     "website": "https://www.n-koei.co.jp/consulting/",
+     "country": "JP",
+     "in_hz": true,
+     "hz_name": "Nippon Koei Urban Space",
+     "in_scope": true
+    },
+    {
+     "name": "日本工営都市空間 株式会社",
+     "website": "https://www.n-koei.co.jp/urbanspace/",
+     "country": "JP",
+     "in_hz": true,
+     "hz_name": "Nippon Koei Urban Space",
+     "in_scope": true
+    },
+    {
+     "name": "株式会社 日本設計",
+     "website": "http://www.nihonsekkei.co.jp/",
+     "country": "JP",
+     "in_hz": true,
+     "hz_name": "Nihon Sekkei",
+     "in_scope": true
+    },
+    {
+     "name": "日本測地設計 株式会社",
+     "website": "https://www.nss-kk.jp/",
+     "country": "JP",
+     "in_hz": true,
+     "hz_name": "Nihon Sokuchi Sekkei (NSS)",
+     "in_scope": true
+    },
+    {
+     "name": "日本都市技術 株式会社",
+     "website": "http://www.cticd.co.jp/",
+     "country": "JP",
+     "in_hz": true,
+     "hz_name": "Nihon Toshi Gijutsu",
+     "in_scope": true
+    },
+    {
+     "name": "日本都市整備 株式会社",
+     "website": "http://www.toshi-seibi.co.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "株式会社 ニュ－ジェック",
+     "website": "http://www.newjec.co.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "パシフィックコンサルタンツ 株式会社",
+     "website": "http://www.pacific.co.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "株式会社 パスコ",
+     "website": "http://www.pasco.co.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "株式会社 八州",
+     "website": "http://www.hasshu.co.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "東日本総合計画 株式会社",
+     "website": "http://www.tolex.co.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "株式会社 福山コンサルタント",
+     "website": "http://www.fukuyamaconsul.co.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "株式会社 双葉",
+     "website": "http://www.futaba-gc.co.jp/",
+     "country": "JP",
+     "in_hz": true,
+     "hz_name": "Futaba",
+     "in_scope": true
+    },
+    {
+     "name": "株式会社 復建技術コンサルタント",
+     "website": "https://www.fgc.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "復建調査設計 株式会社",
+     "website": "http://www.fukken.co.jp/",
+     "country": "JP",
+     "in_hz": true,
+     "hz_name": "Fukken",
+     "in_scope": true
+    },
+    {
+     "name": "株式会社 プレック研究所",
+     "website": "http://www.prec.co.jp/",
+     "country": "JP",
+     "in_hz": true,
+     "hz_name": "PREC Institute",
+     "in_scope": true
+    },
+    {
+     "name": "株式会社 ヘッズ",
+     "website": "http://heads-net.co.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "株式会社 ミカミ",
+     "website": "http://www.mikami-web.co.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "株式会社 三菱地所設計",
+     "website": "https://www.mjd.co.jp/",
+     "country": "JP",
+     "in_hz": true,
+     "hz_name": "Mitsubishi Jisho Design",
+     "in_scope": true
+    },
+    {
+     "name": "株式会社 安井建築設計事務所",
+     "website": "http://www.yasui-archi.co.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "八千代エンジニヤリング 株式会社",
+     "website": "http://www.yachiyo-eng.co.jp/",
+     "country": "JP",
+     "in_hz": true,
+     "hz_name": "Yachiyo Engineering",
+     "in_scope": true
+    },
+    {
+     "name": "株式会社 山下設計",
+     "website": "http://www.yamashitasekkei.co.jp/",
+     "country": "JP",
+     "in_hz": true,
+     "hz_name": "Yamashita Sekkei",
+     "in_scope": true
+    },
+    {
+     "name": "株式会社 URリンケージ",
+     "website": "http://www.urlk.co.jp/",
+     "country": "JP",
+     "in_hz": true,
+     "hz_name": "UR Linkage",
+     "in_scope": true
+    },
+    {
+     "name": "株式会社 UG都市建築",
+     "website": "http://www.ugtk.co.jp/",
+     "country": "JP",
+     "in_hz": true,
+     "hz_name": "UG Toshi Kenchiku",
+     "in_scope": true
+    },
+    {
+     "name": "株式会社 ユ－マック",
+     "website": "http://park14.wakwak.com/~u-mac/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "株式会社 ユニークエディションズ",
+     "website": null,
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ランドブレイン 株式会社",
+     "website": "http://www.landbrains.co.jp/",
+     "country": "JP",
+     "in_hz": true,
+     "hz_name": "Landbrain",
+     "in_scope": true
+    },
+    {
+     "name": "株式会社 アークポイント",
+     "website": "http://www.arkpoint.com/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "株式会社 ＡＪＥＰ",
+     "website": null,
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "株式会社 環境管理センター",
+     "website": "https://www.kankyo-kanri.co.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "株式会社 クリエイト開発プロデュース",
+     "website": "https://createdp.com/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "株式会社 駿府設計",
+     "website": "http://www.sunpu.co.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "株式会社 生活構造研究所",
+     "website": "http://www.liql.co.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "株式会社 壇建築計画事務所",
+     "website": "http://www.dan-kenchiku.co.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "公益財団法人 福島県まちづくり区画整理協会",
+     "website": "https://fukushima-kukaku.or.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "不二窯業 株式会社",
+     "website": "http://www.fujiyogyo.co.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "有限会社 プラウド",
+     "website": null,
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "株式会社 マヌ都市建築研究所",
+     "website": "http://www.manu.co.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "リージョナルデザイン 株式会社",
+     "website": "http://www.regional-design.co.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "有限会社 ワークシップ",
+     "website": "http://workship.ws/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "河津 玲",
+     "website": null,
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null,
+     "kind": "individual"
+    },
+    {
+     "name": "佐野 貢也",
+     "website": null,
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null,
+     "kind": "individual"
+    },
+    {
+     "name": "株式会社 コトブキ",
+     "website": "https://townscape.kotobuki.co.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "株式会社新都市ライフホールディングス",
+     "website": "https://www.nul.co.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "株式会社 フォーラムエイト",
+     "website": "http://www.forum8.co.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "ヨシモトポール 株式会社",
+     "website": "http://www.ypole.co.jp/",
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    },
+    {
+     "name": "■会員の種別 当協会の会員は、正会員、準会員、特別会員、賛助会員で構成されています。",
+     "website": null,
+     "country": "JP",
+     "in_hz": false,
+     "hz_name": null,
+     "in_scope": null
+    }
+   ]
+  }
+ ],
+ "unreadable": [
+  {
+   "name": "PIA (Planning Institute of Australia) consultant directory",
+   "url": "https://www.planning.org.au/",
+   "why": "not found",
+   "api_or_feed": null
+  },
+  {
+   "name": "PIA Employment Directory (Smart Jobs)",
+   "url": "https://www.planning.org.au/jobs",
+   "why": "script-only",
+   "api_or_feed": "iMIS /api/query endpoint used by the page; needs the site's request token, not used"
+  },
+  {
+   "name": "AILA practice directory",
+   "url": "https://www.aila.org.au/",
+   "why": "not found",
+   "api_or_feed": null
+  },
+  {
+   "name": "AusTender standing offers (planning panels)",
+   "url": "https://www.tenders.gov.au/",
+   "why": "not found",
+   "api_or_feed": "AusTender OCDS API exists (api.tenders.gov.au); the federal panels seen were property/architecture, not urban planning"
+  },
+  {
+   "name": "Consult Australia member directory",
+   "url": "https://www.consultaustralia.com.au/home/about-us/our-members",
+   "why": "script-only",
+   "api_or_feed": null
+  },
+  {
+   "name": "Ethos Urban (now redirects to Colliers urban planning page)",
+   "url": "https://www.colliers.com.au/en-au/services/urban-planning",
+   "why": "bot check",
+   "api_or_feed": null
+  },
+  {
+   "name": "Hames Sharley",
+   "url": "https://www.hamessharley.com.au/",
+   "why": "bot check",
+   "api_or_feed": null
+  },
+  {
+   "name": "SAACPP (South African Association of Consulting Professional Planners) member list",
+   "url": "https://saacpp.org.za/",
+   "why": "not found",
+   "api_or_feed": "WordPress REST lists pages; no member list page"
+  },
+  {
+   "name": "SACPLAN registered persons",
+   "url": "https://sacplan.org.za/",
+   "why": "not found",
+   "api_or_feed": null
+  },
+  {
+   "name": "Singapore Institute of Planners",
+   "url": "https://www.sip.org.sg/",
+   "why": "not found",
+   "api_or_feed": "site did not answer today"
+  },
+  {
+   "name": "NSW I Work for NSW (public jobs)",
+   "url": "https://iworkfor.nsw.gov.au/",
+   "why": "robots",
+   "api_or_feed": null
+  }
+ ]
+}

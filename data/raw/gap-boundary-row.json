@@ -1,0 +1,194 @@
+[
+ {
+  "kind": "firm",
+  "name": "Associated Engineering",
+  "employer": null,
+  "url": "https://www.ae.ca/",
+  "country": "CA",
+  "why": "Large engineering firm in PIBC list; site did not answer today, planning share not checked."
+ },
+ {
+  "kind": "firm",
+  "name": "Select Engineering Consultants",
+  "employer": null,
+  "url": "https://www.selecteng.ca/",
+  "country": "CA",
+  "why": "Engineering firm in APPI directory; site did not answer today."
+ },
+ {
+  "kind": "firm",
+  "name": "CORE Geomatics",
+  "employer": null,
+  "url": "https://coregeomatics.com/",
+  "country": "CA",
+  "why": "Surveying/geomatics firm in APPI directory; planning appears secondary to surveying."
+ },
+ {
+  "kind": "firm",
+  "name": "Young Anderson",
+  "employer": null,
+  "url": "https://www.younganderson.ca",
+  "country": "CA",
+  "why": "Municipal law firm in PIBC listings; legal advice on planning, not planning work."
+ },
+ {
+  "kind": "firm",
+  "name": "M'akola Development Services",
+  "employer": null,
+  "url": "https://www.makoladev.com",
+  "country": "CA",
+  "why": "Indigenous/non-profit housing development consultancy; housing development rather than planning, not checked."
+ },
+ {
+  "kind": "firm",
+  "name": "Mackenzie Municipal Services Agency",
+  "employer": null,
+  "url": "http://www.mmsa.ca/",
+  "country": "CA",
+  "why": "Public inter-municipal planning agency in APPI list; an employer, not a consultancy."
+ },
+ {
+  "kind": "firm",
+  "name": "Cornerstone Planning Group",
+  "employer": null,
+  "url": "https://cornerplan.com/",
+  "country": "CA",
+  "why": "PIBC-listed planning firm; home page gave no readable service text today, so not verified."
+ },
+ {
+  "kind": "firm",
+  "name": "Inukshuk Planning & Development",
+  "employer": null,
+  "url": "https://www.inukshukplanning.ca/",
+  "country": "CA",
+  "why": "PIBC-listed; site pages fetched gave no planning text, so not verified."
+ },
+ {
+  "kind": "firm",
+  "name": "Jacobs",
+  "employer": null,
+  "url": "https://www.jacobs.com/solutions/environmental-planning",
+  "country": "AU",
+  "why": "Engineering multinational; only transport and environmental planning pages seen; already handled by the US gap file."
+ },
+ {
+  "kind": "firm",
+  "name": "Aurecon",
+  "employer": null,
+  "url": "https://www.aurecongroup.com/about/latest-news/2022/february/erica-walker-transport-planning-leader-tauranga",
+  "country": "AU",
+  "why": "Engineering consultancy; transport and environment planning teams named only in news items."
+ },
+ {
+  "kind": "firm",
+  "name": "Beca",
+  "employer": null,
+  "url": "https://www.beca.com/",
+  "country": "NZ",
+  "why": "Large NZ engineering consultancy and NZPI supporter; planning pages did not render as text today, so not verified."
+ },
+ {
+  "kind": "firm",
+  "name": "Babbage Consultants",
+  "employer": null,
+  "url": "https://www.babbage.co.nz/",
+  "country": "NZ",
+  "why": "Title says architecture, planning, engineering; no planning service text found."
+ },
+ {
+  "kind": "firm",
+  "name": "Bridge42",
+  "employer": null,
+  "url": "https://www.bridge42.com.au/service/advisory/",
+  "country": "AU",
+  "why": "Development and project management advisory with masterplan advice; development management rather than planning."
+ },
+ {
+  "kind": "firm",
+  "name": "Charter Keck Cramer",
+  "employer": null,
+  "url": "https://charterkc.com.au/services/advisory/",
+  "country": "AU",
+  "why": "Property advisory and valuation; housing research but not planning."
+ },
+ {
+  "kind": "firm",
+  "name": "JLL",
+  "employer": null,
+  "url": null,
+  "country": "AU",
+  "why": "Real-estate firm named as partner in a PIA NSW 2026 award; brokerage-led."
+ },
+ {
+  "kind": "firm",
+  "name": "Water Technology",
+  "employer": null,
+  "url": null,
+  "country": "AU",
+  "why": "Water and coastal engineering firm named in PIA WA 2026 award; flood work for planning, not checked."
+ },
+ {
+  "kind": "firm",
+  "name": "The Village Building Co.",
+  "employer": null,
+  "url": null,
+  "country": "AU",
+  "why": "Developer named in PIA ACT 2026 awards."
+ },
+ {
+  "kind": "firm",
+  "name": "Pacific Consultants (パシフィックコンサルタンツ)",
+  "employer": null,
+  "url": "https://www.pacific.co.jp/",
+  "country": "JP",
+  "why": "Large civil engineering consultancy in the toshicon list; urban planning share not visible on pages read."
+ },
+ {
+  "kind": "firm",
+  "name": "CTI Engineering (建設技術研究所)",
+  "employer": null,
+  "url": "https://www.ctie.co.jp/",
+  "country": "JP",
+  "why": "Large civil engineering consultancy in the toshicon list; urban planning share not visible on pages read."
+ },
+ {
+  "kind": "role",
+  "title": "Assistant or Associate Teaching Professor",
+  "employer": null,
+  "url": "https://www.cip-icu.ca/?feed=job_feed",
+  "country": "CA",
+  "why": "Academic teaching post on CIP and PIBC boards; subject not read."
+ },
+ {
+  "kind": "role",
+  "title": "MA/MSc, PhD, and Post-Doctoral Opportunities in Community Geography & GIS",
+  "employer": "Trent University or Western University",
+  "url": "https://www.cip-icu.ca/?feed=job_feed",
+  "country": "CA",
+  "why": "Graduate study places, not jobs."
+ },
+ {
+  "kind": "role",
+  "title": "Transportation Planner",
+  "employer": "Vancouver Fraser Port Authority",
+  "url": "https://www.cip-icu.ca/?feed=job_feed",
+  "country": "CA",
+  "why": "Port authority transport planning; may be terminal/freight rather than city network."
+ },
+ {
+  "kind": "role",
+  "title": "Park Planning Technician",
+  "employer": null,
+  "url": "https://www.pibc.bc.ca/all-jobs",
+  "country": "CA",
+  "why": "Parks technician; landscape/parks work."
+ },
+ {
+  "kind": "role",
+  "title": "Sustainability Project Manager",
+  "employer": null,
+  "url": "https://www.pibc.bc.ca/all-jobs",
+  "country": "CA",
+  "why": "Sustainability PM; urban subject not confirmed."
+ }
+]

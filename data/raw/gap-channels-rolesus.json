@@ -1,0 +1,734 @@
+{
+ "US": [
+  {
+   "name": "USAJOBS (series 0020 Community Planning + keyword searches)",
+   "url": "https://www.usajobs.gov/Search/Results?j=0020",
+   "plan_section": "4",
+   "status": "read",
+   "why": null,
+   "api_or_feed": "USAJOBS Search API (https://developer.usajobs.gov) needs an API key the user would have to request; data.usajobs.gov robots Disallow: /",
+   "urbanism_roles_today": 8,
+   "note": "Read today via the public search page in a browser (22 ads in 0020; 8 urbanism, 6 already in Hire Zones). Keyword \"transportation planner\" gave 2 ads, \"GIS planning\" 13, no extra urbanism roles."
+  },
+  {
+   "name": "GovernmentJobs.com (NEOGOV) national search",
+   "url": "https://www.governmentjobs.com/jobs?keyword=urban%20planner",
+   "plan_section": "4",
+   "status": "blocked",
+   "why": "robots.txt of governmentjobs.com disallows non-search-engine agents",
+   "api_or_feed": "no public job-seeker feed; NEOGOV APIs are employer-side and keyed",
+   "urbanism_roles_today": null,
+   "note": "Hire Zones already holds 176 roles from this source (jobs-boards-us.json); that sweep conflicts with robots.txt and should be reviewed."
+  },
+  {
+   "name": "City of Los Angeles (NEOGOV)",
+   "url": "https://www.governmentjobs.com/careers/lacity",
+   "plan_section": "4",
+   "status": "blocked",
+   "why": "robots.txt of governmentjobs.com disallows non-search-engine agents",
+   "api_or_feed": "no public job-seeker feed; NEOGOV APIs are employer-side and keyed",
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "County of Los Angeles (NEOGOV)",
+   "url": "https://www.governmentjobs.com/careers/lacounty",
+   "plan_section": "4",
+   "status": "blocked",
+   "why": "robots.txt of governmentjobs.com disallows non-search-engine agents",
+   "api_or_feed": "no public job-seeker feed; NEOGOV APIs are employer-side and keyed",
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "City of Seattle (NEOGOV)",
+   "url": "https://www.governmentjobs.com/careers/seattle",
+   "plan_section": "4",
+   "status": "blocked",
+   "why": "robots.txt of governmentjobs.com disallows non-search-engine agents",
+   "api_or_feed": "no public job-seeker feed; NEOGOV APIs are employer-side and keyed",
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "City of Houston (NEOGOV)",
+   "url": "https://www.governmentjobs.com/careers/houston",
+   "plan_section": "4",
+   "status": "blocked",
+   "why": "robots.txt of governmentjobs.com disallows non-search-engine agents",
+   "api_or_feed": "no public job-seeker feed; NEOGOV APIs are employer-side and keyed",
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "City of Portland (NEOGOV)",
+   "url": "https://www.governmentjobs.com/careers/portlandor",
+   "plan_section": "4",
+   "status": "blocked",
+   "why": "robots.txt of governmentjobs.com disallows non-search-engine agents",
+   "api_or_feed": "no public job-seeker feed; NEOGOV APIs are employer-side and keyed",
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "NYC City Jobs",
+   "url": "https://cityjobs.nyc.gov/",
+   "plan_section": "4",
+   "status": "read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "Hire Zones holds 15 roles; page loads (200) and carries a reCAPTCHA script."
+  },
+  {
+   "name": "City and County of San Francisco careers (SmartRecruiters)",
+   "url": "https://careers.sf.gov/",
+   "plan_section": "4",
+   "status": "read",
+   "why": null,
+   "api_or_feed": "SmartRecruiters public postings API: https://api.smartrecruiters.com/v1/companies/CityAndCountyOfSanFrancisco1/postings",
+   "urbanism_roles_today": null,
+   "note": "Hire Zones holds 3 roles via SmartRecruiters."
+  },
+  {
+   "name": "City of Philadelphia jobs",
+   "url": "https://www.phila.gov/jobs/",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "City of Chicago employment",
+   "url": "https://www.chicago.gov/city/en/depts/dhr/provdrs/emp.html",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "City of Boston Human Resources",
+   "url": "https://www.boston.gov/departments/human-resources",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "CalCareers (State of California)",
+   "url": "https://calcareers.ca.gov/",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "CalOpps",
+   "url": "https://www.calopps.org/",
+   "plan_section": "4",
+   "status": "blocked",
+   "why": "HTTP 403 to a scripted request (bot protection)",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "CMAP careers",
+   "url": "https://cmap.illinois.gov/about/careers/",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "SCAG careers",
+   "url": "https://scag.ca.gov/careers",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "MTA careers",
+   "url": "https://new.mta.info/careers",
+   "plan_section": "4",
+   "status": "blocked",
+   "why": "HTTP 403 to a scripted request (bot protection)",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "LA Metro careers",
+   "url": "https://www.metro.net/about/careers/",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "WMATA careers",
+   "url": "https://www.wmata.com/careers/",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page loads (200); carries a reCAPTCHA script"
+  },
+  {
+   "name": "State DOT career portals (50 states)",
+   "url": "https://www.fhwa.dot.gov/about/webstate.cfm",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "category, not checked one by one today"
+  },
+  {
+   "name": "MPO career pages (AMPO member list)",
+   "url": "https://ampo.org/",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "category; many MPOs also post on the AMPO board, which is read"
+  },
+  {
+   "name": "Redevelopment authorities and Main Street programs",
+   "url": "https://www.mainstreet.org/",
+   "plan_section": "4",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "category, not checked today"
+  },
+  {
+   "name": "APA Jobs Online",
+   "url": "https://www.planning.org/jobs/search/",
+   "plan_section": "5",
+   "status": "read",
+   "why": null,
+   "api_or_feed": "no RSS; full list on one public page (74 of 74 ads)",
+   "urbanism_roles_today": 61,
+   "note": "61 urbanism roles today; 42 already in Hire Zones, 12 not picked up by the 2026-12-07 sweep, 7 only countable under the new fields."
+  },
+  {
+   "name": "Planetizen Jobs",
+   "url": "https://www.planetizen.com/jobs",
+   "plan_section": "5",
+   "status": "blocked",
+   "why": "Cloudflare bot check (\"Just a moment…\") on 2026-12-09; robots.txt also disallows /jobs? query URLs",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "Hire Zones holds 5 roles from an earlier read."
+  },
+  {
+   "name": "CNU Jobs & RFPs",
+   "url": "https://www.cnu.org/resources/jobs-rfps",
+   "plan_section": "5",
+   "status": "read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": 9,
+   "note": "robots Crawl-delay 10; count is from the listing page titles."
+  },
+  {
+   "name": "AMPO Job Board",
+   "url": "https://ampo.org/jobs/find-jobs/",
+   "plan_section": "5",
+   "status": "read",
+   "why": null,
+   "api_or_feed": "RSS: https://ampo.org/?feed=job_feed",
+   "urbanism_roles_today": 7,
+   "note": "RSS holds the 10 newest ads; 7 are MPO planning/leadership roles."
+  },
+  {
+   "name": "Archinect Jobs",
+   "url": "https://archinect.com/jobs",
+   "plan_section": "5",
+   "status": "blocked",
+   "why": "robots.txt disallows ClaudeBot and anthropic-ai",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "NADO Job Bank",
+   "url": "https://www.nado.org/jobs/",
+   "plan_section": "5",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "ICMA Job Center",
+   "url": "https://icma.org/job-center",
+   "plan_section": "5",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page loads (200); reCAPTCHA script present"
+  },
+  {
+   "name": "ITE Career Center",
+   "url": "https://www.ite.org/professional-and-career-development/career-center/",
+   "plan_section": "5",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "page loads (200); reCAPTCHA script present"
+  },
+  {
+   "name": "APA Florida JobMart",
+   "url": "https://floridaplanning.org/careers/jobmart/",
+   "plan_section": "5",
+   "status": "blocked",
+   "why": "robots.txt disallows ClaudeBot",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "Hire Zones holds 3 roles from an earlier read."
+  },
+  {
+   "name": "Georgia Planning Association job listings",
+   "url": "https://georgiaplanning.org/jobs/",
+   "plan_section": "5",
+   "status": "read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": 7,
+   "note": null
+  },
+  {
+   "name": "APA Texas job announcements",
+   "url": "https://texas.planning.org/career-center/job-announcements/",
+   "plan_section": "5",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "APA Colorado job announcements",
+   "url": "https://colorado.planning.org/career-center/job-announcements/",
+   "plan_section": "5",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "Connecticut Chapter APA job postings",
+   "url": "https://ct.planning.org/career-center/job-postings/",
+   "plan_section": "5",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "APA National Capital Area chapter jobs",
+   "url": "https://ncac.planning.org/jobs/posts/",
+   "plan_section": "5",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": 2,
+   "note": null
+  },
+  {
+   "name": "ASLA JobLink",
+   "url": "https://careers.asla.org/",
+   "plan_section": "5",
+   "status": "blocked",
+   "why": "HTTP 403 with bot check",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "ULI jobs",
+   "url": "https://jobs.uli.org/",
+   "plan_section": "5",
+   "status": "blocked",
+   "why": "no response (connection failed) on 2026-12-09",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "NACTO jobs",
+   "url": "https://nacto.org/about/jobs/",
+   "plan_section": "5",
+   "status": "blocked",
+   "why": "HTTP 403 with bot check",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "Idealist",
+   "url": "https://www.idealist.org/en/jobs?q=urban%20planning",
+   "plan_section": "5",
+   "status": "read",
+   "why": null,
+   "api_or_feed": "no public RSS/JSON feed; public search pages allowed by robots.txt",
+   "urbanism_roles_today": 2,
+   "note": "Used as the general board: robots allows /en/jobs and terms do not forbid reading; HigherEdJobs RSS page returned no feed. 36 of 41 results for \"urban planning\" read: 2 urbanism roles (both already in Hire Zones), 3 boundary."
+  },
+  {
+   "name": "Devex jobs",
+   "url": "https://www.devex.com/jobs/search",
+   "plan_section": "5",
+   "status": "blocked",
+   "why": "HTTP 403 with bot check",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "World Bank careers",
+   "url": "https://www.worldbank.org/en/about/careers",
+   "plan_section": "5",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "IDB careers",
+   "url": "https://www.iadb.org/en/careers",
+   "plan_section": "5",
+   "status": "blocked",
+   "why": "HTTP 403 with bot check",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "University planning job boards (Harvard GSD, Penn, UCLA, Berkeley)",
+   "url": null,
+   "plan_section": "5",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "not checked today"
+  },
+  {
+   "name": "MIT DUSP – DUSPConnect",
+   "url": "https://dusp.mit.edu/duspconnect",
+   "plan_section": "5",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "UW–Madison Dept. of Planning and Landscape Architecture",
+   "url": "https://dpla.wisc.edu/",
+   "plan_section": "5",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": 1,
+   "note": null
+  },
+  {
+   "name": "UNC Carolina Planning – career services",
+   "url": "https://planning.unc.edu/careers/",
+   "plan_section": "5",
+   "status": "blocked",
+   "why": "robots.txt disallows ClaudeBot",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "Careers pages / ATS feeds of 30 sampled reference firms not in Hire Zones",
+   "url": "data/raw/gap-firms-us.json",
+   "plan_section": "3",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": "Oracle, iCIMS/Jibe, ADP, UKG, Workday, Lever, Greenhouse, Pinpoint, Paycor, Paylocity, hrsmart feeds",
+   "urbanism_roles_today": 45,
+   "note": "18 firms read in full, 4 by keyword or first page only (Parsons, STV, H2M, AtkinsRéalis), 4 have no careers page, 4 not read (Mott MacDonald SuccessFactors portal, WSB ADP, GFT and 4ward Planning sites unreachable). 45 urbanism roles at 13 firms, none in Hire Zones. Sample: seed 20261209 over 36 gap-firms-us entries that are in_hz false in gap-refs-us."
+  },
+  {
+   "name": "MGT (formerly GovHR) Career Center",
+   "url": "https://www.govhrusa.com/career-center/",
+   "plan_section": "6",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "Koff & Associates",
+   "url": "https://koffassociates.com/opportunities/",
+   "plan_section": "6",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "Bespoke Careers",
+   "url": "https://www.bespokecareers.com/jobs/",
+   "plan_section": "6",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "DesignGroup Staffing / Kaplan (AEC recruiters)",
+   "url": null,
+   "plan_section": "6",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "named in plan; not checked today"
+  },
+  {
+   "name": "Presidential Management Fellows (PMF)",
+   "url": "https://www.pmf.gov/",
+   "plan_section": "7",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "Coro Fellows Program",
+   "url": "https://corofellowship.org/",
+   "plan_section": "7",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "CivicSpark Fellowship",
+   "url": "https://civicsparkfellowship.org/",
+   "plan_section": "7",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "NYC Urban Fellows Program",
+   "url": "https://www.nyc.gov/site/dcas/employment/urban-fellows.page",
+   "plan_section": "7",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "Capital Fellows Programs",
+   "url": "https://www.csus.edu/center/center-california-studies/capital-fellows/",
+   "plan_section": "7",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "NOAA Digital Coast Fellowship",
+   "url": "https://coast.noaa.gov/fellowship/",
+   "plan_section": "7",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "AmeriCorps VISTA",
+   "url": "https://www.americorps.gov/serve/americorps/americorps-vista",
+   "plan_section": "7",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "Loeb Fellowship (Harvard GSD)",
+   "url": "https://www.gsd.harvard.edu/loeb-fellowship/",
+   "plan_section": "7",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "City urban design fellowships (NYC DCP, LA)",
+   "url": null,
+   "plan_section": "7",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "Enterprise Rose Architectural Fellowship",
+   "url": "https://www.enterprisecommunity.org/about/careers/rose-fellowship",
+   "plan_section": "7",
+   "status": "blocked",
+   "why": "page 404 and robots.txt disallows ClaudeBot",
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "APA National Planning Awards 2026",
+   "url": "https://www.planning.org/awards/2026/",
+   "plan_section": "8",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "CNU Charter Awards",
+   "url": "https://www.cnu.org/what-we-do/charter-awards",
+   "plan_section": "8",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "City council award agendas (planning contracts)",
+   "url": null,
+   "plan_section": "8",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "category; not checked"
+  },
+  {
+   "name": "Speculative applications: firm \"open application\" pages",
+   "url": null,
+   "plan_section": "9",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "per-firm flag; not part of this sample"
+  },
+  {
+   "name": "APA chapters directory",
+   "url": "https://www.planning.org/chapters/",
+   "plan_section": "10",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "APA Urban Design and Preservation Division",
+   "url": "https://urbandesign.planning.org/",
+   "plan_section": "10",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "CivicWell",
+   "url": "https://civicwell.org/",
+   "plan_section": "10",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "Young Planners groups (APA chapters)",
+   "url": null,
+   "plan_section": "10",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": "not checked today"
+  },
+  {
+   "name": "AMPO job RSS feed",
+   "url": "https://ampo.org/?feed=job_feed",
+   "plan_section": "10",
+   "status": "read",
+   "why": null,
+   "api_or_feed": "RSS",
+   "urbanism_roles_today": 7,
+   "note": "same ads as the AMPO board"
+  },
+  {
+   "name": "NADO Job Bank notifications",
+   "url": "https://www.nado.org/jobs/",
+   "plan_section": "10",
+   "status": "readable_not_read",
+   "why": null,
+   "api_or_feed": null,
+   "urbanism_roles_today": null,
+   "note": null
+  },
+  {
+   "name": "GovernmentJobs.com job alerts",
+   "url": "https://www.governmentjobs.com/jobs?keyword=planner",
+   "plan_section": "10",
+   "status": "blocked",
+   "why": "robots.txt of governmentjobs.com disallows non-search-engine agents",
+   "api_or_feed": "no public job-seeker feed; NEOGOV APIs are employer-side and keyed",
+   "urbanism_roles_today": null,
+   "note": null
+  }
+ ]
+}

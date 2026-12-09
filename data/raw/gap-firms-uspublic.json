@@ -1,0 +1,545 @@
+[
+ {
+  "name": "City of Sparks",
+  "website": "https://www.cityofsparks.us/",
+  "careers_url": "https://www.governmentjobs.com/careers/sparks",
+  "evidence_url": "https://www.sparksnv.gov/government/departments/community_services/planning_zoning/index.php",
+  "evidence": "https://www.sparksnv.gov/government/departments/community_services/planning_zoning/index.php",
+  "hq": {
+   "city": "Sparks",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Sparks",
+    "country": "US",
+    "lat": 39.53,
+    "lng": -119.75
+   }
+  ],
+  "type": "nonprofit_public",
+  "employer_type": "public",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "staff": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "City government with a Planning & Zoning division in Community Services handling land use and development review.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "us-census-places-50k"
+  ]
+ },
+ {
+  "name": "City of Coeur d'Alene",
+  "website": "https://www.cdaid.org/",
+  "careers_url": "https://www.governmentjobs.com/careers/cdaid",
+  "evidence_url": "https://www.cdaid.org/government/departments/planning/",
+  "evidence": "https://www.cdaid.org/government/departments/planning/",
+  "hq": {
+   "city": "Coeur d'Alene",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Coeur d'Alene",
+    "country": "US",
+    "lat": 47.68,
+    "lng": -116.78
+   }
+  ],
+  "type": "nonprofit_public",
+  "employer_type": "public",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "staff": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "City government whose Planning department handles zoning, land use and long-range planning.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "us-census-places-50k"
+  ]
+ },
+ {
+  "name": "City of Irvine",
+  "website": "https://cityofirvine.gov/",
+  "careers_url": "https://cityofirvine.wd12.myworkdayjobs.com/CityofIrvine",
+  "evidence_url": "https://cityofirvine.gov/community-development",
+  "evidence": "https://cityofirvine.gov/community-development",
+  "hq": {
+   "city": "Irvine",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Irvine",
+    "country": "US",
+    "lat": 33.68,
+    "lng": -117.79
+   }
+  ],
+  "type": "nonprofit_public",
+  "employer_type": "public",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "staff": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "City government with a Community Development department covering planning and development services.",
+  "open_roles": [],
+  "careers_checked": true,
+  "field": "planning",
+  "found_in": [
+   "us-census-places-50k"
+  ]
+ },
+ {
+  "name": "Village of Bolingbrook",
+  "website": "https://www.bolingbrook.gov/",
+  "careers_url": "https://villageofbolingbrookilemployees.munisselfservice.com/employmentopportunities/default.aspx",
+  "evidence_url": "https://www.bolingbrook.gov/planning",
+  "evidence": "https://www.bolingbrook.gov/planning",
+  "hq": {
+   "city": "Bolingbrook",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Bolingbrook",
+    "country": "US",
+    "lat": 41.7,
+    "lng": -88.07
+   }
+  ],
+  "type": "nonprofit_public",
+  "employer_type": "public",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "staff": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Village government with its own Planning and Zoning functions for land use and development.",
+  "open_roles": [],
+  "careers_checked": true,
+  "field": "planning",
+  "found_in": [
+   "us-census-places-50k"
+  ]
+ },
+ {
+  "name": "City of Troy",
+  "website": "https://www.troyny.gov/",
+  "careers_url": "https://www.troyny.gov/Jobs.aspx",
+  "evidence_url": "https://www.troyny.gov/Jobs.aspx?UniqueId=99&From=All&CommunityJobs=False&JobID=Commissioner-of-Planning-and-Community-D-230",
+  "evidence": "https://www.troyny.gov/Jobs.aspx?UniqueId=99&From=All&CommunityJobs=False&JobID=Commissioner-of-Planning-and-Community-D-230",
+  "hq": {
+   "city": "Troy",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Troy",
+    "country": "US",
+    "lat": 42.73,
+    "lng": -73.69
+   }
+  ],
+  "type": "nonprofit_public",
+  "employer_type": "public",
+  "focus": [
+   "planning_policy",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "staff": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "City government with a Department of Planning and Community Development; currently recruiting its commissioner.",
+  "open_roles": [
+   {
+    "title": "Commissioner of Planning and Community Development",
+    "city": "Troy",
+    "country": "US",
+    "url": "https://www.troyny.gov/Jobs.aspx?UniqueId=99&From=All&CommunityJobs=False&JobID=Commissioner-of-Planning-and-Community-D-230"
+   }
+  ],
+  "careers_checked": true,
+  "field": "planning",
+  "found_in": [
+   "us-census-places-50k"
+  ]
+ },
+ {
+  "name": "Lafayette Consolidated Government",
+  "website": "https://www.lafayettela.gov/",
+  "careers_url": "https://www.lafayettela.gov/your-government/career-opportunities/",
+  "evidence_url": "https://www.lafayettela.gov/business-development/planning-and-development/",
+  "evidence": "https://www.lafayettela.gov/business-development/planning-and-development/",
+  "hq": {
+   "city": "Lafayette",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Lafayette",
+    "country": "US",
+    "lat": 30.22,
+    "lng": -92.02
+   }
+  ],
+  "type": "nonprofit_public",
+  "employer_type": "public",
+  "focus": [
+   "planning_policy",
+   "development_planning",
+   "mobility"
+  ],
+  "size": null,
+  "staff": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "City-parish government with a Planning and Development department; hosts the Lafayette Area MPO.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "us-bts-ntad-mpo",
+   "us-census-places-50k"
+  ]
+ },
+ {
+  "name": "Alamo Area Metropolitan Planning Organization",
+  "website": "https://www.alamoareampo.org/",
+  "careers_url": "https://www.alamoareampo.org/joinourteam/jobs/",
+  "evidence_url": "https://www.alamoareampo.org/Plans/UPWP/",
+  "evidence": "https://www.alamoareampo.org/Plans/UPWP/",
+  "hq": {
+   "city": "San Antonio",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "San Antonio",
+    "country": "US",
+    "lat": 29.42,
+    "lng": -98.49
+   }
+  ],
+  "type": "nonprofit_public",
+  "employer_type": "public",
+  "focus": [
+   "mobility",
+   "planning_policy"
+  ],
+  "size": null,
+  "staff": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Metropolitan planning organization for the San Antonio region preparing the long-range transportation plan Mobility 2050.",
+  "open_roles": [
+   {
+    "title": "Air Quality (AQ) Conformity Analyst",
+    "city": "San Antonio",
+    "country": "US",
+    "url": "https://www.alamoareampo.org/joinourteam/jobs/postings/AQ-conformity-analyst/Air_Quality_Conformity_Analyst_October2026_final.pdf"
+   }
+  ],
+  "careers_checked": true,
+  "field": "mobility",
+  "found_in": [
+   "us-bts-ntad-mpo"
+  ]
+ },
+ {
+  "name": "Northwest Arkansas Regional Planning Commission",
+  "website": "https://www.nwarpc.org/",
+  "careers_url": "https://www.nwarpc.org/",
+  "evidence_url": "https://www.nwarpc.org/metropolitan-planning-organization-mpo/",
+  "evidence": "https://www.nwarpc.org/metropolitan-planning-organization-mpo/",
+  "hq": {
+   "city": "Springdale",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Springdale",
+    "country": "US",
+    "lat": 36.19,
+    "lng": -94.13
+   }
+  ],
+  "type": "nonprofit_public",
+  "employer_type": "public",
+  "focus": [
+   "mobility",
+   "planning_policy",
+   "strategy_research"
+  ],
+  "size": null,
+  "staff": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Regional council of governments and MPO for Northwest Arkansas doing regional, transportation and community planning.",
+  "open_roles": [
+   {
+    "title": "Regional Planning Internship (Planning Intern)",
+    "city": "Springdale",
+    "country": "US",
+    "url": "https://www.nwarpc.org/wp-content/uploads/2026/11/Regional-Planning-Intern-Job-Description.pdf"
+   }
+  ],
+  "careers_checked": true,
+  "field": "planning",
+  "found_in": [
+   "us-bts-ntad-mpo"
+  ]
+ },
+ {
+  "name": "Regional Planning Commission of Greater Birmingham",
+  "website": "https://www.rpcgb.org/",
+  "careers_url": "https://www.rpcgb.org/employment-1",
+  "evidence_url": "https://www.rpcgb.org/metropolitan-planning-organization",
+  "evidence": "https://www.rpcgb.org/metropolitan-planning-organization",
+  "hq": {
+   "city": "Birmingham",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Birmingham",
+    "country": "US",
+    "lat": 33.52,
+    "lng": -86.81
+   }
+  ],
+  "type": "nonprofit_public",
+  "employer_type": "public",
+  "focus": [
+   "mobility",
+   "planning_policy"
+  ],
+  "size": null,
+  "staff": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Regional planning commission that staffs the Birmingham MPO and offers community planning services.",
+  "open_roles": [],
+  "careers_checked": true,
+  "field": "planning",
+  "found_in": [
+   "us-bts-ntad-mpo"
+  ]
+ },
+ {
+  "name": "Central Florida Regional Planning Council",
+  "website": "https://www.cfrpc.org/",
+  "careers_url": "https://www.cfrpc.org/employment",
+  "evidence_url": "https://www.cfrpc.org/",
+  "evidence": "https://www.cfrpc.org/",
+  "hq": {
+   "city": "Bartow",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Bartow",
+    "country": "US",
+    "lat": 27.9,
+    "lng": -81.84
+   }
+  ],
+  "type": "nonprofit_public",
+  "employer_type": "public",
+  "focus": [
+   "planning_policy",
+   "mobility"
+  ],
+  "size": null,
+  "staff": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Regional planning council in Central Florida that staffs the Heartland Regional Transportation Planning Organization.",
+  "open_roles": [],
+  "careers_checked": true,
+  "field": "planning",
+  "found_in": [
+   "us-bts-ntad-mpo"
+  ]
+ },
+ {
+  "name": "West Piedmont Planning District Commission",
+  "website": "https://westpiedmontpdc.org/",
+  "careers_url": "https://westpiedmontpdc.org/wppdc-careers/",
+  "evidence_url": "https://westpiedmontpdc.org/community-development/",
+  "evidence": "https://westpiedmontpdc.org/community-development/",
+  "hq": {
+   "city": "Martinsville",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Martinsville",
+    "country": "US",
+    "lat": 36.69,
+    "lng": -79.87
+   }
+  ],
+  "type": "nonprofit_public",
+  "employer_type": "public",
+  "focus": [
+   "planning_policy",
+   "mobility",
+   "climate_resilience"
+  ],
+  "size": null,
+  "staff": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Regional planning district commission doing community development, hazard mitigation and transportation planning; staffs the Danville MPO.",
+  "open_roles": [],
+  "careers_checked": true,
+  "field": "planning",
+  "found_in": [
+   "us-bts-ntad-mpo"
+  ]
+ },
+ {
+  "name": "Northeastern Pennsylvania Alliance",
+  "website": "https://www.nepa-alliance.org/",
+  "careers_url": "https://www.nepa-alliance.org/employment/",
+  "evidence_url": "https://nepa-alliance.org/transportation/",
+  "evidence": "https://nepa-alliance.org/transportation/",
+  "hq": {
+   "city": "Pittston",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Pittston",
+    "country": "US",
+    "lat": 41.33,
+    "lng": -75.79
+   }
+  ],
+  "type": "nonprofit_public",
+  "employer_type": "public",
+  "focus": [
+   "mobility",
+   "planning_policy"
+  ],
+  "size": null,
+  "staff": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Regional development and planning organization providing transportation planning services for Northeastern Pennsylvania.",
+  "open_roles": [],
+  "careers_checked": true,
+  "field": "mobility",
+  "found_in": [
+   "us-bts-ntad-mpo"
+  ]
+ },
+ {
+  "name": "Erie Regional Planning Commission",
+  "website": "https://www.eriecounty.oh.gov/ErieRegionalPlanningCommission.aspx",
+  "careers_url": "https://www.eriecounty.oh.gov/HumanResources.aspx",
+  "evidence_url": "https://www.eriecounty.oh.gov/ErieRegionalPlanningCommission.aspx",
+  "evidence": "https://www.eriecounty.oh.gov/ErieRegionalPlanningCommission.aspx",
+  "hq": {
+   "city": "Sandusky",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Sandusky",
+    "country": "US",
+    "lat": 41.45,
+    "lng": -82.71
+   }
+  ],
+  "type": "nonprofit_public",
+  "employer_type": "public",
+  "focus": [
+   "planning_policy",
+   "mobility"
+  ],
+  "size": null,
+  "staff": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "County regional planning commission that also serves as the MPO for Erie County, Ohio.",
+  "open_roles": [],
+  "careers_checked": true,
+  "field": "planning",
+  "found_in": [
+   "us-bts-ntad-mpo"
+  ]
+ },
+ {
+  "name": "Sound Transit (Central Puget Sound Regional Transit Authority)",
+  "website": "https://www.soundtransit.org/",
+  "careers_url": "https://recruiting.ultipro.com/SOU1036SOUND/JobBoard/dcc5dbea-875e-4cd1-bfd2-8e046cecc54f/",
+  "evidence_url": "https://www.soundtransit.org/system-expansion/planning-future-service",
+  "evidence": "https://www.soundtransit.org/system-expansion/planning-future-service",
+  "hq": {
+   "city": "Seattle",
+   "country": "US"
+  },
+  "offices": [
+   {
+    "city": "Seattle",
+    "country": "US",
+    "lat": 47.61,
+    "lng": -122.33
+   }
+  ],
+  "type": "nonprofit_public",
+  "employer_type": "public",
+  "focus": [
+   "mobility",
+   "planning_policy"
+  ],
+  "size": null,
+  "staff": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Regional transit authority planning and building light rail and bus expansion in the Puget Sound region.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "found_in": [
+   "us-ntd-2024-top100"
+  ]
+ }
+]

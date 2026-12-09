@@ -1,0 +1,3613 @@
+[
+ {
+  "name": "BIG Städtebau (BIG-BAU)",
+  "website": "https://big-bau.de/",
+  "careers_url": null,
+  "evidence_url": "https://big-bau.de/leistungen/stadtentwicklung/",
+  "hq": {
+   "city": "Kronshagen",
+   "country": "DE"
+  },
+  "offices": [
+   {
+    "city": "Kronshagen",
+    "country": "DE",
+    "lat": 54.34,
+    "lng": 10.08
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "regeneration_waterfront",
+   "housing_neighbourhoods",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Redevelopment agency and planning consultancy handling urban development, neighbourhood renewal and Städtebauförderung programmes for municipalities.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "housing_regeneration",
+  "evidence": "https://big-bau.de/leistungen/stadtentwicklung/",
+  "found_in": [
+   "de-ted-urbanplanning"
+  ],
+  "staff": null
+ },
+ {
+  "name": "GOS Gesellschaft für Ortsentwicklung und Stadterneuerung",
+  "website": "https://gos-gsom.de/",
+  "careers_url": "https://gos-gsom.de/karriere-gos/",
+  "evidence_url": "https://gos-gsom.de/planung-und-konzepte/",
+  "hq": {
+   "city": "Kiel",
+   "country": "DE"
+  },
+  "offices": [
+   {
+    "city": "Kiel",
+    "country": "DE",
+    "lat": 54.32,
+    "lng": 10.14
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "regeneration_waterfront",
+   "planning_policy",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Kiel consultancy for town development and urban renewal, preparing plans, concepts and masterplans for municipalities.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "housing_regeneration",
+  "evidence": "https://gos-gsom.de/planung-und-konzepte/",
+  "found_in": [
+   "de-ted-urbanplanning"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Planungsgruppe Stadtbüro",
+  "website": "https://www.stadtbuero.com/",
+  "careers_url": "https://www.stadtbuero.com/jobs",
+  "evidence_url": "https://www.stadtbuero.com/",
+  "hq": {
+   "city": "Dortmund",
+   "country": "DE"
+  },
+  "offices": [
+   {
+    "city": "Dortmund",
+    "country": "DE",
+    "lat": 51.51,
+    "lng": 7.47
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "regeneration_waterfront",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Dortmund planning office working on urban development and urban renewal concepts for cities and towns.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.stadtbuero.com/",
+  "found_in": [
+   "de-ted-urbanplanning"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Mieterberatung Prenzlauer Berg",
+  "website": "https://www.mieterberatungpb.de/",
+  "careers_url": null,
+  "evidence_url": "https://www.mieterberatungpb.de/ueber-uns/selbstverstaendnis",
+  "hq": {
+   "city": "Berlin",
+   "country": "DE"
+  },
+  "offices": [
+   {
+    "city": "Berlin",
+    "country": "DE",
+    "lat": 52.52,
+    "lng": 13.4
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "housing_neighbourhoods",
+   "regeneration_waterfront",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Berlin office providing tenant advice, neighbourhood management and social urban development services in renewal areas.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "housing_regeneration",
+  "evidence": "https://www.mieterberatungpb.de/ueber-uns/selbstverstaendnis",
+  "found_in": [
+   "de-ted-urbanplanning"
+  ],
+  "staff": null
+ },
+ {
+  "name": "gruppe F Landschaftsarchitektur",
+  "website": "https://gruppef.com/",
+  "careers_url": "https://gruppef.com/jobs/",
+  "evidence_url": "https://gruppef.com/projekte/",
+  "hq": {
+   "city": "Berlin",
+   "country": "DE"
+  },
+  "offices": [
+   {
+    "city": "Berlin",
+    "country": "DE",
+    "lat": 52.52,
+    "lng": 13.4
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space",
+   "landscape_urbanism",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Berlin landscape architects planning open spaces and public parks, with climate adaptation and landscape planning work.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "evidence": "https://gruppef.com/projekte/",
+  "found_in": [
+   "de-ted-urbanplanning"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Enviro-Plan",
+  "website": "https://enviro-plan.de/",
+  "careers_url": "https://enviro-plan.de/karriere/stellenanzeigen.html",
+  "evidence_url": "https://enviro-plan.de/",
+  "hq": {
+   "city": "Odernheim am Glan",
+   "country": "DE"
+  },
+  "offices": [
+   {
+    "city": "Odernheim am Glan",
+    "country": "DE",
+    "lat": 49.77,
+    "lng": 7.7
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "development_planning",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Planning office preparing land-use and development plans (Bauleitplanung) and urban planning studies for municipalities.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://enviro-plan.de/",
+  "found_in": [
+   "de-ted-urbanplanning",
+   "de-ted-transport"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Froelich & Sporbeck (FSU)",
+  "website": "https://fsumwelt.de/",
+  "careers_url": "https://fsumwelt.de/karriere",
+  "evidence_url": "https://fsumwelt.de/kompetenzen",
+  "hq": {
+   "city": "Bochum",
+   "country": "DE"
+  },
+  "offices": [
+   {
+    "city": "Bochum",
+    "country": "DE",
+    "lat": 51.48,
+    "lng": 7.22
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Environmental planning consultancy supporting land-use planning and infrastructure projects with environmental and landscape planning.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "climate_environment",
+  "evidence": "https://fsumwelt.de/kompetenzen",
+  "found_in": [
+   "de-ted-urbanplanning",
+   "de-ted-landscape",
+   "de-ted-transport"
+  ],
+  "staff": null
+ },
+ {
+  "name": "faktorgruen Landschaftsarchitekten",
+  "website": "https://faktorgruen.de/",
+  "careers_url": "https://faktorgruen.de/karriere/",
+  "evidence_url": "https://faktorgruen.de/",
+  "hq": {
+   "city": null,
+   "country": "DE"
+  },
+  "offices": [],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space",
+   "landscape_urbanism",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Landscape architects designing public open spaces and preparing regional and open-space planning, including urban design projects.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "evidence": "https://faktorgruen.de/",
+  "found_in": [
+   "de-ted-urbanplanning",
+   "de-ted-landscape"
+  ],
+  "staff": null
+ },
+ {
+  "name": "PTV Group (Transport Consult)",
+  "website": "https://www.ptvgroup.com/de",
+  "careers_url": null,
+  "evidence_url": "https://www.ptvgroup.com/de",
+  "hq": {
+   "city": null,
+   "country": "DE"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "mobility",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Transport planning software and consulting group; its consulting arm prepares traffic and mobility plans for cities and regions.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "evidence": "https://www.ptvgroup.com/de",
+  "found_in": [
+   "de-ted-urbanplanning"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Stadtberatung Dr. Sven Fries",
+  "website": "https://www.stadtberatung.info/",
+  "careers_url": "https://www.stadtberatung.info/stellenangebote/",
+  "evidence_url": "https://www.stadtberatung.info/profil/",
+  "hq": {
+   "city": "Ostfildern",
+   "country": "DE"
+  },
+  "offices": [
+   {
+    "city": "Ostfildern",
+    "country": "DE",
+    "lat": 48.72,
+    "lng": 9.26
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "regeneration_waterfront",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Consultancy for urban development, integrated urban development concepts and neighbourhood management for municipalities.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.stadtberatung.info/profil/",
+  "found_in": [
+   "de-ted-urbanplanning"
+  ],
+  "staff": null
+ },
+ {
+  "name": "nts Ingenieurgesellschaft",
+  "website": "https://www.nts-plan.de/",
+  "careers_url": "https://www.nts-plan.de/de/karriere/",
+  "evidence_url": "https://www.nts-plan.de/",
+  "hq": {
+   "city": "Münster",
+   "country": "DE"
+  },
+  "offices": [
+   {
+    "city": "Münster",
+    "country": "DE",
+    "lat": 51.96,
+    "lng": 7.63
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "development_planning",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Münster engineering and planning firm working on land-use planning, transport planning and environmental planning.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.nts-plan.de/",
+  "found_in": [
+   "de-ted-urbanplanning",
+   "de-ted-transport"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Kling Consult",
+  "website": "https://www.klingconsult.de/",
+  "careers_url": null,
+  "evidence_url": "https://www.klingconsult.de/kompetenzen/projekte/",
+  "hq": {
+   "city": "Krumbach",
+   "country": "DE"
+  },
+  "offices": [
+   {
+    "city": "Krumbach",
+    "country": "DE",
+    "lat": 48.24,
+    "lng": 10.36
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "development_planning",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Multidisciplinary engineering firm with an urban planning team preparing land-use and development plans for Bavarian municipalities.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.klingconsult.de/kompetenzen/projekte/",
+  "found_in": [
+   "de-ted-urbanplanning"
+  ],
+  "staff": null
+ },
+ {
+  "name": "mobildenker",
+  "website": "https://mobildenker.de/",
+  "careers_url": null,
+  "evidence_url": "https://mobildenker.de/",
+  "hq": {
+   "city": "Leichlingen",
+   "country": "DE"
+  },
+  "offices": [
+   {
+    "city": "Leichlingen",
+    "country": "DE",
+    "lat": 51.11,
+    "lng": 7.02
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "mobility",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Mobility planning office working on transport planning, mobility concepts and their integration into urban land-use planning.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "evidence": "https://mobildenker.de/",
+  "found_in": [
+   "de-ted-urbanplanning"
+  ],
+  "staff": null
+ },
+ {
+  "name": "GUUT Stadtentwicklung",
+  "website": "https://www.stadtguut.de/",
+  "careers_url": null,
+  "evidence_url": "https://www.stadtguut.de/projekte/",
+  "hq": {
+   "city": "Bochum",
+   "country": "DE"
+  },
+  "offices": [
+   {
+    "city": "Bochum",
+    "country": "DE",
+    "lat": 51.48,
+    "lng": 7.22
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Bochum office for urban development, framework plans and masterplans, and urban renewal projects.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "evidence": "https://www.stadtguut.de/projekte/",
+  "found_in": [
+   "de-ted-urbanplanning"
+  ],
+  "staff": null
+ },
+ {
+  "name": "WipflerPLAN Planungsgesellschaft",
+  "website": "https://wipflerplan.de/",
+  "careers_url": "https://wipflerplan.de/karriere/",
+  "evidence_url": "https://wipflerplan.de/leistungen/architektur/stadtplanung/",
+  "hq": {
+   "city": "Lauf an der Pegnitz",
+   "country": "DE"
+  },
+  "offices": [
+   {
+    "city": "Lauf an der Pegnitz",
+    "country": "DE",
+    "lat": 49.51,
+    "lng": 11.28
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "development_planning",
+   "mobility",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Multidisciplinary planning firm with urban planning, transport planning and landscape planning departments.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://wipflerplan.de/leistungen/architektur/stadtplanung/",
+  "found_in": [
+   "de-ted-urbanplanning",
+   "de-ted-landscape"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Kortemeier Brokmann Landschaftsarchitekten",
+  "website": "https://www.kortemeier-brokmann.de/",
+  "careers_url": "https://www.kortemeier-brokmann.de/karriere",
+  "evidence_url": "https://www.kortemeier-brokmann.de/projekte/landschaft-und-umwelt/",
+  "hq": {
+   "city": "Herford",
+   "country": "DE"
+  },
+  "offices": [
+   {
+    "city": "Herford",
+    "country": "DE",
+    "lat": 52.11,
+    "lng": 8.67
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space",
+   "landscape_urbanism",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Landscape architects working on urban open spaces, framework plans and landscape and environmental planning.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "evidence": "https://www.kortemeier-brokmann.de/projekte/landschaft-und-umwelt/",
+  "found_in": [
+   "de-ted-urbanplanning",
+   "de-ted-landscape"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Winking · Froh Architekten",
+  "website": "https://www.winking-froh.de/",
+  "careers_url": "https://www.winking-froh.de/de/jobs",
+  "evidence_url": "https://www.winking-froh.de/",
+  "hq": {
+   "city": "Hamburg",
+   "country": "DE"
+  },
+  "offices": [
+   {
+    "city": "Hamburg",
+    "country": "DE",
+    "lat": 53.55,
+    "lng": 9.99
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Hamburg architects with an urban design practice producing masterplans and neighbourhood development projects.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "evidence": "https://www.winking-froh.de/",
+  "found_in": [
+   "de-ted-urbanplanning"
+  ],
+  "staff": null
+ },
+ {
+  "name": "WES LandschaftsArchitektur",
+  "website": "https://www.wes-la.de/de/",
+  "careers_url": "https://www.wes-la.de/de/Jobs/",
+  "evidence_url": "https://www.wes-la.de/de/projekte/",
+  "hq": {
+   "city": "Hamburg",
+   "country": "DE"
+  },
+  "offices": [
+   {
+    "city": "Hamburg",
+    "country": "DE",
+    "lat": 53.55,
+    "lng": 9.99
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space",
+   "masterplanning",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Hamburg landscape architects designing public spaces and contributing to masterplans and urban district development.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "evidence": "https://www.wes-la.de/de/projekte/",
+  "found_in": [
+   "de-ted-urbanplanning"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Fugmann Janotta Partner",
+  "website": "https://www.fjp.berlin/de/",
+  "careers_url": "https://www.fjp.berlin/de/jobs/",
+  "evidence_url": "https://www.fjp.berlin/de/kategorie_umwelt/landschaftsplanung/",
+  "hq": {
+   "city": "Berlin",
+   "country": "DE"
+  },
+  "offices": [
+   {
+    "city": "Berlin",
+    "country": "DE",
+    "lat": 52.52,
+    "lng": 13.4
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "planning_policy",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Berlin landscape architects and environmental planners preparing landscape, regional and environmental plans alongside open-space design.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "climate_environment",
+  "evidence": "https://www.fjp.berlin/de/kategorie_umwelt/landschaftsplanung/",
+  "found_in": [
+   "de-ted-urbanplanning",
+   "de-ted-transport"
+  ],
+  "staff": null
+ },
+ {
+  "name": "HHP.raumentwicklung",
+  "website": "https://hhp-raumentwicklung.de/",
+  "careers_url": null,
+  "evidence_url": "https://hhp-raumentwicklung.de/raumplanung-und-regionalentwicklung/",
+  "hq": {
+   "city": "Rottenburg am Neckar",
+   "country": "DE"
+  },
+  "offices": [
+   {
+    "city": "Rottenburg am Neckar",
+    "country": "DE",
+    "lat": 48.48,
+    "lng": 8.93
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Office for spatial and regional development preparing urban and regional planning studies and landscape plans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://hhp-raumentwicklung.de/raumplanung-und-regionalentwicklung/",
+  "found_in": [
+   "de-ted-urbanplanning"
+  ],
+  "staff": null
+ },
+ {
+  "name": "IVAS Ingenieurbüro für Verkehrsanlagen und -systeme",
+  "website": "https://ivas-ingenieure.de/",
+  "careers_url": null,
+  "evidence_url": "https://ivas-ingenieure.de/verkehrsplanung/",
+  "hq": {
+   "city": "Dresden",
+   "country": "DE"
+  },
+  "offices": [
+   {
+    "city": "Dresden",
+    "country": "DE",
+    "lat": 51.05,
+    "lng": 13.74
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "mobility",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Dresden transport planning office producing mobility concepts and traffic planning for cities.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "evidence": "https://ivas-ingenieure.de/verkehrsplanung/",
+  "found_in": [
+   "de-ted-urbanplanning"
+  ],
+  "staff": null
+ },
+ {
+  "name": "CIMA Beratung + Management",
+  "website": "https://www.cima.de/",
+  "careers_url": "https://www.cima.de/karriere/",
+  "evidence_url": "https://www.cima.de/stadtplanung/",
+  "hq": {
+   "city": null,
+   "country": "DE"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Consultancy with an urban planning division preparing land-use plans and urban and regional development concepts.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.cima.de/stadtplanung/",
+  "found_in": [
+   "de-ted-urbanplanning"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Rehwaldt Landschaftsarchitekten",
+  "website": "https://www.rehwaldt.de/de/",
+  "careers_url": null,
+  "evidence_url": "https://www.rehwaldt.de/de/projekte",
+  "hq": {
+   "city": "Dresden",
+   "country": "DE"
+  },
+  "offices": [
+   {
+    "city": "Dresden",
+    "country": "DE",
+    "lat": 51.05,
+    "lng": 13.74
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space",
+   "masterplanning",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Dresden landscape architects designing public spaces and producing framework plans and masterplans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "evidence": "https://www.rehwaldt.de/de/projekte",
+  "found_in": [
+   "de-ted-urbanplanning",
+   "de-ted-landscape"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Franz Reschke Landschaftsarchitektur",
+  "website": "http://www.franzreschke.de/",
+  "careers_url": null,
+  "evidence_url": "http://www.franzreschke.de/buero/",
+  "hq": {
+   "city": "Berlin",
+   "country": "DE"
+  },
+  "offices": [
+   {
+    "city": "Berlin",
+    "country": "DE",
+    "lat": 52.52,
+    "lng": 13.4
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space",
+   "urban_design",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Berlin landscape architecture office working on public space, open-space planning and urban design.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "evidence": "http://www.franzreschke.de/buero/",
+  "found_in": [
+   "de-ted-urbanplanning",
+   "ch-simap-awards"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Georg von Gayl Landschaftsarchitekten",
+  "website": "https://www.georgvongayl.de/",
+  "careers_url": "https://www.georgvongayl.de/jobs/",
+  "evidence_url": "https://www.georgvongayl.de/ueber-uns/",
+  "hq": {
+   "city": "Berlin",
+   "country": "DE"
+  },
+  "offices": [
+   {
+    "city": "Berlin",
+    "country": "DE",
+    "lat": 52.52,
+    "lng": 13.4
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space",
+   "urban_design",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Berlin landscape architects combining open-space planning with urban design and masterplanning.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "evidence": "https://www.georgvongayl.de/ueber-uns/",
+  "found_in": [
+   "de-ted-urbanplanning"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Jung Stadtkonzepte",
+  "website": "https://jung-stadtkonzepte.de/",
+  "careers_url": "https://jung-stadtkonzepte.de/buero/jobs/",
+  "evidence_url": "https://jung-stadtkonzepte.de/projekte/",
+  "hq": {
+   "city": "Cologne",
+   "country": "DE"
+  },
+  "offices": [
+   {
+    "city": "Cologne",
+    "country": "DE",
+    "lat": 50.94,
+    "lng": 6.96
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "regeneration_waterfront",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Cologne urban planning office preparing integrated urban development concepts, neighbourhood development and land-use plans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://jung-stadtkonzepte.de/projekte/",
+  "found_in": [
+   "de-ted-urbanplanning"
+  ],
+  "staff": null
+ },
+ {
+  "name": "NUWELA Büro für Städtebau und Landschaftsarchitektur",
+  "website": "https://nuwela.de/",
+  "careers_url": null,
+  "evidence_url": "https://nuwela.de/",
+  "hq": {
+   "city": "Munich",
+   "country": "DE"
+  },
+  "offices": [
+   {
+    "city": "Munich",
+    "country": "DE",
+    "lat": 48.14,
+    "lng": 11.58
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "new_districts"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Munich office for urban design and landscape architecture working on neighbourhood development and urban planning.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "evidence": "https://nuwela.de/",
+  "found_in": [
+   "de-ted-urbanplanning"
+  ],
+  "staff": null
+ },
+ {
+  "name": "toponauten",
+  "website": "https://toponauten.de/",
+  "careers_url": null,
+  "evidence_url": "https://toponauten.de/",
+  "hq": {
+   "city": "Freising",
+   "country": "DE"
+  },
+  "offices": [
+   {
+    "city": "Freising",
+    "country": "DE",
+    "lat": 48.4,
+    "lng": 11.74
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space",
+   "urban_design",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Landscape architecture and urban planning office designing public spaces and neighbourhood development.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "evidence": "https://toponauten.de/",
+  "found_in": [
+   "de-ted-urbanplanning"
+  ],
+  "staff": null
+ },
+ {
+  "name": "lohrer.hochrein landschaftsarchitekten und stadtplaner",
+  "website": "https://www.lohrer-hochrein.de/",
+  "careers_url": null,
+  "evidence_url": "https://www.lohrer-hochrein.de/",
+  "hq": {
+   "city": "Munich",
+   "country": "DE"
+  },
+  "offices": [
+   {
+    "city": "Munich",
+    "country": "DE",
+    "lat": 48.14,
+    "lng": 11.58
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space",
+   "urban_design",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Landscape architects and urban planners working on public open spaces and urban planning projects.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "evidence": "https://www.lohrer-hochrein.de/",
+  "found_in": [
+   "de-ted-urbanplanning",
+   "de-ted-landscape"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Freiraumwerkstadt",
+  "website": "https://freiraumwerkstadt.de/",
+  "careers_url": "https://freiraumwerkstadt.de/offene-stellen/",
+  "evidence_url": "https://freiraumwerkstadt.de/projekte/",
+  "hq": {
+   "city": "Überlingen",
+   "country": "DE"
+  },
+  "offices": [
+   {
+    "city": "Überlingen",
+    "country": "DE",
+    "lat": 47.77,
+    "lng": 9.16
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Landscape office designing public spaces and open spaces within neighbourhood and urban development.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "evidence": "https://freiraumwerkstadt.de/projekte/",
+  "found_in": [
+   "de-ted-urbanplanning"
+  ],
+  "staff": null
+ },
+ {
+  "name": "adlerolesch Landschaftsarchitekten",
+  "website": "https://www.adlerolesch.de/",
+  "careers_url": "https://www.adlerolesch.de/de/karriere/",
+  "evidence_url": "https://www.adlerolesch.de/de/profil/",
+  "hq": {
+   "city": "Nuremberg",
+   "country": "DE"
+  },
+  "offices": [
+   {
+    "city": "Nuremberg",
+    "country": "DE",
+    "lat": 49.45,
+    "lng": 11.08
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Nuremberg landscape architects designing public spaces and contributing to urban design projects.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "evidence": "https://www.adlerolesch.de/de/profil/",
+  "found_in": [
+   "de-ted-urbanplanning"
+  ],
+  "staff": null
+ },
+ {
+  "name": "ifau Institut für angewandte Urbanistik",
+  "website": "http://www.ifau.berlin/",
+  "careers_url": null,
+  "evidence_url": "http://www.ifau.berlin/profil",
+  "hq": {
+   "city": "Berlin",
+   "country": "DE"
+  },
+  "offices": [
+   {
+    "city": "Berlin",
+    "country": "DE",
+    "lat": 52.52,
+    "lng": 13.4
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "strategy_research",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Berlin institute for applied urbanism working on urban design, urban development and neighbourhood development.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "evidence": "http://www.ifau.berlin/profil",
+  "found_in": [
+   "de-ted-urbanplanning"
+  ],
+  "staff": null
+ },
+ {
+  "name": "bbzl böhm benfer zahiri landschaften städtebau",
+  "website": "https://bbzl.de/",
+  "careers_url": "https://bbzl.de/stellen/",
+  "evidence_url": "https://bbzl.de/veroeffentlichungen_projekte/",
+  "hq": {
+   "city": "Berlin",
+   "country": "DE"
+  },
+  "offices": [
+   {
+    "city": "Berlin",
+    "country": "DE",
+    "lat": 52.52,
+    "lng": 13.4
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Berlin office for urban design and landscape producing framework plans and masterplans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "evidence": "https://bbzl.de/veroeffentlichungen_projekte/",
+  "found_in": [
+   "de-ted-urbanplanning"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Planungsgruppe Umwelt",
+  "website": "https://www.plagrum.de/",
+  "careers_url": null,
+  "evidence_url": "https://www.plagrum.de/",
+  "hq": {
+   "city": "Hanover",
+   "country": "DE"
+  },
+  "offices": [
+   {
+    "city": "Hanover",
+    "country": "DE",
+    "lat": 52.37,
+    "lng": 9.74
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Hanover environmental planning office preparing landscape, regional and land-use related environmental plans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "climate_environment",
+  "evidence": "https://www.plagrum.de/",
+  "found_in": [
+   "de-ted-urbanplanning",
+   "de-ted-transport"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Logo verde Stadtplaner und Landschaftsarchitekten",
+  "website": "https://logoverde.de/start",
+  "careers_url": "https://logoverde.de/karriere",
+  "evidence_url": "https://logoverde.de/start",
+  "hq": {
+   "city": "Landshut",
+   "country": "DE"
+  },
+  "offices": [
+   {
+    "city": "Landshut",
+    "country": "DE",
+    "lat": 48.54,
+    "lng": 12.15
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "development_planning",
+   "urban_design",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Landshut urban planners and landscape architects preparing development plans, land-use plans and urban development studies.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://logoverde.de/start",
+  "found_in": [
+   "de-ted-urbanplanning"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Stadt- und Verkehrsplanungsbüro Kaulen (SVK)",
+  "website": "https://www.svk-kaulen.de/de/",
+  "careers_url": "https://www.svk-kaulen.de/de/stellenangebote_d9712",
+  "evidence_url": "https://www.svk-kaulen.de/de/stadtplanung",
+  "hq": {
+   "city": "Aachen",
+   "country": "DE"
+  },
+  "offices": [
+   {
+    "city": "Aachen",
+    "country": "DE",
+    "lat": 50.78,
+    "lng": 6.08
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "mobility",
+   "development_planning",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Aachen office for urban and transport planning, preparing development plans, masterplans and traffic plans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "evidence": "https://www.svk-kaulen.de/de/stadtplanung",
+  "found_in": [
+   "de-ted-urbanplanning"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Institut Raum & Energie",
+  "website": "https://www.raum-energie.de/startseite/",
+  "careers_url": null,
+  "evidence_url": "https://www.raum-energie.de/projekte/",
+  "hq": {
+   "city": "Wedel",
+   "country": "DE"
+  },
+  "offices": [
+   {
+    "city": "Wedel",
+    "country": "DE",
+    "lat": 53.58,
+    "lng": 9.7
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Institute for urban and regional development and planning studies, including village development and mobility concepts.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.raum-energie.de/projekte/",
+  "found_in": [
+   "de-ted-urbanplanning"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Rupprecht Consult",
+  "website": "https://www.rupprecht-consult.eu/",
+  "careers_url": "https://www.rupprecht-consult.eu/career",
+  "evidence_url": "https://www.rupprecht-consult.eu/",
+  "hq": {
+   "city": "Cologne",
+   "country": "DE"
+  },
+  "offices": [
+   {
+    "city": "Cologne",
+    "country": "DE",
+    "lat": 50.94,
+    "lng": 6.96
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "mobility",
+   "strategy_research",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Research and consulting firm for sustainable urban mobility and climate-neutral mobility concepts for cities.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "evidence": "https://www.rupprecht-consult.eu/",
+  "found_in": [
+   "de-ted-urbanplanning"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Schegk Landschaftsarchitekten Stadtplaner",
+  "website": "https://www.schegk.de/",
+  "careers_url": "https://www.schegk.de/images/StellenanzeigeJuni2023-hp.jpg",
+  "evidence_url": "https://www.schegk.de/",
+  "hq": {
+   "city": "Haimhausen",
+   "country": "DE"
+  },
+  "offices": [
+   {
+    "city": "Haimhausen",
+    "country": "DE",
+    "lat": 48.32,
+    "lng": 11.56
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Landscape architects and urban planners working on public space and urban design projects in Bavaria.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "evidence": "https://www.schegk.de/",
+  "found_in": [
+   "de-ted-urbanplanning"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Bruun & Möllers Landschaftsarchitekten",
+  "website": "https://www.bm-la.de/",
+  "careers_url": "https://www.bm-la.de/jobs/praktikum",
+  "evidence_url": "https://www.bm-la.de/",
+  "hq": {
+   "city": "Hamburg",
+   "country": "DE"
+  },
+  "offices": [
+   {
+    "city": "Hamburg",
+    "country": "DE",
+    "lat": 53.55,
+    "lng": 9.99
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space",
+   "masterplanning",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Hamburg landscape architects designing streets and public spaces and working on masterplans and neighbourhood development.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "evidence": "https://www.bm-la.de/",
+  "found_in": [
+   "de-ted-urbanplanning",
+   "de-ted-landscape"
+  ],
+  "staff": null
+ },
+ {
+  "name": "TGP Trüper Gondesen Partner Landschaftsarchitekten",
+  "website": "https://tgp-la.de/",
+  "careers_url": "https://tgp-la.de/karriere",
+  "evidence_url": "https://tgp-la.de/das-buero",
+  "hq": {
+   "city": "Lübeck",
+   "country": "DE"
+  },
+  "offices": [
+   {
+    "city": "Lübeck",
+    "country": "DE",
+    "lat": 53.87,
+    "lng": 10.69
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space",
+   "landscape_urbanism",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Lübeck landscape architects working on open-space planning, public space and landscape planning.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "evidence": "https://tgp-la.de/das-buero",
+  "found_in": [
+   "de-ted-urbanplanning"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Stattbau München",
+  "website": "https://www.stattbau-muenchen.de/home.html",
+  "careers_url": null,
+  "evidence_url": "https://www.stattbau-muenchen.de/themenfelder/quartier.html",
+  "hq": {
+   "city": "Munich",
+   "country": "DE"
+  },
+  "offices": [
+   {
+    "city": "Munich",
+    "country": "DE",
+    "lat": 48.14,
+    "lng": 11.58
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "housing_neighbourhoods",
+   "participation",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Munich consultancy for neighbourhood development, community housing projects and mobility concepts in residential districts.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "housing_regeneration",
+  "evidence": "https://www.stattbau-muenchen.de/themenfelder/quartier.html",
+  "found_in": [
+   "de-ted-urbanplanning"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Planergruppe Oberhausen (die planergruppe)",
+  "website": "https://www.die-planergruppe.de/",
+  "careers_url": "https://www.die-planergruppe.de/jobs/",
+  "evidence_url": "https://www.die-planergruppe.de/2026/04/29/planungswerkstatt-campus-duisburg/",
+  "hq": {
+   "city": "Essen",
+   "country": "DE"
+  },
+  "offices": [
+   {
+    "city": "Essen",
+    "country": "DE",
+    "lat": 51.46,
+    "lng": 7.01
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Planning group in the Ruhr working on urban development and planning workshops with municipalities.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.die-planergruppe.de/2026/04/29/planungswerkstatt-campus-duisburg/",
+  "found_in": [
+   "de-ted-urbanplanning"
+  ],
+  "staff": null
+ },
+ {
+  "name": "BSG Brandenburgische Stadterneuerungsgesellschaft",
+  "website": "https://www.bsgmbh.com/",
+  "careers_url": "https://www.bsgmbh.com/ueber-uns/jobs/",
+  "evidence_url": "https://www.bsgmbh.com/arbeitsfelder/stadtentwicklung/",
+  "hq": {
+   "city": null,
+   "country": "DE"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "regeneration_waterfront",
+   "housing_neighbourhoods",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Brandenburg urban renewal company working on urban development, urban renewal and neighbourhood management.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "housing_regeneration",
+  "evidence": "https://www.bsgmbh.com/arbeitsfelder/stadtentwicklung/",
+  "found_in": [
+   "de-ted-urbanplanning"
+  ],
+  "staff": null
+ },
+ {
+  "name": "schneider+schumacher",
+  "website": "https://www.schneider-schumacher.com/",
+  "careers_url": "https://www.schneider-schumacher.com/service/jobs",
+  "evidence_url": "https://www.schneider-schumacher.com/",
+  "hq": {
+   "city": null,
+   "country": "DE"
+  },
+  "offices": [],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Architecture practice offering urban planning and urban design services alongside buildings.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "evidence": "https://www.schneider-schumacher.com/",
+  "found_in": [
+   "de-ted-urbanplanning"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Atelier Loidl Landschaftsarchitekten",
+  "website": "https://atelier-loidl.de/",
+  "careers_url": null,
+  "evidence_url": "https://atelier-loidl.de/",
+  "hq": {
+   "city": "Berlin",
+   "country": "DE"
+  },
+  "offices": [
+   {
+    "city": "Berlin",
+    "country": "DE",
+    "lat": 52.52,
+    "lng": 13.4
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Berlin landscape architects designing large public parks and public spaces and contributing to masterplans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "evidence": "https://atelier-loidl.de/",
+  "found_in": [
+   "de-ted-urbanplanning",
+   "de-ted-landscape"
+  ],
+  "staff": null
+ },
+ {
+  "name": "bäuerle landschaftsarchitektur + stadtplanung",
+  "website": "https://www.baeuerle-landschaftsarchitektur.de/",
+  "careers_url": null,
+  "evidence_url": "https://www.baeuerle-landschaftsarchitektur.de/abgeschlossene-projekte/",
+  "hq": {
+   "city": "Stuttgart",
+   "country": "DE"
+  },
+  "offices": [
+   {
+    "city": "Stuttgart",
+    "country": "DE",
+    "lat": 48.78,
+    "lng": 9.18
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Stuttgart office for landscape architecture and urban planning with urban design and open-space projects.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "evidence": "https://www.baeuerle-landschaftsarchitektur.de/abgeschlossene-projekte/",
+  "found_in": [
+   "de-ted-urbanplanning"
+  ],
+  "staff": null
+ },
+ {
+  "name": "studio grüngrau",
+  "website": "https://studiogruengrau.de/",
+  "careers_url": "https://studiogruengrau.de/karriere/",
+  "evidence_url": "https://studiogruengrau.de/ueber-uns/",
+  "hq": {
+   "city": null,
+   "country": "DE"
+  },
+  "offices": [],
+  "type": "landscape_urbanism",
+  "focus": [
+   "development_planning",
+   "public_space",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Office for landscape architecture and urban planning preparing development plans and open-space planning.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://studiogruengrau.de/ueber-uns/",
+  "found_in": [
+   "de-ted-urbanplanning"
+  ],
+  "staff": null
+ },
+ {
+  "name": "BÖREGIO Büro für Stadt- und Regionalentwicklung",
+  "website": "https://www.boeregio.de/",
+  "careers_url": null,
+  "evidence_url": "https://www.boeregio.de/über-uns/",
+  "hq": {
+   "city": "Braunschweig",
+   "country": "DE"
+  },
+  "offices": [
+   {
+    "city": "Braunschweig",
+    "country": "DE",
+    "lat": 52.27,
+    "lng": 10.52
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Braunschweig office for urban and regional development, land-use planning and regional planning.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.boeregio.de/über-uns/",
+  "found_in": [
+   "de-btu-praktikum-planungsbueros"
+  ],
+  "staff": null
+ },
+ {
+  "name": "planinvent Büro für räumliche Planung",
+  "website": "https://planinvent.de/",
+  "careers_url": null,
+  "evidence_url": "https://planinvent.de/leistungen/kommunalentwicklung/",
+  "hq": {
+   "city": "Münster",
+   "country": "DE"
+  },
+  "offices": [
+   {
+    "city": "Münster",
+    "country": "DE",
+    "lat": 51.96,
+    "lng": 7.63
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "housing_neighbourhoods",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Münster office for spatial planning preparing urban and regional development concepts and framework plans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://planinvent.de/leistungen/kommunalentwicklung/",
+  "found_in": [
+   "de-btu-praktikum-planungsbueros"
+  ],
+  "staff": null
+ },
+ {
+  "name": "INFRASTRUKTUR & UMWELT Professor Böhm und Partner",
+  "website": "https://iu-info.de/",
+  "careers_url": "https://iu-info.de/ueber-uns/stellenangebote/",
+  "evidence_url": "https://iu-info.de/",
+  "hq": {
+   "city": "Darmstadt",
+   "country": "DE"
+  },
+  "offices": [
+   {
+    "city": "Darmstadt",
+    "country": "DE",
+    "lat": 49.87,
+    "lng": 8.65
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "climate_resilience",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Consultancy for regional development, climate adaptation and infrastructure planning for regions and municipalities.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "climate_environment",
+  "evidence": "https://iu-info.de/",
+  "found_in": [
+   "de-btu-praktikum-planungsbueros"
+  ],
+  "staff": null
+ },
+ {
+  "name": "EGL Entwicklung und Gestaltung von Landschaft",
+  "website": "https://egl-plan.de/",
+  "careers_url": "https://egl-plan.de/jobs/",
+  "evidence_url": "https://egl-plan.de/projekte/",
+  "hq": {
+   "city": "Hamburg",
+   "country": "DE"
+  },
+  "offices": [
+   {
+    "city": "Hamburg",
+    "country": "DE",
+    "lat": 53.55,
+    "lng": 9.99
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space",
+   "landscape_urbanism",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Landscape architects and planners working on urban planning, open space and landscape planning projects.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "evidence": "https://egl-plan.de/projekte/",
+  "found_in": [
+   "de-ted-urbanplanning"
+  ],
+  "staff": null
+ },
+ {
+  "name": "hochC Landschaftsarchitekten",
+  "website": "https://www.hochc.de/",
+  "careers_url": "https://www.hochc.de/buero/jobs.html",
+  "evidence_url": "https://www.hochc.de/",
+  "hq": {
+   "city": "Berlin",
+   "country": "DE"
+  },
+  "offices": [
+   {
+    "city": "Berlin",
+    "country": "DE",
+    "lat": 52.52,
+    "lng": 13.4
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Berlin landscape architects designing public open spaces, school grounds and playgrounds.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "evidence": "https://www.hochc.de/",
+  "found_in": [
+   "de-ted-urbanplanning"
+  ],
+  "staff": null
+ },
+ {
+  "name": "DREIPLUS (3PLUS Freiraumplaner)",
+  "website": "https://www.3plus.de/",
+  "careers_url": null,
+  "evidence_url": "https://www.3plus.de/",
+  "hq": {
+   "city": "Aachen",
+   "country": "DE"
+  },
+  "offices": [
+   {
+    "city": "Aachen",
+    "country": "DE",
+    "lat": 50.78,
+    "lng": 6.08
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Aachen interdisciplinary team designing open spaces in urban contexts, including squares and streets.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "evidence": "https://www.3plus.de/",
+  "found_in": [
+   "de-ted-urbanplanning"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Planorama Landschaftsarchitektur",
+  "website": "https://planorama.eu/",
+  "careers_url": "https://planorama.eu/service/jobs/",
+  "evidence_url": "https://planorama.eu/",
+  "hq": {
+   "city": "Berlin",
+   "country": "DE"
+  },
+  "offices": [
+   {
+    "city": "Berlin",
+    "country": "DE",
+    "lat": 52.52,
+    "lng": 13.4
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Berlin landscape architects designing public parks, garden shows and public squares.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "evidence": "https://planorama.eu/",
+  "found_in": [
+   "de-ted-urbanplanning"
+  ],
+  "staff": null
+ },
+ {
+  "name": "raumtext",
+  "website": "https://raumtext.at/",
+  "careers_url": "https://raumtext.at/jobs/",
+  "evidence_url": "https://raumtext.at/",
+  "hq": {
+   "city": "Haus",
+   "country": "AT"
+  },
+  "offices": [
+   {
+    "city": "Haus",
+    "country": "AT",
+    "lat": 47.41,
+    "lng": 13.77
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Austrian office for spatial planning and urban and regional development, preparing local development plans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://raumtext.at/",
+  "found_in": [
+   "at-wko-raumplanung"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Regionalis Verkehrsplanung und Regionalentwicklung",
+  "website": "https://regionalis.at/",
+  "careers_url": "https://regionalis.at/verkehrsplanung/oev-knoten-und-haltestellen/",
+  "evidence_url": "https://regionalis.at/",
+  "hq": {
+   "city": "Graz",
+   "country": "AT"
+  },
+  "offices": [
+   {
+    "city": "Graz",
+    "country": "AT",
+    "lat": 47.07,
+    "lng": 15.44
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "mobility",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Graz office for transport planning, spatial planning and regional development.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "evidence": "https://regionalis.at/",
+  "found_in": [
+   "at-wko-raumplanung"
+  ],
+  "staff": null
+ },
+ {
+  "name": "schmiedconsult",
+  "website": "https://schmiedconsult.at/",
+  "careers_url": null,
+  "evidence_url": "https://schmiedconsult.at/",
+  "hq": {
+   "city": "Raaba-Grambach",
+   "country": "AT"
+  },
+  "offices": [
+   {
+    "city": "Raaba-Grambach",
+    "country": "AT",
+    "lat": 47.03,
+    "lng": 15.5
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "development_planning",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Styrian office for spatial planning preparing development plans (Bebauungspläne) for municipalities.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://schmiedconsult.at/",
+  "found_in": [
+   "at-wko-raumplanung"
+  ],
+  "staff": null
+ },
+ {
+  "name": "heimaten",
+  "website": "https://heimaten.com/",
+  "careers_url": null,
+  "evidence_url": "https://heimaten.com/leistungen/",
+  "hq": {
+   "city": null,
+   "country": "AT"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Office for spatial planning, development plans and village renewal in Austria.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://heimaten.com/leistungen/",
+  "found_in": [
+   "at-wko-raumplanung"
+  ],
+  "staff": null
+ },
+ {
+  "name": "raumlink Büro für Raumentwicklung",
+  "website": "https://www.raumlink.at/",
+  "careers_url": null,
+  "evidence_url": "https://www.raumlink.at/",
+  "hq": {
+   "city": "Lustenau",
+   "country": "AT"
+  },
+  "offices": [
+   {
+    "city": "Lustenau",
+    "country": "AT",
+    "lat": 47.43,
+    "lng": 9.66
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Vorarlberg office for spatial development, urban planning, development plans and neighbourhood development.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.raumlink.at/",
+  "found_in": [
+   "at-wko-raumplanung"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Ortsplanung Hackl (DI Thomas Hackl)",
+  "website": "https://www.ortsplanung.at/",
+  "careers_url": null,
+  "evidence_url": "https://www.ortsplanung.at/",
+  "hq": {
+   "city": "Enzesfeld-Lindabrunn",
+   "country": "AT"
+  },
+  "offices": [
+   {
+    "city": "Enzesfeld-Lindabrunn",
+    "country": "AT",
+    "lat": 47.92,
+    "lng": 16.17
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Lower Austrian engineering office for local and regional planning and development plans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.ortsplanung.at/",
+  "found_in": [
+   "at-wko-raumplanung"
+  ],
+  "staff": null
+ },
+ {
+  "name": "DI Heinz Gerbl Landschaftsarchitektur und Raumplanung",
+  "website": "https://www.heinzgerbl.at/",
+  "careers_url": null,
+  "evidence_url": "https://www.heinzgerbl.at/profil",
+  "hq": {
+   "city": "Eisenstadt",
+   "country": "AT"
+  },
+  "offices": [
+   {
+    "city": "Eisenstadt",
+    "country": "AT",
+    "lat": 47.85,
+    "lng": 16.52
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "planning_policy",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Burgenland office for landscape architecture and spatial planning, including village renewal.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.heinzgerbl.at/profil",
+  "found_in": [
+   "at-wko-raumplanung"
+  ],
+  "staff": null
+ },
+ {
+  "name": "SIR Salzburger Institut für Raumordnung und Wohnen",
+  "website": "https://www.sir.at/",
+  "careers_url": null,
+  "evidence_url": "https://www.sir.at/",
+  "hq": {
+   "city": "Salzburg",
+   "country": "AT"
+  },
+  "offices": [
+   {
+    "city": "Salzburg",
+    "country": "AT",
+    "lat": 47.81,
+    "lng": 13.04
+   }
+  ],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research",
+   "housing_neighbourhoods",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Salzburg institute for spatial planning and housing supporting local development and housing policy.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "evidence": "https://www.sir.at/",
+  "found_in": [
+   "at-ted-awards"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Snizek + Partner Verkehrsplanung",
+  "website": "https://www.snizek.at/",
+  "careers_url": "https://www.snizek.at/karriere/",
+  "evidence_url": "https://www.snizek.at/leistungen/",
+  "hq": {
+   "city": "Vienna",
+   "country": "AT"
+  },
+  "offices": [
+   {
+    "city": "Vienna",
+    "country": "AT",
+    "lat": 48.21,
+    "lng": 16.37
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "mobility",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Vienna transport planning firm preparing mobility concepts, traffic plans and transport masterplans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "evidence": "https://www.snizek.at/leistungen/",
+  "found_in": [],
+  "staff": null
+ },
+ {
+  "name": "komobile",
+  "website": "https://komobile.at/",
+  "careers_url": "https://komobile.at/news/bushaltestellen-attraktiv-gestalten-neue-broschuere/",
+  "evidence_url": "https://komobile.at/",
+  "hq": {
+   "city": "Gmunden",
+   "country": "AT"
+  },
+  "offices": [
+   {
+    "city": "Gmunden",
+    "country": "AT",
+    "lat": 47.92,
+    "lng": 13.8
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "mobility",
+   "masterplanning",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Austrian mobility planning firm producing transport plans, mobility concepts and mobility masterplans for urban development.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "evidence": "https://komobile.at/",
+  "found_in": [],
+  "staff": null
+ },
+ {
+  "name": "Herry Consult",
+  "website": "https://www.herry.at/",
+  "careers_url": null,
+  "evidence_url": "https://www.herry.at/themen/elektromobilitaet",
+  "hq": {
+   "city": "Vienna",
+   "country": "AT"
+  },
+  "offices": [
+   {
+    "city": "Vienna",
+    "country": "AT",
+    "lat": 48.21,
+    "lng": 16.37
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "mobility",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Vienna consultancy for mobility research, mobility management and transport surveys.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "evidence": "https://www.herry.at/themen/elektromobilitaet",
+  "found_in": [],
+  "staff": null
+ },
+ {
+  "name": "D\\D Landschaftsplanung",
+  "website": "https://www.dnd.at/",
+  "careers_url": null,
+  "evidence_url": "https://www.dnd.at/",
+  "hq": {
+   "city": "Vienna",
+   "country": "AT"
+  },
+  "offices": [
+   {
+    "city": "Vienna",
+    "country": "AT",
+    "lat": 48.21,
+    "lng": 16.37
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Vienna landscape planning office designing urban open spaces such as public courtyards and squares.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "evidence": "https://www.dnd.at/",
+  "found_in": [],
+  "staff": null
+ },
+ {
+  "name": "3:0 Landschaftsarchitektur",
+  "website": "https://www.3zu0.com/",
+  "careers_url": null,
+  "evidence_url": "https://www.3zu0.com/das-sind-wir/news/details/bueroexkursion-lackenbach-1",
+  "hq": {
+   "city": "Vienna",
+   "country": "AT"
+  },
+  "offices": [
+   {
+    "city": "Vienna",
+    "country": "AT",
+    "lat": 48.21,
+    "lng": 16.37
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Vienna landscape architects designing climate-sensitive public open spaces and squares.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "evidence": "https://www.3zu0.com/das-sind-wir/news/details/bueroexkursion-lackenbach-1",
+  "found_in": [],
+  "staff": null
+ },
+ {
+  "name": "EGKK Landschaftsarchitektur",
+  "website": "https://www.egkk.at/",
+  "careers_url": null,
+  "evidence_url": "https://www.egkk.at/",
+  "hq": {
+   "city": "Vienna",
+   "country": "AT"
+  },
+  "offices": [
+   {
+    "city": "Vienna",
+    "country": "AT",
+    "lat": 48.21,
+    "lng": 16.37
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Vienna landscape architects with an urban design (Städtebau) practice and public open-space projects.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "evidence": "https://www.egkk.at/",
+  "found_in": [],
+  "staff": null
+ },
+ {
+  "name": "YEWO Landscapes",
+  "website": "https://www.yewo.at/",
+  "careers_url": "https://www.yewo.at/jobs/",
+  "evidence_url": "https://www.yewo.at/",
+  "hq": {
+   "city": "Vienna",
+   "country": "AT"
+  },
+  "offices": [
+   {
+    "city": "Vienna",
+    "country": "AT",
+    "lat": 48.21,
+    "lng": 16.37
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Vienna studio for landscape architecture and landscape urbanism.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "evidence": "https://www.yewo.at/",
+  "found_in": [],
+  "staff": null
+ },
+ {
+  "name": "nast consulting",
+  "website": "https://www.nast.at/",
+  "careers_url": null,
+  "evidence_url": "https://www.nast.at/leistungsspektrum/",
+  "hq": {
+   "city": null,
+   "country": "AT"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "mobility",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Austrian consultancy for transport planning, spatial planning and traffic data analysis.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "evidence": "https://www.nast.at/leistungsspektrum/",
+  "found_in": [],
+  "staff": null
+ },
+ {
+  "name": "verkehrspuls",
+  "website": "http://www.verkehrspuls.at/",
+  "careers_url": null,
+  "evidence_url": "http://www.verkehrspuls.at/",
+  "hq": {
+   "city": "Salzburg",
+   "country": "AT"
+  },
+  "offices": [
+   {
+    "city": "Salzburg",
+    "country": "AT",
+    "lat": 47.81,
+    "lng": 13.04
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Salzburg office for transport planning and spatial planning.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "evidence": "http://www.verkehrspuls.at/",
+  "found_in": [
+   "at-wko-raumplanung"
+  ],
+  "staff": null
+ },
+ {
+  "name": "verkehrplus",
+  "website": "https://www.verkehrplus.at/",
+  "careers_url": null,
+  "evidence_url": "https://www.verkehrplus.at/",
+  "hq": {
+   "city": "Graz",
+   "country": "AT"
+  },
+  "offices": [
+   {
+    "city": "Graz",
+    "country": "AT",
+    "lat": 47.07,
+    "lng": 15.44
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "mobility",
+   "masterplanning",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Graz firm for mobility and transport planning contributing to urban development and masterplans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "evidence": "https://www.verkehrplus.at/",
+  "found_in": [],
+  "staff": null
+ },
+ {
+  "name": "Freiland Umweltconsulting",
+  "website": "https://www.freiland.at/",
+  "careers_url": "https://www.freiland.at/jobs/",
+  "evidence_url": "https://www.freiland.at/planung/",
+  "hq": {
+   "city": "Vienna",
+   "country": "AT"
+  },
+  "offices": [
+   {
+    "city": "Vienna",
+    "country": "AT",
+    "lat": 48.21,
+    "lng": 16.37
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "landscape_urbanism",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Vienna consultancy for environmental and spatial planning, open-space planning and regional development.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "climate_environment",
+  "evidence": "https://www.freiland.at/planung/",
+  "found_in": [],
+  "staff": null
+ },
+ {
+  "name": "Lindle+Bukor atelier für landschaft",
+  "website": "https://lindlebukor.com/",
+  "careers_url": null,
+  "evidence_url": "https://lindlebukor.com/",
+  "hq": {
+   "city": "Vienna",
+   "country": "AT"
+  },
+  "offices": [
+   {
+    "city": "Vienna",
+    "country": "AT",
+    "lat": 48.21,
+    "lng": 16.37
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Vienna landscape studio designing public, housing and campus open spaces.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "evidence": "https://lindlebukor.com/",
+  "found_in": [
+   "at-ted-awards"
+  ],
+  "staff": null
+ },
+ {
+  "name": "AKP Verkehrsingenieur",
+  "website": "https://www.akpag.ch/start",
+  "careers_url": null,
+  "evidence_url": "https://www.akpag.ch/leistungen",
+  "hq": {
+   "city": "Lucerne",
+   "country": "CH"
+  },
+  "offices": [
+   {
+    "city": "Lucerne",
+    "country": "CH",
+    "lat": 47.05,
+    "lng": 8.31
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "mobility",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Swiss transport engineering and planning firm preparing traffic plans, mobility concepts and structure-plan inputs.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "evidence": "https://www.akpag.ch/leistungen",
+  "found_in": [
+   "ch-fsu-praktikumsplaetze"
+  ],
+  "staff": null
+ },
+ {
+  "name": "F. Preisig",
+  "website": "https://www.fpreisig.ch/",
+  "careers_url": "https://www.fpreisig.ch/karriere",
+  "evidence_url": "https://www.fpreisig.ch/",
+  "hq": {
+   "city": "Zurich",
+   "country": "CH"
+  },
+  "offices": [
+   {
+    "city": "Zurich",
+    "country": "CH",
+    "lat": 47.38,
+    "lng": 8.54
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "mobility",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Zurich engineering firm with spatial, transport and environmental planning services.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "evidence": "https://www.fpreisig.ch/",
+  "found_in": [
+   "ch-fsu-praktikumsplaetze"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Lorenz Eugster Landschaftsarchitektur und Städtebau",
+  "website": "https://www.lorenzeugster.ch/",
+  "careers_url": "https://www.lorenzeugster.ch/jobs",
+  "evidence_url": "https://www.lorenzeugster.ch/",
+  "hq": {
+   "city": "Zurich",
+   "country": "CH"
+  },
+  "offices": [
+   {
+    "city": "Zurich",
+    "country": "CH",
+    "lat": 47.38,
+    "lng": 8.54
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "urban_design",
+   "public_space",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Zurich office for landscape architecture and urban design working on open-space planning and spatial development.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "evidence": "https://www.lorenzeugster.ch/",
+  "found_in": [
+   "ch-fsu-praktikumsplaetze"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Rombo",
+  "website": "https://www.rombo.ch/",
+  "careers_url": null,
+  "evidence_url": "https://www.rombo.ch/",
+  "hq": {
+   "city": "Zurich",
+   "country": "CH"
+  },
+  "offices": [
+   {
+    "city": "Zurich",
+    "country": "CH",
+    "lat": 47.38,
+    "lng": 8.54
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "mobility",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Zurich planning office for mobility and inclusive urban street and public spaces.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "evidence": "https://www.rombo.ch/",
+  "found_in": [
+   "ch-fsu-praktikumsplaetze"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Schneiter Verkehrsplanung",
+  "website": "https://schneiter-verkehrsplanung.ch/",
+  "careers_url": null,
+  "evidence_url": "https://schneiter-verkehrsplanung.ch/",
+  "hq": {
+   "city": "Ennenda",
+   "country": "CH"
+  },
+  "offices": [
+   {
+    "city": "Ennenda",
+    "country": "CH",
+    "lat": 47.03,
+    "lng": 9.08
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "mobility",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Swiss firm for transport planning and spatial planning.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "evidence": "https://schneiter-verkehrsplanung.ch/",
+  "found_in": [
+   "ch-fsu-praktikumsplaetze"
+  ],
+  "staff": null
+ },
+ {
+  "name": "SNZ Ingenieure und Planer",
+  "website": "https://www.snz.ch/",
+  "careers_url": "https://www.snz.ch/arbeiten-bei-snz/jobs/",
+  "evidence_url": "https://www.snz.ch/abteilungen/verkehrsplanung/",
+  "hq": {
+   "city": "Zurich",
+   "country": "CH"
+  },
+  "offices": [
+   {
+    "city": "Zurich",
+    "country": "CH",
+    "lat": 47.38,
+    "lng": 8.54
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "mobility",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Zurich engineering firm with a transport planning department also handling spatial planning.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "evidence": "https://www.snz.ch/abteilungen/verkehrsplanung/",
+  "found_in": [
+   "ch-fsu-praktikumsplaetze"
+  ],
+  "staff": null
+ },
+ {
+  "name": "TRATUS",
+  "website": "https://www.tratus.ch/",
+  "careers_url": null,
+  "evidence_url": "https://www.tratus.ch/",
+  "hq": {
+   "city": "Altdorf",
+   "country": "CH"
+  },
+  "offices": [
+   {
+    "city": "Altdorf",
+    "country": "CH",
+    "lat": 46.88,
+    "lng": 8.64
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "mobility",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Central Swiss office for transport planning, spatial planning and mobility concepts.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "evidence": "https://www.tratus.ch/",
+  "found_in": [
+   "ch-fsu-praktikumsplaetze"
+  ],
+  "staff": null
+ },
+ {
+  "name": "TEAMverkehr",
+  "website": "https://teamverkehr.ch/",
+  "careers_url": null,
+  "evidence_url": "https://teamverkehr.ch/",
+  "hq": {
+   "city": null,
+   "country": "CH"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Swiss planning firm for mobility, transport and space with offices in Zug and Winterthur.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "evidence": "https://teamverkehr.ch/",
+  "found_in": [
+   "ch-fsu-praktikumsplaetze"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Uniola",
+  "website": "https://www.uniola.com/de/",
+  "careers_url": "https://www.uniola.com/de/jobs/",
+  "evidence_url": "https://www.uniola.com/de/",
+  "hq": {
+   "city": "Zurich",
+   "country": "CH"
+  },
+  "offices": [
+   {
+    "city": "Zurich",
+    "country": "CH",
+    "lat": 47.38,
+    "lng": 8.54
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "urban_design",
+   "public_space",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Zurich landscape and urban planning practice working on urban development and climate adaptation.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "evidence": "https://www.uniola.com/de/",
+  "found_in": [
+   "ch-simap-awards"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Emch+Berger",
+  "website": "https://www.emchberger.ch/de",
+  "careers_url": "https://www.emchberger.ch/de/jobs?division=76",
+  "evidence_url": "https://www.emchberger.ch/de/raum-siedlungsplanung?division=76",
+  "hq": {
+   "city": null,
+   "country": "CH"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Swiss engineering group with spatial and settlement planning, urban design and transport planning services.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.emchberger.ch/de/raum-siedlungsplanung?division=76",
+  "found_in": [
+   "ch-simap-awards"
+  ],
+  "staff": null
+ },
+ {
+  "name": "planikum",
+  "website": "https://www.planikum.ch/",
+  "careers_url": "https://www.planikum.ch/jobs",
+  "evidence_url": "https://www.planikum.ch/projekte",
+  "hq": {
+   "city": "Zurich",
+   "country": "CH"
+  },
+  "offices": [
+   {
+    "city": "Zurich",
+    "country": "CH",
+    "lat": 47.38,
+    "lng": 8.54
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Zurich planning office for local plans, structure plans and masterplans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.planikum.ch/projekte",
+  "found_in": [
+   "ch-simap-awards"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Urbanités",
+  "website": "https://urbanites.ch/",
+  "careers_url": null,
+  "evidence_url": "https://urbanites.ch/",
+  "hq": {
+   "city": null,
+   "country": "CH"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Geneva-region urbanism office preparing master plans and spatial planning for municipalities.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://urbanites.ch/",
+  "found_in": [
+   "ch-simap-awards"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Espace libre Planification territoriale",
+  "website": "https://www.espacelibre.ch/",
+  "careers_url": "https://www.espacelibre.ch/fr/Accueil/Offres-d-emploi-1.html",
+  "evidence_url": "https://www.espacelibre.ch/",
+  "hq": {
+   "city": "Saint-Blaise",
+   "country": "CH"
+  },
+  "offices": [
+   {
+    "city": "Saint-Blaise",
+    "country": "CH",
+    "lat": 47.01,
+    "lng": 6.99
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Neuchâtel planning firm working on territorial planning for municipalities.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.espacelibre.ch/",
+  "found_in": [
+   "ch-fsu-romandie-annuaire"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Actéon",
+  "website": "https://www.acteon.ch/",
+  "careers_url": null,
+  "evidence_url": "https://www.acteon.ch/",
+  "hq": {
+   "city": "Neuchâtel",
+   "country": "CH"
+  },
+  "offices": [
+   {
+    "city": "Neuchâtel",
+    "country": "CH",
+    "lat": 46.99,
+    "lng": 6.93
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Neuchâtel office for urbanism and spatial planning, including master plans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.acteon.ch/",
+  "found_in": [
+   "ch-fsu-romandie-annuaire"
+  ],
+  "staff": null
+ },
+ {
+  "name": "2b architectes",
+  "website": "http://www.2barchitectes.ch/news",
+  "careers_url": null,
+  "evidence_url": "http://www.2barchitectes.ch/news",
+  "hq": {
+   "city": "Lausanne",
+   "country": "CH"
+  },
+  "offices": [
+   {
+    "city": "Lausanne",
+    "country": "CH",
+    "lat": 46.52,
+    "lng": 6.63
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "mobility",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Lausanne architects and urbanists working on urban strategies, spatial planning and mobility.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "evidence": "http://www.2barchitectes.ch/news",
+  "found_in": [
+   "ch-fsu-romandie-annuaire"
+  ],
+  "staff": null
+ },
+ {
+  "name": "ABA Partenaires",
+  "website": "https://aba-partenaires.ch/",
+  "careers_url": null,
+  "evidence_url": "https://aba-partenaires.ch/",
+  "hq": {
+   "city": "Lausanne",
+   "country": "CH"
+  },
+  "offices": [
+   {
+    "city": "Lausanne",
+    "country": "CH",
+    "lat": 46.52,
+    "lng": 6.63
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Lausanne office for urbanism and spatial planning.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://aba-partenaires.ch/",
+  "found_in": [
+   "ch-simap-awards",
+   "ch-fsu-romandie-annuaire"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Arcalpin",
+  "website": "https://arcalpin.ch/",
+  "careers_url": null,
+  "evidence_url": "https://arcalpin.ch/",
+  "hq": {
+   "city": null,
+   "country": "CH"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Valais office for spatial planning and landscape in mountain regions.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://arcalpin.ch/",
+  "found_in": [
+   "ch-fsu-romandie-annuaire"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Dolci Architectes",
+  "website": "https://www.dolci-architectes.ch/",
+  "careers_url": null,
+  "evidence_url": "https://www.dolci-architectes.ch/competences",
+  "hq": {
+   "city": "Yverdon-les-Bains",
+   "country": "CH"
+  },
+  "offices": [
+   {
+    "city": "Yverdon-les-Bains",
+    "country": "CH",
+    "lat": 46.78,
+    "lng": 6.64
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Yverdon architecture and urbanism studio with an urban planning practice.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "evidence": "https://www.dolci-architectes.ch/competences",
+  "found_in": [
+   "ch-fsu-romandie-annuaire"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Repetti",
+  "website": "https://repetti.ch/",
+  "careers_url": null,
+  "evidence_url": "https://repetti.ch/",
+  "hq": {
+   "city": "Lausanne",
+   "country": "CH"
+  },
+  "offices": [
+   {
+    "city": "Lausanne",
+    "country": "CH",
+    "lat": 46.52,
+    "lng": 6.63
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Western Swiss urbanism office working on master plans, spatial planning and public spaces.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://repetti.ch/",
+  "found_in": [
+   "ch-fsu-romandie-annuaire"
+  ],
+  "staff": null
+ },
+ {
+  "name": "UrbanMoving Ingénierie",
+  "website": "https://urbanmoving.ch/",
+  "careers_url": null,
+  "evidence_url": "https://urbanmoving.ch/",
+  "hq": {
+   "city": "Lausanne",
+   "country": "CH"
+  },
+  "offices": [
+   {
+    "city": "Lausanne",
+    "country": "CH",
+    "lat": 46.52,
+    "lng": 6.63
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "mobility",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Lausanne engineering office for mobility, public space and spatial planning.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "evidence": "https://urbanmoving.ch/",
+  "found_in": [
+   "ch-fsu-romandie-annuaire"
+  ],
+  "staff": null
+ },
+ {
+  "name": "LMAU Malnati Architectes Urbanistes",
+  "website": "https://lmau.ch/",
+  "careers_url": null,
+  "evidence_url": "https://lmau.ch/",
+  "hq": {
+   "city": "Geneva",
+   "country": "CH"
+  },
+  "offices": [
+   {
+    "city": "Geneva",
+    "country": "CH",
+    "lat": 46.2,
+    "lng": 6.15
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Geneva architects and urbanists working on spatial planning and landscape.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "evidence": "https://lmau.ch/",
+  "found_in": [
+   "ch-fsu-romandie-annuaire"
+  ],
+  "staff": null
+ },
+ {
+  "name": "AETC architecture urbanisme",
+  "website": "https://aetc.ch/",
+  "careers_url": null,
+  "evidence_url": "https://aetc.ch/",
+  "hq": {
+   "city": "Geneva",
+   "country": "CH"
+  },
+  "offices": [
+   {
+    "city": "Geneva",
+    "country": "CH",
+    "lat": 46.2,
+    "lng": 6.15
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Geneva office for architecture, urbanism and spatial planning.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "evidence": "https://aetc.ch/",
+  "found_in": [
+   "ch-fsu-romandie-annuaire"
+  ],
+  "staff": null
+ },
+ {
+  "name": "ALPA bureau d'urbanisme",
+  "website": "https://www.fabricefranzetti.ch/",
+  "careers_url": null,
+  "evidence_url": "https://www.fabricefranzetti.ch/",
+  "hq": {
+   "city": "Martigny",
+   "country": "CH"
+  },
+  "offices": [
+   {
+    "city": "Martigny",
+    "country": "CH",
+    "lat": 46.1,
+    "lng": 7.07
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Martigny urbanism office for spatial planning in Valais.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.fabricefranzetti.ch/",
+  "found_in": [
+   "ch-fsu-romandie-annuaire"
+  ],
+  "staff": null
+ },
+ {
+  "name": "ENVAR",
+  "website": "https://www.envar.ch/",
+  "careers_url": null,
+  "evidence_url": "https://www.envar.ch/",
+  "hq": {
+   "city": null,
+   "country": "CH"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "public_space",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Nyon office for urbanism, spatial planning and public spaces.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.envar.ch/",
+  "found_in": [
+   "ch-fsu-romandie-annuaire"
+  ],
+  "staff": null
+ },
+ {
+  "name": "stadtlandplan",
+  "website": "https://www.stadtlandplan.ch/index.html",
+  "careers_url": null,
+  "evidence_url": "https://www.stadtlandplan.ch/projekte.html",
+  "hq": {
+   "city": "Lucerne",
+   "country": "CH"
+  },
+  "offices": [
+   {
+    "city": "Lucerne",
+    "country": "CH",
+    "lat": 47.05,
+    "lng": 8.31
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Lucerne planning office preparing masterplans and structure plans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.stadtlandplan.ch/projekte.html",
+  "found_in": [
+   "ch-simap-awards"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Transitec Ingénieurs-Conseils",
+  "website": "https://transitec.net/fr",
+  "careers_url": null,
+  "evidence_url": "https://transitec.net/fr",
+  "hq": {
+   "city": "Lausanne",
+   "country": "CH"
+  },
+  "offices": [
+   {
+    "city": "Lausanne",
+    "country": "CH",
+    "lat": 46.52,
+    "lng": 6.63
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "mobility",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "French"
+  ],
+  "summary": "Lausanne-based mobility consultancy working on transport planning, cycling networks and public space.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "evidence": "https://transitec.net/fr",
+  "found_in": [
+   "ch-fsu-romandie-annuaire",
+   "de-ted-urbanplanning"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Westpol Landschaftsarchitekten",
+  "website": "https://www.westpol.ch/",
+  "careers_url": null,
+  "evidence_url": "https://www.westpol.ch/",
+  "hq": {
+   "city": null,
+   "country": "CH"
+  },
+  "offices": [],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "German"
+  ],
+  "summary": "Basel landscape architects working on public parks and site development studies.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "evidence": "https://www.westpol.ch/",
+  "found_in": [
+   "ch-simap-awards"
+  ],
+  "staff": null
+ }
+]

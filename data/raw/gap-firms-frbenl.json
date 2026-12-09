@@ -1,0 +1,3539 @@
+[
+ {
+  "name": "DCI Environnement",
+  "website": "https://www.dci-environnement.fr/",
+  "careers_url": null,
+  "evidence_url": "https://www.dci-environnement.fr",
+  "evidence": "https://www.dci-environnement.fr",
+  "hq": {
+   "city": null,
+   "country": "FR"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "fr"
+  ],
+  "summary": "Engineering and planning consultancy whose urbanists and landscape architects work on local plans, public spaces and urban development.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "fr-opqu-structures",
+   "fr-ted-awards-714",
+   "fr-boamp-awards-urba"
+  ],
+  "staff": null
+ },
+ {
+  "name": "L'Effet Urbain",
+  "website": "https://leffeturbain.com/",
+  "careers_url": null,
+  "evidence_url": "https://leffeturbain.com",
+  "evidence": "https://leffeturbain.com",
+  "hq": {
+   "city": null,
+   "country": "FR"
+  },
+  "offices": [],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "fr"
+  ],
+  "summary": "Urban planning and programming agency working on urban projects and public spaces for French local authorities.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "found_in": [
+   "fr-opqu-structures",
+   "fr-ted-awards-714",
+   "fr-boamp-awards-urba"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Artelia",
+  "website": "https://www.arteliagroup.com/",
+  "careers_url": null,
+  "evidence_url": "https://www.arteliagroup.com/fr/",
+  "evidence": "https://www.arteliagroup.com/fr/",
+  "hq": {
+   "city": null,
+   "country": "FR"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "mobility",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "fr"
+  ],
+  "summary": "Engineering group with urban development, territorial and mobility consulting, a frequent winner of French public urban planning contracts.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "found_in": [
+   "fr-ted-awards-714",
+   "fr-boamp-awards-urba"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Egis",
+  "website": "https://www.egis-group.com/",
+  "careers_url": null,
+  "evidence_url": "https://www.egis-group.com/fr",
+  "evidence": "https://www.egis-group.com/fr",
+  "hq": {
+   "city": null,
+   "country": "FR"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "mobility",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "fr"
+  ],
+  "summary": "International engineering group whose cities and mobility units win French urban planning and territorial study contracts.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "found_in": [
+   "fr-ted-awards-714",
+   "fr-boamp-awards-urba"
+  ],
+  "staff": null
+ },
+ {
+  "name": "TRIBU",
+  "website": "https://www.tribu.coop/",
+  "careers_url": null,
+  "evidence_url": "https://www.tribu.coop/",
+  "evidence": "https://www.tribu.coop/",
+  "hq": {
+   "city": null,
+   "country": "FR"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "climate_resilience",
+   "planning_policy"
+  ],
+  "size": "11-50",
+  "languages": [
+   "fr"
+  ],
+  "summary": "Environmental design consultancy (cooperative) advising on eco-responsible urban planning, public spaces and territorial strategies.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "climate_environment",
+  "found_in": [
+   "fr-ted-awards-714",
+   "fr-boamp-awards-urba"
+  ],
+  "staff": 35
+ },
+ {
+  "name": "Tugec",
+  "website": "https://www.tugec.fr/",
+  "careers_url": null,
+  "evidence_url": "https://www.tugec.fr",
+  "evidence": "https://www.tugec.fr",
+  "hq": {
+   "city": null,
+   "country": "FR"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "urban_design",
+   "public_space",
+   "regeneration_waterfront"
+  ],
+  "size": "11-50",
+  "languages": [
+   "fr"
+  ],
+  "summary": "Urban engineering firm in Paris and Nantes with urbanists and landscape architects working on urban projects and renewal.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "found_in": [
+   "fr-ted-awards-714",
+   "fr-boamp-awards-urba"
+  ],
+  "staff": 24
+ },
+ {
+  "name": "Urbanis",
+  "website": "https://urbanis.fr/",
+  "careers_url": null,
+  "evidence_url": "https://urbanis.fr/",
+  "evidence": "https://urbanis.fr/",
+  "hq": {
+   "city": null,
+   "country": "FR"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "housing_neighbourhoods",
+   "regeneration_waterfront"
+  ],
+  "size": null,
+  "languages": [
+   "fr"
+  ],
+  "summary": "Consultancy for housing improvement and urban renewal programmes on behalf of French local authorities.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "housing_regeneration",
+  "found_in": [
+   "fr-opqu-structures",
+   "fr-ted-awards-714",
+   "fr-boamp-awards-urba"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Actierra",
+  "website": "https://www.actierra.fr/",
+  "careers_url": null,
+  "evidence_url": "https://www.actierra.fr",
+  "evidence": "https://www.actierra.fr",
+  "hq": {
+   "city": null,
+   "country": "FR"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "climate_resilience",
+   "planning_policy"
+  ],
+  "size": "201-1000",
+  "languages": [
+   "fr"
+  ],
+  "summary": "Environmental consultancy supporting territorial planning and land-use projects with ecological expertise.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "climate_environment",
+  "found_in": [
+   "fr-ted-awards-714",
+   "fr-boamp-awards-urba"
+  ],
+  "staff": 300
+ },
+ {
+  "name": "Géostudio",
+  "website": "https://www.geostudio.fr/",
+  "careers_url": null,
+  "evidence_url": "https://www.geostudio.fr",
+  "evidence": "https://www.geostudio.fr",
+  "hq": {
+   "city": null,
+   "country": "FR"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "fr"
+  ],
+  "summary": "Urban planning consultancy preparing PLU, PLUi and SCoT plans for French municipalities and groupings.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "fr-ted-awards-714",
+   "fr-boamp-awards-urba"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Zefco",
+  "website": "https://zefco.fr/",
+  "careers_url": null,
+  "evidence_url": "https://zefco.fr/",
+  "evidence": "https://zefco.fr/",
+  "hq": {
+   "city": null,
+   "country": "FR"
+  },
+  "offices": [],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "fr"
+  ],
+  "summary": "Urbanism studio describing itself as a workshop for the city in transition, working on planning and development projects.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "found_in": [
+   "fr-ted-awards-714",
+   "fr-boamp-awards-urba"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Lieux Fauves",
+  "website": "https://lieuxfauves.com/",
+  "careers_url": null,
+  "evidence_url": "https://lieuxfauves.com/",
+  "evidence": "https://lieuxfauves.com/",
+  "hq": {
+   "city": null,
+   "country": "FR"
+  },
+  "offices": [],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "planning_policy",
+   "landscape_urbanism"
+  ],
+  "size": "11-50",
+  "languages": [
+   "fr"
+  ],
+  "summary": "Architecture, urbanism and landscape practice working on territorial strategies including SCoT and urban projects.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "found_in": [
+   "fr-ted-awards-714",
+   "fr-boamp-awards-urba"
+  ],
+  "staff": 40
+ },
+ {
+  "name": "Transitec",
+  "website": "https://transitec.net/",
+  "careers_url": null,
+  "evidence_url": "https://transitec.net/fr",
+  "evidence": "https://transitec.net/fr",
+  "hq": {
+   "city": null,
+   "country": "FR"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "mobility",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "fr"
+  ],
+  "summary": "Mobility consultancy planning transport networks and public space for cities in France and abroad.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "found_in": [
+   "fr-ted-awards-714",
+   "fr-boamp-awards-urba"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Agence Antoine Musard",
+  "website": "https://www.antoinemusard.fr/",
+  "careers_url": null,
+  "evidence_url": "https://www.antoinemusard.fr",
+  "evidence": "https://www.antoinemusard.fr",
+  "hq": {
+   "city": null,
+   "country": "FR"
+  },
+  "offices": [],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "fr"
+  ],
+  "summary": "Landscape agency designing public spaces and plan-guides for urban development projects.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "found_in": [
+   "fr-ted-awards-714",
+   "fr-boamp-awards-urba"
+  ],
+  "staff": null
+ },
+ {
+  "name": "BEAUR",
+  "website": "https://www.beaur.fr/",
+  "careers_url": null,
+  "evidence_url": "https://www.beaur.fr",
+  "evidence": "https://www.beaur.fr",
+  "hq": {
+   "city": null,
+   "country": "FR"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "fr"
+  ],
+  "summary": "Engineering and urban planning consultancy, OPQU-qualified, preparing planning documents for local authorities.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "fr-opqu-structures",
+   "fr-ted-awards-714"
+  ],
+  "staff": null
+ },
+ {
+  "name": "MA-GEO",
+  "website": "https://www.ma-geo.fr/",
+  "careers_url": null,
+  "evidence_url": "https://www.ma-geo.fr",
+  "evidence": "https://www.ma-geo.fr",
+  "hq": {
+   "city": null,
+   "country": "FR"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "development_planning",
+   "planning_policy"
+  ],
+  "size": "51-200",
+  "languages": [
+   "fr"
+  ],
+  "summary": "Surveying firm with an urban studies department working on land development and planning projects.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "fr-ted-awards-714",
+   "fr-boamp-awards-urba"
+  ],
+  "staff": 85
+ },
+ {
+  "name": "Res publica",
+  "website": "https://www.respublica-conseil.fr/",
+  "careers_url": null,
+  "evidence_url": "https://www.respublica-conseil.fr",
+  "evidence": "https://www.respublica-conseil.fr",
+  "hq": {
+   "city": null,
+   "country": "FR"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "participation",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "fr"
+  ],
+  "summary": "Consultancy running public participation for urban projects, planning documents and mobility plans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "fr-ted-awards-714",
+   "fr-boamp-awards-urba"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Alto Step",
+  "website": "https://altostep.eu/",
+  "careers_url": null,
+  "evidence_url": "https://altostep.eu/",
+  "evidence": "https://altostep.eu/",
+  "hq": {
+   "city": null,
+   "country": "FR"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "climate_resilience",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "fr"
+  ],
+  "summary": "Consultancy for environmental strategy at territorial scale, supporting planning and landscape decisions.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "climate_environment",
+  "found_in": [
+   "fr-ted-awards-714",
+   "fr-boamp-awards-urba"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Axe Saône",
+  "website": "https://www.axesaone.fr/",
+  "careers_url": null,
+  "evidence_url": "https://www.axesaone.fr",
+  "evidence": "https://www.axesaone.fr",
+  "hq": {
+   "city": null,
+   "country": "FR"
+  },
+  "offices": [],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "fr"
+  ],
+  "summary": "Architecture, landscape and urbanism practice working on public spaces and urban planning.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "found_in": [
+   "fr-ted-awards-714",
+   "fr-boamp-awards-urba"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Land'Act",
+  "website": "https://land-act.fr/",
+  "careers_url": null,
+  "evidence_url": "https://land-act.fr/",
+  "evidence": "https://land-act.fr/",
+  "hq": {
+   "city": null,
+   "country": "FR"
+  },
+  "offices": [],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "fr"
+  ],
+  "summary": "Landscape agency designing public spaces and territorial landscape projects.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "found_in": [
+   "fr-ted-awards-714",
+   "fr-boamp-awards-urba"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Atelier Soil",
+  "website": "https://ateliersoil.fr/",
+  "careers_url": null,
+  "evidence_url": "https://ateliersoil.fr/",
+  "evidence": "https://ateliersoil.fr/",
+  "hq": {
+   "city": null,
+   "country": "FR"
+  },
+  "offices": [],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space",
+   "regeneration_waterfront",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "fr"
+  ],
+  "summary": "Landscape and urbanism workshop working on urban projects, urban renewal and public spaces.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "found_in": [
+   "fr-ted-awards-714",
+   "fr-boamp-awards-urba"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Studio Cap",
+  "website": "https://studiocap.fr/",
+  "careers_url": null,
+  "evidence_url": "https://studiocap.fr/",
+  "evidence": "https://studiocap.fr/",
+  "hq": {
+   "city": null,
+   "country": "FR"
+  },
+  "offices": [],
+  "type": "urbanism_studio",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "fr"
+  ],
+  "summary": "Small urbanism studio winning French public urban planning contracts.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "fr-ted-awards-714",
+   "fr-boamp-awards-urba"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Atelier Urbanova",
+  "website": "https://www.atelierurbanova.fr/",
+  "careers_url": null,
+  "evidence_url": "https://www.atelierurbanova.fr/",
+  "evidence": "https://www.atelierurbanova.fr/",
+  "hq": {
+   "city": null,
+   "country": "FR"
+  },
+  "offices": [],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "fr"
+  ],
+  "summary": "Urbanism and architecture workshop preparing planning studies for local authorities.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "found_in": [
+   "fr-ted-awards-714",
+   "fr-boamp-awards-urba"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Womenability",
+  "website": "https://www.womenability.org/",
+  "careers_url": null,
+  "evidence_url": "https://www.womenability.org",
+  "evidence": "https://www.womenability.org",
+  "hq": {
+   "city": null,
+   "country": "FR"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "participation",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "fr"
+  ],
+  "summary": "Non-profit association working on gender-inclusive public space, mobility and urban projects.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "found_in": [
+   "fr-ted-awards-714",
+   "fr-boamp-awards-urba"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Kartheo",
+  "website": "https://kartheo.com/",
+  "careers_url": null,
+  "evidence_url": "https://kartheo.com/",
+  "evidence": "https://kartheo.com/",
+  "hq": {
+   "city": null,
+   "country": "FR"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "fr"
+  ],
+  "summary": "Planning consultancy preparing PLU, PLUi and SCoT documents with landscape and mobility studies.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "fr-ted-awards-714",
+   "fr-boamp-awards-urba"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Urban Water",
+  "website": "https://www.urbanwater.fr/",
+  "careers_url": null,
+  "evidence_url": "https://www.urbanwater.fr",
+  "evidence": "https://www.urbanwater.fr",
+  "hq": {
+   "city": null,
+   "country": "FR"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "fr"
+  ],
+  "summary": "Consultancy for water-sensitive urban planning and landscape design.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "climate_environment",
+  "found_in": [
+   "fr-ted-awards-714",
+   "fr-boamp-awards-urba"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Agence Toponymy",
+  "website": "https://www.toponymy.fr/",
+  "careers_url": null,
+  "evidence_url": "https://www.toponymy.fr",
+  "evidence": "https://www.toponymy.fr",
+  "hq": {
+   "city": null,
+   "country": "FR"
+  },
+  "offices": [],
+  "type": "landscape_urbanism",
+  "focus": [
+   "urban_design",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "fr"
+  ],
+  "summary": "Urbanism and landscape agency working on urban projects, public spaces and mobility.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "found_in": [
+   "fr-ted-awards-714",
+   "fr-boamp-awards-urba"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Cronos Conseil",
+  "website": "https://www.cronos-conseil.fr/",
+  "careers_url": null,
+  "evidence_url": "https://www.cronos-conseil.fr",
+  "evidence": "https://www.cronos-conseil.fr",
+  "hq": {
+   "city": null,
+   "country": "FR"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "fr"
+  ],
+  "summary": "Consultancy whose urbanists support local authorities with territorial planning and development.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "fr-ted-awards-714",
+   "fr-boamp-awards-urba"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Alpicité",
+  "website": "https://www.alpicite.fr/",
+  "careers_url": null,
+  "evidence_url": "https://www.alpicite.fr",
+  "evidence": "https://www.alpicite.fr",
+  "hq": {
+   "city": null,
+   "country": "FR"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "fr"
+  ],
+  "summary": "Urban planning, landscape and environment consultancy in Embrun working on planning documents and public spaces.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "fr-ted-awards-714",
+   "fr-boamp-awards-urba"
+  ],
+  "staff": null
+ },
+ {
+  "name": "EODD Ingénieurs Conseils",
+  "website": "https://www.eodd.fr/",
+  "careers_url": null,
+  "evidence_url": "https://www.eodd.fr",
+  "evidence": "https://www.eodd.fr",
+  "hq": {
+   "city": null,
+   "country": "FR"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "climate_resilience",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "fr"
+  ],
+  "summary": "Environmental engineering consultancy supporting urban projects and land development through the ecological transition.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "climate_environment",
+  "found_in": [
+   "fr-ted-awards-714",
+   "fr-boamp-awards-urba"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Citémétrie",
+  "website": "https://www.citemetrie.fr/",
+  "careers_url": null,
+  "evidence_url": "https://www.citemetrie.fr",
+  "evidence": "https://www.citemetrie.fr",
+  "hq": {
+   "city": null,
+   "country": "FR"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "housing_neighbourhoods",
+   "regeneration_waterfront"
+  ],
+  "size": "201-1000",
+  "languages": [
+   "fr"
+  ],
+  "summary": "Consultancy for housing quality and neighbourhood renewal programmes for French local authorities.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "housing_regeneration",
+  "found_in": [
+   "fr-ted-awards-714",
+   "fr-boamp-awards-urba"
+  ],
+  "staff": 270
+ },
+ {
+  "name": "Planis",
+  "website": "https://www.planis.fr/",
+  "careers_url": null,
+  "evidence_url": "https://www.planis.fr",
+  "evidence": "https://www.planis.fr",
+  "hq": {
+   "city": null,
+   "country": "FR"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "fr"
+  ],
+  "summary": "Urbanism, development, landscape and environment consultancy preparing planning documents.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "fr-ted-awards-714",
+   "fr-boamp-awards-urba"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Pena Paysages",
+  "website": "https://penapaysages.com/",
+  "careers_url": null,
+  "evidence_url": "https://penapaysages.com/",
+  "evidence": "https://penapaysages.com/",
+  "hq": {
+   "city": null,
+   "country": "FR"
+  },
+  "offices": [],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "fr"
+  ],
+  "summary": "Landscape practice designing public spaces and territorial landscape plans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "found_in": [
+   "fr-ted-awards-714",
+   "fr-boamp-awards-urba"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Alpétudes",
+  "website": "https://www.alpetudes.fr/",
+  "careers_url": null,
+  "evidence_url": "https://www.alpetudes.fr",
+  "evidence": "https://www.alpetudes.fr",
+  "hq": {
+   "city": null,
+   "country": "FR"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "fr"
+  ],
+  "summary": "Engineering and landscape firm designing public spaces and development projects in the Alps.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "found_in": [
+   "fr-ted-awards-714",
+   "fr-boamp-awards-urba"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Agence Scale",
+  "website": "https://www.agence-scale.com/",
+  "careers_url": null,
+  "evidence_url": "https://www.agence-scale.com",
+  "evidence": "https://www.agence-scale.com",
+  "hq": {
+   "city": null,
+   "country": "FR"
+  },
+  "offices": [],
+  "type": "landscape_urbanism",
+  "focus": [
+   "urban_design",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "fr"
+  ],
+  "summary": "Practice of urbanists and landscape architects working on urban and territorial projects.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "found_in": [
+   "fr-ted-awards-714"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Aktis Architecture",
+  "website": "https://aktis.archi/",
+  "careers_url": null,
+  "evidence_url": "https://aktis.archi/",
+  "evidence": "https://aktis.archi/",
+  "hq": {
+   "city": null,
+   "country": "FR"
+  },
+  "offices": [],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "fr"
+  ],
+  "summary": "Architecture, urbanism and landscape practice working on urban development projects.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "found_in": [
+   "fr-ted-awards-714"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Agence Métaphore",
+  "website": "https://agencemetaphore.fr/",
+  "careers_url": null,
+  "evidence_url": "https://agencemetaphore.fr/",
+  "evidence": "https://agencemetaphore.fr/",
+  "hq": {
+   "city": null,
+   "country": "FR"
+  },
+  "offices": [],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "fr"
+  ],
+  "summary": "Architecture, urbanism and landscape agency, OPQU-qualified, preparing PLU plans and public space projects.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "fr-opqu-structures"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Geoterre",
+  "website": "https://www.geoterre.fr/",
+  "careers_url": null,
+  "evidence_url": "https://www.geoterre.fr",
+  "evidence": "https://www.geoterre.fr",
+  "hq": {
+   "city": null,
+   "country": "FR"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "fr"
+  ],
+  "summary": "Land consolidation and urban planning consultancy in Seine-et-Marne and Loiret.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "fr-opqu-structures"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Urbanica",
+  "website": "https://urbanica.fr/",
+  "careers_url": null,
+  "evidence_url": "https://urbanica.fr/",
+  "evidence": "https://urbanica.fr/",
+  "hq": {
+   "city": null,
+   "country": "FR"
+  },
+  "offices": [],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "fr"
+  ],
+  "summary": "Practice of architects, urbanists and landscape architects, OPQU-qualified, working on urban projects.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "found_in": [
+   "fr-opqu-structures"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Aud – L’Agence d’urbanisme, de développement et du patrimoine du Pays de Saint-Omer",
+  "website": "https://www.aud-stomer.fr/",
+  "careers_url": null,
+  "evidence_url": "https://www.aud-stomer.fr/",
+  "evidence": "https://www.aud-stomer.fr/",
+  "hq": {
+   "city": "Saint-Omer",
+   "country": "FR"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "fr"
+  ],
+  "summary": "Public-interest urban planning and development agency (FNAU network) doing observation, planning and studies for local authorities.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "fr-fnau-agences"
+  ],
+  "staff": null
+ },
+ {
+  "name": "AUDC – Agence d’Urbanisme et de Développement de l’agglomération et du pays de Châlons-en-Champagne",
+  "website": "https://www.audc51.org/",
+  "careers_url": null,
+  "evidence_url": "https://www.audc51.org/",
+  "evidence": "https://www.audc51.org/",
+  "hq": {
+   "city": "Châlons-en-Champagne",
+   "country": "FR"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "fr"
+  ],
+  "summary": "Public-interest urban planning and development agency (FNAU network) doing observation, planning and studies for local authorities.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "fr-fnau-agences"
+  ],
+  "staff": null
+ },
+ {
+  "name": "A’U – Agence d’Urbanisme, région nîmoise et alésienne",
+  "website": "https://www.audrna.com/",
+  "careers_url": null,
+  "evidence_url": "https://www.audrna.com/",
+  "evidence": "https://www.audrna.com/",
+  "hq": {
+   "city": "Nîmes",
+   "country": "FR"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research"
+  ],
+  "size": "11-50",
+  "languages": [
+   "fr"
+  ],
+  "summary": "Public-interest urban planning and development agency (FNAU network) doing observation, planning and studies for local authorities.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "fr-fnau-agences"
+  ],
+  "staff": 50
+ },
+ {
+  "name": "ADU – Agence de Développement et d’Urbanisme du Pays de Montbéliard",
+  "website": "http://www.adu-montbeliard.fr/",
+  "careers_url": null,
+  "evidence_url": "http://www.adu-montbeliard.fr/",
+  "evidence": "http://www.adu-montbeliard.fr/",
+  "hq": {
+   "city": "Montbéliard",
+   "country": "FR"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "fr"
+  ],
+  "summary": "Public-interest urban planning and development agency (FNAU network) doing observation, planning and studies for local authorities.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "fr-fnau-agences"
+  ],
+  "staff": null
+ },
+ {
+  "name": "ADUS – Agence de Développement et d’Urbanisme de la Sambre – Avesnois Hainaut Thiérache",
+  "website": "https://www.adus.fr/",
+  "careers_url": null,
+  "evidence_url": "https://www.adus.fr/",
+  "evidence": "https://www.adus.fr/",
+  "hq": {
+   "city": null,
+   "country": "FR"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "fr"
+  ],
+  "summary": "Public-interest urban planning and development agency (FNAU network) doing observation, planning and studies for local authorities.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "fr-fnau-agences"
+  ],
+  "staff": null
+ },
+ {
+  "name": "AUTB – Agence d’Urbanisme du Territoire de Belfort",
+  "website": "http://www.autb.fr/",
+  "careers_url": null,
+  "evidence_url": "http://www.autb.fr/",
+  "evidence": "http://www.autb.fr/",
+  "hq": {
+   "city": null,
+   "country": "FR"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "fr"
+  ],
+  "summary": "Public-interest urban planning and development agency (FNAU network) doing observation, planning and studies for local authorities.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "fr-fnau-agences"
+  ],
+  "staff": null
+ },
+ {
+  "name": "OLV – Agence d’Urbanisme et de Développement de la Vallée de l’Oise",
+  "website": "https://www.oiselesvallees.org/",
+  "careers_url": null,
+  "evidence_url": "https://www.oiselesvallees.org/",
+  "evidence": "https://www.oiselesvallees.org/",
+  "hq": {
+   "city": null,
+   "country": "FR"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "fr"
+  ],
+  "summary": "Public-interest urban planning and development agency (FNAU network) doing observation, planning and studies for local authorities.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "fr-fnau-agences"
+  ],
+  "staff": null
+ },
+ {
+  "name": "ATU – Agence d’Urbanisme de l’Agglomération de Tours",
+  "website": "https://www.atu37.fr/",
+  "careers_url": null,
+  "evidence_url": "https://www.atu37.fr/",
+  "evidence": "https://www.atu37.fr/",
+  "hq": {
+   "city": "Tours",
+   "country": "FR"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "fr"
+  ],
+  "summary": "Public-interest urban planning and development agency (FNAU network) doing observation, planning and studies for local authorities.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "fr-fnau-agences"
+  ],
+  "staff": null
+ },
+ {
+  "name": "AGAPE – Agence d’Urbanisme et de Développement Durable Lorraine Nord",
+  "website": "https://www.agape-lorrainenord.eu/",
+  "careers_url": null,
+  "evidence_url": "https://www.agape-lorrainenord.eu/",
+  "evidence": "https://www.agape-lorrainenord.eu/",
+  "hq": {
+   "city": null,
+   "country": "FR"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "fr"
+  ],
+  "summary": "Public-interest urban planning and development agency (FNAU network) doing observation, planning and studies for local authorities.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "fr-fnau-agences"
+  ],
+  "staff": null
+ },
+ {
+  "name": "ADUGA – Agence de Développement et d’Urbanisme du Grand Amiénois",
+  "website": "https://www.aduga.org/",
+  "careers_url": null,
+  "evidence_url": "https://www.aduga.org/",
+  "evidence": "https://www.aduga.org/",
+  "hq": {
+   "city": null,
+   "country": "FR"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "fr"
+  ],
+  "summary": "Public-interest urban planning and development agency (FNAU network) doing observation, planning and studies for local authorities.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "fr-fnau-agences"
+  ],
+  "staff": null
+ },
+ {
+  "name": "AURBSE – Agence d’urbanisme de Rouen et des Boucles de Seine et Eure",
+  "website": "https://www.aurbse.org/",
+  "careers_url": null,
+  "evidence_url": "https://www.aurbse.org/",
+  "evidence": "https://www.aurbse.org/",
+  "hq": {
+   "city": "Rouen",
+   "country": "FR"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "fr"
+  ],
+  "summary": "Public-interest urban planning and development agency (FNAU network) doing observation, planning and studies for local authorities.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "fr-fnau-agences"
+  ],
+  "staff": null
+ },
+ {
+  "name": "QCD – Quimper Cornouaille Développement",
+  "website": "https://www.quimper-cornouaille-developpement.bzh/",
+  "careers_url": null,
+  "evidence_url": "https://www.quimper-cornouaille-developpement.bzh/",
+  "evidence": "https://www.quimper-cornouaille-developpement.bzh/",
+  "hq": {
+   "city": "Quimper",
+   "country": "FR"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "fr"
+  ],
+  "summary": "Public-interest urban planning and development agency (FNAU network) doing observation, planning and studies for local authorities.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "fr-fnau-agences"
+  ],
+  "staff": null
+ },
+ {
+  "name": "OPUA – Agence d’aménagement et de développement des territoires de la Polynésie française",
+  "website": "https://www.opua.pf/",
+  "careers_url": null,
+  "evidence_url": "https://www.opua.pf/",
+  "evidence": "https://www.opua.pf/",
+  "hq": {
+   "city": null,
+   "country": "FR"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "fr"
+  ],
+  "summary": "Public-interest urban planning and development agency (FNAU network) doing observation, planning and studies for local authorities.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "fr-fnau-agences"
+  ],
+  "staff": null
+ },
+ {
+  "name": "AUA – Agence d’Urbanisme Azuréenne",
+  "website": "https://agenceurbanismeazureenne.org/",
+  "careers_url": null,
+  "evidence_url": "https://agenceurbanismeazureenne.org/",
+  "evidence": "https://agenceurbanismeazureenne.org/",
+  "hq": {
+   "city": null,
+   "country": "FR"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "fr"
+  ],
+  "summary": "Public-interest urban planning and development agency (FNAU network) doing observation, planning and studies for local authorities.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "fr-fnau-agences"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Boulogne-sur-Mer Développement Côte d’Opale",
+  "website": "https://www.boulogne-developpement.com/",
+  "careers_url": null,
+  "evidence_url": "https://www.boulogne-developpement.com/",
+  "evidence": "https://www.boulogne-developpement.com/",
+  "hq": {
+   "city": "Boulogne-sur-Mer",
+   "country": "FR"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "fr"
+  ],
+  "summary": "Public-interest urban planning and development agency (FNAU network) doing observation, planning and studies for local authorities.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "fr-fnau-agences"
+  ],
+  "staff": null
+ },
+ {
+  "name": "SAB",
+  "website": "https://www.sab.nl/",
+  "careers_url": null,
+  "evidence_url": "https://www.sab.nl/",
+  "evidence": "https://www.sab.nl/",
+  "hq": {
+   "city": "Arnhem",
+   "country": "NL"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "nl"
+  ],
+  "summary": "Planning consultancy for spatial development preparing zoning plans, environment plans and visions for Dutch municipalities.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "nl-bnsp-leden",
+   "nl-ted-awards-714"
+  ],
+  "staff": null
+ },
+ {
+  "name": "BJZ.nu B.V.",
+  "website": "https://www.bjz.nu/",
+  "careers_url": null,
+  "evidence_url": "https://www.bjz.nu",
+  "evidence": "https://www.bjz.nu",
+  "hq": {
+   "city": "Almelo",
+   "country": "NL"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "nl"
+  ],
+  "summary": "Spatial planning and environmental advisory firm preparing environment plans and planning procedures.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "nl-bnsp-leden",
+   "nl-ted-awards-714"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Erven van Nederland",
+  "website": "https://ervenvannederland.nl/",
+  "careers_url": null,
+  "evidence_url": "https://ervenvannederland.nl/",
+  "evidence": "https://ervenvannederland.nl/",
+  "hq": {
+   "city": "Putten",
+   "country": "NL"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "nl"
+  ],
+  "summary": "Advisers on rural yard and landscape planning that strengthens spatial quality in the Dutch countryside.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "nl-bnsp-leden",
+   "nl-nvtl-bureaus"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Geurst & Schulze Architekten B.V.",
+  "website": "https://www.geurst-schulze.nl/",
+  "careers_url": null,
+  "evidence_url": "https://www.geurst-schulze.nl/",
+  "evidence": "https://www.geurst-schulze.nl/",
+  "hq": {
+   "city": null,
+   "country": "NL"
+  },
+  "offices": [],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "housing_neighbourhoods"
+  ],
+  "size": "11-50",
+  "languages": [
+   "nl"
+  ],
+  "summary": "Hague architecture practice with an urban design (stedenbouw) team working on housing districts.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "found_in": [
+   "nl-ted-awards-714"
+  ],
+  "staff": 25
+ },
+ {
+  "name": "APPM Management Consultants B.V.",
+  "website": "https://www.appm.nl/",
+  "careers_url": null,
+  "evidence_url": "https://www.appm.nl",
+  "evidence": "https://www.appm.nl",
+  "hq": {
+   "city": null,
+   "country": "NL"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "development_planning",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "nl"
+  ],
+  "summary": "Consultancy managing area development and mobility transition projects for public clients.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "nl-ted-awards-714"
+  ],
+  "staff": null
+ },
+ {
+  "name": "VANDENHOEK Masterplanners",
+  "website": "https://joostvandenhoek.com/",
+  "careers_url": null,
+  "evidence_url": "https://joostvandenhoek.com/",
+  "evidence": "https://joostvandenhoek.com/",
+  "hq": {
+   "city": "Amsterdam",
+   "country": "NL"
+  },
+  "offices": [],
+  "type": "urbanism_studio",
+  "focus": [
+   "masterplanning",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "nl"
+  ],
+  "summary": "Masterplanning and urban design studio working on area development strategy.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "found_in": [
+   "nl-bnsp-leden"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Konijnenburg Groep",
+  "website": "https://www.konijnenburg-groep.nl/",
+  "careers_url": null,
+  "evidence_url": "https://www.konijnenburg-groep.nl",
+  "evidence": "https://www.konijnenburg-groep.nl",
+  "hq": {
+   "city": "Breda",
+   "country": "NL"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "nl"
+  ],
+  "summary": "Spatial planning advisory group handling planning procedures and spatial development.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "nl-bnsp-leden"
+  ],
+  "staff": null
+ },
+ {
+  "name": "UUM : Unlimited Urban Management",
+  "website": "https://www.uum.nl/",
+  "careers_url": null,
+  "evidence_url": "https://www.uum.nl",
+  "evidence": "https://www.uum.nl",
+  "hq": {
+   "city": "Haarlem",
+   "country": "NL"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "development_planning",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "nl"
+  ],
+  "summary": "Urban management consultancy working on area development, mobility and spatial visions.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "nl-bnsp-leden"
+  ],
+  "staff": null
+ },
+ {
+  "name": "PeetersenDaan",
+  "website": "https://www.peetersendaan.eu/",
+  "careers_url": null,
+  "evidence_url": "https://www.peetersendaan.eu/",
+  "evidence": "https://www.peetersendaan.eu/",
+  "hq": {
+   "city": "Heerenveen",
+   "country": "NL"
+  },
+  "offices": [],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "nl"
+  ],
+  "summary": "Urban design and landscape studio also working on social aspects of the living environment.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "found_in": [
+   "nl-bnsp-leden"
+  ],
+  "staff": null
+ },
+ {
+  "name": "HzA stedebouw & landschap bv",
+  "website": "https://www.hzabv.nl/",
+  "careers_url": null,
+  "evidence_url": "https://www.hzabv.nl",
+  "evidence": "https://www.hzabv.nl",
+  "hq": {
+   "city": "Hoorn",
+   "country": "NL"
+  },
+  "offices": [],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "nl"
+  ],
+  "summary": "Urban design and landscape practice.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "found_in": [
+   "nl-bnsp-leden"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Westerlengte",
+  "website": "https://www.westerlengte.nl/",
+  "careers_url": null,
+  "evidence_url": "https://www.westerlengte.nl",
+  "evidence": "https://www.westerlengte.nl",
+  "hq": {
+   "city": "Leiden",
+   "country": "NL"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "nl"
+  ],
+  "summary": "Spatial planning and urban design bureau working on environment visions and planning.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "nl-bnsp-leden"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Gorissen Ruimtelijk Advies BV",
+  "website": "https://gorissenadvies.nl/",
+  "careers_url": null,
+  "evidence_url": "https://gorissenadvies.nl/",
+  "evidence": "https://gorissenadvies.nl/",
+  "hq": {
+   "city": "Peize",
+   "country": "NL"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "nl"
+  ],
+  "summary": "Spatial planning advisory firm preparing zoning and environment plans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "nl-bnsp-leden"
+  ],
+  "staff": null
+ },
+ {
+  "name": "buro MA.AN",
+  "website": "https://www.buromaan.nl/",
+  "careers_url": null,
+  "evidence_url": "https://www.buromaan.nl/projecten",
+  "evidence": "https://www.buromaan.nl/projecten",
+  "hq": {
+   "city": "ROTTERDAM",
+   "country": "NL"
+  },
+  "offices": [],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "public_space",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "nl"
+  ],
+  "summary": "Urban design and landscape bureau working on masterplans and public space.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "found_in": [
+   "nl-bnsp-leden"
+  ],
+  "staff": null
+ },
+ {
+  "name": "AA-Planadvies",
+  "website": "https://aa-planadvies.nl/",
+  "careers_url": null,
+  "evidence_url": "https://aa-planadvies.nl/",
+  "evidence": "https://aa-planadvies.nl/",
+  "hq": {
+   "city": "Sneek",
+   "country": "NL"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "nl"
+  ],
+  "summary": "Planning advisory firm with urban design work for spatial plans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "nl-bnsp-leden"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Bureau Krachtenveld",
+  "website": "https://bureaukrachtenveld.nl/",
+  "careers_url": null,
+  "evidence_url": "https://bureaukrachtenveld.nl/",
+  "evidence": "https://bureaukrachtenveld.nl/",
+  "hq": {
+   "city": "Zeewolde",
+   "country": "NL"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "nl"
+  ],
+  "summary": "Advisory bureau working with municipalities on the environment plan and spatial collaboration.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "nl-bnsp-leden"
+  ],
+  "staff": null
+ },
+ {
+  "name": "TU Delft, Department of Urbanism",
+  "website": "https://www.tudelft.nl/",
+  "careers_url": null,
+  "evidence_url": "https://www.tudelft.nl/en/architecture-and-the-built-environment/about-the-faculty/departments/urbanism",
+  "evidence": "https://www.tudelft.nl/en/architecture-and-the-built-environment/about-the-faculty/departments/urbanism",
+  "hq": {
+   "city": "Delft",
+   "country": "NL"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "nl"
+  ],
+  "summary": "University department of urbanism doing research and teaching on urban design and planning.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "found_in": [
+   "nl-bnsp-leden"
+  ],
+  "staff": null
+ },
+ {
+  "name": "MR. STIR architect + planner",
+  "website": "https://mr-stir.com/",
+  "careers_url": null,
+  "evidence_url": "https://mr-stir.com/",
+  "evidence": "https://mr-stir.com/",
+  "hq": {
+   "city": "Eindhoven",
+   "country": "NL"
+  },
+  "offices": [],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "nl"
+  ],
+  "summary": "Architect and planner practice working on urban design.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "found_in": [
+   "nl-bnsp-leden"
+  ],
+  "staff": null
+ },
+ {
+  "name": "RUIMTEVOLK B.V.",
+  "website": "https://ruimtevolk.nl/",
+  "careers_url": null,
+  "evidence_url": "https://ruimtevolk.nl/",
+  "evidence": "https://ruimtevolk.nl/",
+  "hq": {
+   "city": "Utrecht",
+   "country": "NL"
+  },
+  "offices": [],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "nl"
+  ],
+  "summary": "Urban design and landscape bureau working on environment visions and spatial plans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "found_in": [
+   "nl-bnsp-leden"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Aksis – Atelier voor landschapsarchitectuur",
+  "website": "https://www.aksis-atelier.nl/",
+  "careers_url": null,
+  "evidence_url": "https://www.aksis-atelier.nl/bureau",
+  "evidence": "https://www.aksis-atelier.nl/bureau",
+  "hq": {
+   "city": null,
+   "country": "NL"
+  },
+  "offices": [],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "nl"
+  ],
+  "summary": "Landscape architecture studio designing public space and masterplans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "found_in": [
+   "nl-nvtl-bureaus"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Ars Virens",
+  "website": "https://www.arsvirens.nl/",
+  "careers_url": null,
+  "evidence_url": "https://www.arsvirens.nl",
+  "evidence": "https://www.arsvirens.nl",
+  "hq": {
+   "city": null,
+   "country": "NL"
+  },
+  "offices": [],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "nl"
+  ],
+  "summary": "Landscape design bureau working on public space.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "found_in": [
+   "nl-nvtl-bureaus"
+  ],
+  "staff": null
+ },
+ {
+  "name": "b2 ontwerpstudio",
+  "website": "https://b2ontwerpstudio.nl/",
+  "careers_url": null,
+  "evidence_url": "https://b2ontwerpstudio.nl/",
+  "evidence": "https://b2ontwerpstudio.nl/",
+  "hq": {
+   "city": null,
+   "country": "NL"
+  },
+  "offices": [],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "nl"
+  ],
+  "summary": "Landscape architecture studio designing public space and masterplans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "found_in": [
+   "nl-nvtl-bureaus"
+  ],
+  "staff": null
+ },
+ {
+  "name": "ir. Ben Kuipers – landschapsarchitect",
+  "website": "https://benkuipers.nl/",
+  "careers_url": null,
+  "evidence_url": "https://benkuipers.nl/",
+  "evidence": "https://benkuipers.nl/",
+  "hq": {
+   "city": null,
+   "country": "NL"
+  },
+  "offices": [],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "nl"
+  ],
+  "summary": "Landscape architect working on area development and landscape plans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "found_in": [
+   "nl-nvtl-bureaus"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Debie & Verkuijl tuin park landschap",
+  "website": "https://www.debieenverkuijl.nl/",
+  "careers_url": null,
+  "evidence_url": "https://www.debieenverkuijl.nl/",
+  "evidence": "https://www.debieenverkuijl.nl/",
+  "hq": {
+   "city": null,
+   "country": "NL"
+  },
+  "offices": [],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "nl"
+  ],
+  "summary": "Landscape architects designing parks and landscapes, including urban design work.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "found_in": [
+   "nl-nvtl-bureaus"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Studio Diekema landschapsarchitectuur",
+  "website": "https://studiodiekema.nl/",
+  "careers_url": null,
+  "evidence_url": "https://studiodiekema.nl/",
+  "evidence": "https://studiodiekema.nl/",
+  "hq": {
+   "city": null,
+   "country": "NL"
+  },
+  "offices": [],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "nl"
+  ],
+  "summary": "Landscape architecture studio designing public space.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "found_in": [
+   "nl-nvtl-bureaus"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Dolmans L+P ontwerpers en adviseurs",
+  "website": "https://www.dolmanslandscaping.com/",
+  "careers_url": null,
+  "evidence_url": "https://www.dolmanslandscaping.com/over-dolmans/bedrijfsonderdelen/dolmans-l-p-ontwerpers-en-adviseurs/",
+  "evidence": "https://www.dolmanslandscaping.com/over-dolmans/bedrijfsonderdelen/dolmans-l-p-ontwerpers-en-adviseurs/",
+  "hq": {
+   "city": null,
+   "country": "NL"
+  },
+  "offices": [],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "nl"
+  ],
+  "summary": "Landscape and urban design unit of Dolmans with landscape architects and urban designers.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "found_in": [
+   "nl-nvtl-bureaus"
+  ],
+  "staff": null
+ },
+ {
+  "name": "G84",
+  "website": "http://www.g84.nl/",
+  "careers_url": null,
+  "evidence_url": "http://www.g84.nl/index.php?menu=bi1&amp;pageid=2",
+  "evidence": "http://www.g84.nl/index.php?menu=bi1&amp;pageid=2",
+  "hq": {
+   "city": null,
+   "country": "NL"
+  },
+  "offices": [],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "nl"
+  ],
+  "summary": "Landscape architecture and urban design bureau working on public space.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "found_in": [
+   "nl-nvtl-bureaus"
+  ],
+  "staff": null
+ },
+ {
+  "name": "HeusschenCopier",
+  "website": "https://heusschencopier.nl/",
+  "careers_url": null,
+  "evidence_url": "https://heusschencopier.nl/",
+  "evidence": "https://heusschencopier.nl/",
+  "hq": {
+   "city": null,
+   "country": "NL"
+  },
+  "offices": [],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "nl"
+  ],
+  "summary": "Landscape architecture and urban design bureau.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "found_in": [
+   "nl-nvtl-bureaus"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Laru landschapsarchitecten",
+  "website": "https://laru.nl/",
+  "careers_url": null,
+  "evidence_url": "https://laru.nl/",
+  "evidence": "https://laru.nl/",
+  "hq": {
+   "city": null,
+   "country": "NL"
+  },
+  "offices": [],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "nl"
+  ],
+  "summary": "Landscape architects designing public space and mobility-related landscapes.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "found_in": [
+   "nl-nvtl-bureaus"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Lindeloof Tuin-en Landschapsarchitecten",
+  "website": "https://josvandelindeloof.nl/",
+  "careers_url": null,
+  "evidence_url": "https://josvandelindeloof.nl/",
+  "evidence": "https://josvandelindeloof.nl/",
+  "hq": {
+   "city": null,
+   "country": "NL"
+  },
+  "offices": [],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "nl"
+  ],
+  "summary": "Garden and landscape architects also working on urban design.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "found_in": [
+   "nl-nvtl-bureaus"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Locus Consultancy",
+  "website": "http://locusconsultancy.eu/",
+  "careers_url": null,
+  "evidence_url": "http://locusconsultancy.eu",
+  "evidence": "http://locusconsultancy.eu",
+  "hq": {
+   "city": null,
+   "country": "NL"
+  },
+  "offices": [],
+  "type": "landscape_urbanism",
+  "focus": [
+   "development_planning",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "nl"
+  ],
+  "summary": "Landscape consultancy working on area development.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "found_in": [
+   "nl-nvtl-bureaus"
+  ],
+  "staff": null
+ },
+ {
+  "name": "LOF Landschapsarchitecten",
+  "website": "https://www.loflandschap.nl/",
+  "careers_url": null,
+  "evidence_url": "https://www.loflandschap.nl",
+  "evidence": "https://www.loflandschap.nl",
+  "hq": {
+   "city": null,
+   "country": "NL"
+  },
+  "offices": [],
+  "type": "landscape_urbanism",
+  "focus": [
+   "masterplanning",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "nl"
+  ],
+  "summary": "Landscape architecture bureau working on masterplans and spatial projects.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "found_in": [
+   "nl-nvtl-bureaus"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Marseille Buiten",
+  "website": "https://marseillebuiten.nl/",
+  "careers_url": null,
+  "evidence_url": "https://marseillebuiten.nl/",
+  "evidence": "https://marseillebuiten.nl/",
+  "hq": {
+   "city": "Utrecht",
+   "country": "NL"
+  },
+  "offices": [],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "nl"
+  ],
+  "summary": "Utrecht landscape design studio working on public space.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "found_in": [
+   "nl-nvtl-bureaus"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Buro Mien Ruys",
+  "website": "https://buromienruys.nl/",
+  "careers_url": null,
+  "evidence_url": "https://buromienruys.nl/",
+  "evidence": "https://buromienruys.nl/",
+  "hq": {
+   "city": null,
+   "country": "NL"
+  },
+  "offices": [],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "nl"
+  ],
+  "summary": "Landscape architecture bureau designing public space and gardens.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "found_in": [
+   "nl-nvtl-bureaus"
+  ],
+  "staff": null
+ },
+ {
+  "name": "MINTSKE landschapsontwerp",
+  "website": "https://mintske.nl/",
+  "careers_url": null,
+  "evidence_url": "https://mintske.nl",
+  "evidence": "https://mintske.nl",
+  "hq": {
+   "city": null,
+   "country": "NL"
+  },
+  "offices": [],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "nl"
+  ],
+  "summary": "Landscape design studio working on public space.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "found_in": [
+   "nl-nvtl-bureaus"
+  ],
+  "staff": null
+ },
+ {
+  "name": "MTD Landschapsarchitecten",
+  "website": "https://www.mtdls.nl/",
+  "careers_url": null,
+  "evidence_url": "https://www.mtdls.nl/nl",
+  "evidence": "https://www.mtdls.nl/nl",
+  "hq": {
+   "city": null,
+   "country": "NL"
+  },
+  "offices": [],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "nl"
+  ],
+  "summary": "Landscape architecture and urban design bureau.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "found_in": [
+   "nl-nvtl-bureaus"
+  ],
+  "staff": null
+ },
+ {
+  "name": "N+L Landschapsontwerpers",
+  "website": "https://nl-landschap.nl/",
+  "careers_url": null,
+  "evidence_url": "https://nl-landschap.nl/",
+  "evidence": "https://nl-landschap.nl/",
+  "hq": {
+   "city": null,
+   "country": "NL"
+  },
+  "offices": [],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "nl"
+  ],
+  "summary": "Landscape designers making landscape analyses and spatial designs.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "found_in": [
+   "nl-nvtl-bureaus"
+  ],
+  "staff": null
+ },
+ {
+  "name": "NOORDPEIL landschap.erfgoed",
+  "website": "https://www.noordpeil.nl/",
+  "careers_url": null,
+  "evidence_url": "https://www.noordpeil.nl/",
+  "evidence": "https://www.noordpeil.nl/",
+  "hq": {
+   "city": null,
+   "country": "NL"
+  },
+  "offices": [],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space",
+   "heritage",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "nl"
+  ],
+  "summary": "Landscape and heritage bureau working on area development and public space.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "found_in": [
+   "nl-nvtl-bureaus"
+  ],
+  "staff": null
+ },
+ {
+  "name": "ODIN Landschap",
+  "website": "https://www.odinlandschap.nl/",
+  "careers_url": null,
+  "evidence_url": "https://www.odinlandschap.nl/",
+  "evidence": "https://www.odinlandschap.nl/",
+  "hq": {
+   "city": null,
+   "country": "NL"
+  },
+  "offices": [],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "nl"
+  ],
+  "summary": "Landscape design bureau working on spatial and mobility projects.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "found_in": [
+   "nl-nvtl-bureaus"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Paul Zuidgeest Landschapsarchitectuur",
+  "website": "https://www.paulzuidgeest.com/",
+  "careers_url": null,
+  "evidence_url": "https://www.paulzuidgeest.com/",
+  "evidence": "https://www.paulzuidgeest.com/",
+  "hq": {
+   "city": null,
+   "country": "NL"
+  },
+  "offices": [],
+  "type": "landscape_urbanism",
+  "focus": [
+   "development_planning",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "nl"
+  ],
+  "summary": "Landscape architecture practice working on area development.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "found_in": [
+   "nl-nvtl-bureaus"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Gianluca Tramutola",
+  "website": "https://www.sap-gt.nl/",
+  "careers_url": null,
+  "evidence_url": "https://www.sap-gt.nl/",
+  "evidence": "https://www.sap-gt.nl/",
+  "hq": {
+   "city": null,
+   "country": "NL"
+  },
+  "offices": [],
+  "type": "landscape_urbanism",
+  "focus": [
+   "urban_design",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Landscape consultancy and design practice working on urban design.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "found_in": [
+   "nl-nvtl-bureaus"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Buro Bergh",
+  "website": "https://www.burobergh.nl/",
+  "careers_url": null,
+  "evidence_url": "https://www.burobergh.nl/",
+  "evidence": "https://www.burobergh.nl/",
+  "hq": {
+   "city": null,
+   "country": "NL"
+  },
+  "offices": [],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "nl"
+  ],
+  "summary": "Landscape bureau designing public space.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "found_in": [
+   "nl-nvtl-bureaus"
+  ],
+  "staff": null
+ },
+ {
+  "name": "BDG Architecten Ingenieurs Zwolle B.V.",
+  "website": "https://www.bdgarchitecten.nl/",
+  "careers_url": null,
+  "evidence_url": "https://www.bdgarchitecten.nl/",
+  "evidence": "https://www.bdgarchitecten.nl/",
+  "hq": {
+   "city": "Zwolle",
+   "country": "NL"
+  },
+  "offices": [],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "nl"
+  ],
+  "summary": "Architecture and urban design (stedenbouw) practice in Zwolle.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "found_in": [
+   "nl-ted-awards-714"
+  ],
+  "staff": null
+ },
+ {
+  "name": "WeLoveTheCity (Andries Geerse Stedenbouwkundige)",
+  "website": "https://welovethecity.eu/",
+  "careers_url": null,
+  "evidence_url": "https://welovethecity.eu/",
+  "evidence": "https://welovethecity.eu/",
+  "hq": {
+   "city": null,
+   "country": "NL"
+  },
+  "offices": [],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "nl"
+  ],
+  "summary": "Urban design practice (WeLoveTheCity) working on structure plans and urban projects.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "found_in": [
+   "nl-ted-awards-714"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Mulderendevries",
+  "website": "https://mulderendevries.nl/",
+  "careers_url": null,
+  "evidence_url": "https://mulderendevries.nl/",
+  "evidence": "https://mulderendevries.nl/",
+  "hq": {
+   "city": null,
+   "country": "NL"
+  },
+  "offices": [],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "nl"
+  ],
+  "summary": "Architecture practice working on area development and masterplans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "found_in": [
+   "nl-ted-awards-714"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Loos van Vliet B.V.",
+  "website": "https://www.loosvanvliet.nl/",
+  "careers_url": null,
+  "evidence_url": "https://www.loosvanvliet.nl/",
+  "evidence": "https://www.loosvanvliet.nl/",
+  "hq": {
+   "city": null,
+   "country": "NL"
+  },
+  "offices": [],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "nl"
+  ],
+  "summary": "Landscape architecture bureau designing public space and landscape parks.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "found_in": [
+   "nl-ted-awards-714"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Polyfern landscape architects B.V.",
+  "website": "https://www.polyfern.nl/",
+  "careers_url": null,
+  "evidence_url": "https://www.polyfern.nl/",
+  "evidence": "https://www.polyfern.nl/",
+  "hq": {
+   "city": "Utrecht",
+   "country": "NL"
+  },
+  "offices": [],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "nl"
+  ],
+  "summary": "Utrecht landscape architects working on landscape-inclusive city and landscape visions.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "found_in": [
+   "nl-ted-awards-714"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Blauwdruk Stedenbouw",
+  "website": "http://www.blauwdrukstedenbouw.be/",
+  "careers_url": null,
+  "evidence_url": "http://www.blauwdrukstedenbouw.be",
+  "evidence": "http://www.blauwdrukstedenbouw.be",
+  "hq": {
+   "city": null,
+   "country": "BE"
+  },
+  "offices": [],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "nl"
+  ],
+  "summary": "Flemish urban design (stedenbouw) bureau.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "found_in": [
+   "be-ted-awards-714",
+   "be-vrp-partners"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Atelier Romain",
+  "website": "https://www.atelierromain.com/",
+  "careers_url": null,
+  "evidence_url": "https://www.atelierromain.com",
+  "evidence": "https://www.atelierromain.com",
+  "hq": {
+   "city": null,
+   "country": "BE"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "nl"
+  ],
+  "summary": "Bureau for spatial planning, urban design and landscape design including masterplanning.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "be-ted-awards-714",
+   "be-vrp-partners"
+  ],
+  "staff": null
+ },
+ {
+  "name": "maat-ontwerpers",
+  "website": "https://maatontwerpers.be/",
+  "careers_url": null,
+  "evidence_url": "https://maatontwerpers.be/",
+  "evidence": "https://maatontwerpers.be/",
+  "hq": {
+   "city": null,
+   "country": "BE"
+  },
+  "offices": [],
+  "type": "urbanism_studio",
+  "focus": [
+   "masterplanning",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "nl"
+  ],
+  "summary": "Design bureau working on spatial plans, masterplans and landscape.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "found_in": [
+   "be-ted-awards-714"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Mondea",
+  "website": "https://mondea.be/",
+  "careers_url": null,
+  "evidence_url": "https://mondea.be/",
+  "evidence": "https://mondea.be/",
+  "hq": {
+   "city": null,
+   "country": "BE"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "nl"
+  ],
+  "summary": "Consultancy for public clients with spatial planning, urban design and mobility services.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "be-ted-awards-714"
+  ],
+  "staff": null
+ },
+ {
+  "name": "MINT",
+  "website": "https://www.mintnv.be/",
+  "careers_url": null,
+  "evidence_url": "https://www.mintnv.be/",
+  "evidence": "https://www.mintnv.be/",
+  "hq": {
+   "city": null,
+   "country": "BE"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "nl"
+  ],
+  "summary": "Traffic and mobility consultancy preparing mobility plans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "found_in": [
+   "nl-nvtl-bureaus"
+  ],
+  "staff": null
+ },
+ {
+  "name": "D+A Consult",
+  "website": "https://da.be/",
+  "careers_url": null,
+  "evidence_url": "https://da.be",
+  "evidence": "https://da.be",
+  "hq": {
+   "city": null,
+   "country": "BE"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "nl"
+  ],
+  "summary": "Study bureau with spatial planning, urban design and landscape design services.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "be-vrp-partners"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Geosted",
+  "website": "https://www.geosted.be/",
+  "careers_url": null,
+  "evidence_url": "https://www.geosted.be",
+  "evidence": "https://www.geosted.be",
+  "hq": {
+   "city": null,
+   "country": "BE"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "masterplanning",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "nl"
+  ],
+  "summary": "Planning bureau preparing spatial implementation plans (RUP), masterplans and public space designs.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "be-vrp-partners"
+  ],
+  "staff": null
+ },
+ {
+  "name": "LAMA landscape architects",
+  "website": "https://lamaland.eu/",
+  "careers_url": null,
+  "evidence_url": "https://lamaland.eu/",
+  "evidence": "https://lamaland.eu/",
+  "hq": {
+   "city": null,
+   "country": "BE"
+  },
+  "offices": [],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Landscape architects working on spatial and landscape projects.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "found_in": [
+   "be-vrp-partners"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Plan+",
+  "website": "https://plan-plus.be/",
+  "careers_url": null,
+  "evidence_url": "https://plan-plus.be/",
+  "evidence": "https://plan-plus.be/",
+  "hq": {
+   "city": "Asse",
+   "country": "BE"
+  },
+  "offices": [],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "nl"
+  ],
+  "summary": "Urban design and spatial planning bureau in Asse.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "found_in": [
+   "be-ted-awards-714",
+   "be-vrp-partners"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Deltalab",
+  "website": "https://deltalab.be/",
+  "careers_url": null,
+  "evidence_url": "https://deltalab.be/",
+  "evidence": "https://deltalab.be/",
+  "hq": {
+   "city": null,
+   "country": "BE"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "nl"
+  ],
+  "summary": "Lab of spatial strategists and systems thinkers advising on spatial change.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "be-ted-awards-714"
+  ],
+  "staff": null
+ },
+ {
+  "name": "CREOSUM",
+  "website": "https://www.creosum.be/",
+  "careers_url": null,
+  "evidence_url": "https://www.creosum.be",
+  "evidence": "https://www.creosum.be",
+  "hq": {
+   "city": "Hasselt",
+   "country": "BE"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "nl"
+  ],
+  "summary": "Hasselt bureau of spatial directors working on spatial planning and urban design.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "be-vrp-vacatures"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Leiedal",
+  "website": "https://www.leiedal.be/",
+  "careers_url": null,
+  "evidence_url": "https://www.leiedal.be/wat-doen-we",
+  "evidence": "https://www.leiedal.be/wat-doen-we",
+  "hq": {
+   "city": null,
+   "country": "BE"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "planning_policy",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "nl"
+  ],
+  "summary": "Intercommunal association for the Kortrijk region working on regenerative land use and regional development.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "be-vrp-partners"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Stramien",
+  "website": "https://stramien.be/",
+  "careers_url": null,
+  "evidence_url": "https://stramien.be/en",
+  "evidence": "https://stramien.be/en",
+  "hq": {
+   "city": null,
+   "country": "BE"
+  },
+  "offices": [],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "nl"
+  ],
+  "summary": "Interdisciplinary design cooperative active in architecture, spatial planning and participation.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "be-ted-awards-714",
+   "be-vrp-partners"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Belvédère",
+  "website": "https://www.belvedere.lu/",
+  "careers_url": null,
+  "evidence_url": "https://www.belvedere.lu/fr",
+  "evidence": "https://www.belvedere.lu/fr",
+  "hq": {
+   "city": null,
+   "country": "LU"
+  },
+  "offices": [],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "fr"
+  ],
+  "summary": "Luxembourg architecture and urbanism bureau with urbanists working on planning.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "found_in": [
+   "lu-ted-awards-714"
+  ],
+  "staff": null
+ },
+ {
+  "name": "UFO Urbanism",
+  "website": "https://www.ufo-urbanism.com/",
+  "careers_url": null,
+  "evidence_url": "https://www.ufo-urbanism.com/",
+  "evidence": "https://www.ufo-urbanism.com/",
+  "hq": {
+   "city": "Rotterdam",
+   "country": "NL"
+  },
+  "offices": [],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "nl"
+  ],
+  "summary": "Urbanism studio (name and site describe urbanism work).",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "found_in": [
+   "nl-bnsp-leden"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Ruimtemeesters",
+  "website": "https://www.ruimtemeesters.nl/",
+  "careers_url": null,
+  "evidence_url": "https://www.ruimtemeesters.nl/",
+  "evidence": "https://www.ruimtemeesters.nl/",
+  "hq": {
+   "city": "Den Bosch",
+   "country": "NL"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "nl"
+  ],
+  "summary": "Spatial planning (planologie) consultancy for Dutch municipalities.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "found_in": [
+   "nl-bnsp-leden"
+  ],
+  "staff": null
+ },
+ {
+  "name": "LLA Landscapes as Leverage",
+  "website": "https://l-la.nl/",
+  "careers_url": null,
+  "evidence_url": "https://l-la.nl/",
+  "evidence": "https://l-la.nl/",
+  "hq": {
+   "city": null,
+   "country": "NL"
+  },
+  "offices": [],
+  "type": "landscape_urbanism",
+  "focus": [
+   "masterplanning",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "nl"
+  ],
+  "summary": "Landscape architecture and urbanism practice working on masterplans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "found_in": [
+   "nl-nvtl-bureaus"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Vereniging Deltametropool",
+  "website": "https://deltametropool.nl/",
+  "careers_url": null,
+  "evidence_url": "https://deltametropool.nl/",
+  "evidence": "https://deltametropool.nl/",
+  "hq": {
+   "city": null,
+   "country": "NL"
+  },
+  "offices": [],
+  "type": "nonprofit_public",
+  "focus": [
+   "strategy_research",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "nl"
+  ],
+  "summary": "Association and think tank researching spatial planning and mobility in the Dutch Randstad/delta region.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "found_in": [
+   "be-ted-awards-714"
+  ],
+  "staff": null
+ },
+ {
+  "name": "OVERLANT",
+  "website": "https://www.overlant.be/",
+  "careers_url": null,
+  "evidence_url": "https://www.overlant.be/",
+  "evidence": "https://www.overlant.be/",
+  "hq": {
+   "city": null,
+   "country": "BE"
+  },
+  "offices": [],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space",
+   "masterplanning",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "nl"
+  ],
+  "summary": "Flemish landscape and urban design bureau working on public space, landscape parks and masterplans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "found_in": [
+   "be-vb-openoproep"
+  ],
+  "staff": null
+ },
+ {
+  "name": "NERO architectuur en stedenbouw",
+  "website": "https://www.nero.be/",
+  "careers_url": null,
+  "evidence_url": "https://www.nero.be/",
+  "evidence": "https://www.nero.be/",
+  "hq": {
+   "city": null,
+   "country": "BE"
+  },
+  "offices": [],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "nl"
+  ],
+  "summary": "Belgian architecture and urban design practice working on masterplans and public space.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "found_in": [
+   "be-vb-openoproep"
+  ],
+  "staff": null
+ },
+ {
+  "name": "URA",
+  "website": "https://ura.be/",
+  "careers_url": null,
+  "evidence_url": "https://ura.be/",
+  "evidence": "https://ura.be/",
+  "hq": {
+   "city": null,
+   "country": "BE"
+  },
+  "offices": [],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Brussels-area architecture and urbanism practice (Yves Malysse, Kiki Verbeeck) selected for Flemish urban open calls.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "found_in": [
+   "be-vb-openoproep"
+  ],
+  "staff": null
+ },
+ {
+  "name": "Artgineering",
+  "website": "https://www.artgineering.nl/",
+  "careers_url": null,
+  "evidence_url": "https://www.artgineering.nl/",
+  "evidence": "https://www.artgineering.nl/",
+  "hq": {
+   "city": null,
+   "country": "NL"
+  },
+  "offices": [],
+  "type": "urbanism_studio",
+  "focus": [
+   "public_space",
+   "mobility",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "en"
+  ],
+  "summary": "Office for research and design on public space, infrastructure and urbanisation.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "found_in": [
+   "be-vb-openoproep"
+  ],
+  "staff": null
+ }
+]

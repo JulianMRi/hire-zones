@@ -1,0 +1,3376 @@
+[
+ {
+  "name": "COWI",
+  "website": "https://www.cowi.com/",
+  "careers_url": "https://www.cowi.com/your-career/step-inside/",
+  "evidence_url": "https://www.cowi.com/news-and-press/news/2023/bringing-nature-into-the-city-for-the-citys-sake/",
+  "hq": {
+   "city": "Kongens Lyngby",
+   "country": "DK"
+  },
+  "offices": [
+   {
+    "city": "Kongens Lyngby",
+    "country": "DK",
+    "lat": 55.77,
+    "lng": 12.5
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "mobility",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "da"
+  ],
+  "summary": "Engineering, architecture and environment consultancy whose work includes urban planning, urban nature and transport projects for cities.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.cowi.com/news-and-press/news/2023/bringing-nature-into-the-city-for-the-citys-sake/",
+  "found_in": [
+   "dk-fri-planning",
+   "dk-ted-awards",
+   "no-ted-awards",
+   "se-innovationsforetagen",
+   "se-ted-awards"
+  ],
+  "staff": null,
+  "country": "DK"
+ },
+ {
+  "name": "KHR Architecture",
+  "website": "https://khr.dk/",
+  "careers_url": null,
+  "evidence_url": "https://khr.dk/byudvikling-i-praksis/",
+  "hq": {
+   "city": "Copenhagen",
+   "country": "DK"
+  },
+  "offices": [
+   {
+    "city": "Copenhagen",
+    "country": "DK",
+    "lat": 55.68,
+    "lng": 12.57
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "planning_policy",
+   "mobility"
+  ],
+  "size": "201-1000",
+  "languages": [
+   "da"
+  ],
+  "summary": "Architecture practice with a dedicated urban development and town-planning service, including local plan work.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "evidence": "https://khr.dk/byudvikling-i-praksis/",
+  "found_in": [
+   "dk-fri-planning"
+  ],
+  "staff": 450,
+  "country": "DK"
+ },
+ {
+  "name": "Planværkstedet",
+  "website": "https://www.planvaerkstedet.dk/",
+  "careers_url": null,
+  "evidence_url": "https://www.planvaerkstedet.dk/",
+  "hq": {
+   "city": "Birkerød",
+   "country": "DK"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "da"
+  ],
+  "summary": "Small planning studio preparing municipal plans, local plans and master plans for towns and landscapes.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.planvaerkstedet.dk/",
+  "found_in": [
+   "dk-danskeark-members"
+  ],
+  "staff": null,
+  "country": "DK"
+ },
+ {
+  "name": "WERK Arkitekter",
+  "website": "https://werkarkitekter.dk/",
+  "careers_url": null,
+  "evidence_url": "https://werkarkitekter.dk/ydelser/byplanlaegning/",
+  "hq": {
+   "city": "Copenhagen",
+   "country": "DK"
+  },
+  "offices": [
+   {
+    "city": "Copenhagen",
+    "country": "DK",
+    "lat": 55.68,
+    "lng": 12.57
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "planning_policy",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "da"
+  ],
+  "summary": "Interdisciplinary studio of architects, planners and landscape architects working on town planning, urban spaces and local plans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "evidence": "https://werkarkitekter.dk/ydelser/byplanlaegning/",
+  "found_in": [
+   "dk-danskeark-members"
+  ],
+  "staff": null,
+  "country": "DK"
+ },
+ {
+  "name": "Marianne Levinsen Landskab",
+  "website": "https://mariannelevinsen.dk/",
+  "careers_url": null,
+  "evidence_url": "https://mariannelevinsen.dk/",
+  "hq": {
+   "city": "Copenhagen",
+   "country": "DK"
+  },
+  "offices": [
+   {
+    "city": "Copenhagen",
+    "country": "DK",
+    "lat": 55.68,
+    "lng": 12.57
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space",
+   "climate_resilience",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "da"
+  ],
+  "summary": "Landscape practice working from town-planning tasks and climate adaptation to public spaces.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "evidence": "https://mariannelevinsen.dk/",
+  "found_in": [
+   "dk-danskeark-members",
+   "dk-ted-awards"
+  ],
+  "staff": null,
+  "country": "DK"
+ },
+ {
+  "name": "ZoffmannHolm Landskabsarkitekter",
+  "website": "https://www.zoffmannholm.dk/",
+  "careers_url": null,
+  "evidence_url": "https://www.zoffmannholm.dk/om-os",
+  "hq": {
+   "city": "Copenhagen",
+   "country": "DK"
+  },
+  "offices": [
+   {
+    "city": "Copenhagen",
+    "country": "DK",
+    "lat": 55.68,
+    "lng": 12.57
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "participation",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "da"
+  ],
+  "summary": "Landscape architects combining landscape design, citizen participation and strategic town planning.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "evidence": "https://www.zoffmannholm.dk/om-os",
+  "found_in": [
+   "dk-danskeark-members"
+  ],
+  "staff": null,
+  "country": "DK"
+ },
+ {
+  "name": "Gründl Haahr",
+  "website": "https://grundlhaahr.dk/",
+  "careers_url": null,
+  "evidence_url": "https://grundlhaahr.dk/",
+  "hq": {
+   "city": "Copenhagen",
+   "country": "DK"
+  },
+  "offices": [
+   {
+    "city": "Copenhagen",
+    "country": "DK",
+    "lat": 55.68,
+    "lng": 12.57
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "da"
+  ],
+  "summary": "Studio specialising in strategic urban development, architecture and landscape, including town master plans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "evidence": "https://grundlhaahr.dk/",
+  "found_in": [
+   "dk-danskeark-members"
+  ],
+  "staff": null,
+  "country": "DK"
+ },
+ {
+  "name": "Keingart",
+  "website": "https://keingart.com/",
+  "careers_url": null,
+  "evidence_url": "https://keingart.com/portfolio/ny-idraetsby-frederikssund/",
+  "hq": {
+   "city": "Copenhagen",
+   "country": "DK"
+  },
+  "offices": [
+   {
+    "city": "Copenhagen",
+    "country": "DK",
+    "lat": 55.68,
+    "lng": 12.57
+   }
+  ],
+  "type": "urbanism_studio",
+  "focus": [
+   "masterplanning",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "da"
+  ],
+  "summary": "Studio making master plans and activity-led urban spaces, such as an overall plan for a sports district.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "evidence": "https://keingart.com/portfolio/ny-idraetsby-frederikssund/",
+  "found_in": [
+   "dk-danskeark-members"
+  ],
+  "staff": null,
+  "country": "DK"
+ },
+ {
+  "name": "H+ Arkitekter",
+  "website": "https://hplus.dk",
+  "careers_url": "mailto:faktura@hplus.dk",
+  "evidence_url": "https://hplus.dk/om-os/",
+  "hq": {
+   "city": "Copenhagen",
+   "country": "DK"
+  },
+  "offices": [
+   {
+    "city": "Copenhagen",
+    "country": "DK",
+    "lat": 55.68,
+    "lng": 12.57
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "housing_neighbourhoods",
+   "regeneration_waterfront"
+  ],
+  "size": "51-200",
+  "languages": [
+   "da"
+  ],
+  "summary": "Architecture firm doing overall renewal plans (helhedsplaner) and renovation for housing estates.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "housing_regeneration",
+  "evidence": "https://hplus.dk/om-os/",
+  "found_in": [
+   "dk-danskeark-members",
+   "dk-ted-awards"
+  ],
+  "staff": 100,
+  "country": "DK"
+ },
+ {
+  "name": "Ingeniørgruppen",
+  "website": "https://igv.dk/",
+  "careers_url": "https://igv.dk/job/",
+  "evidence_url": "https://igv.dk/planlaegning/",
+  "hq": {
+   "city": "Varde",
+   "country": "DK"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "da"
+  ],
+  "summary": "Engineering consultancy in south-west Jutland with a planning service covering local plans and permits.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://igv.dk/planlaegning/",
+  "found_in": [
+   "dk-fri-planning"
+  ],
+  "staff": null,
+  "country": "DK"
+ },
+ {
+  "name": "Hartvig Consult",
+  "website": "https://hartvigconsult.dk/",
+  "careers_url": "https://hartvigconsult.dk/ledige-stillinger/",
+  "evidence_url": "https://hartvigconsult.dk/kompetencer/omraadefornyelse/",
+  "hq": {
+   "city": "Roskilde",
+   "country": "DK"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "regeneration_waterfront",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "da"
+  ],
+  "summary": "Engineering consultancy that plans area renewal (områdefornyelse) projects for towns.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "housing_regeneration",
+  "evidence": "https://hartvigconsult.dk/kompetencer/omraadefornyelse/",
+  "found_in": [
+   "dk-fri-planning"
+  ],
+  "staff": null,
+  "country": "DK"
+ },
+ {
+  "name": "FULDENDT",
+  "website": "http://www.fuldendt.dk",
+  "careers_url": "http://www.fuldendt.dk/jobs/",
+  "evidence_url": "http://www.fuldendt.dk",
+  "hq": {
+   "city": "Varde",
+   "country": "DK"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "mobility",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "da"
+  ],
+  "summary": "Engineering consultancy whose work includes traffic planning, street and square improvement and town development.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "evidence": "http://www.fuldendt.dk",
+  "found_in": [
+   "dk-fri-planning"
+  ],
+  "staff": null,
+  "country": "DK"
+ },
+ {
+  "name": "Bisgaard Landskabsarkitekter",
+  "website": "http://www.bisgaardlandskab.dk",
+  "careers_url": null,
+  "evidence_url": "http://www.bisgaardlandskab.dk",
+  "hq": {
+   "city": "Copenhagen",
+   "country": "DK"
+  },
+  "offices": [
+   {
+    "city": "Copenhagen",
+    "country": "DK",
+    "lat": 55.68,
+    "lng": 12.57
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "da"
+  ],
+  "summary": "Landscape studio planning and designing public spaces and landscapes.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "evidence": "http://www.bisgaardlandskab.dk",
+  "found_in": [
+   "dk-danskeark-members"
+  ],
+  "staff": null,
+  "country": "DK"
+ },
+ {
+  "name": "RAW Mobility",
+  "website": "https://rawmobility.dk",
+  "careers_url": null,
+  "evidence_url": "https://rawmobility.dk",
+  "hq": {
+   "city": "Copenhagen",
+   "country": "DK"
+  },
+  "offices": [
+   {
+    "city": "Copenhagen",
+    "country": "DK",
+    "lat": 55.68,
+    "lng": 12.57
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "da"
+  ],
+  "summary": "Traffic consultancy doing traffic planning, traffic analysis and street design across Denmark.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "evidence": "https://rawmobility.dk",
+  "found_in": [
+   "dk-ted-awards"
+  ],
+  "staff": null,
+  "country": "DK"
+ },
+ {
+  "name": "ACT Architects",
+  "website": "https://actarchitects.dk/",
+  "careers_url": "https://actarchitects.dk/jobs/",
+  "evidence_url": "https://actarchitects.dk/",
+  "hq": {
+   "city": "Copenhagen",
+   "country": "DK"
+  },
+  "offices": [
+   {
+    "city": "Copenhagen",
+    "country": "DK",
+    "lat": 55.68,
+    "lng": 12.57
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "da"
+  ],
+  "summary": "Architecture firm with an urban development and plans service alongside housing and transformation.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "evidence": "https://actarchitects.dk/",
+  "found_in": [
+   "dk-danskeark-members"
+  ],
+  "staff": null,
+  "country": "DK"
+ },
+ {
+  "name": "Dissing+Weitling",
+  "website": "https://dissingweitling.com/dk/",
+  "careers_url": "https://dissingweitling.com/dk/area/kulturarv",
+  "evidence_url": "https://dissingweitling.com/dk/",
+  "hq": {
+   "city": "Copenhagen",
+   "country": "DK"
+  },
+  "offices": [
+   {
+    "city": "Copenhagen",
+    "country": "DK",
+    "lat": 55.68,
+    "lng": 12.57
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "mobility",
+   "masterplanning",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "da"
+  ],
+  "summary": "Architecture practice known for bridges and mobility, also preparing overall plans, master plans and local plans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "evidence": "https://dissingweitling.com/dk/",
+  "found_in": [
+   "dk-danskeark-members"
+  ],
+  "staff": null,
+  "country": "DK"
+ },
+ {
+  "name": "JJW Arkitekter",
+  "website": "https://www.jjw.dk/",
+  "careers_url": "https://www.jjw.dk/job-hos-os/",
+  "evidence_url": "https://www.jjw.dk/ydelser/",
+  "hq": {
+   "city": "Frederiksberg",
+   "country": "DK"
+  },
+  "offices": [],
+  "type": "architecture_urbanism",
+  "focus": [
+   "housing_neighbourhoods",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "da"
+  ],
+  "summary": "Architecture firm preparing overall plans and local-plan work, largely for housing areas.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "housing_regeneration",
+  "evidence": "https://www.jjw.dk/ydelser/",
+  "found_in": [
+   "dk-danskeark-members"
+  ],
+  "staff": null,
+  "country": "DK"
+ },
+ {
+  "name": "Building Biodiversity",
+  "website": "https://buildingbiodiversity.dk/",
+  "careers_url": null,
+  "evidence_url": "https://buildingbiodiversity.dk/",
+  "hq": {
+   "city": "Copenhagen",
+   "country": "DK"
+  },
+  "offices": [
+   {
+    "city": "Copenhagen",
+    "country": "DK",
+    "lat": 55.68,
+    "lng": 12.57
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "climate_resilience",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "da"
+  ],
+  "summary": "Consultancy integrating nature and biodiversity into urban development, municipal plans and local plans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "climate_environment",
+  "evidence": "https://buildingbiodiversity.dk/",
+  "found_in": [
+   "dk-danskeark-members"
+  ],
+  "staff": null,
+  "country": "DK"
+ },
+ {
+  "name": "Becht",
+  "website": "https://becht.nu/",
+  "careers_url": null,
+  "evidence_url": "https://becht.nu/",
+  "hq": {
+   "city": "Frederiksberg",
+   "country": "DK"
+  },
+  "offices": [],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "da"
+  ],
+  "summary": "Studio working on urbanism, urban design and master plan projects.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "evidence": "https://becht.nu/",
+  "found_in": [
+   "dk-danskeark-members"
+  ],
+  "staff": null,
+  "country": "DK"
+ },
+ {
+  "name": "Wemmelund Arkitekter",
+  "website": "https://www.nywa.dk/",
+  "careers_url": "https://www.ruralimpacthub.dk/",
+  "evidence_url": "https://www.nywa.dk/",
+  "hq": {
+   "city": "Køge",
+   "country": "DK"
+  },
+  "offices": [],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "da"
+  ],
+  "summary": "Architecture firm with a planning practice that prepares local plan proposals.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.nywa.dk/",
+  "found_in": [
+   "dk-danskeark-members"
+  ],
+  "staff": null,
+  "country": "DK"
+ },
+ {
+  "name": "WIA What if? Architecture",
+  "website": "https://www.wia.nu/",
+  "careers_url": null,
+  "evidence_url": "https://www.wia.nu/",
+  "hq": {
+   "city": "Copenhagen",
+   "country": "DK"
+  },
+  "offices": [
+   {
+    "city": "Copenhagen",
+    "country": "DK",
+    "lat": 55.68,
+    "lng": 12.57
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "da"
+  ],
+  "summary": "Practice working on urban development and town planning alongside conversion and new building.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "evidence": "https://www.wia.nu/",
+  "found_in": [
+   "dk-danskeark-members"
+  ],
+  "staff": null,
+  "country": "DK"
+ },
+ {
+  "name": "Elkiær + Ebbeskov Arkitekter",
+  "website": "https://ee-arkitekter.dk/",
+  "careers_url": null,
+  "evidence_url": "https://ee-arkitekter.dk/",
+  "hq": {
+   "city": "Copenhagen",
+   "country": "DK"
+  },
+  "offices": [
+   {
+    "city": "Copenhagen",
+    "country": "DK",
+    "lat": 55.68,
+    "lng": 12.57
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "da"
+  ],
+  "summary": "Architecture office with a town-plan (byplan) project category and overall plans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "evidence": "https://ee-arkitekter.dk/",
+  "found_in": [
+   "dk-danskeark-members"
+  ],
+  "staff": null,
+  "country": "DK"
+ },
+ {
+  "name": "NVMBR Architects",
+  "website": "https://www.nvmbr-arc.dk/",
+  "careers_url": null,
+  "evidence_url": "https://www.nvmbr-arc.dk/",
+  "hq": {
+   "city": "Kastrup",
+   "country": "DK"
+  },
+  "offices": [],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "da"
+  ],
+  "summary": "Architecture office that handles planning, including full preparation of local plans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.nvmbr-arc.dk/",
+  "found_in": [
+   "dk-danskeark-members"
+  ],
+  "staff": null,
+  "country": "DK"
+ },
+ {
+  "name": "RH Arkitekter",
+  "website": "https://www.rh-ark.dk/",
+  "careers_url": "https://www.rh-ark.dk/karriere",
+  "evidence_url": "https://www.rh-ark.dk/",
+  "hq": {
+   "city": "Copenhagen",
+   "country": "DK"
+  },
+  "offices": [
+   {
+    "city": "Copenhagen",
+    "country": "DK",
+    "lat": 55.68,
+    "lng": 12.57
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "development_planning"
+  ],
+  "size": "11-50",
+  "languages": [
+   "da"
+  ],
+  "summary": "Architecture firm preparing master plans and local-plan material, largely for production sites.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "evidence": "https://www.rh-ark.dk/",
+  "found_in": [
+   "dk-danskeark-members"
+  ],
+  "staff": 30,
+  "country": "DK"
+ },
+ {
+  "name": "Bjerking",
+  "website": "https://bjerking.se/",
+  "careers_url": "https://bjerking.se/karriar/lediga-jobb",
+  "evidence_url": "https://bjerking.se/vara-tjanster",
+  "hq": {
+   "city": "Uppsala",
+   "country": "SE"
+  },
+  "offices": [
+   {
+    "city": "Uppsala",
+    "country": "SE",
+    "lat": 59.86,
+    "lng": 17.64
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "mobility",
+   "planning_policy"
+  ],
+  "size": "201-1000",
+  "languages": [
+   "sv"
+  ],
+  "summary": "Engineering consultancy whose services include traffic planning.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "evidence": "https://bjerking.se/vara-tjanster",
+  "found_in": [
+   "se-innovationsforetagen",
+   "se-ted-awards"
+  ],
+  "staff": 450,
+  "country": "SE"
+ },
+ {
+  "name": "Ekologigruppen",
+  "website": "https://www.ekologigruppen.se/",
+  "careers_url": "https://www.ekologigruppen.se/jobba-med-oss/",
+  "evidence_url": "https://www.ekologigruppen.se/",
+  "hq": {
+   "city": null,
+   "country": "SE"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "climate_resilience",
+   "planning_policy",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "sv"
+  ],
+  "summary": "Environmental consultancy with planning and environmental assessment services, including detailed-plan work and green-blue infrastructure.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "climate_environment",
+  "evidence": "https://www.ekologigruppen.se/",
+  "found_in": [
+   "se-innovationsforetagen",
+   "se-ted-awards"
+  ],
+  "staff": null,
+  "country": "SE"
+ },
+ {
+  "name": "Calluna",
+  "website": "https://www.calluna.se/",
+  "careers_url": null,
+  "evidence_url": "https://www.calluna.se/service/samhallsplanering/",
+  "hq": {
+   "city": null,
+   "country": "SE"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "sv"
+  ],
+  "summary": "Environmental consultancy with a spatial-planning service covering comprehensive and detailed planning.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "climate_environment",
+  "evidence": "https://www.calluna.se/service/samhallsplanering/",
+  "found_in": [
+   "se-innovationsforetagen",
+   "se-ted-awards"
+  ],
+  "staff": null,
+  "country": "SE"
+ },
+ {
+  "name": "Ahlqvist & Almqvist Arkitekter",
+  "website": "https://www.ahlqvist-almqvist.se/",
+  "careers_url": "https://www.ahlqvist-almqvist.se/jobbahososs/",
+  "evidence_url": "https://www.ahlqvist-almqvist.se/om-oss/",
+  "hq": {
+   "city": null,
+   "country": "SE"
+  },
+  "offices": [],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "housing_neighbourhoods"
+  ],
+  "size": "201-1000",
+  "languages": [
+   "sv"
+  ],
+  "summary": "Architecture firm whose work ranges from city planning and housing development to public buildings.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "evidence": "https://www.ahlqvist-almqvist.se/om-oss/",
+  "found_in": [
+   "se-innovationsforetagen",
+   "se-ted-awards"
+  ],
+  "staff": 400,
+  "country": "SE"
+ },
+ {
+  "name": "Carlstedt Arkitekter",
+  "website": "https://carlstedtark.se/",
+  "careers_url": "https://carlstedtark.se/om-oss/jobba-hos-oss/",
+  "evidence_url": "https://carlstedtark.se/",
+  "hq": {
+   "city": null,
+   "country": "SE"
+  },
+  "offices": [],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "sv"
+  ],
+  "summary": "Architecture firm working on city planning and detailed-plan processes besides healthcare and education buildings.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "evidence": "https://carlstedtark.se/",
+  "found_in": [
+   "se-innovationsforetagen",
+   "se-ted-awards"
+  ],
+  "staff": null,
+  "country": "SE"
+ },
+ {
+  "name": "Landskapsgruppen",
+  "website": "https://landskapsgruppen.se/",
+  "careers_url": "https://landskapsgruppen.se/jobba-hos-oss/",
+  "evidence_url": "https://landskapsgruppen.se/om-oss/",
+  "hq": {
+   "city": null,
+   "country": "SE"
+  },
+  "offices": [],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space",
+   "planning_policy"
+  ],
+  "size": "11-50",
+  "languages": [
+   "sv"
+  ],
+  "summary": "Landscape architects working with landscape architecture, planning and traffic for public environments.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "evidence": "https://landskapsgruppen.se/om-oss/",
+  "found_in": [
+   "se-innovationsforetagen",
+   "se-ted-awards"
+  ],
+  "staff": 40,
+  "country": "SE"
+ },
+ {
+  "name": "02LANDSKAP",
+  "website": "https://www.02landskap.se/",
+  "careers_url": null,
+  "evidence_url": "https://www.02landskap.se/om-oss",
+  "hq": {
+   "city": null,
+   "country": "SE"
+  },
+  "offices": [],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "sv"
+  ],
+  "summary": "Landscape office working on city planning commissions, streets, squares and parks.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "evidence": "https://www.02landskap.se/om-oss",
+  "found_in": [
+   "se-innovationsforetagen"
+  ],
+  "staff": null,
+  "country": "SE"
+ },
+ {
+  "name": "Lindberg Stenberg Arkitekter",
+  "website": "https://lindbergstenberg.se/",
+  "careers_url": null,
+  "evidence_url": "https://lindbergstenberg.se/om-oss",
+  "hq": {
+   "city": null,
+   "country": "SE"
+  },
+  "offices": [],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "planning_policy"
+  ],
+  "size": "11-50",
+  "languages": [
+   "sv"
+  ],
+  "summary": "Architecture office with a city-building (stadsbyggnad) practice including detailed plans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "evidence": "https://lindbergstenberg.se/om-oss",
+  "found_in": [
+   "se-innovationsforetagen"
+  ],
+  "staff": 40,
+  "country": "SE"
+ },
+ {
+  "name": "&Rundquist",
+  "website": "https://rundquist.se/",
+  "careers_url": null,
+  "evidence_url": "https://rundquist.se/",
+  "hq": {
+   "city": null,
+   "country": "SE"
+  },
+  "offices": [],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy",
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "sv"
+  ],
+  "summary": "Architecture firm working through all stages of municipal planning and road and rail planning.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://rundquist.se/",
+  "found_in": [
+   "se-innovationsforetagen",
+   "se-ted-awards"
+  ],
+  "staff": null,
+  "country": "SE"
+ },
+ {
+  "name": "EnviroPlanning",
+  "website": "https://enviroplanning.se/",
+  "careers_url": "https://enviroplanning.se/projekt/sandsjobacka-ekodukt/",
+  "evidence_url": "https://enviroplanning.se/",
+  "hq": {
+   "city": null,
+   "country": "SE"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "sv"
+  ],
+  "summary": "Consultancy for strategic spatial planning and environmental assessment, including comprehensive and detailed plans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "climate_environment",
+  "evidence": "https://enviroplanning.se/",
+  "found_in": [
+   "se-innovationsforetagen"
+  ],
+  "staff": null,
+  "country": "SE"
+ },
+ {
+  "name": "Mondo arkitekter",
+  "website": "https://mondo.se/",
+  "careers_url": "https://mondo.se/om-oss/#jobba-hos-oss",
+  "evidence_url": "https://mondo.se/tjanster/samhallsplanering/",
+  "hq": {
+   "city": null,
+   "country": "SE"
+  },
+  "offices": [],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "sv"
+  ],
+  "summary": "Architecture office with planning architects preparing comprehensive and detailed plans and planning programmes.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://mondo.se/tjanster/samhallsplanering/",
+  "found_in": [
+   "se-innovationsforetagen",
+   "se-ted-awards"
+  ],
+  "staff": null,
+  "country": "SE"
+ },
+ {
+  "name": "ElinderSten Arkitekter",
+  "website": "https://www.elindersten.se/",
+  "careers_url": null,
+  "evidence_url": "https://www.elindersten.se/services",
+  "hq": {
+   "city": null,
+   "country": "SE"
+  },
+  "offices": [],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "sv"
+  ],
+  "summary": "Architecture firm offering master plans and detailed plans among its services.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "evidence": "https://www.elindersten.se/services",
+  "found_in": [
+   "se-innovationsforetagen"
+  ],
+  "staff": null,
+  "country": "SE"
+ },
+ {
+  "name": "Murman Arkitekter",
+  "website": "https://www.murman.se/",
+  "careers_url": null,
+  "evidence_url": "https://www.murman.se/",
+  "hq": {
+   "city": "Stockholm",
+   "country": "SE"
+  },
+  "offices": [
+   {
+    "city": "Stockholm",
+    "country": "SE",
+    "lat": 59.33,
+    "lng": 18.07
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy",
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "sv"
+  ],
+  "summary": "Stockholm architecture office with planning architects and a city-planning project category.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.murman.se/",
+  "found_in": [
+   "se-innovationsforetagen"
+  ],
+  "staff": null,
+  "country": "SE"
+ },
+ {
+  "name": "KLARA arkitekter",
+  "website": "https://klara.se",
+  "careers_url": "https://klara.se/jobba-hos-oss/",
+  "evidence_url": "https://klara.se/arbetsomraden/",
+  "hq": {
+   "city": null,
+   "country": "SE"
+  },
+  "offices": [],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "sv"
+  ],
+  "summary": "Architecture and engineering firm offering spatial planning alongside architecture and project management.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://klara.se/arbetsomraden/",
+  "found_in": [
+   "se-ted-awards"
+  ],
+  "staff": null,
+  "country": "SE"
+ },
+ {
+  "name": "Juni Strategi & Analys",
+  "website": "https://junistrategi.se",
+  "careers_url": null,
+  "evidence_url": "https://junistrategi.se/vara-tjanster/",
+  "hq": {
+   "city": null,
+   "country": "SE"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "strategy_research",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "sv"
+  ],
+  "summary": "Analysts producing decision support for urban development and spatial planning.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "research_policy",
+  "evidence": "https://junistrategi.se/vara-tjanster/",
+  "found_in": [
+   "se-ted-awards"
+  ],
+  "staff": null,
+  "country": "SE"
+ },
+ {
+  "name": "Wi landskap",
+  "website": "https://www.wilandskap.se/",
+  "careers_url": null,
+  "evidence_url": "https://www.wilandskap.se/",
+  "hq": {
+   "city": null,
+   "country": "SE"
+  },
+  "offices": [],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "sv"
+  ],
+  "summary": "Landscape architects involved from detailed-plan work through to construction documents.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "evidence": "https://www.wilandskap.se/",
+  "found_in": [
+   "se-ted-awards"
+  ],
+  "staff": null,
+  "country": "SE"
+ },
+ {
+  "name": "Bouvier",
+  "website": "https://bouvier.se",
+  "careers_url": null,
+  "evidence_url": "https://bouvier.se",
+  "hq": {
+   "city": null,
+   "country": "SE"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "mobility",
+   "planning_policy",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "sv"
+  ],
+  "summary": "Advisory firm applying transport and traffic-planning knowledge in all phases of spatial planning and regional development.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "evidence": "https://bouvier.se",
+  "found_in": [
+   "se-ted-awards"
+  ],
+  "staff": null,
+  "country": "SE"
+ },
+ {
+  "name": "Gaia Arkitektur",
+  "website": null,
+  "careers_url": null,
+  "evidence_url": "https://www.gaiaark.se/om-oss",
+  "hq": {
+   "city": null,
+   "country": "SE"
+  },
+  "offices": [],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy",
+   "participation"
+  ],
+  "size": null,
+  "languages": [
+   "sv"
+  ],
+  "summary": "Architecture office with staff working on urban and rural planning and community-building processes.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.gaiaark.se/om-oss",
+  "found_in": [
+   "se-ted-awards"
+  ],
+  "staff": null,
+  "country": "SE"
+ },
+ {
+  "name": "Trivector",
+  "website": "https://trivector.se/",
+  "careers_url": null,
+  "evidence_url": "https://trivector.se/",
+  "hq": {
+   "city": null,
+   "country": "SE"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "sv"
+  ],
+  "summary": "Group whose Trivector Mobility develops sustainable transport systems for cities and regions.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "evidence": "https://trivector.se/",
+  "found_in": [
+   "se-ted-awards"
+  ],
+  "staff": null,
+  "country": "SE"
+ },
+ {
+  "name": "Rejlers",
+  "website": "https://www.rejlers.com/",
+  "careers_url": null,
+  "evidence_url": "https://www.rejlers.com/sectors-and-services/infrastructure-and-environment/urban-development/",
+  "hq": {
+   "city": null,
+   "country": "SE"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "climate_resilience"
+  ],
+  "size": null,
+  "languages": [
+   "sv"
+  ],
+  "summary": "Engineering consultancy with an urban development service for resilient communities.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.rejlers.com/sectors-and-services/infrastructure-and-environment/urban-development/",
+  "found_in": [
+   "fi-skol-members",
+   "fi-ted-awards",
+   "se-innovationsforetagen",
+   "se-ted-awards"
+  ],
+  "staff": null,
+  "country": "SE"
+ },
+ {
+  "name": "VSB Arkitekter",
+  "website": "http://www.vsb.nu",
+  "careers_url": null,
+  "evidence_url": "http://www.vsb.nu",
+  "hq": {
+   "city": null,
+   "country": "SE"
+  },
+  "offices": [],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "sv"
+  ],
+  "summary": "Architecture office working with spatial planning and building design.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "http://www.vsb.nu",
+  "found_in": [
+   "se-innovationsforetagen"
+  ],
+  "staff": null,
+  "country": "SE"
+ },
+ {
+  "name": "Arkitekthuset Jönköping",
+  "website": "https://arkitekthuset.se/",
+  "careers_url": null,
+  "evidence_url": "https://arkitekthuset.se/",
+  "hq": {
+   "city": "Jönköping",
+   "country": "SE"
+  },
+  "offices": [
+   {
+    "city": "Jönköping",
+    "country": "SE",
+    "lat": 57.78,
+    "lng": 14.16
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "sv"
+  ],
+  "summary": "Jönköping architecture office with a city-building project category besides housing and offices.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "evidence": "https://arkitekthuset.se/",
+  "found_in": [
+   "se-innovationsforetagen"
+  ],
+  "staff": null,
+  "country": "SE"
+ },
+ {
+  "name": "Aluetaito",
+  "website": "https://aluetaito.fi",
+  "careers_url": null,
+  "evidence_url": "https://aluetaito.fi",
+  "hq": {
+   "city": null,
+   "country": "FI"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "fi"
+  ],
+  "summary": "Design and survey firm offering land-use planning and detailed (asemakaava) zoning.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://aluetaito.fi",
+  "found_in": [
+   "fi-skol-members"
+  ],
+  "staff": null,
+  "country": "FI"
+ },
+ {
+  "name": "Traficon",
+  "website": "https://www.traficon.fi/",
+  "careers_url": "https://www.traficon.fi/portfolio/tieliikenteen-vaihtuvan-ohjauksen-ja-seurantajarjestelmien-palvelutasot/",
+  "evidence_url": "https://www.traficon.fi/",
+  "hq": {
+   "city": "Helsinki",
+   "country": "FI"
+  },
+  "offices": [
+   {
+    "city": "Helsinki",
+    "country": "FI",
+    "lat": 60.17,
+    "lng": 24.94
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "fi"
+  ],
+  "summary": "Helsinki consultancy specialised in traffic planning and traffic performance studies.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "evidence": "https://www.traficon.fi/",
+  "found_in": [
+   "fi-skol-members"
+  ],
+  "staff": null,
+  "country": "FI"
+ },
+ {
+  "name": "Destia",
+  "website": "https://destia.fi",
+  "careers_url": "https://destia.fi/ura-destiassa/",
+  "evidence_url": "https://destia.fi/palvelut/suunnittelu/liikennesuunnittelu/",
+  "hq": {
+   "city": null,
+   "country": "FI"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "mobility"
+  ],
+  "size": null,
+  "languages": [
+   "fi"
+  ],
+  "summary": "Infrastructure company with a design unit offering traffic planning linked to land use.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "evidence": "https://destia.fi/palvelut/suunnittelu/liikennesuunnittelu/",
+  "found_in": [
+   "fi-skol-members",
+   "fi-ted-awards"
+  ],
+  "staff": null,
+  "country": "FI"
+ },
+ {
+  "name": "Welado",
+  "website": "https://welado.fi",
+  "careers_url": "https://careers.welado.fi",
+  "evidence_url": "https://welado.fi/kiinteistot-ja-kaupunkiymparistot/",
+  "hq": {
+   "city": null,
+   "country": "FI"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "fi"
+  ],
+  "summary": "Design consultancy for properties and urban environments from land-use and zoning stages onwards.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://welado.fi/kiinteistot-ja-kaupunkiymparistot/",
+  "found_in": [
+   "fi-skol-members",
+   "fi-ted-awards"
+  ],
+  "staff": null,
+  "country": "FI"
+ },
+ {
+  "name": "Urbanity",
+  "website": "https://urbanity.fi",
+  "careers_url": null,
+  "evidence_url": "https://urbanity.fi",
+  "hq": {
+   "city": null,
+   "country": "FI"
+  },
+  "offices": [],
+  "type": "urbanism_studio",
+  "focus": [
+   "urban_design",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "fi"
+  ],
+  "summary": "Urban design management firm supporting city planning and zoning projects.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "evidence": "https://urbanity.fi",
+  "found_in": [
+   "fi-skol-members"
+  ],
+  "staff": null,
+  "country": "FI"
+ },
+ {
+  "name": "Linea Konsultit",
+  "website": "https://linea.fi",
+  "careers_url": null,
+  "evidence_url": "https://linea.fi/palvelut/",
+  "hq": {
+   "city": null,
+   "country": "FI"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "mobility",
+   "strategy_research"
+  ],
+  "size": null,
+  "languages": [
+   "fi"
+  ],
+  "summary": "Consultancy for transport system planning and the interaction of land use and transport.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "evidence": "https://linea.fi/palvelut/",
+  "found_in": [
+   "fi-skol-members"
+  ],
+  "staff": null,
+  "country": "FI"
+ },
+ {
+  "name": "Helamaa & Heiskanen",
+  "website": "https://helamaaheiskanen.fi/",
+  "careers_url": "https://ura.helamaaheiskanen.fi/",
+  "evidence_url": "https://helamaaheiskanen.fi/projektit/kaupunkisuunnittelu/",
+  "hq": {
+   "city": "Tampere",
+   "country": "FI"
+  },
+  "offices": [
+   {
+    "city": "Tampere",
+    "country": "FI",
+    "lat": 61.5,
+    "lng": 23.76
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "public_space"
+  ],
+  "size": "11-50",
+  "languages": [
+   "fi"
+  ],
+  "summary": "Architecture office with an urban planning project line alongside buildings.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "evidence": "https://helamaaheiskanen.fi/projektit/kaupunkisuunnittelu/",
+  "found_in": [
+   "fi-atl-members",
+   "fi-ted-awards"
+  ],
+  "staff": 42,
+  "country": "FI"
+ },
+ {
+  "name": "Ark-byroo",
+  "website": "https://arkbyroo.fi",
+  "careers_url": null,
+  "evidence_url": "https://arkbyroo.fi/palvelut",
+  "hq": {
+   "city": "Helsinki",
+   "country": "FI"
+  },
+  "offices": [
+   {
+    "city": "Helsinki",
+    "country": "FI",
+    "lat": 60.17,
+    "lng": 24.94
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "heritage"
+  ],
+  "size": null,
+  "languages": [
+   "fi"
+  ],
+  "summary": "Renovation-focused architects who supply heritage and archaeology data for zoning and work on detailed plans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "heritage",
+  "evidence": "https://arkbyroo.fi/palvelut",
+  "found_in": [
+   "fi-atl-members",
+   "fi-ted-awards"
+  ],
+  "staff": null,
+  "country": "FI"
+ },
+ {
+  "name": "Muuan",
+  "website": "https://muuan.fi/",
+  "careers_url": null,
+  "evidence_url": "https://muuan.fi/tag/kaavoitus/",
+  "hq": {
+   "city": "Helsinki",
+   "country": "FI"
+  },
+  "offices": [
+   {
+    "city": "Helsinki",
+    "country": "FI",
+    "lat": 60.17,
+    "lng": 24.94
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "fi"
+  ],
+  "summary": "Design office whose areas work covers urban planning and zoning.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "evidence": "https://muuan.fi/tag/kaavoitus/",
+  "found_in": [
+   "fi-atl-members",
+   "fi-ted-awards"
+  ],
+  "staff": null,
+  "country": "FI"
+ },
+ {
+  "name": "Harris-Kjisik",
+  "website": "https://h-k.fi/",
+  "careers_url": null,
+  "evidence_url": "https://h-k.fi/helsinki-east-urban-centre-%ef%bd%9c-ita-helsingin-keskusta/",
+  "hq": {
+   "city": "Helsinki",
+   "country": "FI"
+  },
+  "offices": [
+   {
+    "city": "Helsinki",
+    "country": "FI",
+    "lat": 60.17,
+    "lng": 24.94
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "fi"
+  ],
+  "summary": "Helsinki architects working on urban design, such as the East Helsinki urban centre.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "evidence": "https://h-k.fi/helsinki-east-urban-centre-%ef%bd%9c-ita-helsingin-keskusta/",
+  "found_in": [
+   "fi-atl-members",
+   "fi-ted-awards"
+  ],
+  "staff": null,
+  "country": "FI"
+ },
+ {
+  "name": "NOAN",
+  "website": "https://www.noan.fi/",
+  "careers_url": null,
+  "evidence_url": "https://www.noan.fi/",
+  "hq": {
+   "city": "Helsinki",
+   "country": "FI"
+  },
+  "offices": [
+   {
+    "city": "Helsinki",
+    "country": "FI",
+    "lat": 60.17,
+    "lng": 24.94
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "fi"
+  ],
+  "summary": "Architecture studio working in urban planning, public buildings and housing.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "evidence": "https://www.noan.fi/",
+  "found_in": [
+   "fi-atl-members",
+   "fi-ted-awards"
+  ],
+  "staff": null,
+  "country": "FI"
+ },
+ {
+  "name": "Lahdelma & Mahlamäki",
+  "website": "https://lma.fi/",
+  "careers_url": null,
+  "evidence_url": "https://lma.fi/projects/kumuko-kuopio-city-plan",
+  "hq": {
+   "city": "Helsinki",
+   "country": "FI"
+  },
+  "offices": [
+   {
+    "city": "Helsinki",
+    "country": "FI",
+    "lat": 60.17,
+    "lng": 24.94
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning"
+  ],
+  "size": null,
+  "languages": [
+   "fi"
+  ],
+  "summary": "Architecture firm with an urban planning project category, including a city-centre plan for Kuopio.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "evidence": "https://lma.fi/projects/kumuko-kuopio-city-plan",
+  "found_in": [
+   "fi-atl-members"
+  ],
+  "staff": null,
+  "country": "FI"
+ },
+ {
+  "name": "Arkkitehdit Anttila & Rusanen",
+  "website": "https://aa-r.fi",
+  "careers_url": null,
+  "evidence_url": "https://aa-r.fi",
+  "hq": {
+   "city": "Helsinki",
+   "country": "FI"
+  },
+  "offices": [
+   {
+    "city": "Helsinki",
+    "country": "FI",
+    "lat": 60.17,
+    "lng": 24.94
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "fi"
+  ],
+  "summary": "Architects specialised in housing and land-use planning, including detailed and master zoning.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://aa-r.fi",
+  "found_in": [
+   "fi-atl-members"
+  ],
+  "staff": null,
+  "country": "FI"
+ },
+ {
+  "name": "Maanlumo",
+  "website": "https://maanlumo.fi/",
+  "careers_url": null,
+  "evidence_url": "https://maanlumo.fi/en/project-category/urban-and-landscape-planning/",
+  "hq": {
+   "city": null,
+   "country": "FI"
+  },
+  "offices": [],
+  "type": "landscape_urbanism",
+  "focus": [
+   "landscape_urbanism",
+   "public_space"
+  ],
+  "size": null,
+  "languages": [
+   "fi"
+  ],
+  "summary": "Landscape architects with an urban and landscape planning project category.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "evidence": "https://maanlumo.fi/en/project-category/urban-and-landscape-planning/",
+  "found_in": [
+   "fi-atl-members",
+   "fi-ted-awards"
+  ],
+  "staff": null,
+  "country": "FI"
+ },
+ {
+  "name": "Arkkitehtitoimisto Tarmo Mustonen",
+  "website": "https://ark-mustonen.fi",
+  "careers_url": null,
+  "evidence_url": "https://ark-mustonen.fi",
+  "hq": {
+   "city": "Piispanristi",
+   "country": "FI"
+  },
+  "offices": [],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "fi"
+  ],
+  "summary": "Architecture office with a land-use planning service besides buildings.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://ark-mustonen.fi",
+  "found_in": [
+   "fi-atl-members"
+  ],
+  "staff": null,
+  "country": "FI"
+ },
+ {
+  "name": "ARK Ristola",
+  "website": "https://www.ark-ristola.fi/",
+  "careers_url": "https://www.ark-ristola.fi/kirkot-ja-seurakuntatalot/",
+  "evidence_url": "https://www.ark-ristola.fi/",
+  "hq": {
+   "city": "Helsinki",
+   "country": "FI"
+  },
+  "offices": [
+   {
+    "city": "Helsinki",
+    "country": "FI",
+    "lat": 60.17,
+    "lng": 24.94
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy",
+   "heritage"
+  ],
+  "size": null,
+  "languages": [
+   "fi"
+  ],
+  "summary": "Architecture office with a zoning (kaavoitus) section besides protected buildings and churches.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.ark-ristola.fi/",
+  "found_in": [
+   "fi-atl-members"
+  ],
+  "staff": null,
+  "country": "FI"
+ },
+ {
+  "name": "Arkkityypit",
+  "website": "https://arkkityypit.fi",
+  "careers_url": null,
+  "evidence_url": "https://arkkityypit.fi",
+  "hq": {
+   "city": "Kuopio",
+   "country": "FI"
+  },
+  "offices": [
+   {
+    "city": "Kuopio",
+    "country": "FI",
+    "lat": 62.89,
+    "lng": 27.68
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "fi"
+  ],
+  "summary": "Architects doing building design and city planning since 1993.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "evidence": "https://arkkityypit.fi",
+  "found_in": [
+   "fi-atl-members"
+  ],
+  "staff": null,
+  "country": "FI"
+ },
+ {
+  "name": "LUO arkkitehdit",
+  "website": "https://luoarkkitehdit.fi",
+  "careers_url": "https://luoarkkitehdit.fi/projektit/?filter=puurakentaminen",
+  "evidence_url": "https://luoarkkitehdit.fi",
+  "hq": {
+   "city": "Oulu",
+   "country": "FI"
+  },
+  "offices": [
+   {
+    "city": "Oulu",
+    "country": "FI",
+    "lat": 65.01,
+    "lng": 25.47
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "masterplanning",
+   "urban_design",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "fi"
+  ],
+  "summary": "Architects offering sustainable city planning, master plans and detailed plans for centres and resorts.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "evidence": "https://luoarkkitehdit.fi",
+  "found_in": [
+   "fi-atl-members",
+   "fi-ted-awards"
+  ],
+  "staff": null,
+  "country": "FI"
+ },
+ {
+  "name": "NOAR",
+  "website": "https://noar.fi",
+  "careers_url": "https://jobs.noar.fi/",
+  "evidence_url": "https://noar.fi",
+  "hq": {
+   "city": "Helsinki",
+   "country": "FI"
+  },
+  "offices": [
+   {
+    "city": "Helsinki",
+    "country": "FI",
+    "lat": 60.17,
+    "lng": 24.94
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "fi"
+  ],
+  "summary": "Architecture firm listing city planning among its sectors.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "evidence": "https://noar.fi",
+  "found_in": [
+   "fi-atl-members"
+  ],
+  "staff": null,
+  "country": "FI"
+ },
+ {
+  "name": "Vann Arkkitehdit",
+  "website": "https://www.vann.fi/wp/",
+  "careers_url": null,
+  "evidence_url": "https://www.vann.fi/wp/",
+  "hq": {
+   "city": null,
+   "country": "FI"
+  },
+  "offices": [],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy",
+   "housing_neighbourhoods"
+  ],
+  "size": null,
+  "languages": [
+   "fi"
+  ],
+  "summary": "Architects with long experience of building and city planning, including master-plan amendments.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.vann.fi/wp/",
+  "found_in": [
+   "fi-ted-awards"
+  ],
+  "staff": null,
+  "country": "FI"
+ },
+ {
+  "name": "Projoplan",
+  "website": "https://projoplan.fi",
+  "careers_url": null,
+  "evidence_url": "https://projoplan.fi",
+  "hq": {
+   "city": null,
+   "country": "FI"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "masterplanning",
+   "heritage"
+  ],
+  "size": null,
+  "languages": [
+   "fi"
+  ],
+  "summary": "Consultancy providing community and city planning expertise, zoning and master plans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://projoplan.fi",
+  "found_in": [
+   "fi-ted-awards"
+  ],
+  "staff": null,
+  "country": "FI"
+ },
+ {
+  "name": "Siltanen ja Laakso",
+  "website": "https://www.siltanenlaakso.fi/",
+  "careers_url": null,
+  "evidence_url": "https://www.siltanenlaakso.fi/",
+  "hq": {
+   "city": "Helsinki",
+   "country": "FI"
+  },
+  "offices": [
+   {
+    "city": "Helsinki",
+    "country": "FI",
+    "lat": 60.17,
+    "lng": 24.94
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design"
+  ],
+  "size": null,
+  "languages": [
+   "fi"
+  ],
+  "summary": "Architecture office that names urban planning as a specialty.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "evidence": "https://www.siltanenlaakso.fi/",
+  "found_in": [
+   "fi-atl-members"
+  ],
+  "staff": null,
+  "country": "FI"
+ },
+ {
+  "name": "Arkkitehdit Latva ja Vaara",
+  "website": "https://latvavaara.fi",
+  "careers_url": null,
+  "evidence_url": "https://latvavaara.fi/palvelut/",
+  "hq": {
+   "city": "Lahti",
+   "country": "FI"
+  },
+  "offices": [
+   {
+    "city": "Lahti",
+    "country": "FI",
+    "lat": 60.98,
+    "lng": 25.66
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "heritage"
+  ],
+  "size": null,
+  "languages": [
+   "fi"
+  ],
+  "summary": "Architects producing building-history surveys used as input for rezoning and conservation decisions.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "heritage",
+  "evidence": "https://latvavaara.fi/palvelut/",
+  "found_in": [
+   "fi-atl-members"
+  ],
+  "staff": null,
+  "country": "FI"
+ },
+ {
+  "name": "Arkkitehdit Mustonen",
+  "website": "https://www.arkkitehditmustonen.fi/en/front-page/",
+  "careers_url": "https://www.arkkitehditmustonen.fi/en/architectural-and-consulting-services/",
+  "evidence_url": "https://www.arkkitehditmustonen.fi/en/architectural-and-consulting-services/",
+  "hq": {
+   "city": "Helsinki",
+   "country": "FI"
+  },
+  "offices": [
+   {
+    "city": "Helsinki",
+    "country": "FI",
+    "lat": 60.17,
+    "lng": 24.94
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "heritage"
+  ],
+  "size": null,
+  "languages": [
+   "fi"
+  ],
+  "summary": "Built-heritage architects whose work serves design, preservation and city planning.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "heritage",
+  "evidence": "https://www.arkkitehditmustonen.fi/en/architectural-and-consulting-services/",
+  "found_in": [
+   "fi-atl-members"
+  ],
+  "staff": null,
+  "country": "FI"
+ },
+ {
+  "name": "Multiconsult",
+  "website": "https://www.multiconsult.no/",
+  "careers_url": "https://www.multiconsult.no/jobbhososs/",
+  "evidence_url": "https://www.multiconsult.no/planlegger-gront-og-levende-bydelsentrum-i-asane/",
+  "hq": {
+   "city": "OSLO",
+   "country": "NO"
+  },
+  "offices": [],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy",
+   "urban_design",
+   "mobility"
+  ],
+  "size": "1000+",
+  "languages": [
+   "no"
+  ],
+  "summary": "Large engineering and architecture consultancy with an urban development team preparing detailed zoning plans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.multiconsult.no/planlegger-gront-og-levende-bydelsentrum-i-asane/",
+  "found_in": [
+   "no-ted-awards"
+  ],
+  "staff": 3000,
+  "country": "NO"
+ },
+ {
+  "name": "Nordplan",
+  "website": "https://www.nordplan.no/",
+  "careers_url": "https://www.nordplan.no/om-nordplan/ledige-stillinger/",
+  "evidence_url": "https://www.nordplan.no/tjenester/plan-og-samfunn/",
+  "hq": {
+   "city": "Nordfjordeid",
+   "country": "NO"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "no"
+  ],
+  "summary": "Consultancy preparing municipal plans, area and detailed zoning plans and planning programmes.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.nordplan.no/tjenester/plan-og-samfunn/",
+  "found_in": [
+   "no-ted-awards"
+  ],
+  "staff": null,
+  "country": "NO"
+ },
+ {
+  "name": "ViaNova",
+  "website": "https://www.vianova.no/",
+  "careers_url": null,
+  "evidence_url": "https://www.vianova.no/prosjekt/smart-mobilitet-i-smarte-byer",
+  "hq": {
+   "city": null,
+   "country": "NO"
+  },
+  "offices": [],
+  "type": "planning_consultancy",
+  "focus": [
+   "mobility",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "no"
+  ],
+  "summary": "Transport and mobility consultancy with land-use planners preparing zoning plans for infrastructure and towns.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "mobility",
+  "evidence": "https://www.vianova.no/prosjekt/smart-mobilitet-i-smarte-byer",
+  "found_in": [
+   "no-ted-awards"
+  ],
+  "staff": null,
+  "country": "NO"
+ },
+ {
+  "name": "Norkart",
+  "website": "https://www.norkart.no/",
+  "careers_url": "https://www.norkart.no/hubfs/hub_generated/module_assets/1/391968204022/1776928789869/module_Ledige_Stillinger_Enkel.min.css",
+  "evidence_url": "https://www.norkart.no/offentlig/gisline/plan_5_0",
+  "hq": {
+   "city": "Oslo",
+   "country": "NO"
+  },
+  "offices": [
+   {
+    "city": "Oslo",
+    "country": "NO",
+    "lat": 59.91,
+    "lng": 10.75
+   }
+  ],
+  "type": "multidisciplinary",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "no"
+  ],
+  "summary": "Geodata company supplying municipal planning registers and zoning-plan data under the national plan standard.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "spatial_analysis",
+  "evidence": "https://www.norkart.no/offentlig/gisline/plan_5_0",
+  "found_in": [
+   "no-ted-awards"
+  ],
+  "staff": null,
+  "country": "NO"
+ },
+ {
+  "name": "Lusparken Arkitekter",
+  "website": "https://lusparken.no",
+  "careers_url": null,
+  "evidence_url": "https://lusparken.no/ansatte/",
+  "hq": {
+   "city": "Trondheim",
+   "country": "NO"
+  },
+  "offices": [
+   {
+    "city": "Trondheim",
+    "country": "NO",
+    "lat": 63.43,
+    "lng": 10.39
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "masterplanning",
+   "planning_policy"
+  ],
+  "size": "11-50",
+  "languages": [
+   "no"
+  ],
+  "summary": "Architects working on zoning plans, town plans, master plans and place development.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "evidence": "https://lusparken.no/ansatte/",
+  "found_in": [
+   "no-arkitektbedriftene",
+   "no-ted-awards"
+  ],
+  "staff": 14,
+  "country": "NO"
+ },
+ {
+  "name": "Agraff Arkitektur",
+  "website": "https://agraff.no",
+  "careers_url": null,
+  "evidence_url": "https://agraff.no/om-oss",
+  "hq": {
+   "city": "Trondheim",
+   "country": "NO"
+  },
+  "offices": [
+   {
+    "city": "Trondheim",
+    "country": "NO",
+    "lat": 63.43,
+    "lng": 10.39
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "planning_policy"
+  ],
+  "size": "11-50",
+  "languages": [
+   "no"
+  ],
+  "summary": "Architecture office working from town plans and zoning plans to buildings.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "evidence": "https://agraff.no/om-oss",
+  "found_in": [
+   "no-arkitektbedriftene",
+   "no-ted-awards"
+  ],
+  "staff": 23,
+  "country": "NO"
+ },
+ {
+  "name": "Børve Borchsenius Arkitekter",
+  "website": "https://www.bbark.no/",
+  "careers_url": null,
+  "evidence_url": "https://www.bbark.no/planlegging",
+  "hq": {
+   "city": "Porsgrunn",
+   "country": "NO"
+  },
+  "offices": [],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "no"
+  ],
+  "summary": "Architecture office with a dedicated planning and town-planning section.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.bbark.no/planlegging",
+  "found_in": [
+   "no-ted-awards"
+  ],
+  "staff": null,
+  "country": "NO"
+ },
+ {
+  "name": "Grindaker",
+  "website": "https://grindaker.no",
+  "careers_url": null,
+  "evidence_url": "https://grindaker.no/om-oss/",
+  "hq": {
+   "city": "Oslo",
+   "country": "NO"
+  },
+  "offices": [
+   {
+    "city": "Oslo",
+    "country": "NO",
+    "lat": 59.91,
+    "lng": 10.75
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "public_space",
+   "landscape_urbanism"
+  ],
+  "size": null,
+  "languages": [
+   "no"
+  ],
+  "summary": "Landscape architects planning and designing urban and landscape spaces from overall plans to construction.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "landscape_public_space",
+  "evidence": "https://grindaker.no/om-oss/",
+  "found_in": [
+   "no-ted-awards"
+  ],
+  "staff": null,
+  "country": "NO"
+ },
+ {
+  "name": "Enerhaugen Arkitektkontor",
+  "website": "https://enerhaugen.com/",
+  "careers_url": null,
+  "evidence_url": "https://enerhaugen.com/om-oss-2-2/",
+  "hq": {
+   "city": "Oslo",
+   "country": "NO"
+  },
+  "offices": [
+   {
+    "city": "Oslo",
+    "country": "NO",
+    "lat": 59.91,
+    "lng": 10.75
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "planning_policy"
+  ],
+  "size": "11-50",
+  "languages": [
+   "no"
+  ],
+  "summary": "Architecture office working in architecture and urban development, including zoning plans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "evidence": "https://enerhaugen.com/om-oss-2-2/",
+  "found_in": [
+   "no-arkitektbedriftene",
+   "no-ted-awards"
+  ],
+  "staff": 30,
+  "country": "NO"
+ },
+ {
+  "name": "Sporstøl Arkitekter",
+  "website": "https://www.sporstol.no/",
+  "careers_url": null,
+  "evidence_url": "https://www.sporstol.no/",
+  "hq": {
+   "city": "Ulsteinvik",
+   "country": "NO"
+  },
+  "offices": [],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": "11-50",
+  "languages": [
+   "no"
+  ],
+  "summary": "Architecture office with expertise in land-use planning besides design and building applications.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.sporstol.no/",
+  "found_in": [
+   "no-ted-awards"
+  ],
+  "staff": 21,
+  "country": "NO"
+ },
+ {
+  "name": "Streken",
+  "website": "https://www.streken.no/",
+  "careers_url": null,
+  "evidence_url": "https://www.streken.no/prosjekt/category/Byplan/regulering",
+  "hq": {
+   "city": null,
+   "country": "NO"
+  },
+  "offices": [],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "no"
+  ],
+  "summary": "Architecture firm with a town-plan and zoning project category.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "evidence": "https://www.streken.no/prosjekt/category/Byplan/regulering",
+  "found_in": [
+   "no-ted-awards"
+  ],
+  "staff": null,
+  "country": "NO"
+ },
+ {
+  "name": "Trollvegg Arkitektstudio",
+  "website": "https://www.trollvegg.no/",
+  "careers_url": null,
+  "evidence_url": "https://www.trollvegg.no/plan",
+  "hq": {
+   "city": "Kristiansand",
+   "country": "NO"
+  },
+  "offices": [
+   {
+    "city": "Kristiansand",
+    "country": "NO",
+    "lat": 58.15,
+    "lng": 8.0
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy",
+   "urban_design"
+  ],
+  "size": "11-50",
+  "languages": [
+   "no"
+  ],
+  "summary": "Kristiansand office of architects and urban and land-use planners preparing zoning plans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.trollvegg.no/plan",
+  "found_in": [
+   "no-ted-awards"
+  ],
+  "staff": 17,
+  "country": "NO"
+ },
+ {
+  "name": "Artec",
+  "website": "https://artec.no/",
+  "careers_url": null,
+  "evidence_url": "https://artec.no/om-oss/",
+  "hq": {
+   "city": "Laksevåg",
+   "country": "NO"
+  },
+  "offices": [],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "development_planning"
+  ],
+  "size": null,
+  "languages": [
+   "no"
+  ],
+  "summary": "Bergen architecture firm working with town and village development alongside buildings.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "evidence": "https://artec.no/om-oss/",
+  "found_in": [
+   "no-arkitektbedriftene"
+  ],
+  "staff": null,
+  "country": "NO"
+ },
+ {
+  "name": "LMR arkitektur",
+  "website": "https://lmr-arkitektur.no",
+  "careers_url": null,
+  "evidence_url": "https://lmr-arkitektur.no/om-oss",
+  "hq": {
+   "city": "Oslo",
+   "country": "NO"
+  },
+  "offices": [
+   {
+    "city": "Oslo",
+    "country": "NO",
+    "lat": 59.91,
+    "lng": 10.75
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy",
+   "housing_neighbourhoods"
+  ],
+  "size": "11-50",
+  "languages": [
+   "no"
+  ],
+  "summary": "Architecture office that prepares zoning plans as well as buildings.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://lmr-arkitektur.no/om-oss",
+  "found_in": [
+   "no-arkitektbedriftene"
+  ],
+  "staff": 14,
+  "country": "NO"
+ },
+ {
+  "name": "HK Arkitekter",
+  "website": "https://www.hkark.no",
+  "careers_url": "https://www.hkark.no/prosjekter/kultur--naering/restaurant-fjellroa",
+  "evidence_url": "https://www.hkark.no/om-oss",
+  "hq": {
+   "city": "Oslo",
+   "country": "NO"
+  },
+  "offices": [
+   {
+    "city": "Oslo",
+    "country": "NO",
+    "lat": 59.91,
+    "lng": 10.75
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": "11-50",
+  "languages": [
+   "no"
+  ],
+  "summary": "Architecture office with land-use planners preparing zoning plans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.hkark.no/om-oss",
+  "found_in": [
+   "no-arkitektbedriftene"
+  ],
+  "staff": 15,
+  "country": "NO"
+ },
+ {
+  "name": "Arkitektskap",
+  "website": "https://arkitektskap.no/",
+  "careers_url": "https://arkitektskap.no/prosjekter/ingierstrand-hovedrestaurant",
+  "evidence_url": "https://arkitektskap.no/prosjekter/boligbygg-verneplan/",
+  "hq": {
+   "city": "Oslo",
+   "country": "NO"
+  },
+  "offices": [
+   {
+    "city": "Oslo",
+    "country": "NO",
+    "lat": 59.91,
+    "lng": 10.75
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "heritage"
+  ],
+  "size": "11-50",
+  "languages": [
+   "no"
+  ],
+  "summary": "Architects who have made town plans for station areas and worked on Oslo urban development and conservation plans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "evidence": "https://arkitektskap.no/prosjekter/boligbygg-verneplan/",
+  "found_in": [
+   "no-arkitektbedriftene"
+  ],
+  "staff": 11,
+  "country": "NO"
+ },
+ {
+  "name": "Eig Arkitektur",
+  "website": "https://www.eig.no",
+  "careers_url": null,
+  "evidence_url": "https://www.eig.no",
+  "hq": {
+   "city": "Byremo",
+   "country": "NO"
+  },
+  "offices": [],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy",
+   "development_planning"
+  ],
+  "size": "11-50",
+  "languages": [
+   "no"
+  ],
+  "summary": "Sørlandet office of architects, land-use planners and engineers, leading zoning work.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.eig.no",
+  "found_in": [
+   "no-arkitektbedriftene"
+  ],
+  "staff": 11,
+  "country": "NO"
+ },
+ {
+  "name": "FuthArk Arkitekter",
+  "website": "https://futhark-arkitekter.no/",
+  "careers_url": "https://futhark-arkitekter.no/2022/08/17/uranienborg-skole/",
+  "evidence_url": "https://futhark-arkitekter.no/",
+  "hq": {
+   "city": "Oslo",
+   "country": "NO"
+  },
+  "offices": [
+   {
+    "city": "Oslo",
+    "country": "NO",
+    "lat": 59.91,
+    "lng": 10.75
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design"
+  ],
+  "size": "1-10",
+  "languages": [
+   "no"
+  ],
+  "summary": "Architecture office taking work from town plans to detail, with planning-educated staff.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "evidence": "https://futhark-arkitekter.no/",
+  "found_in": [
+   "no-arkitektbedriftene"
+  ],
+  "staff": 10,
+  "country": "NO"
+ },
+ {
+  "name": "Kibsgaard-Petersen",
+  "website": "https://www.k-p.no",
+  "careers_url": null,
+  "evidence_url": "https://www.k-p.no/regulering",
+  "hq": {
+   "city": "Ålesund",
+   "country": "NO"
+  },
+  "offices": [
+   {
+    "city": "Ålesund",
+    "country": "NO",
+    "lat": 62.47,
+    "lng": 6.15
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy",
+   "housing_neighbourhoods"
+  ],
+  "size": "1-10",
+  "languages": [
+   "no"
+  ],
+  "summary": "Architecture office that has prepared zoning plans since 1966, mainly for housing and densification.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.k-p.no/regulering",
+  "found_in": [
+   "no-arkitektbedriftene"
+  ],
+  "staff": 10,
+  "country": "NO"
+ },
+ {
+  "name": "Lo:Le Landskap og Plan",
+  "website": "https://www.lolelandskap.no/",
+  "careers_url": null,
+  "evidence_url": "https://www.lolelandskap.no/om-oss/",
+  "hq": {
+   "city": "Tromsø",
+   "country": "NO"
+  },
+  "offices": [
+   {
+    "city": "Tromsø",
+    "country": "NO",
+    "lat": 69.65,
+    "lng": 18.96
+   }
+  ],
+  "type": "landscape_urbanism",
+  "focus": [
+   "planning_policy",
+   "landscape_urbanism"
+  ],
+  "size": "1-10",
+  "languages": [
+   "no"
+  ],
+  "summary": "Landscape and planning office preparing land-use plans under the Planning and Building Act.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.lolelandskap.no/om-oss/",
+  "found_in": [
+   "no-arkitektbedriftene",
+   "no-ted-awards"
+  ],
+  "staff": 10,
+  "country": "NO"
+ },
+ {
+  "name": "Arkitekthuset Kragerø",
+  "website": "https://www.arkitekthuset.no",
+  "careers_url": null,
+  "evidence_url": "https://www.arkitekthuset.no/Plan",
+  "hq": {
+   "city": "Kragerø",
+   "country": "NO"
+  },
+  "offices": [
+   {
+    "city": "Kragerø",
+    "country": "NO",
+    "lat": 58.87,
+    "lng": 9.41
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": "1-10",
+  "languages": [
+   "no"
+  ],
+  "summary": "Architecture office delivering complete detailed zoning plans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.arkitekthuset.no/Plan",
+  "found_in": [
+   "no-arkitektbedriftene"
+  ],
+  "staff": 9,
+  "country": "NO"
+ },
+ {
+  "name": "Boxs Arkitektstudio",
+  "website": "https://www.boxs.no",
+  "careers_url": null,
+  "evidence_url": "https://www.boxs.no",
+  "hq": {
+   "city": "Asker",
+   "country": "NO"
+  },
+  "offices": [
+   {
+    "city": "Asker",
+    "country": "NO",
+    "lat": 59.83,
+    "lng": 10.43
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": "1-10",
+  "languages": [
+   "no"
+  ],
+  "summary": "Asker architecture studio with expertise in zoning and land-use plans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.boxs.no",
+  "found_in": [
+   "no-arkitektbedriftene"
+  ],
+  "staff": 8,
+  "country": "NO"
+ },
+ {
+  "name": "ART arkitekter og ingeniører",
+  "website": "https://www.a-r-t.no",
+  "careers_url": "https://www.a-r-t.no/ledige-stillinger/",
+  "evidence_url": "https://www.a-r-t.no",
+  "hq": {
+   "city": "Ålesund",
+   "country": "NO"
+  },
+  "offices": [
+   {
+    "city": "Ålesund",
+    "country": "NO",
+    "lat": 62.47,
+    "lng": 6.15
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": "1-10",
+  "languages": [
+   "no"
+  ],
+  "summary": "Architects and engineers offering land-use planning besides architecture.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.a-r-t.no",
+  "found_in": [
+   "no-arkitektbedriftene",
+   "no-ted-awards"
+  ],
+  "staff": 7,
+  "country": "NO"
+ },
+ {
+  "name": "Hartmann Arkitekter",
+  "website": "https://www.hartark.no",
+  "careers_url": null,
+  "evidence_url": "https://www.hartark.no/reguleringsplaner",
+  "hq": {
+   "city": "Asker",
+   "country": "NO"
+  },
+  "offices": [
+   {
+    "city": "Asker",
+    "country": "NO",
+    "lat": 59.83,
+    "lng": 10.43
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": "1-10",
+  "languages": [
+   "no"
+  ],
+  "summary": "Architecture office with a zoning-plan service.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.hartark.no/reguleringsplaner",
+  "found_in": [
+   "no-arkitektbedriftene"
+  ],
+  "staff": 6,
+  "country": "NO"
+ },
+ {
+  "name": "Arkama",
+  "website": "https://www.arkama.no",
+  "careers_url": null,
+  "evidence_url": "https://www.arkama.no",
+  "hq": {
+   "city": "Mysen",
+   "country": "NO"
+  },
+  "offices": [
+   {
+    "city": "Mysen",
+    "country": "NO",
+    "lat": 59.57,
+    "lng": 11.33
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": "1-10",
+  "languages": [
+   "no"
+  ],
+  "summary": "Indre Østfold architects preparing detailed zoning plans and area plans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.arkama.no",
+  "found_in": [
+   "no-arkitektbedriftene"
+  ],
+  "staff": 5,
+  "country": "NO"
+ },
+ {
+  "name": "KOHT Arkitekter",
+  "website": "https://www.kohtarkitekter.no",
+  "careers_url": null,
+  "evidence_url": "https://www.kohtarkitekter.no",
+  "hq": {
+   "city": "Oslo",
+   "country": "NO"
+  },
+  "offices": [
+   {
+    "city": "Oslo",
+    "country": "NO",
+    "lat": 59.91,
+    "lng": 10.75
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design"
+  ],
+  "size": "1-10",
+  "languages": [
+   "no"
+  ],
+  "summary": "Architecture office with an urbanism project type, for example work for Ski municipality.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "evidence": "https://www.kohtarkitekter.no",
+  "found_in": [
+   "no-arkitektbedriftene"
+  ],
+  "staff": 5,
+  "country": "NO"
+ },
+ {
+  "name": "alt.arkitektur",
+  "website": "https://alt.as/",
+  "careers_url": null,
+  "evidence_url": "https://alt.as/aktuelt/myntgata-2-detaljregulering-2",
+  "hq": {
+   "city": "Oslo",
+   "country": "NO"
+  },
+  "offices": [
+   {
+    "city": "Oslo",
+    "country": "NO",
+    "lat": 59.91,
+    "lng": 10.75
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "urban_design",
+   "planning_policy",
+   "regeneration_waterfront"
+  ],
+  "size": "1-10",
+  "languages": [
+   "no"
+  ],
+  "summary": "Architects preparing detailed zoning plans and transformation-led urban development.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "urban_design",
+  "evidence": "https://alt.as/aktuelt/myntgata-2-detaljregulering-2",
+  "found_in": [
+   "no-arkitektbedriftene"
+  ],
+  "staff": 4,
+  "country": "NO"
+ },
+ {
+  "name": "ARK19 arkitektkontor",
+  "website": "https://www.ark19.no",
+  "careers_url": null,
+  "evidence_url": "https://www.ark19.no/about",
+  "hq": {
+   "city": "Oslo",
+   "country": "NO"
+  },
+  "offices": [
+   {
+    "city": "Oslo",
+    "country": "NO",
+    "lat": 59.91,
+    "lng": 10.75
+   }
+  ],
+  "type": "architecture_urbanism",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": "1-10",
+  "languages": [
+   "no"
+  ],
+  "summary": "Small office working on architecture, land-use planning and zoning plans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://www.ark19.no/about",
+  "found_in": [
+   "no-arkitektbedriftene"
+  ],
+  "staff": 5,
+  "country": "NO"
+ },
+ {
+  "name": "Kristiania byplankontor",
+  "website": "https://kristianiabyplankontor.no",
+  "careers_url": null,
+  "evidence_url": "https://kristianiabyplankontor.no",
+  "hq": {
+   "city": "Oslo",
+   "country": "NO"
+  },
+  "offices": [
+   {
+    "city": "Oslo",
+    "country": "NO",
+    "lat": 59.91,
+    "lng": 10.75
+   }
+  ],
+  "type": "planning_consultancy",
+  "focus": [
+   "planning_policy"
+  ],
+  "size": null,
+  "languages": [
+   "no"
+  ],
+  "summary": "Town-planning office preparing zoning and area-zoning plans.",
+  "open_roles": [],
+  "careers_checked": false,
+  "field": "planning",
+  "evidence": "https://kristianiabyplankontor.no",
+  "found_in": [
+   "no-arkitektbedriftene"
+  ],
+  "staff": null,
+  "country": "NO"
+ }
+]
