@@ -83,7 +83,7 @@ function indexData(firms, notes, boards, iso) {
 
 /* ----------------------------------------------------------------- state */
 const PAGE = 60;
-const S = { view: 'globe', country: null, city: null, firm: null, tab: 'firms', sort: 'az', sortPlace: 'firms', facetsOpen: false, limit: PAGE };
+const S = { view: 'globe', country: null, city: null, firm: null, tab: 'firms', sort: 'az', sortPlace: 'firms', facetsOpen: false, limit: PAGE, plimit: 25 };
 const F = { types: new Set(), focus: new Set(), sizes: new Set(), levels: new Set(), hours: new Set(), rsrc: new Set(), emp: new Set(), lang: '', roles: false, q: '' };
 const roleFacetCount = () => F.levels.size + F.hours.size + F.rsrc.size + F.emp.size;
 const facetCount = () => F.types.size + F.focus.size + F.sizes.size + (F.lang ? 1 : 0) + (F.roles ? 1 : 0) + (F.q ? 1 : 0);
@@ -502,7 +502,7 @@ const Globe = (() => {
       if (hc !== hoverCity || hk !== hoverCountry) { hoverCity = hc; hoverCountry = hk; request(); }
       cv.classList.toggle('pointing', !!(m || hk));
       if (m && m.members) { tip.textContent = `${m.c.name} and ${plural(m.members.length - 1, 'nearby city', 'nearby cities')} · ${plural(m.n, 'firm', 'firms')} · click to zoom in`; tip.style.left = m.x + 'px'; tip.style.top = m.y - m.r + 'px'; tip.hidden = false; }
-      else if (m) { tip.textContent = m.of ? `${m.c.name} · ${m.of === 'hq' ? 'head office' : 'branch office'} of ${D.firm.get(S.firm).name}` : `${m.c.name} · ${plural(m.n, 'firm', 'firms')}`; tip.style.left = m.x + 'px'; tip.style.top = m.y - m.r + 'px'; tip.hidden = false; }
+      else if (m) { tip.textContent = m.of ? `${m.c.name} · ${m.of === 'hq' ? 'head office' : 'branch office'} of ${D.firm.get(S.firm).name}` : `${m.c.name} · ${plural(m.n, 'office', 'offices')}`; tip.style.left = m.x + 'px'; tip.style.top = m.y - m.r + 'px'; tip.hidden = false; }
       else if (hk) { const k = hk.a2 && D.countries.get(hk.a2); tip.textContent = `${hk.a2 ? cname(hk.a2) : hk.properties.name}${k ? ' · ' + plural(firmsIn(hk.a2).length, 'firm', 'firms') : ''}`; tip.style.left = p[0] + 'px'; tip.style.top = p[1] + 'px'; tip.hidden = false; }
       else tip.hidden = true;
     });
@@ -584,14 +584,12 @@ const link = (url, label, cls = 'btn btn-small') => (dataUrl(url) ? `<a class="$
 // Where a firm sits, seen from the place the visitor is looking at.
 function officeLine(f) {
   const hq = f.hq, n = f.offices.length, names = (l, max) => l.slice(0, max).map((o) => o.city).join(', ') + (l.length > max ? ` +${l.length - max}` : '');
-  if (S.city) return hq.key === S.city ? `Head office${n > 1 ? ` · ${plural(n - 1, 'other office', 'other offices')}` : ''}` : `Branch office · head office in ${hq.city}${hq.country !== S.country ? ', ' + cname(hq.country) : ''}`;
+  if (S.city) { const other = f.offices.filter((o) => o.key !== S.city); return other.length ? `Also in ${names(other, 3)}` : 'Only office'; }
   if (S.country) {
-    const here = f.offices.filter((o) => o.country === S.country);
-    return hq.country === S.country
-      ? `Head office in ${hq.city}${here.length > 1 ? ` · also in ${names(here.slice(1), 3)}` : ''}`
-      : `Branch ${here.length === 1 ? 'office' : 'offices'} in ${names(here, 3)} · head office in ${hq.city}, ${cname(hq.country)}`;
+    const here = f.offices.filter((o) => o.country === S.country), abroad = n - here.length;
+    return `${here.length > 1 ? 'Offices in ' : ''}${names(here, 3)}${abroad ? ` · ${plural(abroad, 'office', 'offices')} abroad` : ''}`;
   }
-  return `${hq.city}, ${cname(hq.country)}${n > 1 ? ` · ${plural(n - 1, 'more office', 'more offices')}` : ''}`;
+  return n > 1 ? `${plural(n, 'office', 'offices')} · ${names(f.offices, 3)}` : `${hq.city}, ${cname(hq.country)}`;
 }
 function firmRowInner(f) {
   const here = rolesIn(f).length, all = f.roles.length, sc = S.city || S.country;
@@ -640,7 +638,8 @@ const jobsIn = (cc, city) => D.jobs.filter((j) => (city ? j.at === city : cc ? j
 function otherJobsHtml(list, title) {
   if (!list.length) return '';
   return `<div class="sec"><div class="sec-head"><h3>${esc(title)}</h3><span class="mono">${list.length}</span></div>
-    <ul class="roles">${list.map((j) => `<li><a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)} ${ext}</a><span class="frow-meta">${j.website ? `<a href="${esc(j.website)}" target="_blank" rel="noopener">${esc(j.employer)}</a>` : esc(j.employer)} · ${esc(JOB_KIND[j.kind] || 'Employer')} · ${esc(j.city || cname(j.country))}${roleSrc(j)}</span></li>`).join('')}</ul>
+    ${(() => { const li = (j) => `<li><a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)} ${ext}</a><span class="frow-meta">${j.website ? `<a href="${esc(j.website)}" target="_blank" rel="noopener">${esc(j.employer)}</a>` : esc(j.employer)} · ${esc(JOB_KIND[j.kind] || 'Employer')} · ${esc(j.city || cname(j.country))}${roleSrc(j)}</span></li>`;
+      return `<ul class="roles">${list.slice(0, 8).map(li).join('')}</ul>${list.length > 8 ? `<details class="work"><summary>${list.length - 8} more</summary><ul class="roles">${list.slice(8).map(li).join('')}</ul></details>` : ''}`; })()}
     <p class="note" style="margin:0">Councils, agencies, developers and other employers outside the firm list, seen on job platforms.</p></div>`;
 }
 const ROUTE_KIND = { public_sector_portal: 'Public-sector job portals', specialist_board: 'Specialist job boards', recruiter: 'Specialist recruiters', graduate_scheme: 'Graduate schemes', traineeship: 'Traineeships', competition_results: 'Competition results (winners hire)', network: 'Networks and associations', alert_feed: 'Job alerts and feeds', university_portal: 'University career portals' };
@@ -652,6 +651,20 @@ function routesHtml(cc) {
     ${groups.map(([k, l]) => `<p class="mono roles-h">${esc(ROUTE_KIND[k])}</p><ul class="roles">${l.map((r) => `<li><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.name)} ${ext}</a>${r.search_url ? ` <a class="mono" href="${esc(r.search_url)}" target="_blank" rel="noopener">planning roles ${ext}</a>` : ''}<span class="frow-meta">${esc(r.note || '')}${r.opens || r.closes ? `${r.note ? ' · ' : ''}${r.opens ? 'opens ' + esc(r.opens) : ''}${r.opens && r.closes ? ', ' : ''}${r.closes ? 'closes ' + esc(r.closes) : ''}` : ''}</span></li>`).join('')}</ul>`).join('')}
     ${n.apply_note ? `<p class="mono roles-h">Applying speculatively: what one firm here asks for</p><p class="note" style="margin:0">${esc(n.apply_note.text)} ${link(n.apply_note.source, 'Source')}</p>` : ''}
   </details>`;
+}
+// Head office first, then the other offices folded away, grouped by country and sorted A to Z.
+function officesHtml(f, opts) {
+  const chip = (o, label) => `<button class="chip${o.hq ? ' is-hq' : ''}${opts.heading && o.key === S.city ? ' is-here' : ''}" type="button" data-go="firm-${esc(f.id)}@${esc(o.key)}">${esc(o.city)}${label ? `<b>${esc(label)}</b>` : ''}</button>`;
+  const head = `<span class="chips">${chip(f.hq, 'Head office')}</span>`;
+  const rest = f.offices.filter((o) => o !== f.hq);
+  if (!rest.length) return head;
+  const byCountry = new Map();
+  for (const o of rest) { if (!byCountry.has(o.country)) byCountry.set(o.country, []); byCountry.get(o.country).push(o); }
+  const groups = [...byCountry].sort((a, b) => cname(a[0]).localeCompare(cname(b[0])));
+  const one = groups.length === 1 && groups[0][0] === f.hq.country;
+  const open = opts.heading && rest.some((o) => o.key === S.city);
+  return `${head}<details class="offices"${open ? ' open' : ''}><summary>${plural(rest.length, 'other office', 'other offices')}${one ? '' : ` in ${plural(groups.length, 'country', 'countries')}`}</summary>
+    ${groups.map(([cc, l]) => `<div class="office-group">${one ? '' : `<span class="mono">${esc(cname(cc))}</span>`}<span class="chips">${l.sort((a, b) => a.city.localeCompare(b.city)).map((o) => chip(o)).join('')}</span></div>`).join('')}</details>`;
 }
 function firmDetail(f, opts = {}) {
   const sc = S.city || S.country, scName = S.city ? D.cities.get(S.city).name : S.country ? cname(S.country) : '';
@@ -671,7 +684,7 @@ function firmDetail(f, opts = {}) {
     <dl class="kv">
       <dt>Type</dt><dd>${esc(TYPE[f.type] || '')}</dd>
       <dt>Works on</dt><dd>${f.focus.map((t) => esc(FOCUS[t] || t)).join(', ') || 'Not recorded'}</dd>
-      <dt>Offices</dt><dd><span class="chips">${f.offices.map((o) => `<button class="chip${o.hq ? ' is-hq' : ''}${opts.heading && o.key === S.city ? ' is-here' : ''}" type="button" data-go="firm-${esc(f.id)}@${esc(o.key)}">${esc(o.city)}<b>${o.hq ? 'Head office' : esc(o.country)}</b></button>`).join('')}</span></dd>
+      <dt>${f.offices.length > 1 ? 'Offices' : 'Office'}</dt><dd>${officesHtml(f, opts)}</dd>
       ${f.size ? `<dt>Staff</dt><dd>${esc(f.size)} people, whole firm</dd>` : ''}
       ${f.languages.length ? `<dt>Languages</dt><dd>${f.languages.map(esc).join(', ')} at the head office</dd>` : ''}
     </dl>
@@ -709,7 +722,8 @@ function firmListSection(list, title) {
   return `<div class="sec">
     <div class="sec-head"><h3>${esc(title)}</h3><button class="linkbtn" type="button" data-toggle-facets>${S.facetsOpen ? 'Hide filters' : n ? `Filters (${n})` : 'Filter'}</button></div>
     ${S.facetsOpen ? `<div class="sec" style="gap:14px;padding-bottom:6px">${facetsHtml(false)}</div>` : ''}
-    <div class="rows">${list.length ? list.map((f) => `<button class="frow" type="button" data-go="firm-${esc(f.id)}">${firmRowInner(f)}</button>`).join('') : `<p class="empty">No firm matches${n ? ' these filters' : ''} here yet. <button class="linkbtn" type="button" data-go="add">Add one</button></p>`}</div>
+    <div class="rows">${list.length ? list.slice(0, S.plimit).map((f) => `<button class="frow" type="button" data-go="firm-${esc(f.id)}">${firmRowInner(f)}</button>`).join('') : `<p class="empty">No firm matches${n ? ' these filters' : ''} here yet. <button class="linkbtn" type="button" data-go="add">Add one</button></p>`}</div>
+    ${list.length > S.plimit ? `<button class="btn more" type="button" data-pmore>Show ${Math.min(50, list.length - S.plimit)} more of ${list.length - S.plimit}</button>` : ''}
   </div>`;
 }
 function workingHere(cc) {
@@ -742,12 +756,23 @@ function workingHere(cc) {
   </div>`;
 }
 
+// A country's cities: the ones with most offices as chips, every city A to Z folded away below.
+const TOP_CITIES = 10;
+function citiesHtml(cities) {
+  if (!cities.length) return '';
+  const chip = ({ c, n }) => `<button class="chip" type="button" data-go="city-${esc(c.key)}" title="${plural(n, 'office', 'offices')}">${esc(c.name)}<b>${n}</b></button>`;
+  const all = cities.length > TOP_CITIES ? [...cities].sort((a, b) => a.c.name.localeCompare(b.c.name)) : [];
+  return `<div class="sec"><div class="sec-head"><h3>${all.length ? 'Cities with the most offices' : 'Cities'}</h3><span class="mono">Offices</span></div>
+    <div class="chips">${cities.slice(0, TOP_CITIES).map(chip).join('')}</div>
+    ${all.length ? `<details class="work"><summary>All ${cities.length} cities, A to Z</summary><div class="city-az">${all.map(({ c, n }) => `<button class="linkbtn" type="button" data-go="city-${esc(c.key)}">${esc(c.name)} <span class="mono">${n}</span></button>`).join('')}</div></details>` : ''}
+  </div>`;
+}
 // Clears the selection and returns to the whole globe.
 const CLEAR = '<button class="clear-sel" type="button" data-go="globe" aria-label="Clear selection, back to the world view" title="Back to the world view">×</button>';
 function renderPanel() {
   const el = $('#panel');
   const nRoles = new Map(), rc = (f) => { let n = nRoles.get(f); if (n === undefined) { n = rolesIn(f).length; nRoles.set(f, n); } return n; };
-  const list = scoped().sort((a, b) => rc(b) - rc(a) || (S.city ? (b.hq.key === S.city) - (a.hq.key === S.city) : 0) || a.name.localeCompare(b.name));
+  const list = scoped().sort((a, b) => rc(b) - rc(a) || a.name.localeCompare(b.name));
   const crumb = (label, go) => (go ? `<button type="button" data-go="${go}">${esc(label)}</button><span>/</span>` : `<span>${esc(label)}</span>`);
 
   if (S.firm) {
@@ -757,7 +782,7 @@ function renderPanel() {
     const c = D.cities.get(S.city), t = tally(list, null, S.city);
     el.innerHTML = `<div class="panel-top"><nav class="crumbs" aria-label="Location">${crumb('World', 'globe')}${crumb(cname(c.country), 'country-' + c.country.toLowerCase())}${crumb(c.name)}</nav>${CLEAR}</div>
       <div><h2>${esc(c.name)}</h2><p class="lede">${esc(cname(c.country))}</p></div>
-      ${statsHtml(t, ['firms', 'hq', 'roles'])}
+      ${statsHtml(t, ['firms', 'roles'])}
       ${firmListSection(list, 'Firms with an office here')}
       ${otherJobsHtml(jobsIn(c.country, c.key), 'Other employers hiring here')}
       <button class="btn" type="button" data-go="directory" style="align-self:flex-start">Open in directory</button>`;
@@ -767,7 +792,7 @@ function renderPanel() {
     el.innerHTML = `<div class="panel-top"><nav class="crumbs" aria-label="Location">${crumb('World', 'globe')}${crumb(cname(S.country))}</nav>${CLEAR}</div>
       <div><h2>${esc(cname(S.country))}</h2></div>
       ${statsHtml(t, ['firms', 'cities', 'roles'])}
-      ${cities.length ? `<div class="sec"><div class="sec-head"><h3>Cities</h3></div><div class="chips">${cities.map(({ c, n }) => `<button class="chip" type="button" data-go="city-${esc(c.key)}">${esc(c.name)}<b>${n}</b></button>`).join('')}</div></div>` : ''}
+      ${citiesHtml(cities)}
       ${workingHere(S.country)}
       ${firmListSection(list, 'Firms')}
       ${otherJobsHtml(jobsIn(S.country), 'Other employers hiring')}`;
@@ -780,7 +805,7 @@ function renderPanel() {
         <p class="lede">Urban design and planning teams sit inside architecture and engineering firms, so a web search misses most of them. Here you'll find them with the positions they have open.</p></div>
       ${statsHtml(t, ['firms', 'cities', 'countries', 'roles'])}
       ${n ? `<p class="note" style="margin:0">${plural(n, 'filter', 'filters')} on. <button class="linkbtn" type="button" data-clear>Clear</button></p>` : ''}
-      <div class="sec"><div class="sec-head"><h3>Cities with the most firms</h3></div><div class="chips">${cities.map(({ c, n: m }) => `<button class="chip" type="button" data-go="city-${esc(c.key)}">${esc(c.name)}<b>${m}</b></button>`).join('')}</div></div>
+      <div class="sec"><div class="sec-head"><h3>Cities with the most offices</h3><span class="mono">Offices</span></div><div class="chips">${cities.map(({ c, n: m }) => `<button class="chip" type="button" data-go="city-${esc(c.key)}" title="${plural(m, 'office', 'offices')}">${esc(c.name)}<b>${m}</b></button>`).join('')}</div></div>
       <div class="sec"><div class="sec-head"><h3>Countries</h3><span class="mono">Firms · roles seen</span></div>
         <div class="rows">${countries.map(({ k, firms, roles }) => `<button class="crow" type="button" data-go="country-${k.code.toLowerCase()}"><span class="crow-name">${esc(k.name)}</span><span class="mono num"><b>${firms}</b></span><span class="mono num" style="min-width:2ch;text-align:right">${roles || '–'}</span></button>`).join('')}</div></div>
       ${D.boards.length ? `<div class="sec"><div class="sec-head"><h3>International job boards</h3></div><div class="rows">${D.boards.map((b) => `<a class="crow" style="grid-template-columns:1fr;text-decoration:none" href="${esc(b.url)}" target="_blank" rel="noopener"><span><span class="crow-name">${esc(b.name)} ${ext}</span><br><span class="frow-meta">${esc(b.note || '')}</span></span></a>`).join('')}</div></div>` : ''}
@@ -893,7 +918,7 @@ function currentHash() {
 function route(h, fromHash) {
   h = String(h || '').replace(/^#/, '');
   if (h === 'add') { openAdd(); return; }
-  S.limit = PAGE;
+  S.limit = PAGE; S.plimit = 25;
   if (h === 'directory') S.view = 'directory';
   else if (/^dir-(firms|cities|countries|roles)$/.test(h)) { S.view = 'directory'; S.tab = h.slice(4); S.firm = null; }
   else if (h.startsWith('dircity-')) { const c = D.cities.get(h.slice(8)); if (!c) return; Object.assign(S, { view: 'directory', tab: 'firms', country: c.country, city: c.key, firm: null }); }
@@ -919,6 +944,7 @@ document.addEventListener('click', (e) => {
   if (go) { e.preventDefault(); route(go.dataset.go); return; }
   const fc = e.target.closest('[data-facet]');
   if (e.target.closest('[data-more]')) { S.limit += PAGE; renderDir(); return; }
+  if (e.target.closest('[data-pmore]')) { S.plimit += 50; renderPanel(); return; }
   if (e.target.closest('[data-fit]')) { const f = S.firm && D.firm.get(S.firm); if (f) Globe.fit(f.offices); return; }
   if (fc) { const set = F[fc.dataset.facet], val = fc.dataset.val; set.has(val) ? set.delete(val) : set.add(val); S.limit = PAGE; render(); return; }
   if (e.target.closest('[data-clear]')) { S.limit = PAGE; F.types.clear(); F.focus.clear(); F.sizes.clear(); F.levels.clear(); F.hours.clear(); F.rsrc.clear(); F.emp.clear(); F.lang = ''; F.roles = false; F.q = ''; render(); return; }

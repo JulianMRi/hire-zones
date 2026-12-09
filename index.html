@@ -183,6 +183,14 @@ button.frow:hover .frow-name, summary.frow:hover .frow-name { text-decoration: u
 details.work { border: 1px solid var(--line); border-radius: 6px; padding: 0 14px; }
 details.work summary { padding: 11px 0; font-weight: 500; cursor: pointer; }
 details.work[open] { padding-bottom: 14px; }
+details.offices { margin-top: 8px; }
+details.offices summary { cursor: pointer; font-size: 13px; color: var(--ink-2); }
+details.offices summary:hover { color: var(--ink); }
+details.offices[open] summary { margin-bottom: 8px; }
+.office-group { display: flex; flex-direction: column; gap: 4px; margin-bottom: 10px; }
+.city-az { columns: 2 140px; column-gap: 18px; padding-bottom: 4px; }
+.city-az button { display: block; text-align: left; padding: 3px 0; break-inside: avoid; }
+.city-az .mono { color: var(--ink-2); }
 
 /* ---------- directory view ---------- */
 .dir { min-height: 0; display: grid; grid-template-columns: 300px minmax(0, 1fr); }
