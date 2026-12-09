@@ -84,9 +84,9 @@ function indexData(firms, notes, boards, iso) {
 /* ----------------------------------------------------------------- state */
 const PAGE = 60;
 const S = { sheet: false, view: 'globe', country: null, city: null, firm: null, tab: 'firms', sort: 'az', sortPlace: 'firms', facetsOpen: false, limit: PAGE, plimit: 25 };
-const F = { types: new Set(), focus: new Set(), sizes: new Set(), levels: new Set(), hours: new Set(), rsrc: new Set(), emp: new Set(), lang: '', roles: false, q: '' };
+const F = { types: new Set(), focus: new Set(), sizes: new Set(), levels: new Set(), hours: new Set(), rsrc: new Set(), emp: new Set(), lang: '', roles: false, open: false, intern: false, q: '' };
 const roleFacetCount = () => F.levels.size + F.hours.size + F.rsrc.size + F.emp.size;
-const facetCount = () => F.types.size + F.focus.size + F.sizes.size + (F.lang ? 1 : 0) + (F.roles ? 1 : 0) + (F.q ? 1 : 0);
+const facetCount = () => F.types.size + F.focus.size + F.sizes.size + (F.lang ? 1 : 0) + (F.roles ? 1 : 0) + (F.open ? 1 : 0) + (F.intern ? 1 : 0) + (F.q ? 1 : 0);
 
 function passes(f) {
   if (F.types.size && !F.types.has(f.type)) return false;
@@ -94,6 +94,8 @@ function passes(f) {
   if (F.sizes.size && !F.sizes.has(f.size)) return false;
   if (F.lang && !f.languages.includes(F.lang)) return false;
   if (F.roles && !f.roles.length) return false;
+  if (F.open && !f.openApplications) return false;
+  if (F.intern && !f.internships) return false;
   if (F.q && !(f.search.includes(norm(F.q)) || norm(f.summary).includes(norm(F.q)))) return false;
   return true;
 }
@@ -591,11 +593,21 @@ function officeLine(f) {
   }
   return n > 1 ? `${plural(n, 'office', 'offices')} · ${names(f.offices, 3)}` : `${hq.city}, ${cname(hq.country)}`;
 }
+// Ways in without a posted ad. Shown apart from open roles, never counted as one.
+const waysLine = (f) => (f.openApplications || f.internships ? `<span class="ways">${[f.openApplications && 'Takes open applications', f.internships && 'Internship programme'].filter(Boolean).join(' · ')}</span>` : '');
+// "12 firms here take open applications": a count that switches the filter on.
+function waysCount(list, here) {
+  const n = list.filter((f) => f.openApplications).length;
+  if (!n && !F.open) return '';
+  return `<p class="note ways-note" style="margin:0">${F.open ? `Showing only firms that take open applications. <button class="linkbtn" type="button" data-ways="off">Show all firms</button>`
+    : `${plural(n, 'firm', 'firms')}${here ? ' here' : ''} ${n === 1 ? 'takes' : 'take'} open applications, without a posted ad. <button class="linkbtn" type="button" data-ways="on">Show them</button>`}</p>`;
+}
 function firmRowInner(f) {
   const here = rolesIn(f).length, all = f.roles.length, sc = S.city || S.country;
   const badge = here ? `<span class="badge">${plural(here, 'role', 'roles')} seen${sc ? ' here' : ''}</span>` : all ? `<span class="badge badge-off">${plural(all, 'role', 'roles')} at other offices</span>` : '';
   return `<span class="frow-top"><span class="frow-name">${esc(f.name)}</span>${badge}</span>
     <span class="frow-meta">${esc(TYPE[f.type] || '')} · ${esc(officeLine(f))}</span>
+    ${waysLine(f)}
     <span class="frow-sum">${esc(f.summary)}</span>
     <span class="tags">${f.focus.map((t) => `<span>${esc(FOCUS[t] || t)}</span>`).join('')}</span>`;
 }
@@ -705,6 +717,8 @@ function facetsHtml(withLocation, roleFacets = '') {
     ${withLocation ? `<div class="facet"><label class="mono" for="fl-country">Country</label><select id="fl-country"><option value="">All countries</option>${countries.map((c) => `<option value="${c.code}"${c.code === S.country ? ' selected' : ''}>${esc(c.name)} (${c.firms.size})</option>`).join('')}</select></div>
     <div class="facet"><label class="mono" for="fl-city">City</label><select id="fl-city"${S.country ? '' : ' disabled'}><option value="">${S.country ? 'All cities' : 'Choose a country first'}</option>${cities.map((c) => `<option value="${c.key}"${c.key === S.city ? ' selected' : ''}>${esc(c.name)} (${c.firms.length})</option>`).join('')}</select></div>` : ''}
     <div class="facet"><label class="check" for="fl-roles"><input type="checkbox" id="fl-roles"${F.roles ? ' checked' : ''}> Only firms with an open role seen${S.city || S.country ? ' here' : ''}</label></div>
+    <div class="facet"><label class="check" for="fl-open"><input type="checkbox" id="fl-open"${F.open ? ' checked' : ''}> Takes open applications</label>
+      <label class="check" for="fl-intern"><input type="checkbox" id="fl-intern"${F.intern ? ' checked' : ''}> Has an internship programme</label></div>
     ${roleFacets}
     ${sel('fl-type', 'Kind of firm', 'Any kind of firm', Object.entries(TYPE), one(F.types))}
     ${sel('fl-focus', 'Kind of work', 'Any kind of work', Object.entries(FOCUS), one(F.focus))}
@@ -785,6 +799,7 @@ function renderPanel() {
     el.innerHTML = `<div class="panel-top"><nav class="crumbs" aria-label="Location">${crumb('World', 'globe')}${crumb(cname(c.country), 'country-' + c.country.toLowerCase())}${crumb(c.name)}</nav>${CLEAR}</div>
       <div><h2>${esc(c.name)}</h2><p class="lede">${esc(cname(c.country))}</p></div>
       ${statsHtml(t, ['firms', 'roles'])}
+      ${waysCount(list, true)}
       ${firmListSection(list, 'Firms with an office here')}
       ${otherJobsHtml(jobsIn(c.country, c.key), 'Other employers hiring here')}
       <button class="btn" type="button" data-go="directory" style="align-self:flex-start">Open in directory</button>`;
@@ -794,6 +809,7 @@ function renderPanel() {
     el.innerHTML = `<div class="panel-top"><nav class="crumbs" aria-label="Location">${crumb('World', 'globe')}${crumb(cname(S.country))}</nav>${CLEAR}</div>
       <div><h2>${esc(cname(S.country))}</h2></div>
       ${statsHtml(t, ['firms', 'cities', 'roles'])}
+      ${waysCount(list, true)}
       ${citiesHtml(cities)}
       ${workingHere(S.country)}
       ${firmListSection(list, 'Firms')}
@@ -806,6 +822,7 @@ function renderPanel() {
     el.innerHTML = `<div><h1>Find the firms that do urbanism and are hiring.</h1>
         <p class="lede">Urban design and planning teams sit inside architecture and engineering firms, so a web search misses most of them. Here you'll find them with the positions they have open.</p></div>
       ${statsHtml(t, ['firms', 'cities', 'countries', 'roles'])}
+      ${waysCount(list, false)}
       ${n ? `<p class="note" style="margin:0">${plural(n, 'filter', 'filters')} on. <button class="linkbtn" type="button" data-clear>Clear</button></p>` : ''}
       <div class="sec"><div class="sec-head"><h3>Cities with the most offices</h3><span class="mono">Offices</span></div><div class="chips">${cities.map(({ c, n: m }) => `<button class="chip" type="button" data-go="city-${esc(c.key)}" title="${plural(m, 'office', 'offices')}">${esc(c.name)}<b>${m}</b></button>`).join('')}</div></div>
       <div class="sec"><div class="sec-head"><h3>Countries</h3><span class="mono">Firms · roles seen</span></div>
@@ -954,12 +971,14 @@ document.addEventListener('click', (e) => {
   if (go) { e.preventDefault(); route(go.dataset.go); return; }
   const fc = e.target.closest('[data-facet]');
   if (e.target.closest('[data-more]')) { S.limit += PAGE; renderDir(); return; }
+  const wy = e.target.closest('[data-ways]');
+  if (wy) { F.open = wy.dataset.ways === 'on'; S.limit = PAGE; S.plimit = 25; render(); return; }
   const sh = e.target.closest('[data-sheet]');
   if (sh) { S.sheet = sh.dataset.sheet === 'open'; renderDir(); if (!S.sheet) window.scrollTo(0, 0); return; }
   if (e.target.closest('[data-pmore]')) { S.plimit += 50; renderPanel(); return; }
   if (e.target.closest('[data-fit]')) { const f = S.firm && D.firm.get(S.firm); if (f) Globe.fit(f.offices); return; }
   if (fc) { const set = F[fc.dataset.facet], val = fc.dataset.val; set.has(val) ? set.delete(val) : set.add(val); S.limit = PAGE; render(); return; }
-  if (e.target.closest('[data-clear]')) { S.limit = PAGE; F.types.clear(); F.focus.clear(); F.sizes.clear(); F.levels.clear(); F.hours.clear(); F.rsrc.clear(); F.emp.clear(); F.lang = ''; F.roles = false; F.q = ''; render(); return; }
+  if (e.target.closest('[data-clear]')) { S.limit = PAGE; F.types.clear(); F.focus.clear(); F.sizes.clear(); F.levels.clear(); F.hours.clear(); F.rsrc.clear(); F.emp.clear(); F.lang = ''; F.roles = false; F.open = false; F.intern = false; F.q = ''; render(); return; }
   if (e.target.closest('[data-toggle-facets]')) { S.facetsOpen = !S.facetsOpen; render(); return; }
   const tab = e.target.closest('[data-tab]');
   if (tab) { S.tab = tab.dataset.tab; S.limit = PAGE; render(); try { location.hash = currentHash(); } catch { /* frame may refuse */ } return; }
@@ -976,6 +995,8 @@ document.addEventListener('change', (e) => {
   else if (id === 'fl-lang') { F.lang = e.target.value; render(); }
   else if (id === 'fl-type' || id === 'fl-focus') { const set = id === 'fl-type' ? F.types : F.focus; set.clear(); if (e.target.value) set.add(e.target.value); render(); }
   else if (id === 'fl-roles') { F.roles = e.target.checked; render(); }
+  else if (id === 'fl-open') { F.open = e.target.checked; render(); }
+  else if (id === 'fl-intern') { F.intern = e.target.checked; render(); }
   else if (id === 'dir-sort') { if (S.tab === 'firms') S.sort = e.target.value; else S.sortPlace = e.target.value; render(); }
 });
 let qTimer = 0;
