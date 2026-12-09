@@ -2206,7 +2206,8 @@
   "internships": true
  },
  {
-  "name": "Landform",
+  "name": "Landform US",
+  "note_name": "matches firm id landform-us (Minneapolis); plain \"Landform\" is the firm in Selfoss, Iceland",
   "careers_url": "https://landform.net/about-us/careers/",
   "careers_checked": true,
   "roles": [],
