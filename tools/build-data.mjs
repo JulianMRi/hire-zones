@@ -92,7 +92,13 @@ const roleOf = (x, seen) => {
   if (s) { r.seen = s; r.first_seen = PREV_FIRST.get(r.url + '|' + r.title.toLowerCase()) || s; if (r.first_seen > s) r.first_seen = s; }
   return r;
 };
-const live = (r) => { const gone = (r.until && r.until < CHECKED) || (r.posted && r.posted < STALE_POSTED); if (gone) expired++; return !gone; };
+// Links that tools/check-links.mjs found dead (404 or 410), or that a person reported dead, are left out.
+const DEAD = new Set(((() => { try { return JSON.parse(fs.readFileSync(path.join(raw, 'dead-links.json'), 'utf8')); } catch { return []; } })()).map((d) => d.url));
+let deadDropped = 0;
+const live = (r) => {
+  if (DEAD.has(r.url)) { deadDropped++; return false; }
+  const gone = (r.until && r.until < CHECKED) || (r.posted && r.posted < STALE_POSTED); if (gone) expired++; return !gone;
+};
 const rolesOf = (list, seen) => (Array.isArray(list) ? list : []).map((x) => roleOf(x, seen)).filter((x) => x.title && isUrl(x.url) && live(x));
 function addOffices(f, more) {
   const have = new Set(f.offices.map((o) => slug(o.city) + '|' + o.country));
@@ -260,7 +266,7 @@ for (const file of jobFiles(/^signals-.+\.json$/)) {
     if (!f.signals.length) delete f.signals;
   }
 }
-notes.push(`signals: ${nSignals}; roles dropped as expired or posted before ${STALE_POSTED}: ${expired}`);
+notes.push(`signals: ${nSignals}; roles dropped as expired or posted before ${STALE_POSTED}: ${expired}; dropped as dead links: ${deadDropped}`);
 notes.push(`jobs: ${swept} firms swept, ${sweptRead} careers pages read, ${otherJobs.length} roles at other employers`);
 
 /* --------------------------------------------------- cities and roles */

@@ -28,7 +28,7 @@ Read `docs/NEXT-PROMPT.md` (current state and open tasks) and `docs/JOBS-RESEARC
 
 1. Pull first: `git pull`.
 2. Research results go into a new or existing file in `data/raw/` (follow the shape of the existing files of the same kind).
-3. Rebuild: `node tools/build-data.mjs "" <today's date, YYYY-MM-DD>`. The build keeps `first_seen` from the current `data/firms.json` and `data/jobs.json`, so always rebuild into `data/`, never a fresh folder.
+3. Check the role links: `node tools/check-links.mjs --write` (adds 404/410 links to `data/raw/dead-links.json`, which the build leaves out). Then rebuild: `node tools/build-data.mjs "" <today's date, YYYY-MM-DD>`. The build keeps `first_seen` from the current `data/firms.json` and `data/jobs.json`, so always rebuild into `data/`, never a fresh folder.
 4. Check the site locally (`python3 -m http.server 8000`) and look at the browser console for errors.
 5. Commit with a short message saying what changed (for example "Careers sweep Canada: 41 firms, 12 positions") and push. For larger changes to `app.js` or `index.html`, use a branch and a pull request so the other person can look first.
 6. Update `docs/NEXT-PROMPT.md` when the state or the open tasks change.

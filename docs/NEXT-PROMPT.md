@@ -1,7 +1,8 @@
 Continue "Hire Zones" (static site: index.html, app.js, data/*.json; repository JulianMRi/hire-zones, live on GitHub Pages). Read CLAUDE.md first, then docs/JOBS-RESEARCH-PLAN.md and docs/GAP-REPORT.md.
 
 State on 2026-12-09:
-- Site data unchanged since 2026-12-08: 2,985 firms, 6,140 offices, 1,258 cities, 132 countries; 451 roles at listed firms, 413 at other employers.
+- Site data on 2026-12-09: 2,985 firms, 6,140 offices, 1,258 cities, 132 countries; 443 roles at listed firms, 401 at other employers (17 dead links removed after a link check).
+- Link check: `node tools/check-links.mjs --write` opens every role link (4 at a time, 1.5 s per site, GovernmentJobs skipped), writes data/raw/_link-check.json and adds 404/410 links to data/raw/dead-links.json, which the build leaves out. Refusals (403/429) and time-outs are only reported: open them in a browser and add dead ones to dead-links.json by hand. Last run 2026-12-09: 579 ok, 24 refused, 11 unreachable, 180 skipped.
 - Scope widened on 2026-12-09 to nine `field` values (urban_design, planning, spatial_analysis, mobility, housing_regeneration, climate_environment, landscape_public_space, heritage, research_policy). Rule in CLAUDE.md, titles in data/raw/_JOBS-BRIEF.md. app.js and the build do not show or read `field` yet.
 - Gap analysis done (docs/GAP-REPORT.md, brief data/raw/_GAP-BRIEF.md): 769 verified missing firms and employers in data/raw/gap-firms-*.json, 745 sampled roles in gap-roles-*.json, 88 reference lists in gap-refs-*.json, all lists and channels in gap-sources.json, 453 boundary cases in gap-boundary-*.json, baseline in gap-baseline.json.
 - Headline: on boards already swept, Hire Zones holds 70 % of US roles and 48 % of European roles outside France; across all sampled channels 41 % (US) and 25 % (Europe). Firms: about half in the US, a fifth to two thirds in Western Europe, much less in the Nordics, South and East Europe; US public employers 6–10 %.
@@ -21,5 +22,5 @@ Next steps, in order of roles added:
 
 Older open items: 297 unreadable careers pages; DE/AT/FI public portals blocked; thin routes in PT, ES, IT, IE; refresh every 2 weeks.
 
-Build: node tools/build-data.mjs "" <date> (reads only deep-*.json for new firms). Preview: python3 -m http.server 8000. Publish: commit and push to main.
+Before a build, run node tools/check-links.mjs --write. Build: node tools/build-data.mjs "" <date> (reads only deep-*.json for new firms). Preview: python3 -m http.server 8000. Publish: commit and push to main.
 Rules: only facts seen on a firm's own website or the job page itself; never invent roles, offices, cities or dates; respect robots.txt; answer result first and short, in English.
