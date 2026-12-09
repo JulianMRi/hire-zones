@@ -83,7 +83,7 @@ function indexData(firms, notes, boards, iso) {
 
 /* ----------------------------------------------------------------- state */
 const PAGE = 60;
-const S = { view: 'globe', country: null, city: null, firm: null, tab: 'firms', sort: 'az', sortPlace: 'firms', facetsOpen: false, limit: PAGE, plimit: 25 };
+const S = { sheet: false, view: 'globe', country: null, city: null, firm: null, tab: 'firms', sort: 'az', sortPlace: 'firms', facetsOpen: false, limit: PAGE, plimit: 25 };
 const F = { types: new Set(), focus: new Set(), sizes: new Set(), levels: new Set(), hours: new Set(), rsrc: new Set(), emp: new Set(), lang: '', roles: false, q: '' };
 const roleFacetCount = () => F.levels.size + F.hours.size + F.rsrc.size + F.emp.size;
 const facetCount = () => F.types.size + F.focus.size + F.sizes.size + (F.lang ? 1 : 0) + (F.roles ? 1 : 0) + (F.q ? 1 : 0);
@@ -695,19 +695,21 @@ function firmDetail(f, opts = {}) {
   </div>`;
 }
 
-function facetsHtml(withLocation) {
-  const chip = (group, val, label) => `<button class="chip" type="button" data-facet="${group}" data-val="${esc(val)}" aria-pressed="${F[group].has(val)}">${esc(label)}</button>`;
+// Order: where, then "only firms hiring", then what kind of role (directory roles tab), then the firm dropdowns.
+function facetsHtml(withLocation, roleFacets = '') {
   const countries = [...D.countries.values()].sort((a, b) => a.name.localeCompare(b.name));
   const cities = S.country ? [...D.countries.get(S.country)?.cities.values() || []].sort((a, b) => a.name.localeCompare(b.name)) : [];
+  const one = (set) => (set.size ? [...set][0] : '');
+  const sel = (id, label, any, entries, cur) => `<div class="facet"><label class="mono" for="${id}">${label}</label><select id="${id}"><option value="">${any}</option>${entries.map(([k, l]) => `<option value="${esc(k)}"${k === cur ? ' selected' : ''}>${esc(l)}</option>`).join('')}</select></div>`;
   return `
-    ${withLocation ? `<div class="facet"><label class="mono" for="fl-q">Firm name or keyword</label><input id="fl-q" type="search" value="${esc(F.q)}" placeholder="e.g. waterfront" autocomplete="off"></div>
-    <div class="facet"><label class="mono" for="fl-country">Country</label><select id="fl-country"><option value="">All countries</option>${countries.map((c) => `<option value="${c.code}"${c.code === S.country ? ' selected' : ''}>${esc(c.name)} (${c.firms.size})</option>`).join('')}</select></div>
+    ${withLocation ? `<div class="facet"><label class="mono" for="fl-country">Country</label><select id="fl-country"><option value="">All countries</option>${countries.map((c) => `<option value="${c.code}"${c.code === S.country ? ' selected' : ''}>${esc(c.name)} (${c.firms.size})</option>`).join('')}</select></div>
     <div class="facet"><label class="mono" for="fl-city">City</label><select id="fl-city"${S.country ? '' : ' disabled'}><option value="">${S.country ? 'All cities' : 'Choose a country first'}</option>${cities.map((c) => `<option value="${c.key}"${c.key === S.city ? ' selected' : ''}>${esc(c.name)} (${c.firms.length})</option>`).join('')}</select></div>` : ''}
     <div class="facet"><label class="check" for="fl-roles"><input type="checkbox" id="fl-roles"${F.roles ? ' checked' : ''}> Only firms with an open role seen${S.city || S.country ? ' here' : ''}</label></div>
-    <div class="facet"><span class="mono">Kind of firm</span><div class="chips">${Object.entries(TYPE).map(([k, l]) => chip('types', k, l)).join('')}</div></div>
-    <div class="facet"><span class="mono">Kind of work</span><div class="chips">${Object.entries(FOCUS).map(([k, l]) => chip('focus', k, l)).join('')}</div></div>
-    <div class="facet"><span class="mono">Firm size, people</span><div class="chips">${SIZES.map((s) => chip('sizes', s, s)).join('')}</div></div>
-    <div class="facet"><label class="mono" for="fl-lang">Working language</label><select id="fl-lang"><option value="">Any language</option>${D.langs.map((l) => `<option${l === F.lang ? ' selected' : ''}>${esc(l)}</option>`).join('')}</select></div>
+    ${roleFacets}
+    ${sel('fl-type', 'Kind of firm', 'Any kind of firm', Object.entries(TYPE), one(F.types))}
+    ${sel('fl-focus', 'Kind of work', 'Any kind of work', Object.entries(FOCUS), one(F.focus))}
+    ${sel('fl-lang', 'Working language', 'Any language', D.langs.map((l) => [l, l]), F.lang)}
+    ${withLocation ? `<div class="facet"><label class="mono" for="fl-q">Firm name or keyword</label><input id="fl-q" type="search" value="${esc(F.q)}" placeholder="e.g. waterfront" autocomplete="off"></div>` : ''}
     ${facetCount() ? `<button class="btn btn-small" type="button" data-clear style="align-self:flex-start">Clear ${plural(facetCount(), 'filter', 'filters')}</button>` : ''}`;
 }
 
@@ -846,7 +848,10 @@ function placeRows(rows, kind) {
 }
 function renderDir() {
   const tab = S.tab;
-  $('#dir-facets').innerHTML = `<h2 style="font-size:18px;font-weight:700">Filters</h2>${tab === 'roles' ? roleFacetsHtml() + '<hr style="border:0;border-top:1px solid var(--line);width:100%">' : ''}${facetsHtml(true)}`;
+  const nOn = facetCount() + (tab === 'roles' ? roleFacetCount() : 0);
+  $('#dir').classList.toggle('sheet-open', S.sheet);
+  document.body.classList.toggle('no-scroll', S.sheet);
+  $('#dir-facets').innerHTML = `<div class="facets-head"><h2 style="font-size:18px;font-weight:700">Filters</h2><button class="btn btn-small btn-ink facets-done" type="button" data-sheet="close">Show results</button></div>${facetsHtml(true, tab === 'roles' ? `<hr class="facet-rule">${roleFacetsHtml()}<hr class="facet-rule">` : '')}`;
   const el = $('#dir-results'), firms = scoped();
   const where = S.city ? `${D.cities.get(S.city).name}, ${cname(S.country)}` : S.country ? cname(S.country) : 'Worldwide';
   const t = tally(firms, S.country, S.city);
@@ -889,12 +894,17 @@ function renderDir() {
   const sortOpts = tab === 'firms' ? [['az', 'A to Z'], ['roles', 'Roles seen first'], ['offices', 'Most offices']] : tab === 'roles' ? [] : [['firms', 'Most firms'], ['roles', 'Most roles'], ['az', 'A to Z']];
   const sortSel = sortOpts.length ? `<label class="mono" for="dir-sort" style="display:flex;gap:8px;align-items:center">Sort <select id="dir-sort" style="padding:6px 8px;border:1px solid var(--line);border-radius:6px;background:var(--sheet);font:14px var(--font-body);text-transform:none;letter-spacing:0;color:var(--ink)">${sortOpts.map(([v, l]) => `<option value="${v}"${(tab === 'firms' ? S.sort : S.sortPlace) === v ? ' selected' : ''}>${l}</option>`).join('')}</select></label>` : '';
   const tabBtn = (k, l) => `<button type="button" role="tab" data-tab="${k}" aria-selected="${tab === k}">${l}</button>`;
-  el.innerHTML = `<div class="results-head"><div><span class="mono">${esc(where)}${S.country ? ` · <button class="linkbtn mono" type="button" data-dir-world>Worldwide</button>` : ''}</span><h2>${head}</h2></div>${sortSel}</div>
+  const bar = `<div class="dir-bar"><button class="btn btn-small" type="button" data-sheet="open">Filters${nOn ? ` (${nOn})` : ''}</button><span class="mono">${esc(where)}</span></div>`;
+  el.innerHTML = `${bar}<div class="results-head"><div><span class="mono">${esc(where)}${S.country ? ` · <button class="linkbtn mono" type="button" data-dir-world>Worldwide</button>` : ''}</span><h2>${head}</h2></div>${sortSel}</div>
     <div class="tabs" role="tablist">${tabBtn('firms', 'Firms')}${tabBtn('cities', 'Cities')}${tabBtn('countries', 'Countries')}${tabBtn('roles', 'Open roles')}</div>
     ${body}`;
 }
 
+const setBarH = () => { const b = document.querySelector('.bar'); if (b) document.documentElement.style.setProperty('--bar-h', b.offsetHeight + 'px'); };
+addEventListener('resize', setBarH);
 function render() {
+  setBarH();
+  if (S.view !== 'directory') document.body.classList.remove('no-scroll');
   recompute();
   $('#app').dataset.view = S.view;
   $('#tab-globe').toggleAttribute('aria-current', S.view === 'globe');
@@ -918,7 +928,7 @@ function currentHash() {
 function route(h, fromHash) {
   h = String(h || '').replace(/^#/, '');
   if (h === 'add') { openAdd(); return; }
-  S.limit = PAGE; S.plimit = 25;
+  S.limit = PAGE; S.plimit = 25; S.sheet = false;
   if (h === 'directory') S.view = 'directory';
   else if (/^dir-(firms|cities|countries|roles)$/.test(h)) { S.view = 'directory'; S.tab = h.slice(4); S.firm = null; }
   else if (h.startsWith('dircity-')) { const c = D.cities.get(h.slice(8)); if (!c) return; Object.assign(S, { view: 'directory', tab: 'firms', country: c.country, city: c.key, firm: null }); }
@@ -944,6 +954,8 @@ document.addEventListener('click', (e) => {
   if (go) { e.preventDefault(); route(go.dataset.go); return; }
   const fc = e.target.closest('[data-facet]');
   if (e.target.closest('[data-more]')) { S.limit += PAGE; renderDir(); return; }
+  const sh = e.target.closest('[data-sheet]');
+  if (sh) { S.sheet = sh.dataset.sheet === 'open'; renderDir(); if (!S.sheet) window.scrollTo(0, 0); return; }
   if (e.target.closest('[data-pmore]')) { S.plimit += 50; renderPanel(); return; }
   if (e.target.closest('[data-fit]')) { const f = S.firm && D.firm.get(S.firm); if (f) Globe.fit(f.offices); return; }
   if (fc) { const set = F[fc.dataset.facet], val = fc.dataset.val; set.has(val) ? set.delete(val) : set.add(val); S.limit = PAGE; render(); return; }
@@ -962,6 +974,7 @@ document.addEventListener('change', (e) => {
   if (id === 'fl-country') { S.country = e.target.value || null; S.city = null; S.firm = null; render(); }
   else if (id === 'fl-city') { S.city = e.target.value || null; S.firm = null; render(); }
   else if (id === 'fl-lang') { F.lang = e.target.value; render(); }
+  else if (id === 'fl-type' || id === 'fl-focus') { const set = id === 'fl-type' ? F.types : F.focus; set.clear(); if (e.target.value) set.add(e.target.value); render(); }
   else if (id === 'fl-roles') { F.roles = e.target.checked; render(); }
   else if (id === 'dir-sort') { if (S.tab === 'firms') S.sort = e.target.value; else S.sortPlace = e.target.value; render(); }
 });

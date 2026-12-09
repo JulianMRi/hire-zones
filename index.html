@@ -212,6 +212,9 @@ details.fitem > summary::-webkit-details-marker { display: none; }
 details.fitem[open] > summary .frow-sum, details.fitem[open] > summary .tags { display: none; }
 details.fitem .detail { padding: 2px 0 20px; }
 .active-filters { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.facets-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.facet-rule { border: 0; border-top: 1px solid var(--line); width: 100%; margin: 0; }
+.dir-bar, .facets-done { display: none; }
 
 /* ---------- dialog ---------- */
 dialog { border: 1px solid var(--line); border-radius: 10px; background: var(--sheet); color: var(--ink); padding: 0; width: min(560px, calc(100vw - 32px)); max-height: calc(100% - 32px); }
@@ -248,7 +251,15 @@ dialog::backdrop { background: rgba(10, 12, 14, 0.5); }
   .stage-hint { display: none; }
   .panel { border-left: 0; overflow: visible; padding: 18px 16px 48px; }
   .dir { display: block; }
-  .facets { border-right: 0; border-bottom: 1px solid var(--line); overflow: visible; padding: 16px; }
+  /* filters open as a full-screen sheet from a bar that stays under the top bar while the list scrolls */
+  .facets { display: none; }
+  .dir.sheet-open .facets { display: flex; position: fixed; inset: 0; z-index: 40; overflow-y: auto; padding: 16px 16px 48px; border: 0; }
+  .facets-head { position: sticky; top: -16px; margin: -16px -16px 0; padding: 14px 16px; background: var(--sheet); border-bottom: 1px solid var(--line); z-index: 1; }
+  .facets-done { display: inline-flex; }
+  .facet select, .facet input[type="search"] { font-size: 16px; }
+  body.no-scroll { overflow: hidden; }
+  .dir-bar { display: flex; align-items: center; gap: 12px; position: sticky; top: var(--bar-h, 56px); z-index: 15; margin: -18px -16px 0; padding: 10px 16px; background: var(--paper); border-bottom: 1px solid var(--line); }
+  .dir-bar .mono { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .results { overflow: visible; padding: 18px 16px 48px; }
   .grid2 { grid-template-columns: 1fr; }
 }
