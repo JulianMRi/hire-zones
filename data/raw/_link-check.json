@@ -2,128 +2,9 @@
  "checked": "2026-12-09",
  "results": [
   {
-   "employer": "Karres en Brands",
-   "title": "Stedenbouwkundige",
-   "url": "https://www.bnsp.nl/vacaturebank/karres-en-brands-zoekt-stedenbouwkundige",
-   "status": 404,
-   "result": "dead"
-  },
-  {
-   "employer": "Kimley-Horn",
-   "title": "Land Planning Intern",
-   "url": "https://careers.kimley-horn.com/jobs/28480?lang=en-us",
-   "status": 404,
-   "result": "dead"
-  },
-  {
-   "employer": "Kimley-Horn",
-   "title": "Land Planning Analyst",
-   "url": "https://careers.kimley-horn.com/jobs/30691?lang=en-us",
-   "status": 404,
-   "result": "dead"
-  },
-  {
-   "employer": "Wüstenrot Haus- und Städtebau",
-   "title": "Werkstudent (m/w/d) – Städtebau / zunächst befristet für 6 Monate – Dresden",
-   "url": "https://www.ww-ag.com/de/karriere/jobs_sf/1356416",
-   "status": 404,
-   "result": "dead"
-  },
-  {
-   "employer": "Athens-Clarke County Unified Government",
-   "title": "Comprehensive Planning Coordinator",
-   "url": "https://www.planning.org/jobs/ad/9339630/",
-   "status": 404,
-   "result": "dead"
-  },
-  {
-   "employer": "Chatham County–Savannah Metropolitan Planning Commission",
-   "title": "Planner",
-   "url": "https://georgiaplanning.org/jobs/planner-122/",
-   "status": 404,
-   "result": "dead"
-  },
-  {
-   "employer": "City of Arlington",
-   "title": "Planner",
-   "url": "https://www.planning.org/jobs/ad/9340151/",
-   "status": 404,
-   "result": "dead"
-  },
-  {
-   "employer": "City of Bristol, Tennessee",
-   "title": "Planning Manager",
-   "url": "https://www.planning.org/jobs/ad/9339571/",
-   "status": 404,
-   "result": "dead"
-  },
-  {
-   "employer": "City of Greeley",
-   "title": "Planning Manager",
-   "url": "https://www.planning.org/jobs/ad/9339654/",
-   "status": 404,
-   "result": "dead"
-  },
-  {
-   "employer": "DESMAN Inc.",
-   "title": "Parking  Planner/Analyst",
-   "url": "https://www.planning.org/jobs/ad/9339655/",
-   "status": 404,
-   "result": "dead"
-  },
-  {
-   "employer": "City Of Wilmington",
-   "title": "Planning Manager",
-   "url": "https://www.planning.org/jobs/ad/9340154/",
-   "status": 404,
-   "result": "dead"
-  },
-  {
-   "employer": "Mend Collaborative",
-   "title": "Entry-Level Urban Planner",
-   "url": "https://www.planning.org/jobs/ad/9339637/",
-   "status": 404,
-   "result": "dead"
-  },
-  {
-   "employer": "Mend Collaborative",
-   "title": "Senior Urban Planner",
-   "url": "https://www.planning.org/jobs/ad/9339638/",
-   "status": 404,
-   "result": "dead"
-  },
-  {
-   "employer": "Montgomery County",
-   "title": "Assistant Planning Director",
-   "url": "https://www.planning.org/jobs/ad/9339664/",
-   "status": 404,
-   "result": "dead"
-  },
-  {
-   "employer": "Neel Schaffer",
-   "title": "Tennessee Transportation Planning Lead",
-   "url": "https://www.planning.org/jobs/ad/9339652/",
-   "status": 404,
-   "result": "dead"
-  },
-  {
-   "employer": "University of Nebraska–Lincoln",
-   "title": "Assistant Professor – Community and Regional Planning",
-   "url": "https://www.planning.org/jobs/ad/9339640/",
-   "status": 404,
-   "result": "dead"
-  },
-  {
    "employer": "ABO Plan & Arkitektur",
    "title": "Sivilarkitekt / Arealplanlegger – bli med når ABO feirer 40 år",
    "url": "https://www.abo-ark.no/ledige-stillinger",
-   "status": 200,
-   "result": "ok"
-  },
-  {
-   "employer": "AECOM",
-   "title": "Urban Planner",
-   "url": "https://aecom.jobs/gurugram-ind/urban-planner/FA1FD7BB449C4FB6B6E42EC56745D626/job/",
    "status": 200,
    "result": "ok"
   },
@@ -136,6 +17,13 @@
   },
   {
    "employer": "AECOM",
+   "title": "Urban Planner",
+   "url": "https://aecom.jobs/gurugram-ind/urban-planner/FA1FD7BB449C4FB6B6E42EC56745D626/job/",
+   "status": 200,
+   "result": "ok"
+  },
+  {
+   "employer": "AECOM",
    "title": "Associate - Urban Designer",
    "url": "https://aecom.jobs/abu-dhabi-are/associate-urban-designer/127C9F2D3E95485C8C2FCBF2B9EC21E6/job/",
    "status": 200,
@@ -143,8 +31,8 @@
   },
   {
    "employer": "AECOM",
-   "title": "Associate Consultant - Urban Advisory",
-   "url": "https://aecom.jobs/dubai-are/associate-consultant-urban-advisory/C5132417BFA24C45BFDA731456AA5E08/job/",
+   "title": "Associate- Urban Designer/ Sports",
+   "url": "https://aecom.jobs/gurgaon-ind/associate-urban-designer-sports/57F096BD1536433B98B31AFB8C901763/job/",
    "status": 200,
    "result": "ok"
   },
@@ -171,8 +59,8 @@
   },
   {
    "employer": "AECOM",
-   "title": "Urbanism + Planning (U+P) Portfolio Manager",
-   "url": "https://aecom.jobs/winnipeg-mb/urbanism-planning-up-portfolio-manager/F7B3DA6A34CA459EADC9A69D96AB6F68/job/",
+   "title": "Associate Consultant - Urban Advisory",
+   "url": "https://aecom.jobs/dubai-are/associate-consultant-urban-advisory/C5132417BFA24C45BFDA731456AA5E08/job/",
    "status": 200,
    "result": "ok"
   },
@@ -184,16 +72,16 @@
    "result": "ok"
   },
   {
-   "employer": "AECOM",
-   "title": "Associate- Urban Designer/ Sports",
-   "url": "https://aecom.jobs/gurgaon-ind/associate-urban-designer-sports/57F096BD1536433B98B31AFB8C901763/job/",
+   "employer": "Alamo Architects",
+   "title": "Urban Design Specialist",
+   "url": "https://alamoarchitects.com/careers/",
    "status": 200,
    "result": "ok"
   },
   {
-   "employer": "Agora",
-   "title": "Chef de projets",
-   "url": "http://agora-urba.eu/chef-de-projets/",
+   "employer": "Alan Baxter",
+   "title": "Associate Urban Designer",
+   "url": "https://alanbaxter.co.uk/s/Associate-Urban-Designer.pdf",
    "status": 200,
    "result": "ok"
   },
@@ -213,8 +101,15 @@
   },
   {
    "employer": "AECOM",
-   "title": "Sector Manager, Urbanism + Planning, QLD",
-   "url": "https://aecom.jobs/brisbane-aus/sector-manager-urbanism-planning-qld/822D137A63374D819C7FBCAA8C5ACF9C/job/",
+   "title": "Urbanism + Planning (U+P) Portfolio Manager",
+   "url": "https://aecom.jobs/winnipeg-mb/urbanism-planning-up-portfolio-manager/F7B3DA6A34CA459EADC9A69D96AB6F68/job/",
+   "status": 200,
+   "result": "ok"
+  },
+  {
+   "employer": "Agora",
+   "title": "Chef de projets",
+   "url": "http://agora-urba.eu/chef-de-projets/",
    "status": 200,
    "result": "ok"
   },
@@ -226,23 +121,16 @@
    "result": "ok"
   },
   {
-   "employer": "Alan Baxter",
-   "title": "Associate Urban Designer",
-   "url": "https://alanbaxter.co.uk/s/Associate-Urban-Designer.pdf",
-   "status": 200,
-   "result": "ok"
-  },
-  {
-   "employer": "Alamo Architects",
-   "title": "Urban Design Specialist",
-   "url": "https://alamoarchitects.com/careers/",
-   "status": 200,
-   "result": "ok"
-  },
-  {
    "employer": "Archipelago",
    "title": "Landscape Architects / Urban Designers",
    "url": "https://www.archipelago.com.au/people/careers",
+   "status": 200,
+   "result": "ok"
+  },
+  {
+   "employer": "AECOM",
+   "title": "Sector Manager, Urbanism + Planning, QLD",
+   "url": "https://aecom.jobs/brisbane-aus/sector-manager-urbanism-planning-qld/822D137A63374D819C7FBCAA8C5ACF9C/job/",
    "status": 200,
    "result": "ok"
   },
@@ -254,16 +142,16 @@
    "result": "ok"
   },
   {
-   "employer": "Arup",
-   "title": "University Intern | Urban Design",
-   "url": "https://jobs.arup.com/jobs/university-intern-urban-design-37021",
+   "employer": "AO (Architects Orange)",
+   "title": "Planner",
+   "url": "https://aoarchitects.bamboohr.com/careers/61",
    "status": 200,
    "result": "ok"
   },
   {
-   "employer": "AO (Architects Orange)",
-   "title": "Planner",
-   "url": "https://aoarchitects.bamboohr.com/careers/61",
+   "employer": "Arup",
+   "title": "University Intern | Urban Design",
+   "url": "https://jobs.arup.com/jobs/university-intern-urban-design-37021",
    "status": 200,
    "result": "ok"
   },
@@ -276,29 +164,8 @@
   },
   {
    "employer": "Arup",
-   "title": "Graduate Urban Designer (2026 Intake)",
-   "url": "https://jobs.arup.com/jobs/graduate-urban-designer-2026-intake-37007",
-   "status": 200,
-   "result": "ok"
-  },
-  {
-   "employer": "Arup",
    "title": "Urban Design Intern (Summer 2027)",
    "url": "https://jobs.arup.com/jobs/urban-design-intern-summer-2027-36647",
-   "status": 200,
-   "result": "ok"
-  },
-  {
-   "employer": "Arup",
-   "title": "Trainee Masterplan & Urban Design",
-   "url": "https://jobs.arup.com/jobs/trainee-masterplan-urban-design-37160",
-   "status": 200,
-   "result": "ok"
-  },
-  {
-   "employer": "Arup",
-   "title": "Senior Urban Designer",
-   "url": "https://jobs.arup.com/jobs/senior-urban-designer-37613",
    "status": 200,
    "result": "ok"
   },
@@ -318,22 +185,15 @@
   },
   {
    "employer": "Arup",
+   "title": "Graduate Urban Designer (2026 Intake)",
+   "url": "https://jobs.arup.com/jobs/graduate-urban-designer-2026-intake-37007",
+   "status": 200,
+   "result": "ok"
+  },
+  {
+   "employer": "Arup",
    "title": "Graduate Urban Planner (2027 Intake)",
    "url": "https://jobs.arup.com/jobs/graduate-urban-planner-2027-intake-37407",
-   "status": 200,
-   "result": "ok"
-  },
-  {
-   "employer": "Arup",
-   "title": "Graduate Town Planner or Designer (2026 Intake)",
-   "url": "https://jobs.arup.com/jobs/graduate-town-planner-or-designer-2026-intake-37197",
-   "status": 200,
-   "result": "ok"
-  },
-  {
-   "employer": "Arup",
-   "title": "Associate/Associate Director - Town Planning",
-   "url": "https://www.planningjobs.com/associateassociate-director-town-planning-arup-pj20744",
    "status": 200,
    "result": "ok"
   },
@@ -345,9 +205,37 @@
    "result": "ok"
   },
   {
+   "employer": "Arup",
+   "title": "Town Planner/Senior Town Planner (Multiple Opportunities)",
+   "url": "https://jobs.arup.com/jobs/town-planner-senior-town-planner-multiple-opportunities-37820",
+   "status": 200,
+   "result": "ok"
+  },
+  {
+   "employer": "Arup",
+   "title": "Trainee Masterplan & Urban Design",
+   "url": "https://jobs.arup.com/jobs/trainee-masterplan-urban-design-37160",
+   "status": 200,
+   "result": "ok"
+  },
+  {
+   "employer": "Arup",
+   "title": "Associate/Associate Director - Town Planning",
+   "url": "https://www.planningjobs.com/associateassociate-director-town-planning-arup-pj20744",
+   "status": 200,
+   "result": "ok"
+  },
+  {
    "employer": "Ascent",
    "title": "Environmental Planner",
    "url": "https://ascent.inc/careers/open-positions/",
+   "status": 200,
+   "result": "ok"
+  },
+  {
+   "employer": "Arup",
+   "title": "Senior Urban Designer",
+   "url": "https://jobs.arup.com/jobs/senior-urban-designer-37613",
    "status": 200,
    "result": "ok"
   },
@@ -359,16 +247,16 @@
    "result": "ok"
   },
   {
-   "employer": "Ascent",
-   "title": "Director, Environmental Planning",
-   "url": "https://recruiting.paylocity.com/recruiting/jobs/Details/3650359/Ascent-Environmental-Inc/Director-Environmental-Planning",
+   "employer": "ASTOC Architects and Planners",
+   "title": "STADTPLANER:IN (M/W/D) FÜR BAULEITPLANUNG UND STÄDTEBAU",
+   "url": "https://www.baunetz.de/stellenmarkt/job/stadtplaner-in-m-w-d-fuer-bauleitplanung-und-staedtebau/73848",
    "status": 200,
    "result": "ok"
   },
   {
-   "employer": "ASTOC Architects and Planners",
-   "title": "STADTPLANER:IN (M/W/D) FÜR BAULEITPLANUNG UND STÄDTEBAU",
-   "url": "https://www.baunetz.de/stellenmarkt/job/stadtplaner-in-m-w-d-fuer-bauleitplanung-und-staedtebau/73848",
+   "employer": "Ascent",
+   "title": "Director, Environmental Planning",
+   "url": "https://recruiting.paylocity.com/recruiting/jobs/Details/3650359/Ascent-Environmental-Inc/Director-Environmental-Planning",
    "status": 200,
    "result": "ok"
   },
@@ -380,9 +268,9 @@
    "result": "ok"
   },
   {
-   "employer": "Arup",
-   "title": "Town Planner/Senior Town Planner (Multiple Opportunities)",
-   "url": "https://jobs.arup.com/jobs/town-planner-senior-town-planner-multiple-opportunities-37820",
+   "employer": "AURAN",
+   "title": "Chargé.e d’études Planification Confirmé.e - CDI",
+   "url": "https://www.auran.org/poste/39056-2/",
    "status": 200,
    "result": "ok"
   },
@@ -394,9 +282,9 @@
    "result": "ok"
   },
   {
-   "employer": "AURAN",
-   "title": "Chargé.e d’études Planification Confirmé.e - CDI",
-   "url": "https://www.auran.org/poste/39056-2/",
+   "employer": "Arup",
+   "title": "Graduate Town Planner or Designer (2026 Intake)",
+   "url": "https://jobs.arup.com/jobs/graduate-town-planner-or-designer-2026-intake-37197",
    "status": 200,
    "result": "ok"
   },
@@ -408,16 +296,16 @@
    "result": "ok"
   },
   {
-   "employer": "Arup",
-   "title": "Graduate Town Planner",
-   "url": "https://jobs.arup.com/jobs/graduate-town-planner-37247",
+   "employer": "AURG",
+   "title": "CHARGÉ(E) D’ÉTUDES (H/F) TERRITOIRES / PLANIFICATION",
+   "url": "https://www.aurg.fr/cms_viewFile.php?idtf=254187&path=261124_Poste_Urba_PLUi_plurimissions.pdf",
    "status": 200,
    "result": "ok"
   },
   {
-   "employer": "AURG",
-   "title": "CHARGÉ(E) D’ÉTUDES (H/F) SIG/GÉOMATIQUE/CNIG",
-   "url": "https://www.aurg.fr/cms_viewFile.php?idtf=254186&path=261124_Poste_CE_SIG_Geomatique.pdf",
+   "employer": "B&A Studios",
+   "title": "Senior Urban Planner",
+   "url": "https://www.bapg.ca/careers/",
    "status": 200,
    "result": "ok"
   },
@@ -429,9 +317,9 @@
    "result": "ok"
   },
   {
-   "employer": "B&A Studios",
-   "title": "Senior Urban Planner",
-   "url": "https://www.bapg.ca/careers/",
+   "employer": "Arup",
+   "title": "Graduate Town Planner",
+   "url": "https://jobs.arup.com/jobs/graduate-town-planner-37247",
    "status": 200,
    "result": "ok"
   },
@@ -450,20 +338,6 @@
    "result": "ok"
   },
   {
-   "employer": "Barreca & La Varra",
-   "title": "Progettista con competenza QGIS e ArcGIS",
-   "url": "https://barrecaelavarra.it/lavora-con-noi/",
-   "status": 200,
-   "result": "ok"
-  },
-  {
-   "employer": "AURG",
-   "title": "CHARGÉ(E) D’ÉTUDES (H/F) TERRITOIRES / PLANIFICATION",
-   "url": "https://www.aurg.fr/cms_viewFile.php?idtf=254187&path=261124_Poste_Urba_PLUi_plurimissions.pdf",
-   "status": 200,
-   "result": "ok"
-  },
-  {
    "employer": "Baljon Landschapsarchitecten",
    "title": "Landschapsarchitect / -ontwerper met 2 jaar ervaring",
    "url": "https://www.baljon.nl/home/bureau/vacatures/",
@@ -471,16 +345,23 @@
    "result": "ok"
   },
   {
-   "employer": "Barker & Associates",
-   "title": "Planner – Associate / Senior Associate (Hawke's Bay)",
-   "url": "https://barker.co.nz/careers/",
+   "employer": "Barreca & La Varra",
+   "title": "Progettista con competenza QGIS e ArcGIS",
+   "url": "https://barrecaelavarra.it/lavora-con-noi/",
    "status": 200,
    "result": "ok"
   },
   {
-   "employer": "BCT Design Group",
-   "title": "Planner",
-   "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c6a146074401a156a2ee1f01c3&id=8a7883aca184742f01a1b27f7553221a&source=&lang=en",
+   "employer": "Batlleiroig",
+   "title": "Senior Architect, Barcelona — Landscape",
+   "url": "https://www.batlleiroig.com/en/vacancies/senior-architect-bcn-landscape/",
+   "status": 200,
+   "result": "ok"
+  },
+  {
+   "employer": "AURG",
+   "title": "CHARGÉ(E) D’ÉTUDES (H/F) SIG/GÉOMATIQUE/CNIG",
+   "url": "https://www.aurg.fr/cms_viewFile.php?idtf=254186&path=261124_Poste_CE_SIG_Geomatique.pdf",
    "status": 200,
    "result": "ok"
   },
@@ -492,6 +373,13 @@
    "result": "ok"
   },
   {
+   "employer": "BCT Design Group",
+   "title": "Planner",
+   "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c6a146074401a156a2ee1f01c3&id=8a7883aca184742f01a1b27f7553221a&source=&lang=en",
+   "status": 200,
+   "result": "ok"
+  },
+  {
    "employer": "Bidwells",
    "title": "Assistant Town Planner/Planner",
    "url": "https://careers.bidwells.co.uk/job/88ad9d99-d507-4684-b5a8-bdccf8516836",
@@ -499,9 +387,9 @@
    "result": "ok"
   },
   {
-   "employer": "Batlleiroig",
-   "title": "Architect, Barcelona — Landscape",
-   "url": "https://www.batlleiroig.com/en/vacancies/architect-bcn-landscape/",
+   "employer": "Barker & Associates",
+   "title": "Planner – Associate / Senior Associate (Hawke's Bay)",
+   "url": "https://barker.co.nz/careers/",
    "status": 200,
    "result": "ok"
   },
@@ -514,15 +402,8 @@
   },
   {
    "employer": "Batlleiroig",
-   "title": "Senior Architect, Barcelona — Landscape",
-   "url": "https://www.batlleiroig.com/en/vacancies/senior-architect-bcn-landscape/",
-   "status": 200,
-   "result": "ok"
-  },
-  {
-   "employer": "Bidwells",
-   "title": "Head of Renewables Planning",
-   "url": "https://careers.bidwells.co.uk/job/1abb5c05-0552-4fb4-8f87-8671fb189265",
+   "title": "Architect, Barcelona — Landscape",
+   "url": "https://www.batlleiroig.com/en/vacancies/architect-bcn-landscape/",
    "status": 200,
    "result": "ok"
   },
@@ -530,6 +411,13 @@
    "employer": "Boyer",
    "title": "Senior / Principal Planner",
    "url": "https://lrgcareers.teamtailor.com/jobs/7755971-senior-principal-planner",
+   "status": 200,
+   "result": "ok"
+  },
+  {
+   "employer": "Bidwells",
+   "title": "Head of Renewables Planning",
+   "url": "https://careers.bidwells.co.uk/job/1abb5c05-0552-4fb4-8f87-8671fb189265",
    "status": 200,
    "result": "ok"
   },
@@ -544,13 +432,6 @@
    "employer": "BPW Stadtplanung",
    "title": "Praktikum (freie Plätze wieder ab Herbst 2027)",
    "url": "https://www.bpw-stadtplanung.de/karriere.html",
-   "status": 200,
-   "result": "ok"
-  },
-  {
-   "employer": "Boyer",
-   "title": "Graduate Town Planner – Cardiff/Bristol – Summer/Autumn 2027",
-   "url": "https://lrgcareers.teamtailor.com/jobs/8547475-graduate-town-planner-cardiff-bristol-summer-autumn-2027",
    "status": 200,
    "result": "ok"
   },
@@ -576,23 +457,16 @@
    "result": "ok"
   },
   {
+   "employer": "Boyer",
+   "title": "Graduate Town Planner – Cardiff/Bristol – Summer/Autumn 2027",
+   "url": "https://lrgcareers.teamtailor.com/jobs/8547475-graduate-town-planner-cardiff-bristol-summer-autumn-2027",
+   "status": 200,
+   "result": "ok"
+  },
+  {
    "employer": "Bureau Buiten",
    "title": "Junior adviseur ruimtelijke economie",
    "url": "https://bureaubuiten.nl/werken-bij/",
-   "status": 200,
-   "result": "ok"
-  },
-  {
-   "employer": "Boyer",
-   "title": "Graduate Town Planner- London- Summer/Autumn 2027",
-   "url": "https://lrgcareers.teamtailor.com/jobs/8547492-graduate-town-planner-london-summer-autumn-2027",
-   "status": 200,
-   "result": "ok"
-  },
-  {
-   "employer": "Buro SRO",
-   "title": "Ervaren omgevingsadviseur en projectleider",
-   "url": "https://burosro.nl/vacatures-en-stages/",
    "status": 200,
    "result": "ok"
   },
@@ -604,16 +478,16 @@
    "result": "ok"
   },
   {
-   "employer": "Carter Jonas",
-   "title": "Town Planner / Senior Planner",
-   "url": "https://jobs.carterjonas.co.uk/job/148b43de-600b-49e8-b0bf-b596f4833d85",
+   "employer": "Calvin, Giordano & Associates (CGA)",
+   "title": "Senior Planner",
+   "url": "https://cgasolutions.com/careers/open-positions/",
    "status": 200,
    "result": "ok"
   },
   {
-   "employer": "Calvin, Giordano & Associates (CGA)",
-   "title": "Senior Planner",
-   "url": "https://cgasolutions.com/careers/open-positions/",
+   "employer": "Boyer",
+   "title": "Graduate Town Planner- London- Summer/Autumn 2027",
+   "url": "https://lrgcareers.teamtailor.com/jobs/8547492-graduate-town-planner-london-summer-autumn-2027",
    "status": 200,
    "result": "ok"
   },
@@ -625,30 +499,23 @@
    "result": "ok"
   },
   {
+   "employer": "Carter Jonas",
+   "title": "Town Planner / Senior Planner",
+   "url": "https://jobs.carterjonas.co.uk/job/148b43de-600b-49e8-b0bf-b596f4833d85",
+   "status": 200,
+   "result": "ok"
+  },
+  {
+   "employer": "Buro SRO",
+   "title": "Ervaren omgevingsadviseur en projectleider",
+   "url": "https://burosro.nl/vacatures-en-stages/",
+   "status": 200,
+   "result": "ok"
+  },
+  {
    "employer": "CB5",
    "title": "Senior stedenbouwkundige",
    "url": "https://anteagroup.recruitee.com/o/senior-stedenbouwkundige-cb5/c/new",
-   "status": 200,
-   "result": "ok"
-  },
-  {
-   "employer": "Boyer",
-   "title": "Graduate Town Planner- Colchester- Summer/Autumn 2027",
-   "url": "https://lrgcareers.teamtailor.com/jobs/8547510-graduate-town-planner-colchester-summer-autumn-2027",
-   "status": 200,
-   "result": "ok"
-  },
-  {
-   "employer": "CB5",
-   "title": "Enthousiaste stagiair(e) stedenbouw (Oosterhout/Eindhoven)",
-   "url": "https://www.cb5.nl/vacatures/",
-   "status": 200,
-   "result": "ok"
-  },
-  {
-   "employer": "Citadia",
-   "title": "Assistant(e) d'études - Stratégie territoriale & Résilience - Stage",
-   "url": "https://www.citadia.com/jobs/",
    "status": 200,
    "result": "ok"
   },
@@ -660,9 +527,30 @@
    "result": "ok"
   },
   {
+   "employer": "Citadia",
+   "title": "Assistant(e) d'études - Stratégie territoriale & Résilience - Stage",
+   "url": "https://www.citadia.com/jobs/",
+   "status": 200,
+   "result": "ok"
+  },
+  {
+   "employer": "Boyer",
+   "title": "Graduate Town Planner- Colchester- Summer/Autumn 2027",
+   "url": "https://lrgcareers.teamtailor.com/jobs/8547510-graduate-town-planner-colchester-summer-autumn-2027",
+   "status": 200,
+   "result": "ok"
+  },
+  {
    "employer": "Clark & Enersen",
    "title": "Campus Planner",
    "url": "https://www.paycomonline.net/v4/ats/web.php/portal/0CA707BA1DA3D031D76AFEB5A0AF6B6E/jobs/404104",
+   "status": 200,
+   "result": "ok"
+  },
+  {
+   "employer": "CB5",
+   "title": "Enthousiaste stagiair(e) stedenbouw (Oosterhout/Eindhoven)",
+   "url": "https://www.cb5.nl/vacatures/",
    "status": 200,
    "result": "ok"
   },
@@ -674,16 +562,16 @@
    "result": "ok"
   },
   {
-   "employer": "Clark & Enersen",
-   "title": "Campus Planner",
-   "url": "https://www.paycomonline.net/v4/ats/web.php/portal/0CA707BA1DA3D031D76AFEB5A0AF6B6E/jobs/404097",
+   "employer": "CO3",
+   "title": "CO3 sucht einen/eine Geograph*in, Raum-/Umweltplaner*in oder Ingenieur*in",
+   "url": "https://co3.lu/jobs/",
    "status": 200,
    "result": "ok"
   },
   {
-   "employer": "CO3",
-   "title": "CO3 sucht einen/eine Geograph*in, Raum-/Umweltplaner*in oder Ingenieur*in",
-   "url": "https://co3.lu/jobs/",
+   "employer": "Clark & Enersen",
+   "title": "Campus Planner",
+   "url": "https://www.paycomonline.net/v4/ats/web.php/portal/0CA707BA1DA3D031D76AFEB5A0AF6B6E/jobs/404097",
    "status": 200,
    "result": "ok"
   },
@@ -716,16 +604,16 @@
    "result": "ok"
   },
   {
-   "employer": "Clark & Enersen",
-   "title": "Campus Planner",
-   "url": "https://www.paycomonline.net/v4/ats/web.php/portal/0CA707BA1DA3D031D76AFEB5A0AF6B6E/jobs/404088",
+   "employer": "Crafton Tull",
+   "title": "Landscape Architect Project Manager | Urban Planner",
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4679435",
    "status": 200,
    "result": "ok"
   },
   {
-   "employer": "Crafton Tull",
-   "title": "Landscape Architect Project Manager | Urban Planner",
-   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4679435",
+   "employer": "Clark & Enersen",
+   "title": "Campus Planner",
+   "url": "https://www.paycomonline.net/v4/ats/web.php/portal/0CA707BA1DA3D031D76AFEB5A0AF6B6E/jobs/404088",
    "status": 200,
    "result": "ok"
   },
@@ -744,16 +632,16 @@
    "result": "ok"
   },
   {
-   "employer": "Clark & Enersen",
-   "title": "Campus Planner",
-   "url": "https://www.paycomonline.net/v4/ats/web.php/portal/0CA707BA1DA3D031D76AFEB5A0AF6B6E/jobs/404415",
+   "employer": "Delaware Valley Regional Planning Commission (DVRPC)",
+   "title": "Community Planner",
+   "url": "https://www.idealist.org/en/nonprofit-job/6908582982ca4079bfa6a833d176b9b9-community-planner-delaware-valley-regional-planning-commission-philadelphia",
    "status": 200,
    "result": "ok"
   },
   {
-   "employer": "Delaware Valley Regional Planning Commission (DVRPC)",
-   "title": "Community Planner",
-   "url": "https://www.idealist.org/en/nonprofit-job/6908582982ca4079bfa6a833d176b9b9-community-planner-delaware-valley-regional-planning-commission-philadelphia",
+   "employer": "Clark & Enersen",
+   "title": "Campus Planner",
+   "url": "https://www.paycomonline.net/v4/ats/web.php/portal/0CA707BA1DA3D031D76AFEB5A0AF6B6E/jobs/404415",
    "status": 200,
    "result": "ok"
   },
@@ -772,9 +660,9 @@
    "result": "ok"
   },
   {
-   "employer": "De Zwarte Hond",
-   "title": "stagiair stedenbouw/ architectuur",
-   "url": "https://dezwartehond.nl/vacatures/stagiair-architektuur-en-of-stedenbouw-keulen/",
+   "employer": "DELVA Landscape Architecture & Urbanism",
+   "title": "Stedenbouwkundig Ontwerper",
+   "url": "https://architectenweb.nl/vacatures/vacature.aspx?id=29044",
    "status": 200,
    "result": "ok"
   },
@@ -786,16 +674,16 @@
    "result": "ok"
   },
   {
-   "employer": "Development Strategies",
-   "title": "Physical Planner",
-   "url": "https://development-strategies.com/careers/",
+   "employer": "De Zwarte Hond",
+   "title": "stagiair stedenbouw/ architectuur",
+   "url": "https://dezwartehond.nl/vacatures/stagiair-architektuur-en-of-stedenbouw-keulen/",
    "status": 200,
    "result": "ok"
   },
   {
-   "employer": "Design Commission for Wales",
-   "title": "Design Advisor",
-   "url": "https://www.udg.org.uk/careers/urban-design-jobs/2026/design-advisor-design-commission-wales-dcfw-0",
+   "employer": "Development Strategies",
+   "title": "Physical Planner",
+   "url": "https://development-strategies.com/careers/",
    "status": 200,
    "result": "ok"
   },
@@ -807,16 +695,16 @@
    "result": "ok"
   },
   {
-   "employer": "De Zwarte Hond",
-   "title": "stagiair stedenbouw/ architectuur",
-   "url": "https://dezwartehond.nl/vacatures/internship-urbanism-architecture-berlin/",
+   "employer": "DHA Planning",
+   "title": "Senior Planner - DCO Team",
+   "url": "https://www.dhaplanning.co.uk/vacancy/senioeplannerdcoteam",
    "status": 200,
    "result": "ok"
   },
   {
-   "employer": "DHA Planning",
-   "title": "Senior Planner - DCO Team",
-   "url": "https://www.dhaplanning.co.uk/vacancy/senioeplannerdcoteam",
+   "employer": "De Zwarte Hond",
+   "title": "stagiair stedenbouw/ architectuur",
+   "url": "https://dezwartehond.nl/vacatures/internship-urbanism-architecture-berlin/",
    "status": 200,
    "result": "ok"
   },
@@ -884,6 +772,13 @@
    "result": "ok"
   },
   {
+   "employer": "Design Commission for Wales",
+   "title": "Design Advisor",
+   "url": "https://www.udg.org.uk/careers/urban-design-jobs/2026/design-advisor-design-commission-wales-dcfw-0",
+   "status": 200,
+   "result": "ok"
+  },
+  {
    "employer": "ECE Planning",
    "title": "Associate Planner",
    "url": "https://ece.group/ece-planning/careers/associate-planner/",
@@ -891,9 +786,9 @@
    "result": "ok"
   },
   {
-   "employer": "ECE Planning",
-   "title": "Senior Planner",
-   "url": "https://ece.group/ece-planning/careers/senior-planner/",
+   "employer": "Dragomir Stadtplanung",
+   "title": "Praktikant (m/w/d)",
+   "url": "https://www.dragomir.de/stellenangebote/#1702977486424-76de0f89-7526",
    "status": 200,
    "result": "ok"
   },
@@ -901,13 +796,6 @@
    "employer": "ECE Planning",
    "title": "Planner",
    "url": "https://ece.group/ece-planning/careers/planner/",
-   "status": 200,
-   "result": "ok"
-  },
-  {
-   "employer": "Dragomir Stadtplanung",
-   "title": "Praktikant (m/w/d)",
-   "url": "https://www.dragomir.de/stellenangebote/#1702977486424-76de0f89-7526",
    "status": 200,
    "result": "ok"
   },
@@ -920,15 +808,22 @@
   },
   {
    "employer": "ECG Engineering Consultants Group",
-   "title": "Principal Urban Designer",
-   "url": "https://www.ecgsa.com/jobs/principal-urban-designer/",
+   "title": "Senior Urban Designer",
+   "url": "https://www.ecgsa.com/jobs/senior-urban-designer/",
    "status": 200,
    "result": "ok"
   },
   {
-   "employer": "ECG Engineering Consultants Group",
-   "title": "Senior Urban Designer",
-   "url": "https://www.ecgsa.com/jobs/senior-urban-designer/",
+   "employer": "ECE Planning",
+   "title": "Senior Planner",
+   "url": "https://ece.group/ece-planning/careers/senior-planner/",
+   "status": 200,
+   "result": "ok"
+  },
+  {
+   "employer": "EDSA",
+   "title": "Urban Planner / Architect",
+   "url": "https://www.edsaplan.com/careers/",
    "status": 200,
    "result": "ok"
   },
@@ -940,9 +835,9 @@
    "result": "ok"
   },
   {
-   "employer": "EDSA",
-   "title": "Urban Planner / Architect",
-   "url": "https://www.edsaplan.com/careers/",
+   "employer": "EMC Planning Group",
+   "title": "Principal Planner",
+   "url": "https://emcplanning.com/careers/",
    "status": 200,
    "result": "ok"
   },
@@ -962,8 +857,8 @@
   },
   {
    "employer": "ECG Engineering Consultants Group",
-   "title": "Urban Designer",
-   "url": "https://www.ecgsa.com/jobs/urban-designer/",
+   "title": "Principal Urban Designer",
+   "url": "https://www.ecgsa.com/jobs/principal-urban-designer/",
    "status": 200,
    "result": "ok"
   },
@@ -975,9 +870,9 @@
    "result": "ok"
   },
   {
-   "employer": "EMC Planning Group",
-   "title": "Principal Planner",
-   "url": "https://emcplanning.com/careers/",
+   "employer": "ERR Raumplaner",
+   "title": "Praktikum",
+   "url": "https://err.ch/jobs/",
    "status": 200,
    "result": "ok"
   },
@@ -989,9 +884,9 @@
    "result": "ok"
   },
   {
-   "employer": "ERR Raumplaner",
-   "title": "Praktikum",
-   "url": "https://err.ch/jobs/",
+   "employer": "ECG Engineering Consultants Group",
+   "title": "Urban Designer",
+   "url": "https://www.ecgsa.com/jobs/urban-designer/",
    "status": 200,
    "result": "ok"
   },
@@ -1019,14 +914,14 @@
   {
    "employer": "Fehr & Peers",
    "title": "Entry-level Transportation Engineer/Planner",
-   "url": "https://jobs.lever.co/fehrandpeers/5e64c7a0-ab64-476e-9cc5-106195496e35",
+   "url": "https://jobs.lever.co/fehrandpeers/4ca91de4-b7a8-45a1-8925-051a3d04d695",
    "status": 200,
    "result": "ok"
   },
   {
    "employer": "Fehr & Peers",
    "title": "Entry-level Transportation Engineer/Planner",
-   "url": "https://jobs.lever.co/fehrandpeers/4ca91de4-b7a8-45a1-8925-051a3d04d695",
+   "url": "https://jobs.lever.co/fehrandpeers/5de0ca9f-2358-4c2e-893e-424b64b1fdb8",
    "status": 200,
    "result": "ok"
   },
@@ -1040,21 +935,14 @@
   {
    "employer": "Fehr & Peers",
    "title": "Entry-level Transportation Engineer/Planner",
-   "url": "https://jobs.lever.co/fehrandpeers/a1785794-bbb0-4ea8-9fcd-f4958cf20c4f",
+   "url": "https://jobs.lever.co/fehrandpeers/5e64c7a0-ab64-476e-9cc5-106195496e35",
    "status": 200,
    "result": "ok"
   },
   {
    "employer": "Fehr & Peers",
    "title": "Entry-level Transportation Engineer/Planner",
-   "url": "https://jobs.lever.co/fehrandpeers/5de0ca9f-2358-4c2e-893e-424b64b1fdb8",
-   "status": 200,
-   "result": "ok"
-  },
-  {
-   "employer": "Fehr & Peers",
-   "title": "Transportation Engineer or Planner (2-4 Years)",
-   "url": "https://jobs.lever.co/fehrandpeers/3faa6b54-c268-4c95-a600-d63c2c7927d9",
+   "url": "https://jobs.lever.co/fehrandpeers/a1785794-bbb0-4ea8-9fcd-f4958cf20c4f",
    "status": 200,
    "result": "ok"
   },
@@ -1067,8 +955,15 @@
   },
   {
    "employer": "Fehr & Peers",
-   "title": "Transportation Engineer or Planner (Bay Area) (5+ Years)",
-   "url": "https://jobs.lever.co/fehrandpeers/3d94195a-6b9c-4d6a-81ac-2af8561f368c",
+   "title": "Experienced Transportation Engineer or Planner",
+   "url": "https://jobs.lever.co/fehrandpeers/c341779c-bd15-47e4-9224-1ed32a4edc32",
+   "status": 200,
+   "result": "ok"
+  },
+  {
+   "employer": "Fehr & Peers",
+   "title": "Transportation Engineer or Planner (2-4 Years)",
+   "url": "https://jobs.lever.co/fehrandpeers/3faa6b54-c268-4c95-a600-d63c2c7927d9",
    "status": 200,
    "result": "ok"
   },
@@ -1101,16 +996,16 @@
    "result": "ok"
   },
   {
-   "employer": "FLUX landscape architecture",
-   "title": "Landscape architect or Landscape designer (0-5 years experience)",
-   "url": "https://www.fluxlandscape.nl/careers/",
+   "employer": "Fehr & Peers",
+   "title": "Transportation Engineer or Planner (2-4 Years)",
+   "url": "https://jobs.lever.co/fehrandpeers/a2a8ecd1-6481-4d26-a0ca-dda80204a9b7",
    "status": 200,
    "result": "ok"
   },
   {
-   "employer": "FOJAB",
-   "title": "Uppdragsansvarig arkitekt Stadsbyggnad, Helsingborg",
-   "url": "https://fojab.se/jobb/uppdragsansvarig-arkitekt-stadsbyggnad-helsingborg/",
+   "employer": "FLUX landscape architecture",
+   "title": "Landscape architect or Landscape designer (0-5 years experience)",
+   "url": "https://www.fluxlandscape.nl/careers/",
    "status": 200,
    "result": "ok"
   },
@@ -1122,13 +1017,6 @@
    "result": "ok"
   },
   {
-   "employer": "Fehr & Peers",
-   "title": "Experienced Transportation Engineer or Planner",
-   "url": "https://jobs.lever.co/fehrandpeers/c341779c-bd15-47e4-9224-1ed32a4edc32",
-   "status": 200,
-   "result": "ok"
-  },
-  {
    "employer": "fsp.stadtplanung",
    "title": "Praktikumsplatz - Stadtplanung ab September 2027",
    "url": "https://www.fsp-stadtplanung.de/karriere-2/",
@@ -1136,16 +1024,16 @@
    "result": "ok"
   },
   {
-   "employer": "GDP Architects",
-   "title": "Senior Planner",
-   "url": "https://www.gdparchitects.com/careers/senior-planner/",
+   "employer": "FOJAB",
+   "title": "Uppdragsansvarig arkitekt Stadsbyggnad, Helsingborg",
+   "url": "https://fojab.se/jobb/uppdragsansvarig-arkitekt-stadsbyggnad-helsingborg/",
    "status": 200,
    "result": "ok"
   },
   {
-   "employer": "georegio",
-   "title": "Projektleiter/in Raumentwicklung",
-   "url": "https://georegio.ch/offene-stellen/",
+   "employer": "GDP Architects",
+   "title": "Senior Planner",
+   "url": "https://www.gdparchitects.com/careers/senior-planner/",
    "status": 200,
    "result": "ok"
   },
@@ -1171,6 +1059,13 @@
    "result": "ok"
   },
   {
+   "employer": "georegio",
+   "title": "Projektleiter/in Raumentwicklung",
+   "url": "https://georegio.ch/offene-stellen/",
+   "status": 200,
+   "result": "ok"
+  },
+  {
    "employer": "Gillespies",
    "title": "Senior Landscape Architect",
    "url": "https://gillespies.bamboohr.com/careers/127",
@@ -1178,16 +1073,16 @@
    "result": "ok"
   },
   {
-   "employer": "GDP Architects",
-   "title": "Town Planner",
-   "url": "https://www.gdparchitects.com/careers/town-planner/",
+   "employer": "Goudappel",
+   "title": "Medior/senior Stedenbouwkundige | Landschapsarchitect",
+   "url": "https://www.werkenbijgoudappel.nl/vacatures/stedenbouwkundige-landschapsarchitect-2",
    "status": 200,
    "result": "ok"
   },
   {
-   "employer": "Goudappel",
-   "title": "Medior/senior Stedenbouwkundige | Landschapsarchitect",
-   "url": "https://www.werkenbijgoudappel.nl/vacatures/stedenbouwkundige-landschapsarchitect-2",
+   "employer": "GDP Architects",
+   "title": "Town Planner",
+   "url": "https://www.gdparchitects.com/careers/town-planner/",
    "status": 200,
    "result": "ok"
   },
@@ -1206,16 +1101,9 @@
    "result": "ok"
   },
   {
-   "employer": "Gresham Smith",
-   "title": "Land Planning Student Intern - Civil (Summer 2027)",
-   "url": "https://recruiting2.ultipro.com/GRE1051GREH/JobBoard/827abb5a-367c-4531-b7b4-340d8f501459/OpportunityDetail?opportunityId=7b61b9e5-b783-4ab6-9c95-fd93f9125bf2",
-   "status": 200,
-   "result": "ok"
-  },
-  {
-   "employer": "Gruen Associates",
-   "title": "Mid-Level (5 - 8 Years) Landscape Architect/Designer",
-   "url": "https://www.gruenassociates.com/careers/",
+   "employer": "Fehr & Peers",
+   "title": "Transportation Engineer or Planner (Bay Area) (5+ Years)",
+   "url": "https://jobs.lever.co/fehrandpeers/3d94195a-6b9c-4d6a-81ac-2af8561f368c",
    "status": 200,
    "result": "ok"
   },
@@ -1234,9 +1122,16 @@
    "result": "ok"
   },
   {
-   "employer": "Fehr & Peers",
-   "title": "Transportation Engineer or Planner (2-4 Years)",
-   "url": "https://jobs.lever.co/fehrandpeers/a2a8ecd1-6481-4d26-a0ca-dda80204a9b7",
+   "employer": "Gresham Smith",
+   "title": "Land Planning Student Intern - Civil (Summer 2027)",
+   "url": "https://recruiting2.ultipro.com/GRE1051GREH/JobBoard/827abb5a-367c-4531-b7b4-340d8f501459/OpportunityDetail?opportunityId=7b61b9e5-b783-4ab6-9c95-fd93f9125bf2",
+   "status": 200,
+   "result": "ok"
+  },
+  {
+   "employer": "Gruen Associates",
+   "title": "Mid-Level (5 - 8 Years) Landscape Architect/Designer",
+   "url": "https://www.gruenassociates.com/careers/",
    "status": 200,
    "result": "ok"
   },
@@ -1255,30 +1150,9 @@
    "result": "ok"
   },
   {
-   "employer": "Halff",
-   "title": "Project Manager, Planning / Landscape Architecture",
-   "url": "https://halff.rec.pro.ukg.net/HAL1501HAIC/JobBoard/44c6b7ed-cc49-4627-8bf6-667350b560ee/OpportunityDetail?opportunityId=5dab825d-e550-4faa-94b3-1355596741e2",
-   "status": 200,
-   "result": "ok"
-  },
-  {
    "employer": "HCP Design, Planning and Management",
    "title": "Urban Planner",
    "url": "https://hcp.co.in/careers",
-   "status": 200,
-   "result": "ok"
-  },
-  {
-   "employer": "Hempel + Tacke",
-   "title": "Stadtplaner /-in (m/w/d)",
-   "url": "https://www.hempel-tacke.de/jobs-architektur/stellenangebote/",
-   "status": 200,
-   "result": "ok"
-  },
-  {
-   "employer": "HHF Planners",
-   "title": "Facilities and Land Use Senior Planner",
-   "url": "https://www.hhf.com/s/Facilities-and-Land-Use-Senior-Planner-rev-25Sep26.pdf",
    "status": 200,
    "result": "ok"
   },
@@ -1291,15 +1165,29 @@
   },
   {
    "employer": "HHF Planners",
-   "title": "Facilities and Land Use Planner",
-   "url": "https://www.hhf.com/s/Facilities-and-Land-Use-Planner-rev-25Sep26.pdf",
+   "title": "Facilities and Land Use Senior Planner",
+   "url": "https://www.hhf.com/s/Facilities-and-Land-Use-Senior-Planner-rev-25Sep26.pdf",
+   "status": 200,
+   "result": "ok"
+  },
+  {
+   "employer": "Hempel + Tacke",
+   "title": "Stadtplaner /-in (m/w/d)",
+   "url": "https://www.hempel-tacke.de/jobs-architektur/stellenangebote/",
    "status": 200,
    "result": "ok"
   },
   {
    "employer": "Halff",
-   "title": "Planning, Team Leader",
-   "url": "https://halff.rec.pro.ukg.net/HAL1501HAIC/JobBoard/44c6b7ed-cc49-4627-8bf6-667350b560ee/OpportunityDetail?opportunityId=79ad5b6e-d69e-4647-8df5-4c328dcecd7c",
+   "title": "Project Manager, Planning / Landscape Architecture",
+   "url": "https://halff.rec.pro.ukg.net/HAL1501HAIC/JobBoard/44c6b7ed-cc49-4627-8bf6-667350b560ee/OpportunityDetail?opportunityId=5dab825d-e550-4faa-94b3-1355596741e2",
+   "status": 200,
+   "result": "ok"
+  },
+  {
+   "employer": "HHF Planners",
+   "title": "Facilities and Land Use Planner",
+   "url": "https://www.hhf.com/s/Facilities-and-Land-Use-Planner-rev-25Sep26.pdf",
    "status": 200,
    "result": "ok"
   },
@@ -1318,9 +1206,23 @@
    "result": "ok"
   },
   {
+   "employer": "Halff",
+   "title": "Planning, Team Leader",
+   "url": "https://halff.rec.pro.ukg.net/HAL1501HAIC/JobBoard/44c6b7ed-cc49-4627-8bf6-667350b560ee/OpportunityDetail?opportunityId=79ad5b6e-d69e-4647-8df5-4c328dcecd7c",
+   "status": 200,
+   "result": "ok"
+  },
+  {
    "employer": "Iceni Projects",
    "title": "Landscape – Consultant and Senior Consultant",
    "url": "https://www.iceniprojects.com/wp-content/uploads/2026/08/LANDSCAPE-ROLES.pdf",
+   "status": 200,
+   "result": "ok"
+  },
+  {
+   "employer": "HOK",
+   "title": "Regional Leader of Planning - Urban Design",
+   "url": "https://jobs.dayforcehcm.com/en-US/hok/CANDIDATEPORTAL/jobs/3369",
    "status": 200,
    "result": "ok"
   },
@@ -1342,13 +1244,6 @@
    "employer": "IDOM",
    "title": "Urban Planner",
    "url": "https://career.idom.com/job/Barcelona-Urban-Planner/808954802/",
-   "status": 200,
-   "result": "ok"
-  },
-  {
-   "employer": "HOK",
-   "title": "Regional Leader of Planning - Urban Design",
-   "url": "https://jobs.dayforcehcm.com/en-US/hok/CANDIDATEPORTAL/jobs/3369",
    "status": 200,
    "result": "ok"
   },
@@ -1375,8 +1270,8 @@
   },
   {
    "employer": "IDP",
-   "title": "Urban Design Technician",
-   "url": "https://www.weareidp.com/careers/urban-design-technician",
+   "title": "Project Landscape Architect",
+   "url": "https://www.weareidp.com/careers/project-landscape-architect",
    "status": 200,
    "result": "ok"
   },
@@ -1416,9 +1311,9 @@
    "result": "ok"
   },
   {
-   "employer": "IDP",
-   "title": "Project Landscape Architect",
-   "url": "https://www.weareidp.com/careers/project-landscape-architect",
+   "employer": "KARO* architekten",
+   "title": "Architekt*in/Stadtplaner*in gesucht",
+   "url": "https://www.karo-architekten.de/",
    "status": 200,
    "result": "ok"
   },
@@ -1430,16 +1325,9 @@
    "result": "ok"
   },
   {
-   "employer": "KARO* architekten",
-   "title": "Architekt*in/Stadtplaner*in gesucht",
-   "url": "https://www.karo-architekten.de/",
-   "status": 200,
-   "result": "ok"
-  },
-  {
-   "employer": "Kimley-Horn",
-   "title": "Senior Planner, Practice Builder - Land Planning",
-   "url": "https://careers.kimley-horn.com/jobs/26114?lang=en-us",
+   "employer": "IDP",
+   "title": "Urban Design Technician",
+   "url": "https://www.weareidp.com/careers/urban-design-technician",
    "status": 200,
    "result": "ok"
   },
@@ -1452,22 +1340,15 @@
   },
   {
    "employer": "Kimley-Horn",
+   "title": "Senior Planner, Practice Builder - Land Planning",
+   "url": "https://careers.kimley-horn.com/jobs/26114?lang=en-us",
+   "status": 200,
+   "result": "ok"
+  },
+  {
+   "employer": "Kimley-Horn",
    "title": "Land Planner",
    "url": "https://careers.kimley-horn.com/jobs/30594?lang=en-us",
-   "status": 200,
-   "result": "ok"
-  },
-  {
-   "employer": "Kimley-Horn",
-   "title": "Land Planning Intern",
-   "url": "https://careers.kimley-horn.com/jobs/27329?lang=en-us",
-   "status": 200,
-   "result": "ok"
-  },
-  {
-   "employer": "Kimley-Horn",
-   "title": "Land Planning Analyst",
-   "url": "https://careers.kimley-horn.com/jobs/27330?lang=en-us",
    "status": 200,
    "result": "ok"
   },
@@ -1480,8 +1361,15 @@
   },
   {
    "employer": "Kimley-Horn",
+   "title": "Land Planning Analyst",
+   "url": "https://careers.kimley-horn.com/jobs/27330?lang=en-us",
+   "status": 200,
+   "result": "ok"
+  },
+  {
+   "employer": "Kimley-Horn",
    "title": "Land Planning Intern",
-   "url": "https://careers.kimley-horn.com/jobs/27150?lang=en-us",
+   "url": "https://careers.kimley-horn.com/jobs/27329?lang=en-us",
    "status": 200,
    "result": "ok"
   },
@@ -1496,6 +1384,13 @@
    "employer": "Kittelson & Associates",
    "title": "Transportation Engineer/Planner",
    "url": "https://www.kittelson.com/careers/transportation-engineer-planner-dallas/",
+   "status": 200,
+   "result": "ok"
+  },
+  {
+   "employer": "Kimley-Horn",
+   "title": "Land Planning Intern",
+   "url": "https://careers.kimley-horn.com/jobs/27150?lang=en-us",
    "status": 200,
    "result": "ok"
   },
@@ -1528,16 +1423,16 @@
    "result": "ok"
   },
   {
-   "employer": "Kimley-Horn",
-   "title": "Land Planning Intern",
-   "url": "https://careers.kimley-horn.com/jobs/29107?lang=en-us",
+   "employer": "Lake|Flato",
+   "title": "Urban Design Lead",
+   "url": "https://lakeflato.b-cdn.net/wp-content/uploads/2026/01/for-Urban-Design-Lead.pdf",
    "status": 200,
    "result": "ok"
   },
   {
-   "employer": "Lake|Flato",
-   "title": "Urban Design Lead",
-   "url": "https://lakeflato.b-cdn.net/wp-content/uploads/2026/01/for-Urban-Design-Lead.pdf",
+   "employer": "Kimley-Horn",
+   "title": "Land Planning Intern",
+   "url": "https://careers.kimley-horn.com/jobs/29107?lang=en-us",
    "status": 200,
    "result": "ok"
   },
@@ -1556,16 +1451,16 @@
    "result": "ok"
   },
   {
-   "employer": "Kimley-Horn",
-   "title": "Senior Planner – Land Development",
-   "url": "https://careers.kimley-horn.com/jobs/24011?lang=en-us",
+   "employer": "LAND",
+   "title": "Senior Consultant / Projektdirektor (m/w/d) Natur-Positive Stadtplanung",
+   "url": "https://www.landsrl.com/en/job/senior-consultant-m-f-d-nature-positive-urban-planning/",
    "status": 200,
    "result": "ok"
   },
   {
-   "employer": "LAND",
-   "title": "Senior Consultant / Projektdirektor (m/w/d) Natur-Positive Stadtplanung",
-   "url": "https://www.landsrl.com/en/job/senior-consultant-m-f-d-nature-positive-urban-planning/",
+   "employer": "Kimley-Horn",
+   "title": "Senior Planner – Land Development",
+   "url": "https://careers.kimley-horn.com/jobs/24011?lang=en-us",
    "status": 200,
    "result": "ok"
   },
@@ -1591,16 +1486,16 @@
    "result": "ok"
   },
   {
-   "employer": "LAND",
-   "title": "Junior Landschaftsarchitekt:in (m/w/d) – Standort Fürth",
-   "url": "https://www.landsrl.com/en/job/junior-landschaftsarchitektin-m-w-d-standort-furth/",
+   "employer": "Lanpro",
+   "title": "Senior Planner",
+   "url": "https://www.lanpro.co.uk/about-us/careers/",
    "status": 200,
    "result": "ok"
   },
   {
-   "employer": "Lanpro",
-   "title": "Senior Planner",
-   "url": "https://www.lanpro.co.uk/about-us/careers/",
+   "employer": "LAOS landscape urbanism",
+   "title": "Senior landschapsarchitect/stedenbouwkundige ontwerpend onderzoek",
+   "url": "https://architectenweb.nl/vacatures/vacature.aspx?id=29057",
    "status": 200,
    "result": "ok"
   },
@@ -1619,6 +1514,13 @@
    "result": "ok"
   },
   {
+   "employer": "LAND",
+   "title": "Junior Landschaftsarchitekt:in (m/w/d) – Standort Fürth",
+   "url": "https://www.landsrl.com/en/job/junior-landschaftsarchitektin-m-w-d-standort-furth/",
+   "status": 200,
+   "result": "ok"
+  },
+  {
    "employer": "LBP|SIGHT",
    "title": "Adviseur ruimtelijke ordening",
    "url": "https://www.lbpsight.nl/vacatures/adviseur-ruimtelijke-ordening-2/",
@@ -1633,6 +1535,13 @@
    "result": "ok"
   },
   {
+   "employer": "Lichfields",
+   "title": "Senior Planner",
+   "url": "https://www.planningjobs.com/senior-planner-lichfields-pj20466",
+   "status": 200,
+   "result": "ok"
+  },
+  {
    "employer": "LAOS landscape urbanism",
    "title": "Senior landschapsarchitect/stedenbouwkundige Ontwerpend Onderzoek",
    "url": "https://wearelaos.nl/werken-bij/ervarenontwerper-2",
@@ -1640,9 +1549,9 @@
    "result": "ok"
   },
   {
-   "employer": "Lichfields",
-   "title": "Senior Planner",
-   "url": "https://www.planningjobs.com/senior-planner-lichfields-pj20466",
+   "employer": "LAOS landscape urbanism",
+   "title": "Junior landschaps-/stedelijk ontwerper ontwerpend onderzoek",
+   "url": "https://architectenweb.nl/vacatures/vacature.aspx?id=29056",
    "status": 200,
    "result": "ok"
   },
@@ -1654,23 +1563,9 @@
    "result": "ok"
   },
   {
-   "employer": "Lichfields",
-   "title": "Senior Planner - Leeds",
-   "url": "https://lichfields.pinpointhq.com/en/postings/4b62db28-d550-40f2-8883-57411cb17049",
-   "status": 200,
-   "result": "ok"
-  },
-  {
    "employer": "Marti Partner Architekten und Planer",
    "title": "Praktikumsstelle (Planungspraktikum) ab September 2027",
    "url": "https://www.martipartner.ch/de/aktuelles/meldungen/mitarbeiter-neu.php",
-   "status": 200,
-   "result": "ok"
-  },
-  {
-   "employer": "Macfarlane + Associates",
-   "title": "Senior Landscape Architect (Planning)",
-   "url": "https://macfarlaneassocs.com/careers/",
    "status": 200,
    "result": "ok"
   },
@@ -1682,9 +1577,23 @@
    "result": "ok"
   },
   {
+   "employer": "Lichfields",
+   "title": "Senior Planner - Leeds",
+   "url": "https://lichfields.pinpointhq.com/en/postings/4b62db28-d550-40f2-8883-57411cb17049",
+   "status": 200,
+   "result": "ok"
+  },
+  {
    "employer": "McCutcheon Halley",
    "title": "Senior Planning Consultant",
    "url": "https://ipi.ie/become-a-planner/job-listing/senior-planning-consultant-mccutcheon-halley/",
+   "status": 200,
+   "result": "ok"
+  },
+  {
+   "employer": "Macfarlane + Associates",
+   "title": "Senior Landscape Architect (Planning)",
+   "url": "https://macfarlaneassocs.com/careers/",
    "status": 200,
    "result": "ok"
   },
@@ -1711,27 +1620,6 @@
   },
   {
    "employer": "McKenna",
-   "title": "Senior Planner",
-   "url": "https://www.mcka.com/wp-content/uploads/MCKENNA-Senior-Planner-2026-Dec.pdf",
-   "status": 200,
-   "result": "ok"
-  },
-  {
-   "employer": "McKenna",
-   "title": "Associate Planner",
-   "url": "https://www.mcka.com/wp-content/uploads/MCKENNA-Associate-Planner-Northville-.pdf",
-   "status": 200,
-   "result": "ok"
-  },
-  {
-   "employer": "McKenna",
-   "title": "Urban Planning Intern",
-   "url": "https://www.mcka.com/wp-content/uploads/McKenna-Urban-Planning-Intern-2027.pdf",
-   "status": 200,
-   "result": "ok"
-  },
-  {
-   "employer": "McKenna",
    "title": "Associate Planner",
    "url": "https://www.planning.org/jobs/ad/9340353/",
    "status": 200,
@@ -1739,8 +1627,8 @@
   },
   {
    "employer": "McKenna",
-   "title": "Senior/Principal Planner",
-   "url": "https://www.planning.org/jobs/ad/9340318/",
+   "title": "Senior Planner",
+   "url": "https://www.mcka.com/wp-content/uploads/MCKENNA-Senior-Planner-2026-Dec.pdf",
    "status": 200,
    "result": "ok"
   },
@@ -1752,6 +1640,13 @@
    "result": "ok"
   },
   {
+   "employer": "McKenna",
+   "title": "Senior/Principal Planner",
+   "url": "https://www.planning.org/jobs/ad/9340318/",
+   "status": 200,
+   "result": "ok"
+  },
+  {
    "employer": "Mei architects and planners",
    "title": "Freelancer architectuur en/of stedenbouw",
    "url": "https://mei-arch.eu/vacatures/vacature-freelancer/",
@@ -1759,9 +1654,23 @@
    "result": "ok"
   },
   {
+   "employer": "McKenna",
+   "title": "Associate Planner",
+   "url": "https://www.mcka.com/wp-content/uploads/MCKENNA-Associate-Planner-Northville-.pdf",
+   "status": 200,
+   "result": "ok"
+  },
+  {
    "employer": "Metropolitan Council",
    "title": "Senior Planner",
    "url": "https://ampo.org/job/metropolitan-council-st-paul-mn-192-senior-planner-3/",
+   "status": 200,
+   "result": "ok"
+  },
+  {
+   "employer": "McKenna",
+   "title": "Urban Planning Intern",
+   "url": "https://www.mcka.com/wp-content/uploads/McKenna-Urban-Planning-Intern-2027.pdf",
    "status": 200,
    "result": "ok"
   },
@@ -1808,30 +1717,9 @@
    "result": "ok"
   },
   {
-   "employer": "MKSK",
-   "title": "Mid-Level Urban Planner",
-   "url": "https://mkskstudios.com/careers/columbus-oh-mid-career-urban-planner-1",
-   "status": 200,
-   "result": "ok"
-  },
-  {
-   "employer": "Movares",
-   "title": "Adviseur Ruimtelijke Ontwikkeling",
-   "url": "https://werkenbij.movares.com/o/adviseur-ruimtelijke-ontwikkeling",
-   "status": 200,
-   "result": "ok"
-  },
-  {
    "employer": "Munekiyo Hiraga",
    "title": "Full-Time Planner",
    "url": "https://mhplanning.net/careers/",
-   "status": 200,
-   "result": "ok"
-  },
-  {
-   "employer": "Nelson\\Nygaard",
-   "title": "Senior Associate Planner",
-   "url": "https://recruiting2.ultipro.com/PER1007PWILL/JobBoard/b9e0921b-1230-465f-9436-edd64e872518/OpportunityDetail?opportunityId=e6aafc22-db57-4fef-8eb0-3f519bcdda86",
    "status": 200,
    "result": "ok"
   },
@@ -1843,9 +1731,23 @@
    "result": "ok"
   },
   {
-   "employer": "NieuwBlauw",
-   "title": "(Medior) Stedenbouwkundig ontwerper",
-   "url": "https://nieuwblauw.nl/project/vacature-medior-stedenbouwkundig-ontwerper/",
+   "employer": "Movares",
+   "title": "Adviseur Ruimtelijke Ontwikkeling",
+   "url": "https://werkenbij.movares.com/o/adviseur-ruimtelijke-ontwikkeling",
+   "status": 200,
+   "result": "ok"
+  },
+  {
+   "employer": "MKSK",
+   "title": "Mid-Level Urban Planner",
+   "url": "https://mkskstudios.com/careers/columbus-oh-mid-career-urban-planner-1",
+   "status": 200,
+   "result": "ok"
+  },
+  {
+   "employer": "Nelson\\Nygaard",
+   "title": "Senior Associate Planner",
+   "url": "https://recruiting2.ultipro.com/PER1007PWILL/JobBoard/b9e0921b-1230-465f-9436-edd64e872518/OpportunityDetail?opportunityId=e6aafc22-db57-4fef-8eb0-3f519bcdda86",
    "status": 200,
    "result": "ok"
   },
@@ -1857,9 +1759,9 @@
    "result": "ok"
   },
   {
-   "employer": "Nelson\\Nygaard",
-   "title": "Principal Transportation Planner (Market and Office Leader)",
-   "url": "https://recruiting2.ultipro.com/PER1007PWILL/JobBoard/b9e0921b-1230-465f-9436-edd64e872518/OpportunityDetail?opportunityId=e7155135-323f-4d4d-82c6-154c9a149aba",
+   "employer": "NieuwBlauw",
+   "title": "(Medior) Stedenbouwkundig ontwerper",
+   "url": "https://nieuwblauw.nl/project/vacature-medior-stedenbouwkundig-ontwerper/",
    "status": 200,
    "result": "ok"
   },
@@ -1885,16 +1787,16 @@
    "result": "ok"
   },
   {
-   "employer": "Nspiregreen",
-   "title": "Land Use Planner",
-   "url": "https://www.nspiregreen.com/copy-of-job-listings",
+   "employer": "Nelson\\Nygaard",
+   "title": "Principal Transportation Planner (Market and Office Leader)",
+   "url": "https://recruiting2.ultipro.com/PER1007PWILL/JobBoard/b9e0921b-1230-465f-9436-edd64e872518/OpportunityDetail?opportunityId=e7155135-323f-4d4d-82c6-154c9a149aba",
    "status": 200,
    "result": "ok"
   },
   {
-   "employer": "Norris Design",
-   "title": "Senior Planner – Phoenix",
-   "url": "https://www.norris-design.com/join-our-team/",
+   "employer": "Nspiregreen",
+   "title": "Land Use Planner",
+   "url": "https://www.nspiregreen.com/copy-of-job-listings",
    "status": 200,
    "result": "ok"
   },
@@ -1906,13 +1808,6 @@
    "result": "ok"
   },
   {
-   "employer": "NRW.URBAN",
-   "title": "Projektmanager Landschaftsarchitektur/Freiraumplanung (m/w/d)",
-   "url": "https://nrw-urban.de/jobs/projektmanager-landschaftsarchitektur-freiraumplanung-m-w-d/",
-   "status": 200,
-   "result": "ok"
-  },
-  {
    "employer": "OD205",
    "title": "Stagiair stedenbouw of landschap",
    "url": "https://www.od205.nl/vacatures/stagiair-landschapsarchitectuur-of-stedenbouw/",
@@ -1920,9 +1815,16 @@
    "result": "ok"
   },
   {
-   "employer": "Omrania",
-   "title": "Urban Planner",
-   "url": "https://jobs.egis-group.com/jobs?q=omrania",
+   "employer": "NRW.URBAN",
+   "title": "Projektmanager Landschaftsarchitektur/Freiraumplanung (m/w/d)",
+   "url": "https://nrw-urban.de/jobs/projektmanager-landschaftsarchitektur-freiraumplanung-m-w-d/",
+   "status": 200,
+   "result": "ok"
+  },
+  {
+   "employer": "O2 Planning + Design",
+   "title": "Planner - Development",
+   "url": "https://o2design.applytojobs.ca/planning/36238",
    "status": 200,
    "result": "ok"
   },
@@ -1930,6 +1832,13 @@
    "employer": "OPLA Büro für Ortsplanung und Stadtentwicklung",
    "title": "Stadtplaner (m/w/d)",
    "url": "https://www.opla-d.de/stellenanzeige-stadtplaner",
+   "status": 200,
+   "result": "ok"
+  },
+  {
+   "employer": "Norris Design",
+   "title": "Senior Planner – Phoenix",
+   "url": "https://www.norris-design.com/join-our-team/",
    "status": 200,
    "result": "ok"
   },
@@ -1948,23 +1857,9 @@
    "result": "ok"
   },
   {
-   "employer": "Park Associati",
-   "title": "Architett* Paesaggista/Urban Designer",
-   "url": "https://parkassociati.com/lavora-con-noi/architett-paesaggista-urban-designer",
-   "status": 200,
-   "result": "ok"
-  },
-  {
-   "employer": "O2 Planning + Design",
-   "title": "Planner - Development",
-   "url": "https://o2design.applytojobs.ca/planning/36238",
-   "status": 200,
-   "result": "ok"
-  },
-  {
-   "employer": "Perkins&Will",
-   "title": "Urban Designer II",
-   "url": "https://recruiting2.ultipro.com/PER1007PWILL/JobBoard/0ca393a4-bf82-4db6-acae-91e6a0315a4a/OpportunityDetail?opportunityId=7aa92018-f5a5-4f90-8850-26d8d8e28019",
+   "employer": "Omrania",
+   "title": "Urban Planner",
+   "url": "https://jobs.egis-group.com/jobs?q=omrania",
    "status": 200,
    "result": "ok"
   },
@@ -1976,9 +1871,23 @@
    "result": "ok"
   },
   {
+   "employer": "Park Associati",
+   "title": "Architett* Paesaggista/Urban Designer",
+   "url": "https://parkassociati.com/lavora-con-noi/architett-paesaggista-urban-designer",
+   "status": 200,
+   "result": "ok"
+  },
+  {
+   "employer": "Perkins&Will",
+   "title": "Urban Designer II",
+   "url": "https://recruiting2.ultipro.com/PER1007PWILL/JobBoard/0ca393a4-bf82-4db6-acae-91e6a0315a4a/OpportunityDetail?opportunityId=7aa92018-f5a5-4f90-8850-26d8d8e28019",
+   "status": 200,
+   "result": "ok"
+  },
+  {
    "employer": "Perkins&Will",
    "title": "Urban Designer",
-   "url": "https://recruiting2.ultipro.com/PER1007PWILL/JobBoard/0ca393a4-bf82-4db6-acae-91e6a0315a4a/OpportunityDetail?opportunityId=d1adbaf7-456f-470b-aed8-7e09baa249dc",
+   "url": "https://recruiting2.ultipro.com/PER1007PWILL/JobBoard/0ca393a4-bf82-4db6-acae-91e6a0315a4a/OpportunityDetail?opportunityId=12bec01e-b6d2-463f-8677-b1f5448ef8f8",
    "status": 200,
    "result": "ok"
   },
@@ -1986,6 +1895,13 @@
    "employer": "PLACE",
    "title": "Urban Designers/Architects",
    "url": "https://place.la/opportunities/",
+   "status": 200,
+   "result": "ok"
+  },
+  {
+   "employer": "Perkins&Will",
+   "title": "Campus Planning Leader",
+   "url": "https://recruiting2.ultipro.com/PER1007PWILL/JobBoard/0ca393a4-bf82-4db6-acae-91e6a0315a4a/OpportunityDetail?opportunityId=4b36a0f5-4cbd-47f0-8175-a50796e76512",
    "status": 200,
    "result": "ok"
   },
@@ -1999,7 +1915,7 @@
   {
    "employer": "Perkins&Will",
    "title": "Urban Designer",
-   "url": "https://recruiting2.ultipro.com/PER1007PWILL/JobBoard/0ca393a4-bf82-4db6-acae-91e6a0315a4a/OpportunityDetail?opportunityId=12bec01e-b6d2-463f-8677-b1f5448ef8f8",
+   "url": "https://recruiting2.ultipro.com/PER1007PWILL/JobBoard/0ca393a4-bf82-4db6-acae-91e6a0315a4a/OpportunityDetail?opportunityId=d1adbaf7-456f-470b-aed8-7e09baa249dc",
    "status": 200,
    "result": "ok"
   },
@@ -2007,13 +1923,6 @@
    "employer": "PlaceWorks",
    "title": "Entry-level Planner",
    "url": "https://placeworks.com/careers/entry-level-planner/",
-   "status": 200,
-   "result": "ok"
-  },
-  {
-   "employer": "Perkins&Will",
-   "title": "Campus Planning Leader",
-   "url": "https://recruiting2.ultipro.com/PER1007PWILL/JobBoard/0ca393a4-bf82-4db6-acae-91e6a0315a4a/OpportunityDetail?opportunityId=4b36a0f5-4cbd-47f0-8175-a50796e76512",
    "status": 200,
    "result": "ok"
   },
@@ -2039,13 +1948,6 @@
    "result": "ok"
   },
   {
-   "employer": "PlaceWorks",
-   "title": "Mid- to Senior-level Planner",
-   "url": "https://placeworks.com/careers/mid-to-senior-level-planner/",
-   "status": 200,
-   "result": "ok"
-  },
-  {
    "employer": "Plannen-makers",
    "title": "Vacature Planoloog: Creatieve Denkers Gezocht",
    "url": "https://www.plannen-makers.nl/vacature/",
@@ -2060,16 +1962,16 @@
    "result": "ok"
   },
   {
-   "employer": "Planning NEXT",
-   "title": "Senior Land Use Planner and Project Manager",
-   "url": "https://www.planning-next.com/contact-2/#joinus",
+   "employer": "PlaceWorks",
+   "title": "Mid- to Senior-level Planner",
+   "url": "https://placeworks.com/careers/mid-to-senior-level-planner/",
    "status": 200,
    "result": "ok"
   },
   {
-   "employer": "Planungsgruppe MWM",
-   "title": "Projektleitung Freiraumplanung (m/w/d)",
-   "url": "https://planungsgruppe-mwm.de/karriere/",
+   "employer": "Planning NEXT",
+   "title": "Senior Land Use Planner and Project Manager",
+   "url": "https://www.planning-next.com/contact-2/#joinus",
    "status": 200,
    "result": "ok"
   },
@@ -2084,6 +1986,13 @@
    "employer": "PLANWERK Stadtentwicklung",
    "title": "Stadt-/Regionalplaner:in (m/w/d)",
    "url": "https://www.planwerk.de/fileadmin/user_upload/Dokumente/Ausschr-BL_Logo_2025.pdf",
+   "status": 200,
+   "result": "ok"
+  },
+  {
+   "employer": "Planungsgruppe MWM",
+   "title": "Projektleitung Freiraumplanung (m/w/d)",
+   "url": "https://planungsgruppe-mwm.de/karriere/",
    "status": 200,
    "result": "ok"
   },
@@ -2109,20 +2018,6 @@
    "result": "ok"
   },
   {
-   "employer": "Planteam S (plan:team)",
-   "title": "Praktikant:in Raumentwicklung",
-   "url": "https://planteam.ch/jobs/",
-   "status": 200,
-   "result": "ok"
-  },
-  {
-   "employer": "Quod",
-   "title": "Planner",
-   "url": "https://quod.peoplehr.net/Pages/JobBoard/Opening.aspx?v=3c2a3b1f-344d-460f-896d-efef24a17625",
-   "status": 200,
-   "result": "ok"
-  },
-  {
    "employer": "Pouderoyen Tonnaer",
    "title": "Senior Adviseur ruimtelijke ontwikkeling",
    "url": "https://www.bnsp.nl/vacaturebank/pouderoyen-tonnaer-zoekt-senior-adviseur-ruimtelijke-ontwikkeling-vndoU",
@@ -2137,9 +2032,30 @@
    "result": "ok"
   },
   {
+   "employer": "Quod",
+   "title": "Planner",
+   "url": "https://quod.peoplehr.net/Pages/JobBoard/Opening.aspx?v=3c2a3b1f-344d-460f-896d-efef24a17625",
+   "status": 200,
+   "result": "ok"
+  },
+  {
+   "employer": "Planteam S (plan:team)",
+   "title": "Praktikant:in Raumentwicklung",
+   "url": "https://planteam.ch/jobs/",
+   "status": 200,
+   "result": "ok"
+  },
+  {
    "employer": "Reicher Haase Assoziierte (RHA)",
    "title": "STELLE: PRAKTIKANT*IN (M/W/D) (DortmunD)",
    "url": "https://www.rha-planer.eu/jobs/",
+   "status": 200,
+   "result": "ok"
+  },
+  {
+   "employer": "Retail Design Collaborative (RDC)",
+   "title": "Designer, Placemaking",
+   "url": "https://careers.rdcollaborative.com/jobs/733661-designer-placemaking",
    "status": 200,
    "result": "ok"
   },
@@ -2158,23 +2074,9 @@
    "result": "ok"
   },
   {
-   "employer": "Retail Design Collaborative (RDC)",
-   "title": "Designer, Placemaking",
-   "url": "https://careers.rdcollaborative.com/jobs/733661-designer-placemaking",
-   "status": 200,
-   "result": "ok"
-  },
-  {
    "employer": "Rick Engineering (RICK)",
    "title": "Principal Planner",
    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5388ae22-6327-499a-a62d-abed736e9939&jobId=651796&lang=en_US",
-   "status": 200,
-   "result": "ok"
-  },
-  {
-   "employer": "Rijnboutt",
-   "title": "Stedenbouwkundige",
-   "url": "https://www.bnsp.nl/vacaturebank/rijnboutt-zoekt-stedenbouwkundige",
    "status": 200,
    "result": "ok"
   },
@@ -2186,6 +2088,13 @@
    "result": "ok"
   },
   {
+   "employer": "Rijnboutt",
+   "title": "Stedenbouwkundige",
+   "url": "https://www.bnsp.nl/vacaturebank/rijnboutt-zoekt-stedenbouwkundige",
+   "status": 200,
+   "result": "ok"
+  },
+  {
    "employer": "Rho Adviseurs",
    "title": "Senior Adviseur Planvorming / Ruimtelijke Ordening - Leeuwarden, Friesland",
    "url": "https://werkenbij.rho.nl/jobs/7570902-senior-adviseur-planvorming-ruimtelijke-ordening-leeuwarden-friesland",
@@ -2193,16 +2102,9 @@
    "result": "ok"
   },
   {
-   "employer": "ROB planergruppe Architekten + Stadtplaner",
-   "title": "Motivierte/r Stadtplaner/in (m/w/d) in einem familiären Team",
-   "url": "https://planergruppe-rob.de/karriere/ausgabe/motivierte-r-stadtplaner-in-m-w-d-in-einem-familiaeren-team/1/",
-   "status": 200,
-   "result": "ok"
-  },
-  {
-   "employer": "Royal HaskoningDHV (Haskoning)",
-   "title": "Stage Planologie & Ruimtelijke Ontwikkeling Zwolle",
-   "url": "https://www.haskoning.com/en/careers/vacancies/stage-planologie-and-ruimtelijke-ontwikkeling-zwolle-11127",
+   "employer": "Rothuizen",
+   "title": "Planoloog / Adviseur Fysieke leefomgeving",
+   "url": "https://rothuizen-architecten.nl/planoloog-adviseur-ruimtelijke-ordening/",
    "status": 200,
    "result": "ok"
   },
@@ -2214,9 +2116,16 @@
    "result": "ok"
   },
   {
-   "employer": "Rothuizen",
-   "title": "Planoloog / Adviseur Fysieke leefomgeving",
-   "url": "https://rothuizen-architecten.nl/planoloog-adviseur-ruimtelijke-ordening/",
+   "employer": "Royal HaskoningDHV (Haskoning)",
+   "title": "Stage Planologie & Ruimtelijke Ontwikkeling Zwolle",
+   "url": "https://www.haskoning.com/en/careers/vacancies/stage-planologie-and-ruimtelijke-ontwikkeling-zwolle-11127",
+   "status": 200,
+   "result": "ok"
+  },
+  {
+   "employer": "ROB planergruppe Architekten + Stadtplaner",
+   "title": "Motivierte/r Stadtplaner/in (m/w/d) in einem familiären Team",
+   "url": "https://planergruppe-rob.de/karriere/ausgabe/motivierte-r-stadtplaner-in-m-w-d-in-einem-familiaeren-team/1/",
    "status": 200,
    "result": "ok"
   },
@@ -2235,6 +2144,13 @@
    "result": "ok"
   },
   {
+   "employer": "Royal HaskoningDHV (Haskoning)",
+   "title": "Projectleider Ruimtelijke Ontwikkeling",
+   "url": "https://www.haskoning.com/en/careers/vacancies/projectleider-ruimtelijke-ontwikkeling-10541",
+   "status": 200,
+   "result": "ok"
+  },
+  {
    "employer": "Sasaki",
    "title": "Entry Level Planner (Denver)",
    "url": "https://www.sasaki.com/careers/",
@@ -2249,16 +2165,16 @@
    "result": "ok"
   },
   {
-   "employer": "Royal HaskoningDHV (Haskoning)",
-   "title": "Projectleider Ruimtelijke Ontwikkeling",
-   "url": "https://www.haskoning.com/en/careers/vacancies/projectleider-ruimtelijke-ontwikkeling-10541",
+   "employer": "Sensing Local",
+   "title": "Junior Urban Planner",
+   "url": "https://www.sensinglocal.in/jobs",
    "status": 200,
    "result": "ok"
   },
   {
-   "employer": "Sensing Local",
-   "title": "Junior Urban Planner",
-   "url": "https://www.sensinglocal.in/jobs",
+   "employer": "SCHÖFFLER.stadtplaner.architekten",
+   "title": "Stadtplaner (m/ w/ d) gesucht!",
+   "url": "https://planer-ka.de/jobs/",
    "status": 200,
    "result": "ok"
   },
@@ -2277,9 +2193,9 @@
    "result": "ok"
   },
   {
-   "employer": "SERA Architects",
-   "title": "Urban Design Job Captain",
-   "url": "https://recruiting.paylocity.com/recruiting/jobs/Details/4680815/SERA-Architects-Inc/Urban-Design-Job-Captain",
+   "employer": "SLR Consulting (Place team, formerly OPEN Optimised Environments)",
+   "title": "Associate Planning / EIA Consultant",
+   "url": "https://slrconsulting.wd103.myworkdayjobs.com/SLRCareers/job/Dublin-Ireland/Associate-Planning---EIA-Consultant_JR102606",
    "status": 200,
    "result": "ok"
   },
@@ -2291,9 +2207,9 @@
    "result": "ok"
   },
   {
-   "employer": "SCHÖFFLER.stadtplaner.architekten",
-   "title": "Stadtplaner (m/ w/ d) gesucht!",
-   "url": "https://planer-ka.de/jobs/",
+   "employer": "SERA Architects",
+   "title": "Urban Design Job Captain",
+   "url": "https://recruiting.paylocity.com/recruiting/jobs/Details/4680815/SERA-Architects-Inc/Urban-Design-Job-Captain",
    "status": 200,
    "result": "ok"
   },
@@ -2347,6 +2263,13 @@
    "result": "ok"
   },
   {
+   "employer": "Studio-MLA",
+   "title": "Senior Project Designer, Los Angeles",
+   "url": "https://studio-mla.com/positions/senior-project-designer-la/",
+   "status": 200,
+   "result": "ok"
+  },
+  {
    "employer": "Studio Egret West",
    "title": "Senior Level Project Lead: Masterplanning, Urban Design & Project Management (Associate / Senior Associate / Associate Director)",
    "url": "https://studioegretwest.com/vacancy/senior-level-project-lead-masterplanning-urban-design-project-management-associate-senior-associate-associate-director",
@@ -2354,9 +2277,16 @@
    "result": "ok"
   },
   {
-   "employer": "Studio-MLA",
-   "title": "Senior Project Designer, Los Angeles",
-   "url": "https://studio-mla.com/positions/senior-project-designer-la/",
+   "employer": "Stierli + Ruggli Ingenieure + Raumplaner",
+   "title": "Raumplanerin / Raumplaner (80-100%)",
+   "url": "https://stierli-ruggli.ch/stellenangebote-2/",
+   "status": 200,
+   "result": "ok"
+  },
+  {
+   "employer": "Surbana Jurong (SJ Group)",
+   "title": "Urban Designer",
+   "url": "https://surbanajurong.wd3.myworkdayjobs.com/SJ_Careers/job/Gandhinagar/Urban-Designer_JR120262",
    "status": 200,
    "result": "ok"
   },
@@ -2375,13 +2305,6 @@
    "result": "ok"
   },
   {
-   "employer": "Stierli + Ruggli Ingenieure + Raumplaner",
-   "title": "Raumplanerin / Raumplaner (80-100%)",
-   "url": "https://stierli-ruggli.ch/stellenangebote-2/",
-   "status": 200,
-   "result": "ok"
-  },
-  {
    "employer": "Taylor Siefker Williams Design Group",
    "title": "Mid-Level Community Planner",
    "url": "https://www.tswdesigngroup.com/careers",
@@ -2392,6 +2315,13 @@
    "employer": "TEAM 4 Bauernschmitt Wehner",
    "title": "Praktikantenstelle Stadtplanung / Landschaftsplanung (ab Dezember 2026)",
    "url": "https://www.team4-planung.de/",
+   "status": 200,
+   "result": "ok"
+  },
+  {
+   "employer": "Surbana Jurong (SJ Group)",
+   "title": "Senior Urban Designer",
+   "url": "https://surbanajurong.wd3.myworkdayjobs.com/SJ_Careers/job/Gandhinagar/Senior-Urban-Designer_JR120261",
    "status": 200,
    "result": "ok"
   },
@@ -2410,6 +2340,13 @@
    "result": "ok"
   },
   {
+   "employer": "TOLLERORT entwickeln & beteiligen",
+   "title": "Ab 2027: Praktikum bei TOLLERORT",
+   "url": "https://tollerort-hamburg.de/ab-2027-praktikum-bei-tollerort/",
+   "status": 200,
+   "result": "ok"
+  },
+  {
    "employer": "Tom Phillips + Associates",
    "title": "Senior Planner",
    "url": "https://tpa.ie/career/",
@@ -2424,16 +2361,9 @@
    "result": "ok"
   },
   {
-   "employer": "Tom van Tuijn Stedenbouw",
-   "title": "Stage stedenbouw/landschap",
-   "url": "https://www.tomvantuijn.com/stageplaats",
-   "status": 200,
-   "result": "ok"
-  },
-  {
-   "employer": "Urban Agency",
-   "title": "Landscape Architect",
-   "url": "https://urban-agency.com/news/we-are-hiring",
+   "employer": "Surbana Jurong (SJ Group)",
+   "title": "Assistant Urban Planner",
+   "url": "https://surbanajurong.wd3.myworkdayjobs.com/SJ_Careers/job/Dhaka/Assistant-Urban-Planner_JR120183-1",
    "status": 200,
    "result": "ok"
   },
@@ -2445,9 +2375,16 @@
    "result": "ok"
   },
   {
-   "employer": "The Urbanists Collaborative (都市里人規劃設計)",
-   "title": "Architectural & Urban Designer",
-   "url": "https://urbancollab.com/frontend/Career?type=urbanists",
+   "employer": "Urban Agency",
+   "title": "Landscape Architect",
+   "url": "https://urban-agency.com/news/we-are-hiring",
+   "status": 200,
+   "result": "ok"
+  },
+  {
+   "employer": "Tom van Tuijn Stedenbouw",
+   "title": "Stage stedenbouw/landschap",
+   "url": "https://www.tomvantuijn.com/stageplaats",
    "status": 200,
    "result": "ok"
   },
@@ -2466,23 +2403,9 @@
    "result": "ok"
   },
   {
-   "employer": "Urban Systems",
-   "title": "Community Planning Consultant",
-   "url": "https://careers.urbansystems.ca/application-form/?gh_jid=8219482003",
-   "status": 200,
-   "result": "ok"
-  },
-  {
    "employer": "Urban Planning Partners",
    "title": "Associate Planner",
    "url": "https://uppartners.bamboohr.com/careers/39",
-   "status": 200,
-   "result": "ok"
-  },
-  {
-   "employer": "Útvar koncepce a rozvoje města Plzně",
-   "title": "Architekt/ka – urbanista/ka",
-   "url": "https://ukr.plzen.eu/o-nas/aktuality/vyberove-rizeni-na-obsazeni-pracovni-pozice-architekt-ka-urbanista-ka/",
    "status": 200,
    "result": "ok"
   },
@@ -2494,16 +2417,23 @@
    "result": "ok"
   },
   {
-   "employer": "TOLLERORT entwickeln & beteiligen",
-   "title": "Ab 2027: Praktikum bei TOLLERORT",
-   "url": "https://tollerort-hamburg.de/ab-2027-praktikum-bei-tollerort/",
+   "employer": "Útvar koncepce a rozvoje města Plzně",
+   "title": "Architekt/ka – urbanista/ka",
+   "url": "https://ukr.plzen.eu/o-nas/aktuality/vyberove-rizeni-na-obsazeni-pracovni-pozice-architekt-ka-urbanista-ka/",
    "status": 200,
    "result": "ok"
   },
   {
-   "employer": "Van Riezen & Partners",
-   "title": "Junior of medior Planoloog",
-   "url": "https://vanriezenenpartners.nl/vacature/",
+   "employer": "Urban Systems",
+   "title": "Community Planning Consultant",
+   "url": "https://careers.urbansystems.ca/application-form/?gh_jid=8219482003",
+   "status": 200,
+   "result": "ok"
+  },
+  {
+   "employer": "The Urbanists Collaborative (都市里人規劃設計)",
+   "title": "Architectural & Urban Designer",
+   "url": "https://urbancollab.com/frontend/Career?type=urbanists",
    "status": 200,
    "result": "ok"
   },
@@ -2511,6 +2441,13 @@
    "employer": "Verdunity",
    "title": "Planner",
    "url": "https://www.verdunity.com/careers",
+   "status": 200,
+   "result": "ok"
+  },
+  {
+   "employer": "Van Riezen & Partners",
+   "title": "Junior of medior Planoloog",
+   "url": "https://vanriezenenpartners.nl/vacature/",
    "status": 200,
    "result": "ok"
   },
@@ -2536,13 +2473,6 @@
    "result": "ok"
   },
   {
-   "employer": "VE-R",
-   "title": "Intern",
-   "url": "https://www.ve-r.nl/office/jobs/",
-   "status": 200,
-   "result": "ok"
-  },
-  {
    "employer": "Weeber+Partner Institut für Stadtplanung und Sozialforschung",
    "title": "Praktikant/in (m/w/d)",
    "url": "https://www.weeberpartner.de/jobs/",
@@ -2550,16 +2480,9 @@
    "result": "ok"
   },
   {
-   "employer": "Walker Macy",
-   "title": "Portland Landscape Architect (8-12 Years)",
-   "url": "https://www.walkermacy.com/job-openings/portland-landscape-architect-8-12-years/",
-   "status": 200,
-   "result": "ok"
-  },
-  {
-   "employer": "Walker Macy",
-   "title": "Landscape Architectural Designer",
-   "url": "https://www.walkermacy.com/job-openings/landscape-architectural-designer/",
+   "employer": "VE-R",
+   "title": "Intern",
+   "url": "https://www.ve-r.nl/office/jobs/",
    "status": 200,
    "result": "ok"
   },
@@ -2578,13 +2501,6 @@
    "result": "ok"
   },
   {
-   "employer": "Wissing",
-   "title": "Vacature medior landschapsarchitect",
-   "url": "https://www.wissing.nl/vacatures/",
-   "status": 200,
-   "result": "ok"
-  },
-  {
    "employer": "WSW & Partner",
    "title": "Stadtplaner:in (m/w/d) – Räume planen, Zukunft gestalten",
    "url": "https://wsw-partner.de/karriere/stadtplaner/",
@@ -2595,6 +2511,20 @@
    "employer": "Wüstenrot Haus- und Städtebau",
    "title": "Werkstudent (m/w/d) – Städtebau / zunächst befristet für 6 Monate – Ludwigsburg",
    "url": "https://www.ww-ag.com/de/karriere/jobs_sf/1345220",
+   "status": 200,
+   "result": "ok"
+  },
+  {
+   "employer": "Walker Macy",
+   "title": "Portland Landscape Architect (8-12 Years)",
+   "url": "https://www.walkermacy.com/job-openings/portland-landscape-architect-8-12-years/",
+   "status": 200,
+   "result": "ok"
+  },
+  {
+   "employer": "Wissing",
+   "title": "Vacature medior landschapsarchitect",
+   "url": "https://www.wissing.nl/vacatures/",
    "status": 200,
    "result": "ok"
   },
@@ -2620,6 +2550,13 @@
    "result": "ok"
   },
   {
+   "employer": "CREOSUM",
+   "title": "Stedenbouwkundig ontwerper",
+   "url": "https://vrp.be/vacature/stedenbouwkundig-ontwerper/",
+   "status": 200,
+   "result": "ok"
+  },
+  {
    "employer": "ZGF",
    "title": "Senior Landscape Architect | Project Manager",
    "url": "https://www.zgf.com/careers/Itb0y3iKHH-senior-landscape-architect-project-manager",
@@ -2627,9 +2564,9 @@
    "result": "ok"
   },
   {
-   "employer": "CREOSUM",
-   "title": "Stedenbouwkundig ontwerper",
-   "url": "https://vrp.be/vacature/stedenbouwkundig-ontwerper/",
+   "employer": "Walker Macy",
+   "title": "Landscape Architectural Designer",
+   "url": "https://www.walkermacy.com/job-openings/landscape-architectural-designer/",
    "status": 200,
    "result": "ok"
   },
@@ -2641,9 +2578,9 @@
    "result": "ok"
   },
   {
-   "employer": "Gemeente Schoten",
-   "title": "Deskundige ruimtelijke ordening",
-   "url": "https://vrp.be/vacature/deskundige-ruimtelijke-ordening/",
+   "employer": "Stad Hoogstraten",
+   "title": "Omgevingsambtenaar Ruimtelijke Ordening",
+   "url": "https://vrp.be/vacature/omgevingsambtenaar-ruimtelijke-ordening/",
    "status": 200,
    "result": "ok"
   },
@@ -2655,9 +2592,9 @@
    "result": "ok"
   },
   {
-   "employer": "Stad Hoogstraten",
-   "title": "Omgevingsambtenaar Ruimtelijke Ordening",
-   "url": "https://vrp.be/vacature/omgevingsambtenaar-ruimtelijke-ordening/",
+   "employer": "Gemeente Schoten",
+   "title": "Deskundige ruimtelijke ordening",
+   "url": "https://vrp.be/vacature/deskundige-ruimtelijke-ordening/",
    "status": 200,
    "result": "ok"
   },
@@ -2669,9 +2606,9 @@
    "result": "ok"
   },
   {
-   "employer": "PLANPLUS",
-   "title": "De Stedenbouwer zoekt een PLANMAKER met technische skills en een kritische blik",
-   "url": "https://vrp.be/vacature/de-stedenbouwer-zoekt-een-planmaker-met-technische-skills-en-een-kritische-blik/",
+   "employer": "Lokaal bestuur Bever",
+   "title": "Diensthoofd grondgebiedszaken",
+   "url": "https://vrp.be/vacature/diensthoofd-grondgebiedszaken/",
    "status": 200,
    "result": "ok"
   },
@@ -2683,9 +2620,16 @@
    "result": "ok"
   },
   {
-   "employer": "Lokaal bestuur Bever",
-   "title": "Diensthoofd grondgebiedszaken",
-   "url": "https://vrp.be/vacature/diensthoofd-grondgebiedszaken/",
+   "employer": "Hoersholm Kommune",
+   "title": "Erfaren byplanlægger",
+   "url": "https://www.jobindex.dk/vis-job/r14110493",
+   "status": 200,
+   "result": "ok"
+  },
+  {
+   "employer": "PLANPLUS",
+   "title": "De Stedenbouwer zoekt een PLANMAKER met technische skills en een kritische blik",
+   "url": "https://vrp.be/vacature/de-stedenbouwer-zoekt-een-planmaker-met-technische-skills-en-een-kritische-blik/",
    "status": 200,
    "result": "ok"
   },
@@ -2704,16 +2648,9 @@
    "result": "ok"
   },
   {
-   "employer": "Bretagne Porte de Loire Communauté",
-   "title": "RESPONSABLE DU SERVICE URBANISME ET HABITAT",
-   "url": "https://www.emploi-territorial.fr/offre/o035261204000474-responsable-service-urbanisme-habitat",
-   "status": 200,
-   "result": "ok"
-  },
-  {
-   "employer": "Hoersholm Kommune",
-   "title": "Erfaren byplanlægger",
-   "url": "https://www.jobindex.dk/vis-job/r14110493",
+   "employer": "Holstebro Kommune",
+   "title": "Planlægger til Team Plan",
+   "url": "https://www.jobindex.dk/vis-job/r14140430",
    "status": 200,
    "result": "ok"
   },
@@ -2725,30 +2662,9 @@
    "result": "ok"
   },
   {
-   "employer": "Holstebro Kommune",
-   "title": "Planlægger til Team Plan",
-   "url": "https://www.jobindex.dk/vis-job/r14140430",
-   "status": 200,
-   "result": "ok"
-  },
-  {
-   "employer": "CC ARDECHE RHÔNE COIRON",
-   "title": "chef de projet renouvellement urbain",
-   "url": "https://www.emploi-territorial.fr/offre/o007261009000959-chef-projet-renouvellement-urbain",
-   "status": 200,
-   "result": "ok"
-  },
-  {
    "employer": "Natur og Miljø og Plan og Byggeri, Magistratsafdelingen for Teknik og Miljø, Aarhus Kommune",
    "title": "Teknik og Miljø søger barselsvikariat til stilling som byplanlægger – sæt retning for fremtidens byudvikling i Aarhus Kommune",
    "url": "https://www.jobindex.dk/vis-job/r14117900",
-   "status": 200,
-   "result": "ok"
-  },
-  {
-   "employer": "CC ROMORANTINAIS ET MONESTOIS",
-   "title": "Directeur de l'urbanisme et de planification territoriale",
-   "url": "https://www.emploi-territorial.fr/offre/o041261130001661-directeur-urbanisme-planification-territoriale",
    "status": 200,
    "result": "ok"
   },
@@ -2760,9 +2676,9 @@
    "result": "ok"
   },
   {
-   "employer": "Colombes",
-   "title": "Chef de projet planification de l'aménagement urbain (h/f)",
-   "url": "https://www.emploi-territorial.fr/offre/o092261008000237-chef-projet-planification-amenagement-urbain",
+   "employer": "Bretagne Porte de Loire Communauté",
+   "title": "RESPONSABLE DU SERVICE URBANISME ET HABITAT",
+   "url": "https://www.emploi-territorial.fr/offre/o035261204000474-responsable-service-urbanisme-habitat",
    "status": 200,
    "result": "ok"
   },
@@ -2774,16 +2690,16 @@
    "result": "ok"
   },
   {
-   "employer": "COMMUNAUTE D'AGGLOMERATION DE LAVAL",
-   "title": "Un chargé de mission urbanisme et planification (F/H)",
-   "url": "https://www.emploi-territorial.fr/offre/o053261208000158-charge-mission-urbanisme-planification-h",
+   "employer": "CC ARDECHE RHÔNE COIRON",
+   "title": "chef de projet renouvellement urbain",
+   "url": "https://www.emploi-territorial.fr/offre/o007261009000959-chef-projet-renouvellement-urbain",
    "status": 200,
    "result": "ok"
   },
   {
-   "employer": "COMMUNAUTE DE COMMUNES DE LA VALLÉE DORÉE",
-   "title": "Chargé de projet planification",
-   "url": "https://www.emploi-territorial.fr/offre/o060261119000818-charge-projet-planification",
+   "employer": "CC ROMORANTINAIS ET MONESTOIS",
+   "title": "Directeur de l'urbanisme et de planification territoriale",
+   "url": "https://www.emploi-territorial.fr/offre/o041261130001661-directeur-urbanisme-planification-territoriale",
    "status": 200,
    "result": "ok"
   },
@@ -2795,9 +2711,9 @@
    "result": "ok"
   },
   {
-   "employer": "Communauté d'agglomération riviera du levant",
-   "title": "Responsable du service Renouvellement urbain et habitat H/F",
-   "url": "https://www.emploi-territorial.fr/offre/o971261112001532-responsable-service-renouvellement-urbain-habitat",
+   "employer": "Colombes",
+   "title": "Chef de projet planification de l'aménagement urbain (h/f)",
+   "url": "https://www.emploi-territorial.fr/offre/o092261008000237-chef-projet-planification-amenagement-urbain",
    "status": 200,
    "result": "ok"
   },
@@ -2805,6 +2721,27 @@
    "employer": "Communauté d'Agglomération de Cergy Pontoise",
    "title": "UN.E DIRECTEUR.RICE MUTUALISÉ.E DE L’AMÉNAGEMENT ET DE L’URBANISME",
    "url": "https://www.emploi-territorial.fr/offre/o095261126000393-e-directeur-rice-mutualisE-e-amEnagement-urbanisme",
+   "status": 200,
+   "result": "ok"
+  },
+  {
+   "employer": "COMMUNAUTE D'AGGLOMERATION DE LAVAL",
+   "title": "Un chargé de mission urbanisme et planification (F/H)",
+   "url": "https://www.emploi-territorial.fr/offre/o053261208000158-charge-mission-urbanisme-planification-h",
+   "status": 200,
+   "result": "ok"
+  },
+  {
+   "employer": "Communauté d'agglomération riviera du levant",
+   "title": "Responsable du service Renouvellement urbain et habitat H/F",
+   "url": "https://www.emploi-territorial.fr/offre/o971261112001532-responsable-service-renouvellement-urbain-habitat",
+   "status": 200,
+   "result": "ok"
+  },
+  {
+   "employer": "COMMUNAUTE DE COMMUNES DE LA VALLÉE DORÉE",
+   "title": "Chargé de projet planification",
+   "url": "https://www.emploi-territorial.fr/offre/o060261119000818-charge-projet-planification",
    "status": 200,
    "result": "ok"
   },
@@ -2823,37 +2760,9 @@
    "result": "ok"
   },
   {
-   "employer": "COMMUNE D UGINE",
-   "title": "CHARGÉ D'URBANISME - PLANIFICATION ET MISSIONS TRANSVERSALES (H/F)",
-   "url": "https://www.emploi-territorial.fr/offre/o073261012000586-chargE-urbanisme-planification-missions-transversales",
-   "status": 200,
-   "result": "ok"
-  },
-  {
    "employer": "COMMUNAUTE DE COMMUNES HAUT LIMOUSIN EN MARCHE",
    "title": "Responsable urbanisme",
    "url": "https://www.emploi-territorial.fr/offre/o087261123001716-responsable-urbanisme",
-   "status": 200,
-   "result": "ok"
-  },
-  {
-   "employer": "COMMUNAUTE URBAINE DE DUNKERQUE",
-   "title": "Chef de projet renouvellement urbain NPNRU F/H",
-   "url": "https://www.emploi-territorial.fr/offre/o059261124000261-chef-projet-renouvellement-urbain-npnru-h",
-   "status": 200,
-   "result": "ok"
-  },
-  {
-   "employer": "Communauté Urbaine le Creusot-Montceau",
-   "title": "Chargé de mission habitat privé et renouvellement urbain (h/f)",
-   "url": "https://www.emploi-territorial.fr/offre/o071261112000990-charge-mission-habitat-prive-renouvellement-urbain",
-   "status": 200,
-   "result": "ok"
-  },
-  {
-   "employer": "Grand Belfort COM. d'AGGLO.",
-   "title": "Chef de projet renouvellement urbain (h/f)",
-   "url": "https://www.emploi-territorial.fr/offre/o090261112000524-chef-projet-renouvellement-urbain",
    "status": 200,
    "result": "ok"
   },
@@ -2865,16 +2774,16 @@
    "result": "ok"
   },
   {
-   "employer": "LA FARLEDE",
-   "title": "URBANISTE - RÉFÉRENTE PLANIFICATION (H/F)",
-   "url": "https://www.emploi-territorial.fr/offre/o083261110001499-urbaniste-rEfErente-planification",
+   "employer": "EUROMETROPOLE DE STRASBOURG",
+   "title": "CHEF - CHEFFE DE PROJET PLANIFICATION ET FINANCES POUR LES OPÉRATIONS DE RENOUVELLEMENT URBAIN",
+   "url": "https://www.emploi-territorial.fr/offre/o067261201000632-chef-cheffe-projet-planification-finances-pour-les-opErations-renouvellement-urbain",
    "status": 200,
    "result": "ok"
   },
   {
-   "employer": "EUROMETROPOLE DE STRASBOURG",
-   "title": "CHEF - CHEFFE DE PROJET PLANIFICATION ET FINANCES POUR LES OPÉRATIONS DE RENOUVELLEMENT URBAIN",
-   "url": "https://www.emploi-territorial.fr/offre/o067261201000632-chef-cheffe-projet-planification-finances-pour-les-opErations-renouvellement-urbain",
+   "employer": "COMMUNAUTE URBAINE DE DUNKERQUE",
+   "title": "Chef de projet renouvellement urbain NPNRU F/H",
+   "url": "https://www.emploi-territorial.fr/offre/o059261124000261-chef-projet-renouvellement-urbain-npnru-h",
    "status": 200,
    "result": "ok"
   },
@@ -2893,6 +2802,13 @@
    "result": "ok"
   },
   {
+   "employer": "Communauté Urbaine le Creusot-Montceau",
+   "title": "Chargé de mission habitat privé et renouvellement urbain (h/f)",
+   "url": "https://www.emploi-territorial.fr/offre/o071261112000990-charge-mission-habitat-prive-renouvellement-urbain",
+   "status": 200,
+   "result": "ok"
+  },
+  {
    "employer": "La Garenne-Colombes",
    "title": "Chargé de l'urbanisme (h/f)",
    "url": "https://www.emploi-territorial.fr/offre/o092261123001040-charge-urbanisme",
@@ -2900,30 +2816,23 @@
    "result": "ok"
   },
   {
-   "employer": "LE GRAND PERIGUEUX",
-   "title": "Chargé de projet renouvellement urbain",
-   "url": "https://www.emploi-territorial.fr/offre/o024261124000070-charge-projet-renouvellement-urbain",
+   "employer": "COMMUNE D UGINE",
+   "title": "CHARGÉ D'URBANISME - PLANIFICATION ET MISSIONS TRANSVERSALES (H/F)",
+   "url": "https://www.emploi-territorial.fr/offre/o073261012000586-chargE-urbanisme-planification-missions-transversales",
    "status": 200,
    "result": "ok"
   },
   {
-   "employer": "MAIRIE D' ARCHAMPS",
-   "title": "Chargé de l'urbanisme (h/f)",
-   "url": "https://www.emploi-territorial.fr/offre/o074261130001240-charge-urbanisme",
+   "employer": "Grand Belfort COM. d'AGGLO.",
+   "title": "Chef de projet renouvellement urbain (h/f)",
+   "url": "https://www.emploi-territorial.fr/offre/o090261112000524-chef-projet-renouvellement-urbain",
    "status": 200,
    "result": "ok"
   },
   {
-   "employer": "Mairie de Chalon sur Saône",
-   "title": "Un Chef de Projet Aménagement Urbain",
-   "url": "https://www.emploi-territorial.fr/offre/o071261119000627-chef-projet-amenagement-urbain",
-   "status": 200,
-   "result": "ok"
-  },
-  {
-   "employer": "MAIRIE DE HAILLICOURT",
-   "title": "Chargé de l'urbanisme (h/f)",
-   "url": "https://www.emploi-territorial.fr/offre/o062261204000209-charge-urbanisme",
+   "employer": "LA FARLEDE",
+   "title": "URBANISTE - RÉFÉRENTE PLANIFICATION (H/F)",
+   "url": "https://www.emploi-territorial.fr/offre/o083261110001499-urbaniste-rEfErente-planification",
    "status": 200,
    "result": "ok"
   },
@@ -2935,9 +2844,9 @@
    "result": "ok"
   },
   {
-   "employer": "MAIRIE DE CUGNAUX",
-   "title": "Directeur de l'urbanisme (H/F)",
-   "url": "https://www.emploi-territorial.fr/offre/o031261201000778-directeur-urbanisme",
+   "employer": "LE GRAND PERIGUEUX",
+   "title": "Chargé de projet renouvellement urbain",
+   "url": "https://www.emploi-territorial.fr/offre/o024261124000070-charge-projet-renouvellement-urbain",
    "status": 200,
    "result": "ok"
   },
@@ -2945,6 +2854,34 @@
    "employer": "Mairie de FONTENAY-LE-FLEURY",
    "title": "RESPONSABLE DE L'URBANISME (h/f)",
    "url": "https://www.emploi-territorial.fr/offre/o078261119001113-responsable-urbanisme",
+   "status": 200,
+   "result": "ok"
+  },
+  {
+   "employer": "MAIRIE DE HAILLICOURT",
+   "title": "Chargé de l'urbanisme (h/f)",
+   "url": "https://www.emploi-territorial.fr/offre/o062261204000209-charge-urbanisme",
+   "status": 200,
+   "result": "ok"
+  },
+  {
+   "employer": "Mairie de Chalon sur Saône",
+   "title": "Un Chef de Projet Aménagement Urbain",
+   "url": "https://www.emploi-territorial.fr/offre/o071261119000627-chef-projet-amenagement-urbain",
+   "status": 200,
+   "result": "ok"
+  },
+  {
+   "employer": "MAIRIE DE CUGNAUX",
+   "title": "Directeur de l'urbanisme (H/F)",
+   "url": "https://www.emploi-territorial.fr/offre/o031261201000778-directeur-urbanisme",
+   "status": 200,
+   "result": "ok"
+  },
+  {
+   "employer": "MAIRIE D' ARCHAMPS",
+   "title": "Chargé de l'urbanisme (h/f)",
+   "url": "https://www.emploi-territorial.fr/offre/o074261130001240-charge-urbanisme",
    "status": 200,
    "result": "ok"
   },
@@ -2963,16 +2900,16 @@
    "result": "ok"
   },
   {
-   "employer": "Mairie de Pierre de Bresse",
-   "title": "Chargé de l'urbanisme (h/f)",
-   "url": "https://www.emploi-territorial.fr/offre/o071261202001165-charge-urbanisme",
+   "employer": "MAIRIE DE TALLOIRES-MONTMIN",
+   "title": "Chargé(e) de mission en urbanisme et aménagement du territoire",
+   "url": "https://www.emploi-territorial.fr/offre/o074261204001463-charge-e-mission-urbanisme-amenagement-territoire",
    "status": 200,
    "result": "ok"
   },
   {
-   "employer": "MAIRIE DE TALLOIRES-MONTMIN",
-   "title": "Chargé(e) de mission en urbanisme et aménagement du territoire",
-   "url": "https://www.emploi-territorial.fr/offre/o074261204001463-charge-e-mission-urbanisme-amenagement-territoire",
+   "employer": "Paris Terres d'Envol (T7)",
+   "title": "Chef de projet renouvellement urbain (h/f)",
+   "url": "https://www.emploi-territorial.fr/offre/o093261106000521-chef-projet-renouvellement-urbain",
    "status": 200,
    "result": "ok"
   },
@@ -2991,9 +2928,9 @@
    "result": "ok"
   },
   {
-   "employer": "Paris Terres d'Envol (T7)",
-   "title": "Chef de projet renouvellement urbain (h/f)",
-   "url": "https://www.emploi-territorial.fr/offre/o093261106000521-chef-projet-renouvellement-urbain",
+   "employer": "Mairie de Pierre de Bresse",
+   "title": "Chargé de l'urbanisme (h/f)",
+   "url": "https://www.emploi-territorial.fr/offre/o071261202001165-charge-urbanisme",
    "status": 200,
    "result": "ok"
   },
@@ -3040,13 +2977,6 @@
    "result": "ok"
   },
   {
-   "employer": "Plaine Commune (T6)",
-   "title": "Chef de Projet Renouvellement Urbain Saint-Denis (h/f)",
-   "url": "https://www.emploi-territorial.fr/offre/o093261113000644-chef-projet-renouvellement-urbain-saint-denis",
-   "status": 200,
-   "result": "ok"
-  },
-  {
    "employer": "AtkinsRealis",
    "title": "Senior Planning Consultant",
    "url": "https://www.planningjobs.com/senior-planning-consultant-atkinsrealis-pj20580",
@@ -3054,9 +2984,9 @@
    "result": "ok"
   },
   {
-   "employer": "VILLE DE BAGNOLET",
-   "title": "Chargé d'études en urbanisme et aménagement (h/f)",
-   "url": "https://www.emploi-territorial.fr/offre/o093261110000969-charge-etudes-urbanisme-amenagement",
+   "employer": "Plaine Commune (T6)",
+   "title": "Chef de Projet Renouvellement Urbain Saint-Denis (h/f)",
+   "url": "https://www.emploi-territorial.fr/offre/o093261113000644-chef-projet-renouvellement-urbain-saint-denis",
    "status": 200,
    "result": "ok"
   },
@@ -3068,23 +2998,16 @@
    "result": "ok"
   },
   {
+   "employer": "VILLE DE BAGNOLET",
+   "title": "Chargé d'études en urbanisme et aménagement (h/f)",
+   "url": "https://www.emploi-territorial.fr/offre/o093261110000969-charge-etudes-urbanisme-amenagement",
+   "status": 200,
+   "result": "ok"
+  },
+  {
    "employer": "VONNAS",
    "title": "Chargé de l'urbanisme (h/f)",
    "url": "https://www.emploi-territorial.fr/offre/o001260831000229-charge-urbanisme",
-   "status": 200,
-   "result": "ok"
-  },
-  {
-   "employer": "AtkinsRealis",
-   "title": "Senior Principal Town Planning Consultant",
-   "url": "https://www.planningjobs.com/senior-principal-town-planning-consultant-atkinsrealis-pj20577",
-   "status": 200,
-   "result": "ok"
-  },
-  {
-   "employer": "Atlas Planning Group",
-   "title": "Senior Planner",
-   "url": "https://www.planningjobs.com/senior-planner-atlas-planning-group-pj20899",
    "status": 200,
    "result": "ok"
   },
@@ -3106,6 +3029,20 @@
    "employer": "Be First (Barking & Dagenham planning)",
    "title": "Graduate Development Management Officer (Town Planning)",
    "url": "https://www.planningjobs.com/graduate-development-management-officer-town-planning-be-first-barking-dagenham-planning-pj20838",
+   "status": 200,
+   "result": "ok"
+  },
+  {
+   "employer": "AtkinsRealis",
+   "title": "Senior Principal Town Planning Consultant",
+   "url": "https://www.planningjobs.com/senior-principal-town-planning-consultant-atkinsrealis-pj20577",
+   "status": 200,
+   "result": "ok"
+  },
+  {
+   "employer": "Atlas Planning Group",
+   "title": "Senior Planner",
+   "url": "https://www.planningjobs.com/senior-planner-atlas-planning-group-pj20899",
    "status": 200,
    "result": "ok"
   },
@@ -3216,22 +3153,15 @@
   },
   {
    "employer": "ECE Planning",
-   "title": "Associate Planner ECE Planning",
-   "url": "https://www.planningjobs.com/associate-planner-ece-planning-ece-planning-pj20945",
-   "status": 200,
-   "result": "ok"
-  },
-  {
-   "employer": "ECE Planning",
    "title": "Planner ECE Planning",
    "url": "https://www.planningjobs.com/planner-ece-planning-ece-planning-pj20946",
    "status": 200,
    "result": "ok"
   },
   {
-   "employer": "Egis",
-   "title": "Technical Director - Planning & Environmental Impact Assessment (EIA)",
-   "url": "https://www.planningjobs.com/technical-director-planning-environmental-impact-assessment-eia-egis-pj20953",
+   "employer": "ECE Planning",
+   "title": "Associate Planner ECE Planning",
+   "url": "https://www.planningjobs.com/associate-planner-ece-planning-ece-planning-pj20945",
    "status": 200,
    "result": "ok"
   },
@@ -3250,6 +3180,20 @@
    "result": "ok"
   },
   {
+   "employer": "North Northamptonshire Council",
+   "title": "Senior Planning Policy Officer",
+   "url": "https://www.planningjobs.com/senior-planning-policy-officer-pjcom2869b",
+   "status": 200,
+   "result": "ok"
+  },
+  {
+   "employer": "Egis",
+   "title": "Technical Director - Planning & Environmental Impact Assessment (EIA)",
+   "url": "https://www.planningjobs.com/technical-director-planning-environmental-impact-assessment-eia-egis-pj20953",
+   "status": 200,
+   "result": "ok"
+  },
+  {
    "employer": "Mott MacDonald",
    "title": "Senior / Principal Town Planner",
    "url": "https://www.planningjobs.com/senior-principal-town-planner-mott-macdonald-pj20476",
@@ -3260,13 +3204,6 @@
    "employer": "North Northamptonshire Council",
    "title": "Planning Policy Officer",
    "url": "https://www.planningjobs.com/planning-policy-officer-pjcom2869a",
-   "status": 200,
-   "result": "ok"
-  },
-  {
-   "employer": "North Northamptonshire Council",
-   "title": "Senior Planning Policy Officer",
-   "url": "https://www.planningjobs.com/senior-planning-policy-officer-pjcom2869b",
    "status": 200,
    "result": "ok"
   },
@@ -3285,13 +3222,6 @@
    "result": "ok"
   },
   {
-   "employer": "Nuneaton and Bedworth Borough Council",
-   "title": "Graduate Planning Officer",
-   "url": "https://www.planningjobs.com/graduate-planning-officer-nuneaton-and-bedworth-borough-pj20775",
-   "status": 200,
-   "result": "ok"
-  },
-  {
    "employer": "Prism Planning",
    "title": "Senior Planner / Principal Planner / Associate Planner",
    "url": "https://www.planningjobs.com/senior-planner-principal-planner-associate-planner-pjcom2859",
@@ -3306,6 +3236,13 @@
    "result": "ok"
   },
   {
+   "employer": "Nuneaton and Bedworth Borough Council",
+   "title": "Graduate Planning Officer",
+   "url": "https://www.planningjobs.com/graduate-planning-officer-nuneaton-and-bedworth-borough-pj20775",
+   "status": 200,
+   "result": "ok"
+  },
+  {
    "employer": "Rochford District Council",
    "title": "Planner – Development Management",
    "url": "https://www.planningjobs.com/planner-development-management-pjcom2865c",
@@ -3313,16 +3250,16 @@
    "result": "ok"
   },
   {
-   "employer": "South Lanarkshire Council",
-   "title": "Senior Planner",
-   "url": "https://www.planningjobs.com/senior-planner-608574-south-lanarkshire-pj20982",
+   "employer": "Rochford District Council",
+   "title": "Senior Strategic Planner",
+   "url": "https://www.planningjobs.com/senior-strategic-planner-pjcom2865b",
    "status": 200,
    "result": "ok"
   },
   {
-   "employer": "Rochford District Council",
-   "title": "Senior Strategic Planner",
-   "url": "https://www.planningjobs.com/senior-strategic-planner-pjcom2865b",
+   "employer": "Stirling Council",
+   "title": "Planning Officer - Viewforth",
+   "url": "https://www.planningjobs.com/planning-officer-viewforth-stirling-pj20940",
    "status": 200,
    "result": "ok"
   },
@@ -3341,9 +3278,9 @@
    "result": "ok"
   },
   {
-   "employer": "Stirling Council",
-   "title": "Planning Officer - Viewforth",
-   "url": "https://www.planningjobs.com/planning-officer-viewforth-stirling-pj20940",
+   "employer": "South Lanarkshire Council",
+   "title": "Senior Planner",
+   "url": "https://www.planningjobs.com/senior-planner-608574-south-lanarkshire-pj20982",
    "status": 200,
    "result": "ok"
   },
@@ -3419,15 +3356,15 @@
   },
   {
    "employer": "Gemeente Gorinchem",
-   "title": "Projectleider stedelijke ontwikkeling",
-   "url": "https://www.bnsp.nl/vacaturebank/gemeente-gorinchem-zoekt-projectleider-stedelijke-ontwikkeling",
+   "title": "Senior projectleider gebiedsontwikkeling",
+   "url": "https://www.bnsp.nl/vacaturebank/gemeente-gorinchem-zoekt-senior-projectleider-gebiedsontwikkeling",
    "status": 200,
    "result": "ok"
   },
   {
    "employer": "Gemeente Gorinchem",
-   "title": "Senior projectleider gebiedsontwikkeling",
-   "url": "https://www.bnsp.nl/vacaturebank/gemeente-gorinchem-zoekt-senior-projectleider-gebiedsontwikkeling",
+   "title": "Projectleider stedelijke ontwikkeling",
+   "url": "https://www.bnsp.nl/vacaturebank/gemeente-gorinchem-zoekt-projectleider-stedelijke-ontwikkeling",
    "status": 200,
    "result": "ok"
   },
@@ -3439,9 +3376,9 @@
    "result": "ok"
   },
   {
-   "employer": "Gemeente Utrechtse Heuvelrug",
-   "title": "Senior projectleider ruimtelijke plannen",
-   "url": "https://www.bnsp.nl/vacaturebank/gemeente-utrechtse-heuvelrug-zoekt-senior-projectleider-ruimtelijke-plannen",
+   "employer": "Gemeente Rhenen",
+   "title": "Adviseur ruimtelijke ordening",
+   "url": "https://www.bnsp.nl/vacaturebank/gemeente-rhenen-zoekt-adviseur-ruimtelijke-ordening",
    "status": 200,
    "result": "ok"
   },
@@ -3453,9 +3390,9 @@
    "result": "ok"
   },
   {
-   "employer": "Gemeente Rhenen",
-   "title": "Adviseur ruimtelijke ordening",
-   "url": "https://www.bnsp.nl/vacaturebank/gemeente-rhenen-zoekt-adviseur-ruimtelijke-ordening",
+   "employer": "Gemeente Utrechtse Heuvelrug",
+   "title": "Senior projectleider ruimtelijke plannen",
+   "url": "https://www.bnsp.nl/vacaturebank/gemeente-utrechtse-heuvelrug-zoekt-senior-projectleider-ruimtelijke-plannen",
    "status": 200,
    "result": "ok"
   },
@@ -3474,9 +3411,9 @@
    "result": "ok"
   },
   {
-   "employer": "Arealforvaltning, Melhus kommune",
+   "employer": "GJØVIK KOMMUNE",
    "title": "Arealplanlegger",
-   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/cf929b76-8f62-4d99-aea2-03f5aca74a7e",
+   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/bed61ba6-9c74-41bf-a0fc-dfc1575e3a08",
    "status": 200,
    "result": "ok"
   },
@@ -3488,44 +3425,9 @@
    "result": "ok"
   },
   {
-   "employer": "GJØVIK KOMMUNE",
+   "employer": "Arealforvaltning, Melhus kommune",
    "title": "Arealplanlegger",
-   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/bed61ba6-9c74-41bf-a0fc-dfc1575e3a08",
-   "status": 200,
-   "result": "ok"
-  },
-  {
-   "employer": "GJØVIK KOMMUNE",
-   "title": "Leder planavdeling",
-   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/e9a04c12-9312-4121-837c-047579140c81",
-   "status": 200,
-   "result": "ok"
-  },
-  {
-   "employer": "Holmestrand kommune Plan, byggesak og landbruk",
-   "title": "Arealplanlegger",
-   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/22d8fb65-3a40-4ea2-8230-00bf09fa5e85",
-   "status": 200,
-   "result": "ok"
-  },
-  {
-   "employer": "Ånge kommun",
-   "title": "Planarkitekt",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31756747",
-   "status": 200,
-   "result": "ok"
-  },
-  {
-   "employer": "Nordland fylkeskommune",
-   "title": "Rådgiver - Arealplanlegging",
-   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/fdbb7522-e109-4001-be4f-d39b32f8a791",
-   "status": 200,
-   "result": "ok"
-  },
-  {
-   "employer": "Framtiden i Sverige AB",
-   "title": "Planarkitekt till arkitektbyrå i Karlstad!",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31643754",
+   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/cf929b76-8f62-4d99-aea2-03f5aca74a7e",
    "status": 200,
    "result": "ok"
   },
@@ -3537,9 +3439,44 @@
    "result": "ok"
   },
   {
-   "employer": "Härryda kommun",
-   "title": "Planarkitekt med fokus på kommunens utveckling kopplad till ny järnväg",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31822903",
+   "employer": "GJØVIK KOMMUNE",
+   "title": "Leder planavdeling",
+   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/e9a04c12-9312-4121-837c-047579140c81",
+   "status": 200,
+   "result": "ok"
+  },
+  {
+   "employer": "Ånge kommun",
+   "title": "Planarkitekt",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31756747",
+   "status": 200,
+   "result": "ok"
+  },
+  {
+   "employer": "Holmestrand kommune Plan, byggesak og landbruk",
+   "title": "Arealplanlegger",
+   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/22d8fb65-3a40-4ea2-8230-00bf09fa5e85",
+   "status": 200,
+   "result": "ok"
+  },
+  {
+   "employer": "Framtiden i Sverige AB",
+   "title": "Planarkitekt till arkitektbyrå i Karlstad!",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31643754",
+   "status": 200,
+   "result": "ok"
+  },
+  {
+   "employer": "Nordland fylkeskommune",
+   "title": "Rådgiver - Arealplanlegging",
+   "url": "https://arbeidsplassen.nav.no/stillinger/stilling/fdbb7522-e109-4001-be4f-d39b32f8a791",
+   "status": 200,
+   "result": "ok"
+  },
+  {
+   "employer": "Ludvika kommun",
+   "title": "Erfarna planarkitekter till Ludvika kommun!",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31737483",
    "status": 200,
    "result": "ok"
   },
@@ -3551,9 +3488,9 @@
    "result": "ok"
   },
   {
-   "employer": "Ludvika kommun",
-   "title": "Erfarna planarkitekter till Ludvika kommun!",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31737483",
+   "employer": "Härryda kommun",
+   "title": "Planarkitekt med fokus på kommunens utveckling kopplad till ny järnväg",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31822903",
    "status": 200,
    "result": "ok"
   },
@@ -3607,6 +3544,13 @@
    "result": "ok"
   },
   {
+   "employer": "Ball State University",
+   "title": "Dean, Estopinal College of Architecture and Planning",
+   "url": "https://www.planning.org/jobs/ad/9339716/",
+   "status": 200,
+   "result": "ok"
+  },
+  {
    "employer": "Valdemarsviks kommun",
    "title": "Planarkitekt",
    "url": "https://arbetsformedlingen.se/platsbanken/annonser/31786789",
@@ -3621,16 +3565,9 @@
    "result": "ok"
   },
   {
-   "employer": "Ball State University",
-   "title": "Dean, Estopinal College of Architecture and Planning",
-   "url": "https://www.planning.org/jobs/ad/9339716/",
-   "status": 200,
-   "result": "ok"
-  },
-  {
-   "employer": "Capital Area Metropolitan Planning Organization",
-   "title": "Regional Transportation Planner",
-   "url": "https://ampo.org/job/capital-area-metropolitan-planning-organization-austin-texas-192-regional-transportation-planner/",
+   "employer": "Chatham County – Savannah Metropolitan Planning Commission (MPC)",
+   "title": "Transportation Planner (Senior and/or Principal)",
+   "url": "https://georgiaplanning.org/jobs/transportation-planner-senior-and-or-principal/",
    "status": 200,
    "result": "ok"
   },
@@ -3649,16 +3586,16 @@
    "result": "ok"
   },
   {
-   "employer": "Chatham County – Savannah Metropolitan Planning Commission (MPC)",
-   "title": "Transportation Planner (Senior and/or Principal)",
-   "url": "https://georgiaplanning.org/jobs/transportation-planner-senior-and-or-principal/",
+   "employer": "City and County of San Francisco",
+   "title": "Capital & Planning Division - Student Intern Program, Summer 2027 – Open Space Planning & Project Management - Recreation & Park Dept. (5380)",
+   "url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990016745446",
    "status": 200,
    "result": "ok"
   },
   {
-   "employer": "City and County of San Francisco",
-   "title": "Capital & Planning Division - Student Intern Program, Summer 2027 – Open Space Planning & Project Management - Recreation & Park Dept. (5380)",
-   "url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990016745446",
+   "employer": "Capital Area Metropolitan Planning Organization",
+   "title": "Regional Transportation Planner",
+   "url": "https://ampo.org/job/capital-area-metropolitan-planning-organization-austin-texas-192-regional-transportation-planner/",
    "status": 200,
    "result": "ok"
   },
@@ -3684,9 +3621,9 @@
    "result": "ok"
   },
   {
-   "employer": "City and County of San Francisco",
-   "title": "San Francisco Municipal Transportation Agency Student Intern Program, Summer 2027 – 5381 Planning Intern (Level 2)",
-   "url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990016714356",
+   "employer": "City of Dallas",
+   "title": "Planner II",
+   "url": "https://www.cnu.org/jobs-rfps/2026/11/planner-ii",
    "status": 200,
    "result": "ok"
   },
@@ -3698,23 +3635,9 @@
    "result": "ok"
   },
   {
-   "employer": "City of Dallas",
-   "title": "Planner II",
-   "url": "https://www.cnu.org/jobs-rfps/2026/11/planner-ii",
-   "status": 200,
-   "result": "ok"
-  },
-  {
-   "employer": "City of Chelsea",
-   "title": "Senior Planner/Project Manager (Grant Funded)",
-   "url": "https://www.planning.org/jobs/ad/9340141/",
-   "status": 200,
-   "result": "ok"
-  },
-  {
-   "employer": "City of Federal Way",
-   "title": "Planning Manager",
-   "url": "https://www.planning.org/jobs/ad/9340333/",
+   "employer": "City and County of San Francisco",
+   "title": "San Francisco Municipal Transportation Agency Student Intern Program, Summer 2027 – 5381 Planning Intern (Level 2)",
+   "url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990016714356",
    "status": 200,
    "result": "ok"
   },
@@ -3726,16 +3649,30 @@
    "result": "ok"
   },
   {
-   "employer": "City of Gainesville",
-   "title": "Planner II/III",
-   "url": "https://www.planning.org/jobs/ad/9340005/",
+   "employer": "City of Gilroy",
+   "title": "Planner I/II",
+   "url": "https://www.planning.org/jobs/ad/9339869/",
    "status": 200,
    "result": "ok"
   },
   {
-   "employer": "City of Gilroy",
-   "title": "Planner I/II",
-   "url": "https://www.planning.org/jobs/ad/9339869/",
+   "employer": "City of Federal Way",
+   "title": "Planning Manager",
+   "url": "https://www.planning.org/jobs/ad/9340333/",
+   "status": 200,
+   "result": "ok"
+  },
+  {
+   "employer": "City of Chelsea",
+   "title": "Senior Planner/Project Manager (Grant Funded)",
+   "url": "https://www.planning.org/jobs/ad/9340141/",
+   "status": 200,
+   "result": "ok"
+  },
+  {
+   "employer": "City of Gainesville",
+   "title": "Planner II/III",
+   "url": "https://www.planning.org/jobs/ad/9340005/",
    "status": 200,
    "result": "ok"
   },
@@ -3768,23 +3705,16 @@
    "result": "ok"
   },
   {
+   "employer": "City of North Myrtle Beach",
+   "title": "Principal Planner",
+   "url": "https://www.planning.org/jobs/ad/9339558/",
+   "status": 200,
+   "result": "ok"
+  },
+  {
    "employer": "City of Ocala, FL",
    "title": "Planning Director & Principal Planner – City of Ocala, FL",
    "url": "https://www.planning.org/jobs/ad/9339796/",
-   "status": 200,
-   "result": "ok"
-  },
-  {
-   "employer": "City of Topeka",
-   "title": "Neighborhood Planner / Planning Analyst",
-   "url": "https://www.planning.org/jobs/ad/9340170/",
-   "status": 200,
-   "result": "ok"
-  },
-  {
-   "employer": "Coconino County, AZ",
-   "title": "Senior / Long Range Planner",
-   "url": "https://www.planning.org/jobs/ad/9339822/",
    "status": 200,
    "result": "ok"
   },
@@ -3796,16 +3726,16 @@
    "result": "ok"
   },
   {
-   "employer": "Commander, Navy Installations Command",
-   "title": "SUPERVISORY COMMUNITY PLANNER/ GENERAL ENGINEER/ ARCHITECT/ CIVIL ENGINEER/ INDUSTRIAL ENGINEER",
-   "url": "https://www.usajobs.gov/job/895281800",
+   "employer": "City of Topeka",
+   "title": "Neighborhood Planner / Planning Analyst",
+   "url": "https://www.planning.org/jobs/ad/9340170/",
    "status": 200,
    "result": "ok"
   },
   {
-   "employer": "City of North Myrtle Beach",
-   "title": "Principal Planner",
-   "url": "https://www.planning.org/jobs/ad/9339558/",
+   "employer": "Commander, Navy Installations Command",
+   "title": "SUPERVISORY COMMUNITY PLANNER/ GENERAL ENGINEER/ ARCHITECT/ CIVIL ENGINEER/ INDUSTRIAL ENGINEER",
+   "url": "https://www.usajobs.gov/job/895281800",
    "status": 200,
    "result": "ok"
   },
@@ -3824,9 +3754,16 @@
    "result": "ok"
   },
   {
+   "employer": "Coconino County, AZ",
+   "title": "Senior / Long Range Planner",
+   "url": "https://www.planning.org/jobs/ad/9339822/",
+   "status": 200,
+   "result": "ok"
+  },
+  {
    "employer": "Community Planning Strategies",
-   "title": "Planning Intern",
-   "url": "https://www.planning.org/jobs/ad/9339717/",
+   "title": "Planning Technician / Planner",
+   "url": "https://www.planning.org/jobs/ad/9339718/",
    "status": 200,
    "result": "ok"
   },
@@ -3839,8 +3776,8 @@
   },
   {
    "employer": "Community Planning Strategies",
-   "title": "Planning Technician / Planner",
-   "url": "https://www.planning.org/jobs/ad/9339718/",
+   "title": "Planning Intern",
+   "url": "https://www.planning.org/jobs/ad/9339717/",
    "status": 200,
    "result": "ok"
   },
@@ -3852,23 +3789,16 @@
    "result": "ok"
   },
   {
-   "employer": "Durham Public Schools",
-   "title": "School Planner - Building Services",
-   "url": "https://www.planning.org/jobs/ad/9340296/",
-   "status": 200,
-   "result": "ok"
-  },
-  {
-   "employer": "Emmet County",
-   "title": "Director, Planning & Zoning",
-   "url": "https://www.planning.org/jobs/ad/9339878/",
-   "status": 200,
-   "result": "ok"
-  },
-  {
    "employer": "Flagstaff Metropolitan Planning Organization dba MetroPlan",
    "title": "Planning Manager",
    "url": "https://www.planning.org/jobs/ad/9340245/",
+   "status": 200,
+   "result": "ok"
+  },
+  {
+   "employer": "Durham Public Schools",
+   "title": "School Planner - Building Services",
+   "url": "https://www.planning.org/jobs/ad/9340296/",
    "status": 200,
    "result": "ok"
   },
@@ -3880,9 +3810,9 @@
    "result": "ok"
   },
   {
-   "employer": "Lake Erie West Regional Council",
-   "title": "Manager, Transportation Planning",
-   "url": "https://www.planning.org/jobs/ad/9340426/",
+   "employer": "Emmet County",
+   "title": "Director, Planning & Zoning",
+   "url": "https://www.planning.org/jobs/ad/9339878/",
    "status": 200,
    "result": "ok"
   },
@@ -3901,6 +3831,13 @@
    "result": "ok"
   },
   {
+   "employer": "MetroPlan (Flagstaff Metropolitan Planning Organization)",
+   "title": "Planning Manager",
+   "url": "https://ampo.org/job/metroplan-flagstaff-metropolitan-planning-organization-flagstaff-az-192-planning-manager/",
+   "status": 200,
+   "result": "ok"
+  },
+  {
    "employer": "Gallatin County, MT",
    "title": "Planning Director",
    "url": "https://www.planning.org/jobs/ad/9339799/",
@@ -3908,9 +3845,16 @@
    "result": "ok"
   },
   {
-   "employer": "MetroPlan (Flagstaff Metropolitan Planning Organization)",
-   "title": "Planning Manager",
-   "url": "https://ampo.org/job/metroplan-flagstaff-metropolitan-planning-organization-flagstaff-az-192-planning-manager/",
+   "employer": "Lake Erie West Regional Council",
+   "title": "Manager, Transportation Planning",
+   "url": "https://www.planning.org/jobs/ad/9340426/",
+   "status": 200,
+   "result": "ok"
+  },
+  {
+   "employer": "Mendocino County",
+   "title": "Chief Planner",
+   "url": "https://www.planning.org/jobs/ad/9340007/",
    "status": 200,
    "result": "ok"
   },
@@ -3924,21 +3868,7 @@
   {
    "employer": "Monroe County BOCC",
    "title": "Senior Planner",
-   "url": "https://www.planning.org/jobs/ad/9339902/",
-   "status": 200,
-   "result": "ok"
-  },
-  {
-   "employer": "Mendocino County",
-   "title": "Chief Planner",
-   "url": "https://www.planning.org/jobs/ad/9340007/",
-   "status": 200,
-   "result": "ok"
-  },
-  {
-   "employer": "Mid-Carolina Regional Council",
-   "title": "Senior Planner",
-   "url": "https://www.planning.org/jobs/ad/9339741/",
+   "url": "https://floridaplanning.org/jobs/senior-planner-monroe-county-bocc/",
    "status": 200,
    "result": "ok"
   },
@@ -3950,16 +3880,23 @@
    "result": "ok"
   },
   {
-   "employer": "Monroe County BOCC",
+   "employer": "NYC Department Of City Planning",
+   "title": "Zoning Planner",
+   "url": "https://cityjobs.nyc.gov/job/zoning-planner-in-manhattan-jid-49166",
+   "status": 200,
+   "result": "ok"
+  },
+  {
+   "employer": "Mid-Carolina Regional Council",
    "title": "Senior Planner",
-   "url": "https://floridaplanning.org/jobs/senior-planner-monroe-county-bocc/",
+   "url": "https://www.planning.org/jobs/ad/9339741/",
    "status": 200,
    "result": "ok"
   },
   {
    "employer": "NYC Department Of City Planning",
-   "title": "Zoning Planner",
-   "url": "https://cityjobs.nyc.gov/job/zoning-planner-in-manhattan-jid-49166",
+   "title": "Transportation Planner",
+   "url": "https://cityjobs.nyc.gov/job/transportation-planner-in-manhattan-jid-49148",
    "status": 200,
    "result": "ok"
   },
@@ -3972,8 +3909,15 @@
   },
   {
    "employer": "NYC Department Of City Planning",
-   "title": "Transportation Planner",
-   "url": "https://cityjobs.nyc.gov/job/transportation-planner-in-manhattan-jid-49148",
+   "title": "Housing Planner",
+   "url": "https://cityjobs.nyc.gov/job/housing-planner-in-manhattan-jid-49163",
+   "status": 200,
+   "result": "ok"
+  },
+  {
+   "employer": "Monroe County BOCC",
+   "title": "Senior Planner",
+   "url": "https://www.planning.org/jobs/ad/9339902/",
    "status": 200,
    "result": "ok"
   },
@@ -3993,20 +3937,6 @@
   },
   {
    "employer": "NYC Department Of City Planning",
-   "title": "Director of Economic Development and Regional Planning Division",
-   "url": "https://cityjobs.nyc.gov/job/director-of-economic-development-and-regional-planning-division-in-manhattan-jid-49523",
-   "status": 200,
-   "result": "ok"
-  },
-  {
-   "employer": "NYC Department Of City Planning",
-   "title": "Housing Planner",
-   "url": "https://cityjobs.nyc.gov/job/housing-planner-in-manhattan-jid-49163",
-   "status": 200,
-   "result": "ok"
-  },
-  {
-   "employer": "NYC Department Of City Planning",
    "title": "Economic Development & Regional Planner",
    "url": "https://cityjobs.nyc.gov/job/economic-development-and-regional-planner-in-manhattan-jid-49153",
    "status": 200,
@@ -4016,6 +3946,13 @@
    "employer": "NYC Department Of City Planning",
    "title": "Borough Certification Manager/Senior Planner",
    "url": "https://cityjobs.nyc.gov/job/borough-certification-manager-senior-planner-in-bronx-jid-44512",
+   "status": 200,
+   "result": "ok"
+  },
+  {
+   "employer": "NYC Department Of City Planning",
+   "title": "Director of Economic Development and Regional Planning Division",
+   "url": "https://cityjobs.nyc.gov/job/director-of-economic-development-and-regional-planning-division-in-manhattan-jid-49523",
    "status": 200,
    "result": "ok"
   },
@@ -4034,16 +3971,16 @@
    "result": "ok"
   },
   {
-   "employer": "NYC Department Of Transportation",
-   "title": "Assistant Director, Bus Stop Planning and Accessibility",
-   "url": "https://cityjobs.nyc.gov/job/assistant-director-bus-stop-planning-and-accessibility-in-manhattan-jid-49630",
+   "employer": "NYC Dept Of Environment Protection",
+   "title": "City Planner",
+   "url": "https://cityjobs.nyc.gov/job/city-planner-in-nyc-all-boros-jid-45104",
    "status": 200,
    "result": "ok"
   },
   {
    "employer": "NYC Department Of Transportation",
-   "title": "Planning & Policy Analyst, C&M Unit",
-   "url": "https://cityjobs.nyc.gov/job/planning-and-policy-analyst-c-and-m-unit-in-manhattan-jid-48890",
+   "title": "Assistant Director, Bus Stop Planning and Accessibility",
+   "url": "https://cityjobs.nyc.gov/job/assistant-director-bus-stop-planning-and-accessibility-in-manhattan-jid-49630",
    "status": 200,
    "result": "ok"
   },
@@ -4056,8 +3993,8 @@
   },
   {
    "employer": "NYC Department Of Transportation",
-   "title": "Deputy Director, Neighborhood Planning & Engagement, Cycling & Micromobility Unit",
-   "url": "https://cityjobs.nyc.gov/job/deputy-director-neighborhood-planning-and-engagement-cycling-and-micromobility-unit-in-manhattan-jid-48097",
+   "title": "Planning & Policy Analyst, C&M Unit",
+   "url": "https://cityjobs.nyc.gov/job/planning-and-policy-analyst-c-and-m-unit-in-manhattan-jid-48890",
    "status": 200,
    "result": "ok"
   },
@@ -4083,9 +4020,16 @@
    "result": "ok"
   },
   {
-   "employer": "NYC Dept Of Environment Protection",
-   "title": "City Planner",
-   "url": "https://cityjobs.nyc.gov/job/city-planner-in-nyc-all-boros-jid-45104",
+   "employer": "NYC Department Of Transportation",
+   "title": "Deputy Director, Neighborhood Planning & Engagement, Cycling & Micromobility Unit",
+   "url": "https://cityjobs.nyc.gov/job/deputy-director-neighborhood-planning-and-engagement-cycling-and-micromobility-unit-in-manhattan-jid-48097",
+   "status": 200,
+   "result": "ok"
+  },
+  {
+   "employer": "The Chatham County–Savannah Metropolitan Planning Commission (MPC)",
+   "title": "Director of Development Services & Current Planning",
+   "url": "https://georgiaplanning.org/jobs/director-of-development-services-current-planning/",
    "status": 200,
    "result": "ok"
   },
@@ -4111,13 +4055,6 @@
    "result": "ok"
   },
   {
-   "employer": "The Chatham County–Savannah Metropolitan Planning Commission (MPC)",
-   "title": "Director of Development Services & Current Planning",
-   "url": "https://georgiaplanning.org/jobs/director-of-development-services-current-planning/",
-   "status": 200,
-   "result": "ok"
-  },
-  {
    "employer": "U.S. Air Forces, Europe",
    "title": "COMMUNITY PLANNER",
    "url": "https://www.usajobs.gov/job/894919700",
@@ -4132,16 +4069,16 @@
    "result": "ok"
   },
   {
-   "employer": "Town of Ludlow",
-   "title": "Town of Ludlow, Vermont – Director of Planning & Zoning",
-   "url": "https://www.planning.org/jobs/ad/9340004/",
+   "employer": "University of Notre Dame School of Architecture",
+   "title": "Architecture & Urbanism Faculty - Open Rank",
+   "url": "https://www.cnu.org/jobs-rfps/2026/11/architecture-urbanism-faculty-%E2%80%93-open-rank-tenure-track-or-tenured",
    "status": 200,
    "result": "ok"
   },
   {
-   "employer": "University of Notre Dame School of Architecture",
-   "title": "Architecture & Urbanism Faculty - Open Rank",
-   "url": "https://www.cnu.org/jobs-rfps/2026/11/architecture-urbanism-faculty-%E2%80%93-open-rank-tenure-track-or-tenured",
+   "employer": "Town of Ludlow",
+   "title": "Town of Ludlow, Vermont – Director of Planning & Zoning",
+   "url": "https://www.planning.org/jobs/ad/9340004/",
    "status": 200,
    "result": "ok"
   },
@@ -4178,13 +4115,6 @@
    "title": "Assistant Director, Austin Planning (2 Positions)",
    "url": "https://austintexas.wd5.myworkdayjobs.com/COA_Careers/job/Permitting-and-Development-Center-PDC/Assistant-Director--Austin-Planning--2-Positions-_JR105961",
    "status": 429,
-   "result": "refused"
-  },
-  {
-   "employer": "Hosoya Schaefer Architects",
-   "title": "Projektarchitekt:in Städtebau (80–100%)",
-   "url": "https://swiss-architects.com/de/stellenanzeigen/projektarchitektin-st%C3%A4dtebau-80100",
-   "status": 403,
    "result": "refused"
   },
   {
@@ -4238,15 +4168,15 @@
   },
   {
    "employer": "MIG",
-   "title": "Urban Planner and Designer",
-   "url": "https://www.migcom.com/job_listing/urban-planner-and-designer-2",
+   "title": "Project Manager – Planning Policy and Design",
+   "url": "https://www.migcom.com/job_listing/project-manager-planning-policy-and-design-san-diego",
    "status": 403,
    "result": "refused"
   },
   {
    "employer": "MIG",
-   "title": "Project Manager – Planning Policy and Design",
-   "url": "https://www.migcom.com/job_listing/project-manager-planning-policy-and-design-san-diego",
+   "title": "Urban Planner and Designer",
+   "url": "https://www.migcom.com/job_listing/urban-planner-and-designer-2",
    "status": 403,
    "result": "refused"
   },
@@ -4255,13 +4185,6 @@
    "title": "Associate and Senior Planner Positions (Part-Time)",
    "url": "https://www.migcom.com/job_listing/associate-and-senior-planner-positions-part-time",
    "status": 403,
-   "result": "refused"
-  },
-  {
-   "employer": "SLR Consulting (Place team, formerly OPEN Optimised Environments)",
-   "title": "Associate Planning / EIA Consultant",
-   "url": "https://slrconsulting.wd103.myworkdayjobs.com/SLRCareers/job/Dublin-Ireland/Associate-Planning---EIA-Consultant_JR102606",
-   "status": 429,
    "result": "refused"
   },
   {
@@ -4275,27 +4198,6 @@
    "employer": "SOM (Skidmore, Owings & Merrill)",
    "title": "Intermediate Designer - Landscape Architecture",
    "url": "https://som.wd5.myworkdayjobs.com/External/job/San-Francisco/Intermediate-Designer---Landscape-Architecture_R-4240",
-   "status": 429,
-   "result": "refused"
-  },
-  {
-   "employer": "Surbana Jurong (SJ Group)",
-   "title": "Urban Designer",
-   "url": "https://surbanajurong.wd3.myworkdayjobs.com/SJ_Careers/job/Gandhinagar/Urban-Designer_JR120262",
-   "status": 429,
-   "result": "refused"
-  },
-  {
-   "employer": "Surbana Jurong (SJ Group)",
-   "title": "Senior Urban Designer",
-   "url": "https://surbanajurong.wd3.myworkdayjobs.com/SJ_Careers/job/Gandhinagar/Senior-Urban-Designer_JR120261",
-   "status": 429,
-   "result": "refused"
-  },
-  {
-   "employer": "Surbana Jurong (SJ Group)",
-   "title": "Assistant Urban Planner",
-   "url": "https://surbanajurong.wd3.myworkdayjobs.com/SJ_Careers/job/Dhaka/Assistant-Urban-Planner_JR120183-1",
    "status": 429,
    "result": "refused"
   },
@@ -5429,13 +5331,6 @@
    "error": "ERR_HTTP2_STREAM_ERROR"
   },
   {
-   "employer": "DELVA Landscape Architecture & Urbanism",
-   "title": "Stedenbouwkundig Ontwerper",
-   "url": "https://architectenweb.nl/vacatures/vacature.aspx?id=29044",
-   "result": "unreachable",
-   "error": "UND_ERR_CONNECT_TIMEOUT"
-  },
-  {
    "employer": "KAW",
    "title": "Stagiair Stedenbouw",
    "url": "https://www.kaw.nl/werken-bij-kaw/vacature-stagiair-stedenbouw-rotterdam/",
@@ -5462,20 +5357,6 @@
    "url": "https://mintierharnish.com/join-our-team/",
    "result": "unreachable",
    "error": "ERR_HTTP2_STREAM_ERROR"
-  },
-  {
-   "employer": "LAOS landscape urbanism",
-   "title": "Senior landschapsarchitect/stedenbouwkundige ontwerpend onderzoek",
-   "url": "https://architectenweb.nl/vacatures/vacature.aspx?id=29057",
-   "result": "unreachable",
-   "error": "TimeoutError"
-  },
-  {
-   "employer": "LAOS landscape urbanism",
-   "title": "Junior landschaps-/stedelijk ontwerper ontwerpend onderzoek",
-   "url": "https://architectenweb.nl/vacatures/vacature.aspx?id=29056",
-   "result": "unreachable",
-   "error": "TimeoutError"
   },
   {
    "employer": "RPK ZT",
