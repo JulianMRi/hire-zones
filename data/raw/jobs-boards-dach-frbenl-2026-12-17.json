@@ -1,0 +1,93 @@
+[
+ {
+  "employer": "Gemeente Boortmeerbeek",
+  "firm_name": null,
+  "employer_website": null,
+  "employer_type": "public",
+  "title": "Deskundige mobiliteit & ruimte",
+  "city": "Boortmeerbeek",
+  "country": "BE",
+  "url": "https://vrp.be/vacature/deskundige-mobiliteit-ruimte/",
+  "source": "VRP vacatures",
+  "posted": null,
+  "valid_through": "2027-01-12"
+ },
+ {
+  "employer": "Gemeente Sint-Pieters-Leeuw",
+  "firm_name": null,
+  "employer_website": null,
+  "employer_type": "public",
+  "title": "Deskundige Ruimtelijke Ordening (B1-B3)",
+  "city": "Sint-Pieters-Leeuw",
+  "country": "BE",
+  "url": "https://vrp.be/vacature/deskundige-ruimtelijke-ordening-b1-b3/",
+  "source": "VRP vacatures",
+  "posted": null,
+  "valid_through": "2027-01-05"
+ },
+ {
+  "employer": "HLTsamen",
+  "firm_name": null,
+  "employer_website": null,
+  "employer_type": "public",
+  "title": "Beleidsmedewerker/adviseur RO",
+  "city": "Voorhout",
+  "country": "NL",
+  "url": "https://www.bnsp.nl/vacaturebank/titel-hhg59-n63j6-henl7",
+  "source": "BNSP vacaturebank",
+  "posted": "2026-12-17",
+  "valid_through": null
+ },
+ {
+  "employer": "Gemeente Groningen",
+  "firm_name": null,
+  "employer_website": "https://gemeente.groningen.nl",
+  "employer_type": "public",
+  "title": "Stedenbouwkundig ontwerper",
+  "city": "Groningen",
+  "country": "NL",
+  "url": "https://www.bnsp.nl/vacaturebank/titel",
+  "source": "BNSP vacaturebank",
+  "posted": "2026-12-16",
+  "valid_through": "2027-01-13"
+ },
+ {
+  "employer": "Gemeente Groningen",
+  "firm_name": null,
+  "employer_website": "https://gemeente.groningen.nl",
+  "employer_type": "public",
+  "title": "Gebiedsstedenbouwkundige",
+  "city": "Groningen",
+  "country": "NL",
+  "url": "https://www.bnsp.nl/vacaturebank/titel-hhg59",
+  "source": "BNSP vacaturebank",
+  "posted": "2026-12-16",
+  "valid_through": null
+ },
+ {
+  "employer": "Gemeente Woerden",
+  "firm_name": null,
+  "employer_website": null,
+  "employer_type": "public",
+  "title": "Stedenbouwkundige",
+  "city": "Woerden",
+  "country": "NL",
+  "url": "https://www.bnsp.nl/vacaturebank/gemeente-woerden-zoekt-stedenbouwkundige",
+  "source": "BNSP vacaturebank",
+  "posted": "2026-12-11",
+  "valid_through": null
+ },
+ {
+  "employer": "Gemeente Almere",
+  "firm_name": null,
+  "employer_website": "https://www.almere.nl",
+  "employer_type": "public",
+  "title": "Senior planeconoom transformatie Almere centrum",
+  "city": "Almere",
+  "country": "NL",
+  "url": "https://www.bnsp.nl/vacaturebank/gemeente-almere-zoekt-senior-planeconoom-transformatie-almere-centrum",
+  "source": "BNSP vacaturebank",
+  "posted": "2026-11-26",
+  "valid_through": "2027-01-10"
+ }
+]
