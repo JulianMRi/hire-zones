@@ -1,0 +1,561 @@
+[
+ {
+  "name": "Archipelago",
+  "careers_url": "https://www.archipelago.com.au/people/careers",
+  "careers_checked": true,
+  "roles": [],
+  "open_applications": null,
+  "open_applications_contact": null,
+  "internships": null
+ },
+ {
+  "name": "Barker & Associates",
+  "careers_url": "https://barker.co.nz/careers/",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Planner – Associate / Senior Associate (Hawke's Bay)",
+    "city": "Havelock North",
+    "country": "NZ",
+    "url": "https://barker.co.nz/careers/",
+    "source": "own careers page",
+    "posted": null,
+    "valid_through": null
+   },
+   {
+    "title": "Planner – Intermediate / Senior",
+    "city": "Wellington",
+    "country": "NZ",
+    "url": "https://barker.co.nz/careers/",
+    "source": "own careers page",
+    "posted": null,
+    "valid_through": null
+   },
+   {
+    "title": "Planner – Associate / Senior Associate",
+    "city": "Christchurch",
+    "country": "NZ",
+    "url": "https://barker.co.nz/careers/",
+    "source": "own careers page",
+    "posted": null,
+    "valid_through": null
+   }
+  ],
+  "open_applications": true,
+  "open_applications_contact": "jointheteam@barker.co.nz",
+  "internships": null
+ },
+ {
+  "name": "Barreca & La Varra",
+  "careers_url": "https://barrecaelavarra.it/lavora-con-noi/",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Progettista con competenza QGIS e ArcGIS",
+    "city": "Milano",
+    "country": "IT",
+    "url": "https://barrecaelavarra.it/lavora-con-noi/",
+    "source": "own careers page",
+    "posted": null,
+    "valid_through": null
+   }
+  ],
+  "open_applications": null,
+  "open_applications_contact": null,
+  "internships": null
+ },
+ {
+  "name": "CLE Town Planning + Design",
+  "careers_url": "https://www.cleplan.com.au/cle-careers",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Senior Urban Designer",
+    "city": "",
+    "country": "AU",
+    "url": "https://www.cleplan.com.au/cle-careers",
+    "source": "own careers page",
+    "posted": null,
+    "valid_through": null
+   },
+   {
+    "title": "Senior / Associate Urban Planner",
+    "city": "",
+    "country": "AU",
+    "url": "https://www.cleplan.com.au/cle-careers",
+    "source": "own careers page",
+    "posted": null,
+    "valid_through": null
+   }
+  ],
+  "open_applications": null,
+  "open_applications_contact": null,
+  "internships": null
+ },
+ {
+  "name": "Hansen Partnership",
+  "careers_url": "https://hansenpartnership.com.au/careers/",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Planner",
+    "city": "Melbourne",
+    "country": "AU",
+    "url": "https://hansenpartnership.com.au/careers/",
+    "source": "own careers page",
+    "posted": null,
+    "valid_through": null
+   }
+  ],
+  "open_applications": true,
+  "open_applications_contact": "careers@hansenpartnership.com.au",
+  "internships": null
+ },
+ {
+  "name": "Jana Urban Space Foundation",
+  "careers_url": "https://www.janausp.org/join-us",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Senior Urban Designer – Odisha Urban Design Hub (OUDH)",
+    "city": "Bhubaneswar",
+    "country": "IN",
+    "url": "https://www.janausp.org/senior-urban-designer",
+    "source": "own careers page",
+    "posted": null,
+    "valid_through": null
+   },
+   {
+    "title": "Associate Director – Planning and Design (Odisha)",
+    "city": null,
+    "country": "IN",
+    "url": "https://www.janausp.org/associate-director-planning-and-design-odisha",
+    "source": "own careers page",
+    "posted": null,
+    "valid_through": null
+   },
+   {
+    "title": "Associate Director – Planning and Design",
+    "city": null,
+    "country": "IN",
+    "url": "https://www.janausp.org/associate-director-planning-and-design",
+    "source": "own careers page",
+    "posted": null,
+    "valid_through": null
+   }
+  ],
+  "open_applications": true,
+  "open_applications_contact": "work@janausp.org",
+  "internships": true
+ },
+ {
+  "name": "Kauno planas",
+  "careers_url": "https://www.kaunoplanas.lt/karjera/",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Atestuotas teritorijų planavimo projektų vadovas (-ė)",
+    "city": "Kaunas",
+    "country": "LT",
+    "url": "https://www.kaunoplanas.lt/karjera/",
+    "source": "own careers page",
+    "posted": null,
+    "valid_through": null
+   },
+   {
+    "title": "Praktika (neapmokama)",
+    "city": "Kaunas",
+    "country": "LT",
+    "url": "https://www.kaunoplanas.lt/karjera/",
+    "source": "own careers page",
+    "posted": null,
+    "valid_through": null
+   }
+  ],
+  "open_applications": null,
+  "open_applications_contact": null,
+  "internships": true
+ },
+ {
+  "name": "IPR Praha (Prague Institute of Planning and Development)",
+  "careers_url": "https://iprpraha.cz/kariera",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Vedoucí Kanceláře Centrum",
+    "city": "Prague",
+    "country": "CZ",
+    "url": "https://iprpraha.cz/kariera",
+    "source": "own careers page",
+    "posted": null,
+    "valid_through": null
+   }
+  ],
+  "open_applications": null,
+  "open_applications_contact": null,
+  "internships": null
+ },
+ {
+  "name": "ROIKOS Consulting Engineers",
+  "careers_url": "https://www.roikos.gr/people/career-opportunities/",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Πολεοδόμος – Χωροτάκτης (Κωδικός θέσης: PL-2)",
+    "city": "Athens",
+    "country": "GR",
+    "url": "https://www.roikos.gr/people/career-opportunities/",
+    "source": "own careers page",
+    "posted": null,
+    "valid_through": null
+   },
+   {
+    "title": "Αρχιτέκτων ή Πολιτικός ή Τοπογράφος Μηχανικός (Κωδικός θέσης: PL-1)",
+    "city": "Athens",
+    "country": "GR",
+    "url": "https://www.roikos.gr/people/career-opportunities/",
+    "source": "own careers page",
+    "posted": null,
+    "valid_through": null
+   }
+  ],
+  "open_applications": null,
+  "open_applications_contact": null,
+  "internships": null
+ },
+ {
+  "name": "Sabbour Consulting",
+  "careers_url": "https://sabbour.com/careers/",
+  "careers_checked": true,
+  "roles": [],
+  "open_applications": null,
+  "open_applications_contact": null,
+  "internships": null
+ },
+ {
+  "name": "Sensing Local",
+  "careers_url": "https://www.sensinglocal.in/jobs",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Junior Urban Planner",
+    "city": "",
+    "country": "IN",
+    "url": "https://www.sensinglocal.in/jobs",
+    "source": "own careers page",
+    "posted": null,
+    "valid_through": null
+   }
+  ],
+  "open_applications": null,
+  "open_applications_contact": null,
+  "internships": null
+ },
+ {
+  "name": "The Urbanists Collaborative (都市里人規劃設計)",
+  "careers_url": "https://urbancollab.com/frontend/Career?type=urbanists",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Architectural & Urban Designer",
+    "city": "",
+    "country": "TW",
+    "url": "https://urbancollab.com/frontend/Career?type=urbanists",
+    "source": "own careers page",
+    "posted": null,
+    "valid_through": null
+   }
+  ],
+  "open_applications": null,
+  "open_applications_contact": null,
+  "internships": null
+ },
+ {
+  "name": "URBANUS",
+  "careers_url": "http://www.urbanus.com.cn/jobs/?lang=en",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Senior Designer (Architecture, Urban Design)",
+    "city": "Shenzhen",
+    "country": "CN",
+    "url": "http://www.urbanus.com.cn/jobs/?lang=en",
+    "source": "own careers page",
+    "posted": null,
+    "valid_through": null
+   },
+   {
+    "title": "Intermediate Designer (Architecture, Urban Design)",
+    "city": "Shenzhen",
+    "country": "CN",
+    "url": "http://www.urbanus.com.cn/jobs/?lang=en",
+    "source": "own careers page",
+    "posted": null,
+    "valid_through": null
+   }
+  ],
+  "open_applications": null,
+  "open_applications_contact": null,
+  "internships": null
+ },
+ {
+  "name": "Qiuhua Planning & Architectural Design (秋华规划建筑设计)",
+  "careers_url": "http://www.tongjiqiuhua.com/join/index",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "城市规划设计师 (Urban Planning Designer)",
+    "city": "Shanghai",
+    "country": "CN",
+    "url": "http://www.tongjiqiuhua.com/join/index",
+    "source": "own careers page",
+    "posted": null,
+    "valid_through": null
+   },
+   {
+    "title": "城市规划设计师助理 (Assistant Urban Planner)",
+    "city": "Shanghai",
+    "country": "CN",
+    "url": "http://www.tongjiqiuhua.com/join/index",
+    "source": "own careers page",
+    "posted": null,
+    "valid_through": null
+   }
+  ],
+  "open_applications": null,
+  "open_applications_contact": null,
+  "internships": null
+ },
+ {
+  "name": "Townland Consultants",
+  "careers_url": "https://www.townland.com/careers/",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Principal / Senior Urban Designer / Architect",
+    "city": "Jakarta",
+    "country": "ID",
+    "url": "https://www.townland.com/wp-content/uploads/2026/10/SUD-PUD-Architect-Job-Ad.pdf",
+    "source": "own careers page",
+    "posted": null,
+    "valid_through": null
+   }
+  ],
+  "open_applications": null,
+  "open_applications_contact": null,
+  "internships": null
+ },
+ {
+  "name": "GDP Architects",
+  "careers_url": "https://www.gdparchitects.com/careers/",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Senior Planner",
+    "city": "Kuala Lumpur",
+    "country": "MY",
+    "url": "https://www.gdparchitects.com/careers/senior-planner/",
+    "source": "own careers page",
+    "posted": null,
+    "valid_through": null
+   },
+   {
+    "title": "Town Planner",
+    "city": "Kuala Lumpur",
+    "country": "MY",
+    "url": "https://www.gdparchitects.com/careers/town-planner/",
+    "source": "own careers page",
+    "posted": null,
+    "valid_through": null
+   }
+  ],
+  "open_applications": null,
+  "open_applications_contact": null,
+  "internships": null
+ },
+ {
+  "name": "Útvar koncepce a rozvoje města Plzně",
+  "careers_url": "https://ukr.plzen.eu/o-nas/aktuality/",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Architekt/ka – urbanista/ka",
+    "city": "Plzeň",
+    "country": "CZ",
+    "url": "https://ukr.plzen.eu/o-nas/aktuality/vyberove-rizeni-na-obsazeni-pracovni-pozice-architekt-ka-urbanista-ka/",
+    "source": "own careers page",
+    "posted": null,
+    "valid_through": null
+   }
+  ],
+  "open_applications": null,
+  "open_applications_contact": null,
+  "internships": null
+ },
+ {
+  "name": "Nikken Sekkei",
+  "careers_url": "https://www.nikken.co.jp/en/globalcareer/",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Urban Planning and Development Staff",
+    "city": "Shanghai",
+    "country": "CN",
+    "url": "https://www.nikken.co.jp/en/globalcareer/",
+    "source": "own careers page",
+    "posted": null,
+    "valid_through": null
+   }
+  ],
+  "open_applications": null,
+  "open_applications_contact": null,
+  "internships": null
+ },
+ {
+  "name": "Atelier T-plan",
+  "careers_url": "https://t-plan.cz/cs/kariera/",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Projektant – specialista v oblasti dopravy a dopravní infrastruktury (územně plánovací dokumentace)",
+    "city": null,
+    "country": "CZ",
+    "url": "https://t-plan.cz/cs/kariera/",
+    "source": "own careers page",
+    "posted": null,
+    "valid_through": null
+   }
+  ],
+  "open_applications": null,
+  "open_applications_contact": null,
+  "internships": null
+ },
+ {
+  "name": "Systematica",
+  "careers_url": "https://www.systematica.net/jobs-02/",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Junior Mobility Engineer",
+    "city": null,
+    "country": "IT",
+    "url": "https://www.systematica.net/jobs-02/",
+    "source": "own careers page",
+    "posted": null,
+    "valid_through": null
+   }
+  ],
+  "open_applications": null,
+  "open_applications_contact": null,
+  "internships": null
+ },
+ {
+  "name": "MIC-HUB",
+  "careers_url": "https://www.mic-hub.com/open-positions/",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Mobility Planners - Senior Consultant",
+    "city": null,
+    "country": "IT",
+    "url": "https://www.mic-hub.com/open-positions/",
+    "source": "own careers page",
+    "posted": null,
+    "valid_through": null
+   },
+   {
+    "title": "Traffic Modelling Engineers - Junior Consultant",
+    "city": null,
+    "country": "IT",
+    "url": "https://www.mic-hub.com/open-positions/",
+    "source": "own careers page",
+    "posted": null,
+    "valid_through": null
+   },
+   {
+    "title": "Head of Research & Development – Mobility & Transport Planning",
+    "city": null,
+    "country": "IT",
+    "url": "https://www.mic-hub.com/open-positions/",
+    "source": "own careers page",
+    "posted": null,
+    "valid_through": null
+   }
+  ],
+  "open_applications": null,
+  "open_applications_contact": null,
+  "internships": null
+ },
+ {
+  "name": "ATELIER-URBI (Brno)",
+  "careers_url": "http://www.atelier-urbi.cz/?action=kariera",
+  "careers_checked": true,
+  "roles": [],
+  "open_applications": true,
+  "open_applications_contact": "http://www.atelier-urbi.cz/?action=kariera",
+  "internships": null
+ },
+ {
+  "name": "Planz Consultants",
+  "careers_url": "https://planzconsultants.co.nz/careers/",
+  "careers_checked": true,
+  "roles": [],
+  "open_applications": true,
+  "open_applications_contact": "https://planzconsultants.co.nz/careers/",
+  "internships": null
+ },
+ {
+  "name": "Town Planning Group",
+  "careers_url": "https://www.townplanning.co.nz/jobs/",
+  "careers_checked": true,
+  "roles": [],
+  "open_applications": true,
+  "open_applications_contact": "https://www.townplanning.co.nz/jobs/",
+  "internships": null
+ },
+ {
+  "name": "Studjurban",
+  "careers_url": "https://www.studjurban.com/careers/",
+  "careers_checked": true,
+  "roles": [],
+  "open_applications": true,
+  "open_applications_contact": "https://www.studjurban.com/careers/",
+  "internships": null
+ },
+ {
+  "name": "JFP Urban Consultants",
+  "careers_url": "https://www.jfp.com.au/2026/11/join-our-team/",
+  "careers_checked": true,
+  "roles": [],
+  "open_applications": null,
+  "open_applications_contact": null,
+  "internships": null
+ },
+ {
+  "name": "Kancelář architekta města Brna (KAM)",
+  "careers_url": "https://kambrno.cz/kariera/",
+  "careers_checked": true,
+  "roles": [],
+  "open_applications": null,
+  "open_applications_contact": null,
+  "internships": null
+ },
+ {
+  "name": "MAPPA Ostrava",
+  "careers_url": "https://www.mappaostrava.cz/kariera/",
+  "careers_checked": true,
+  "roles": [],
+  "open_applications": null,
+  "open_applications_contact": null,
+  "internships": null
+ },
+ {
+  "name": "Biuro Planowania Przestrzennego Miasta Szczecin",
+  "careers_url": "https://bppm.szczecin.pl/komunikaty/oferty-pracy",
+  "careers_checked": true,
+  "roles": [],
+  "open_applications": null,
+  "open_applications_contact": null,
+  "internships": null
+ }
+]
