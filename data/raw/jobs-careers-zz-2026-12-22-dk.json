@@ -1,0 +1,257 @@
+[
+ {
+  "name": "AART",
+  "careers_url": "https://aart.dk/ledige-stillinger",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [
+   {
+    "name": "HR-manager",
+    "url": "https://candidate.hr-manager.net/Vacancies/List.aspx?customer=aart"
+   }
+  ],
+  "open_applications": true,
+  "open_applications_contact": "https://aart.dk/ledige-stillinger",
+  "internships": null,
+  "evidence": "HR-manager portal lists only 'Uopfordret ansøgning'; page: 'Send en uopfordret ansøgning'"
+ },
+ {
+  "name": "arki_lab",
+  "careers_url": "https://www.arkilab.dk/contact/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "open_applications_contact": null,
+  "internships": true,
+  "evidence": "Careers: 'open for applications for interns in the Spring term of 2027' (deadline 16 November 2026)"
+ },
+ {
+  "name": "Arkitema",
+  "careers_url": "https://www.arkitema.com/en/career",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "open_applications_contact": null,
+  "internships": true,
+  "evidence": "Career page has an 'Internship' section; the 2 vacancies in Denmark (Head of Discipline, Senior Projektleder almennyttigt boligbyggeri) are not urbanism"
+ },
+ {
+  "name": "C.F. Møller Architects",
+  "careers_url": "https://www.cfmoller.com/j/Job",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [
+   {
+    "name": "Emply",
+    "url": "https://cfmoller-V2.career.emply.com/"
+   }
+  ],
+  "open_applications": true,
+  "open_applications_contact": "https://www.cfmoller.com/j/Job",
+  "internships": true,
+  "evidence": "Job page: 'send us your unsolicited application'; 'Apply for internship'. Open: Grafiker (Aarhus), Contract & Commercial Manager (Berlin), not urbanism"
+ },
+ {
+  "name": "EFFEKT",
+  "careers_url": "https://www.effekt.dk/contact",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": true,
+  "open_applications_contact": "https://www.effekt.dk/contact",
+  "internships": true,
+  "evidence": "'All applications (solicited and unsolicited) should be submitted through our application system'; internships for Fall 2027 open"
+ },
+ {
+  "name": "Entasis",
+  "careers_url": "https://entasis.dk/om-os/job-praktik/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "open_applications_contact": null,
+  "internships": true,
+  "evidence": "'Vi søger i øjeblikket ingen nye medarbejdere'; page describes internships (praktik)"
+ },
+ {
+  "name": "Gehl",
+  "careers_url": "https://www.gehlpeople.com/careers/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [
+   {
+    "name": "Gehl positions board",
+    "url": "https://positions.gehlpeople.com/positions-dk/en"
+   }
+  ],
+  "open_applications": true,
+  "open_applications_contact": "https://www.gehlpeople.com/careers/",
+  "internships": true,
+  "evidence": "'Unsolicited Applications / Copenhagen'; internships in Copenhagen, New York and San Francisco; no open positions on the DK board"
+ },
+ {
+  "name": "Hele Landet",
+  "careers_url": "https://www.helelandet.dk/job",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": true,
+  "open_applications_contact": "https://www.helelandet.dk/job",
+  "internships": null,
+  "evidence": "'Ingen ledige stillinger'; 'Uopfordret ansøgning'"
+ },
+ {
+  "name": "Holscher Nordberg",
+  "careers_url": "https://www.holschernordberg.dk/kontakt",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": true,
+  "open_applications_contact": "job@hnap.dk",
+  "internships": true,
+  "evidence": "'Uopfordrede ansøgninger kan sendes til: job@hnap.dk'; 'Hvert semester tager vi et antal studerende i praktik'"
+ },
+ {
+  "name": "JAJA Architects",
+  "careers_url": "https://jaja.archi/contact/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": true,
+  "open_applications_contact": "job@jaja.archi",
+  "internships": true,
+  "evidence": "'Jobs: job@jaja.archi'; 'Internships ... internship@jaja.archi'"
+ },
+ {
+  "name": "Juul Frost Arkitekter",
+  "careers_url": "https://juulfrost.dk/da/job",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "open_applications_contact": null,
+  "internships": true,
+  "evidence": "'Ledige stillinger annonceres her på hjemmesiden' (none listed); 'Vi modtager også gerne praktikansøgninger'"
+ },
+ {
+  "name": "Kragh Berglund",
+  "careers_url": "https://kragh-berglund.com/about-us/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": true,
+  "open_applications_contact": "job@kragh-berglund.dk",
+  "internships": null,
+  "evidence": "'We welcome passionate individuals to send us their unsolicited applications'"
+ },
+ {
+  "name": "LYTT Architecture",
+  "careers_url": "https://www.lytt.dk/job",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": true,
+  "open_applications_contact": "job@lytt.dk",
+  "internships": null,
+  "evidence": "'Vi har i øjeblikket ingen ledige stillinger'; 'Uopfordrede ansøgninger ... Ved jobsøgning benyt: JOB@lytt.dk'"
+ },
+ {
+  "name": "MASU Planning",
+  "careers_url": "https://www.masuplanning.com/contact",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": true,
+  "open_applications_contact": "job@masuplanning.com",
+  "internships": true,
+  "evidence": "'We welcome unsolicited job applications'; 'We offer Fall/Spring internship'"
+ },
+ {
+  "name": "Opland Landskabsarkitekter",
+  "careers_url": "https://www.opland.eu/ledige-stillinger/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "open_applications_contact": null,
+  "internships": null,
+  "evidence": "Job page shows only an internship ad for autumn 2026 (dated April 2026), no vacancy"
+ },
+ {
+  "name": "Pluskontoret Arkitekter",
+  "careers_url": "https://www.pluskontoret.dk/kontakt",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": true,
+  "open_applications_contact": "https://pluskontoretjob.careers.haileyhr.app/",
+  "internships": true,
+  "evidence": "Portal lists 2 open positions (one: project and design lead for school building, Aarhus), none urbanism; 'send os din uopfordrede ansøgning'; 'Job & Praktik'"
+ },
+ {
+  "name": "Schulze+Grassov",
+  "careers_url": "https://www.schulzeplusgrassov.com/contact",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": true,
+  "open_applications_contact": "https://www.schulzeplusgrassov.com/contact",
+  "internships": true,
+  "evidence": "'If you are interested in an internship or joining the team, please contact us'"
+ },
+ {
+  "name": "SLETH",
+  "careers_url": "https://www.sleth.dk/about/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": true,
+  "open_applications_contact": "job@sleth.dk",
+  "internships": true,
+  "evidence": "'Jobs & internships ... send your applications to job@sleth.dk'"
+ },
+ {
+  "name": "TRANSFORM",
+  "careers_url": "https://transform.dk/da/pages/jobs",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": true,
+  "open_applications_contact": "jobs@transform.dk",
+  "internships": true,
+  "evidence": "'Uopfordrede ansøgninger ... jobs@transform.dk'; 'We're always looking for talented interns'"
+ },
+ {
+  "name": "Urban Agency",
+  "careers_url": "https://urban-agency.com/news/we-are-hiring",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Landscape Architect",
+    "city": "Copenhagen",
+    "country": "DK",
+    "url": "https://urban-agency.com/news/we-are-hiring",
+    "source": "firm site",
+    "posted": null
+   }
+  ],
+  "elsewhere": [],
+  "open_applications": null,
+  "open_applications_contact": null,
+  "internships": null,
+  "evidence": "'WE ARE HIRING LANDSCAPE ARCHITECT ... join our team in Copenhagen'; ad describes landscape as part of architecture and urban development"
+ },
+ {
+  "name": "Vandkunsten",
+  "careers_url": "https://vandkunsten.com/job",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": true,
+  "open_applications_contact": "https://vandkunsten.com/job",
+  "internships": true,
+  "evidence": "'Vi modtager gerne din uopfordrede ansøgning ... jobs, forskningssamarbejde eller praktikplads'"
+ }
+]
