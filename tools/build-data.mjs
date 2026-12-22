@@ -293,6 +293,12 @@ for (const f of firms) {
     o.city = [...c.names.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))[0][0];
   }
   f.offices[0].hq = true;
+  // The same role on the firm's own site and on a job board is one role: keep the firm's own link.
+  {
+    const key = (r) => r.title.toLowerCase().replace(/\([^)]*\)/g, '').replace(/[^\p{L}]/gu, '') + '|' + slug(cityName(r.city, r.country));
+    const own = new Set(f.roles.filter((r) => !r.via).map(key));
+    f.roles = f.roles.filter((r) => !r.via || !own.has(key(r)));
+  }
   // Tie each role to the office it is for. A posting may name several cities.
   for (const r of f.roles) {
     const parts = r.city.split(/[\/,;|()]|\band\b|\bor\b|\bund\b|\bof\b/i).map((p) => slug(cityName(p))).filter(Boolean);

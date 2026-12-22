@@ -1,0 +1,397 @@
+[
+ {
+  "name": "Archam et partenaires",
+  "careers_url": "https://www.archam.ch/qui-sommes-nous/offres-d-emploi",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "open_applications_contact": null,
+  "internships": null
+ },
+ {
+  "name": "arcoplan",
+  "careers_url": "https://www.arcoplan.ch/stellen,37.html",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "open_applications_contact": null,
+  "internships": null
+ },
+ {
+  "name": "BHAteam Ingenieure",
+  "careers_url": "https://www.bhateam.ch/ueber-uns/jobs/",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Raumplanerin oder Raumplaner FH | ETH (60-100%)",
+    "city": "Frauenfeld",
+    "country": "CH",
+    "url": "https://www.bhateam.ch/ueber-uns/jobs/raumplanerin-fh-eth/",
+    "source": "firm site",
+    "posted": null
+   }
+  ],
+  "elsewhere": [],
+  "open_applications": null,
+  "open_applications_contact": null,
+  "internships": null
+ },
+ {
+  "name": "BHP Raumplan",
+  "careers_url": "https://www.raumplan.ch/ueber-uns/freie-stellen",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "open_applications_contact": null,
+  "internships": true
+ },
+ {
+  "name": "BSB + Partner Ingenieure und Planer",
+  "careers_url": "https://www.bsb-partner.ch/karriere/offene-stellen",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Projektleiter:in Arealentwicklung (80-100%)",
+    "city": "Basel",
+    "country": "CH",
+    "url": "https://www.bsb-partner.ch/karriere/offene-stellen/projektleiterin-arealentwicklung-80-100",
+    "source": "firm site",
+    "posted": null
+   }
+  ],
+  "elsewhere": [],
+  "open_applications": null,
+  "open_applications_contact": null,
+  "internships": null
+ },
+ {
+  "name": "CORSO (formerly Van de Wetering Atelier für Städtebau)",
+  "careers_url": "https://ateliercorso.ch/de/atelier/jobs",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": true,
+  "open_applications_contact": "info@ateliercorso.ch",
+  "internships": null
+ },
+ {
+  "name": "ecoptima",
+  "careers_url": "https://ecoptima.ch/firma/stellenangebote",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "open_applications_contact": null,
+  "internships": null
+ },
+ {
+  "name": "ERR Raumplaner",
+  "careers_url": "https://err.ch/jobs/",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Praktikum (ab August 2027)",
+    "city": "St. Gallen",
+    "country": "CH",
+    "url": "https://err.ch/jobs/",
+    "source": "firm site",
+    "posted": null
+   }
+  ],
+  "elsewhere": [],
+  "open_applications": null,
+  "open_applications_contact": null,
+  "internships": true
+ },
+ {
+  "name": "Fischer Montavon + Associés",
+  "careers_url": "https://www.fm-a.ch/emploi/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "open_applications_contact": null,
+  "internships": null
+ },
+ {
+  "name": "Flury Ingenieure",
+  "careers_url": "https://www.fluryag.ch/karriere",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Projektleiter/in Raumentwicklung (Landschaftsarchitekt/in oder Geograf/in)",
+    "city": "Lenzburg",
+    "country": "CH",
+    "url": "https://www.fluryag.ch/karriere",
+    "source": "firm site",
+    "posted": null
+   }
+  ],
+  "elsewhere": [],
+  "open_applications": null,
+  "open_applications_contact": null,
+  "internships": null
+ },
+ {
+  "name": "georegio",
+  "careers_url": "https://georegio.ch/offene-stellen/",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Projektleiter/in Raumentwicklung",
+    "city": "Burgdorf",
+    "country": "CH",
+    "url": "https://georegio.ch/offene-stellen/",
+    "source": "firm site",
+    "posted": null
+   }
+  ],
+  "elsewhere": [],
+  "open_applications": null,
+  "open_applications_contact": null,
+  "internships": null
+ },
+ {
+  "name": "Jaquier Pointet",
+  "careers_url": "https://jaquierpointet.ch/emplois/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "open_applications_contact": null,
+  "internships": null
+ },
+ {
+  "name": "Jermann Ingenieure + Geometer",
+  "careers_url": "https://www.jermann-ag.ch/de/karriere/arbeiten-bei-jermann/jobs.html",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": true,
+  "open_applications_contact": "jobs@jermann-ag.ch",
+  "internships": true
+ },
+ {
+  "name": "KCAP",
+  "careers_url": "https://jobs.kcap.eu/",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Internship: Urban Design & Architecture",
+    "city": "Zürich",
+    "country": "CH",
+    "url": "https://jobs.kcap.eu/o/internship-urban-design-architecture",
+    "source": "firm site",
+    "posted": null
+   },
+   {
+    "title": "Internship: Computational Design",
+    "city": "Zürich",
+    "country": "CH",
+    "url": "https://jobs.kcap.eu/o/internship-urban-design-architecture-2-3",
+    "source": "firm site",
+    "posted": null
+   }
+  ],
+  "elsewhere": [],
+  "open_applications": true,
+  "open_applications_contact": "https://jobs.kcap.eu/o/open-application-zurich",
+  "internships": true
+ },
+ {
+  "name": "KEEAS Raumkonzepte",
+  "careers_url": "https://www.keeas.ch/jobs",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": true,
+  "open_applications_contact": null,
+  "internships": null
+ },
+ {
+  "name": "Marti Partner Architekten und Planer",
+  "careers_url": "https://www.martipartner.ch/de/aktuelles/meldungen/mitarbeiter-neu.php",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "open_applications_contact": null,
+  "internships": null
+ },
+ {
+  "name": "Metron",
+  "careers_url": "https://www.metron.ch/ueber-uns/offene-stellen/",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Raumplaner*in (80-100%)",
+    "city": "Brugg",
+    "country": "CH",
+    "url": "https://www.metron.ch/stellen/raumplanerin/",
+    "source": "firm site",
+    "posted": "2026-12-17"
+   }
+  ],
+  "elsewhere": [],
+  "open_applications": true,
+  "open_applications_contact": null,
+  "internships": null
+ },
+ {
+  "name": "PLANAR AG für Raumentwicklung",
+  "careers_url": "https://www.planar.ch/karriere",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Fachperson Mobilität und Verkehr (80-100%)",
+    "city": "Zürich",
+    "country": "CH",
+    "url": "https://www.planar.ch/karriere",
+    "source": "firm site",
+    "posted": "2026-10-27"
+   },
+   {
+    "title": "Praktikum (jeweils ein halbes Jahr)",
+    "city": "Zürich",
+    "country": "CH",
+    "url": "https://www.planar.ch/karriere",
+    "source": "firm site",
+    "posted": "2026-04-28"
+   }
+  ],
+  "elsewhere": [],
+  "open_applications": null,
+  "open_applications_contact": null,
+  "internships": true
+ },
+ {
+  "name": "Planteam S (plan:team)",
+  "careers_url": "https://planteam.ch/jobs/",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Praktikant:in Raumentwicklung",
+    "city": "Luzern",
+    "country": "CH",
+    "url": "https://planteam.ch/jobs/",
+    "source": "firm site",
+    "posted": null
+   }
+  ],
+  "elsewhere": [],
+  "open_applications": null,
+  "open_applications_contact": null,
+  "internships": true
+ },
+ {
+  "name": "Planwerkstadt",
+  "careers_url": "https://planwerkstadt.ch/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": true,
+  "open_applications_contact": "mail@planwerkstadt.ch",
+  "internships": null
+ },
+ {
+  "name": "pool Architekten",
+  "careers_url": "https://www.poolarch.ch/jobs",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": true,
+  "open_applications_contact": null,
+  "internships": null
+ },
+ {
+  "name": "Stierli + Ruggli Ingenieure + Raumplaner",
+  "careers_url": "https://stierli-ruggli.ch/stellenangebote-2/",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Raumplanerin / Raumplaner (80-100%)",
+    "city": "Lausen",
+    "country": "CH",
+    "url": "https://stierli-ruggli.ch/stellenangebote-2/",
+    "source": "firm site",
+    "posted": null
+   }
+  ],
+  "elsewhere": [],
+  "open_applications": true,
+  "open_applications_contact": "info@stierli-ruggli.ch",
+  "internships": null
+ },
+ {
+  "name": "suisseplan Ingenieure",
+  "careers_url": "https://www.suisseplan.ch/jobs",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": true,
+  "open_applications_contact": "jobs@suisseplan.ch",
+  "internships": null
+ },
+ {
+  "name": "Suter von Känel Wild",
+  "careers_url": "https://www.skw.ch/jobs.de.html",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "open_applications_contact": null,
+  "internships": true
+ },
+ {
+  "name": "team+",
+  "careers_url": "https://www.team-plus.ch/emplois",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": true,
+  "open_applications_contact": null,
+  "internships": null
+ },
+ {
+  "name": "urbaplan",
+  "careers_url": "https://urbaplan.recruitee.com/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": true,
+  "open_applications_contact": "https://urbaplan.recruitee.com/",
+  "internships": null
+ },
+ {
+  "name": "yellow z",
+  "careers_url": "https://yellowz.net/stellenangebote/",
+  "careers_checked": true,
+  "roles": [],
+  "elsewhere": [],
+  "open_applications": null,
+  "open_applications_contact": null,
+  "internships": null
+ },
+ {
+  "name": "ZEITRAUM Planungen",
+  "careers_url": "https://zeitraumplanungen.ch/aktuell",
+  "careers_checked": true,
+  "roles": [
+   {
+    "title": "Praktikumsstelle in Städtebau & Raumentwicklung & Architektur (ab September 2027)",
+    "city": "Luzern",
+    "country": "CH",
+    "url": "https://zeitraumplanungen.ch/aktuell",
+    "source": "firm site",
+    "posted": null
+   }
+  ],
+  "elsewhere": [],
+  "open_applications": null,
+  "open_applications_contact": null,
+  "internships": true
+ }
+]
