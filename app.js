@@ -52,7 +52,7 @@ const HOURS = [['Part-time', /part[- ]?time|teilzeit|deeltijd|temps partiel|tiem
 const hoursOf = (title) => { for (const [name, re] of HOURS) if (re.test(title)) return name; return null; };
 
 /* ------------------------------------------------------------------ data */
-const D = { firms: [], firm: new Map(), cities: new Map(), countries: new Map(), notes: new Map(), iso: {}, numToA2: new Map(), boards: [], langs: [], roles: [], jobs: [], checked: '' };
+const D = { firms: [], firm: new Map(), cities: new Map(), countries: new Map(), notes: new Map(), sites: new Map(), iso: {}, numToA2: new Map(), boards: [], langs: [], roles: [], jobs: [], checked: '' };
 const cname = (cc) => (D.iso[cc] && D.iso[cc].name) || cc;
 
 function indexData(firms, notes, boards, iso) {
@@ -602,6 +602,14 @@ function waysCount(list, here) {
   return `<p class="note ways-note" style="margin:0">${F.open ? `Showing only firms that take open applications. <button class="linkbtn" type="button" data-ways="off">Show all firms</button>`
     : `${plural(n, 'firm', 'firms')}${here ? ' here' : ''} ${n === 1 ? 'takes' : 'take'} open applications, without a posted ad. <button class="linkbtn" type="button" data-ways="on">Show them</button>`}</p>`;
 }
+// General job sites the directory does not include, as direct links.
+function jobSitesHtml(cc) {
+  const s = D.sites.get(cc);
+  if (!s) return '';
+  return `<div class="sec job-sites"><div class="sec-head"><h3>More jobs on other sites</h3></div>
+    <p class="note" style="margin:0">Roles from these job sites are not included here, so there may be more openings in ${esc(cname(cc))}. Search for <b>${esc(s.term)}</b>${s.sites.some((x) => x.search) ? '. Links marked “search” open with it filled in' : ''}.</p>
+    <div class="chips">${s.sites.map((x) => `<a class="chip" href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)}${x.search ? '<b>search</b>' : ''} ${ext}</a>`).join('')}</div></div>`;
+}
 function firmRowInner(f) {
   const here = rolesIn(f).length, all = f.roles.length, sc = S.city || S.country;
   const badge = here ? `<span class="badge">${plural(here, 'role', 'roles')} seen${sc ? ' here' : ''}</span>` : all ? `<span class="badge badge-off">${plural(all, 'role', 'roles')} at other offices</span>` : '';
@@ -810,6 +818,7 @@ function renderPanel() {
       <div><h2>${esc(cname(S.country))}</h2></div>
       ${statsHtml(t, ['firms', 'cities', 'roles'])}
       ${waysCount(list, true)}
+      ${jobSitesHtml(S.country)}
       ${citiesHtml(cities)}
       ${workingHere(S.country)}
       ${firmListSection(list, 'Firms')}
@@ -1187,6 +1196,7 @@ async function boot() {
     const [firms, notes, boards, iso, world, land110] = await Promise.all([get('data/firms.json'), get('data/countries.json'), get('data/boards.json'), get('data/iso.json'), get('data/world-50m.json'), get('data/land-110m.json')]);
     indexData(firms, notes, boards, iso);
     D.jobs = await fetch('data/jobs.json').then((r) => (r.ok ? r.json() : [])).catch(() => []);   // roles at employers outside the directory
+    for (const s of await fetch('data/job-sites.json').then((r) => (r.ok ? r.json() : [])).catch(() => [])) D.sites.set(s.country, s);   // general job sites per country
     $('#f-country').insertAdjacentHTML('beforeend', Object.entries(iso).map(([a2, v]) => [a2, v.name]).sort((a, b) => a[1].localeCompare(b[1])).map(([a2, n]) => `<option value="${a2}">${esc(n)}</option>`).join(''));
     recompute();
     Globe.init(world, land110);

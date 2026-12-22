@@ -5,7 +5,7 @@
 //   deep pass:   deep-<region>.json (new firms), deep-<region>-extra.json (missing offices of listed firms)
 //   offices-update.json (complete office lists and roles for multi-office firms)
 //   countries.json, global-boards.json
-// Writes firms.json, countries.json, boards.json, iso.json, world-50m.json, land-110m.json
+// Writes firms.json, countries.json, boards.json, job-sites.json, iso.json, world-50m.json, land-110m.json
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -376,6 +376,12 @@ let boards = [];
 if (files.includes('global-boards.json')) boards = (readJson(path.join(raw, 'global-boards.json')) || []).map((b) => ({ ...b, url: clean(b.url) })).filter((b) => b.name && isUrl(b.url));
 else problems.push('missing raw file global-boards.json');
 fs.writeFileSync(path.join(out, 'boards.json'), JSON.stringify(boards, null, 1) + '\n');
+
+// General job sites per country that the directory does not include. Links only, no roles.
+let jobSites = [];
+if (files.includes('job-sites.json')) jobSites = (readJson(path.join(raw, 'job-sites.json')) || []).map((c) => ({ ...c, sites: (c.sites || []).filter((s) => s.name && isUrl(s.url)).slice(0, 5) })).filter((c) => c.sites.length);
+else problems.push('missing raw file job-sites.json');
+fs.writeFileSync(path.join(out, 'job-sites.json'), '[\n' + jobSites.map((c) => JSON.stringify(c)).join(',\n') + '\n]\n');
 
 /* ------------------------------------------------------- map and ISO */
 if (nm) {
