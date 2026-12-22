@@ -379,7 +379,7 @@ fs.writeFileSync(path.join(out, 'boards.json'), JSON.stringify(boards, null, 1) 
 
 // General job sites per country that the directory does not include. Links only, no roles.
 let jobSites = [];
-if (files.includes('job-sites.json')) jobSites = (readJson(path.join(raw, 'job-sites.json')) || []).map((c) => ({ ...c, sites: (c.sites || []).filter((s) => s.name && isUrl(s.url)).slice(0, 5) })).filter((c) => c.sites.length);
+if (files.includes('job-sites.json')) jobSites = (readJson(path.join(raw, 'job-sites.json')) || []).map((c) => ({ ...c, sites: (c.sites || []).filter((s) => s.name && isUrl(s.url)).slice(0, 8) })).filter((c) => c.sites.length);
 else problems.push('missing raw file job-sites.json');
 fs.writeFileSync(path.join(out, 'job-sites.json'), '[\n' + jobSites.map((c) => JSON.stringify(c)).join(',\n') + '\n]\n');
 

@@ -152,7 +152,7 @@ button.chip:hover, a.chip:hover { border-color: var(--ink); }
 /* firm rows */
 .frow { display: grid; gap: 4px; padding: 12px 0; border: 0; border-bottom: 1px solid var(--line); background: none; text-align: left; width: 100%; }
 .frow-top { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
-.frow-name { font-family: var(--font-display); font-stretch: 108%; font-weight: 650; font-size: 16px; }
+.frow-name { font-family: var(--font-display); font-stretch: 108%; font-weight: 650; font-size: 16px; min-width: 0; overflow-wrap: anywhere; }
 button.frow:hover .frow-name, summary.frow:hover .frow-name { text-decoration: underline; text-underline-offset: 3px; }
 .frow-meta { color: var(--ink-2); font-size: 13px; }
 .frow-sum { font-size: 14px; max-width: 62ch; }
