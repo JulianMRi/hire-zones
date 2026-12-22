@@ -602,13 +602,17 @@ function waysCount(list, here) {
   return `<p class="note ways-note" style="margin:0">${F.open ? `Showing only firms that take open applications. <button class="linkbtn" type="button" data-ways="off">Show all firms</button>`
     : `${plural(n, 'firm', 'firms')}${here ? ' here' : ''} ${n === 1 ? 'takes' : 'take'} open applications, without a posted ad. <button class="linkbtn" type="button" data-ways="on">Show them</button>`}</p>`;
 }
-// General job sites the directory does not include, as direct links.
+// General job sites the directory does not include, as direct links: the big worldwide ones first, then the country's own.
 function jobSitesHtml(cc) {
   const s = D.sites.get(cc);
   if (!s) return '';
-  return `<div class="sec job-sites"><div class="sec-head"><h3>More jobs on other sites</h3></div>
-    <p class="note" style="margin:0">Roles from these job sites are not included here, so there may be more openings in ${esc(cname(cc))}. Search for <b>${esc(s.term)}</b>${s.sites.some((x) => x.search) ? '. Links marked “search” open with it filled in' : ''}.</p>
-    <div class="chips">${s.sites.map((x) => `<a class="chip" href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)}${x.search ? '<b>search</b>' : ''} ${ext}</a>`).join('')}</div></div>`;
+  const world = cc === 'WORLD';
+  const row = (l) => `<div class="chips">${l.map((x) => `<a class="chip" href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)}${x.search ? '<b>search</b>' : ''} ${ext}</a>`).join('')}</div>`;
+  const major = s.sites.filter((x) => x.major), local = s.sites.filter((x) => !x.major);
+  return `<div class="sec job-sites"><div class="sec-head"><h3>${world ? 'More jobs on the big job sites' : 'More jobs on other sites'}</h3></div>
+    <p class="note" style="margin:0">Roles from these job sites are not included here, so there may be more openings${world ? '' : ` in ${esc(cname(cc))}`}. Search for <b>${esc(s.term)}</b>${s.sites.some((x) => x.search) ? '. Links marked “search” open with it filled in' : ''}.${world ? ' Pick a country to get the local job title and sites.' : ''}</p>
+    ${row(major)}
+    ${local.length ? `<p class="mono" style="margin:0">Local job sites</p>${row(local)}` : ''}</div>`;
 }
 function firmRowInner(f) {
   const here = rolesIn(f).length, all = f.roles.length, sc = S.city || S.country;
@@ -808,6 +812,7 @@ function renderPanel() {
       <div><h2>${esc(c.name)}</h2><p class="lede">${esc(cname(c.country))}</p></div>
       ${statsHtml(t, ['firms', 'roles'])}
       ${waysCount(list, true)}
+      ${jobSitesHtml(c.country)}
       ${firmListSection(list, 'Firms with an office here')}
       ${otherJobsHtml(jobsIn(c.country, c.key), 'Other employers hiring here')}
       <button class="btn" type="button" data-go="directory" style="align-self:flex-start">Open in directory</button>`;
@@ -832,6 +837,7 @@ function renderPanel() {
         <p class="lede">Urban design and planning teams sit inside architecture and engineering firms, so a web search misses most of them. Here you'll find them with the positions they have open.</p></div>
       ${statsHtml(t, ['firms', 'cities', 'countries', 'roles'])}
       ${waysCount(list, false)}
+      ${jobSitesHtml('WORLD')}
       ${n ? `<p class="note" style="margin:0">${plural(n, 'filter', 'filters')} on. <button class="linkbtn" type="button" data-clear>Clear</button></p>` : ''}
       <div class="sec"><div class="sec-head"><h3>Cities with the most offices</h3><span class="mono">Offices</span></div><div class="chips">${cities.map(({ c, n: m }) => `<button class="chip" type="button" data-go="city-${esc(c.key)}" title="${plural(m, 'office', 'offices')}">${esc(c.name)}<b>${m}</b></button>`).join('')}</div></div>
       <div class="sec"><div class="sec-head"><h3>Countries</h3><span class="mono">Firms · roles seen</span></div>
